@@ -3,7 +3,7 @@
 
 Usage:  python3 tools/narrate.py [--force] [content/ib/lesson.json ...]
         With no files, it records every lesson whose audio is missing or out of date.
-Needs:  pip install -r tools/requirements-tts.txt, and ffmpeg with the rubberband filter.
+Needs:  pip install -r tools/requirements-tts.txt, and ffmpeg.
 The model (about 350 MB) is downloaded once from the official kokoro-onnx GitHub release.
 """
 import hashlib
@@ -17,9 +17,11 @@ from pathlib import Path
 import numpy as np
 import soundfile as sf
 
-# The owner picked "voice C": af_heart, raised about two semitones.
-VOICE, SPEED, PITCH = "af_heart", 1.02, 1.1225
-VOICE_TAG = f"{VOICE}@{SPEED}x{PITCH}"
+# The owner picked "voice C": af_heart raised about two semitones, then asked for it
+# a little slower (2026-12-24). Praat's PSOLA raises the pitch and stretches the timing
+# cleanly (Kokoro's own speed setting barely changes short sounds).
+VOICE, PITCH, STRETCH = "af_heart", 1.1225, 1.10
+VOICE_TAG = f"{VOICE}x{PITCH}t{STRETCH}-psola"
 
 ROOT = Path(__file__).resolve().parent.parent
 MODELS = Path(os.environ.get("DEALDESK_TTS_MODELS", Path.home() / ".cache" / "dealdesk-tts"))
@@ -34,6 +36,20 @@ def models():
             (MODELS / (name + ".part")).rename(MODELS / name)
     from kokoro_onnx import Kokoro
     return Kokoro(str(MODELS / "kokoro-v1.0.onnx"), str(MODELS / "voices-v1.0.bin"))
+
+
+def shape_voice(x, sr):
+    import parselmouth
+    from parselmouth.praat import call
+    sound = parselmouth.Sound(x.astype("float64"), sampling_frequency=sr)
+    manipulation = call(sound, "To Manipulation", 0.01, 100, 600)
+    pitch = call(manipulation, "Extract pitch tier")
+    call(pitch, "Multiply frequencies", sound.xmin, sound.xmax, PITCH)
+    call([pitch, manipulation], "Replace pitch tier")
+    pace = call("Create DurationTier", "slow", sound.xmin, sound.xmax)
+    call(pace, "Add point", sound.xmin, STRETCH)
+    call([pace, manipulation], "Replace duration tier")
+    return np.asarray(call(manipulation, "Get resynthesis (overlap-add)").values[0], dtype="float32")
 
 
 def trim(x, sr):
@@ -58,8 +74,8 @@ def up_to_date(timing_path, sentences):
 def record(kokoro, lesson):
     pieces, timing, t, sr = [], [], 0.0, 24000
     for s in lesson["sentences"]:
-        x, sr = kokoro.create(s["spoken"], voice=VOICE, speed=SPEED, lang="en-us")
-        x = trim(np.asarray(x, dtype="float32"), sr)
+        x, sr = kokoro.create(s["spoken"], voice=VOICE, speed=1.0, lang="en-us")
+        x = shape_voice(trim(np.asarray(x, dtype="float32"), sr), sr)
         timing.append([s["text"], round(t, 3), round(t + len(x) / sr, 3)])
         gap = np.zeros(int(sr * s["gap"]), dtype="float32")
         pieces += [x, gap]
@@ -70,7 +86,7 @@ def record(kokoro, lesson):
     with tempfile.NamedTemporaryFile(suffix=".wav") as wav:
         sf.write(wav.name, np.concatenate(pieces), sr)
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", wav.name,
-                        "-af", f"rubberband=pitch={PITCH}:formant=preserved,loudnorm=I=-16:TP=-1.5",
+                        "-af", "loudnorm=I=-16:TP=-1.5",
                         "-ar", "24000", "-ac", "1", "-b:a", "48k", str(mp3)], check=True)
     duration = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                               "-of", "csv=p=0", str(mp3)]).decode())

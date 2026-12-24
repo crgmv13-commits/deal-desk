@@ -3,6 +3,7 @@ import { store, ROUND_SIZE, askToKeepData } from './store.js';
 import { Narrator } from './speech.js';
 import { createPlayer, svg } from './player.js';
 import { renderBlocks, inline } from './text.js';
+import { askBody } from './ask.js';
 
 const feed = document.getElementById('feed');
 const tabButtons = [...document.querySelectorAll('.tabs button')];
@@ -156,6 +157,7 @@ function createCard(meta) {
       <div class="row tools">
         <button class="tool simpler" type="button">Simpler</button>
         <button class="tool deeper" type="button">Go deeper</button>
+        <button class="tool ask" type="button"></button>
         <button class="tool save" type="button"></button>
       </div>
       <div class="row">
@@ -169,11 +171,13 @@ function createCard(meta) {
   q('.card-title').textContent = meta.title;
   q('.review').hidden = store.result(meta.id) !== 'missed';
   paintSave(card);
+  paintAsk(card);
   paintRound(card);
 
   q('.peek').addEventListener('click', () => withLesson(card, openLessonSheet));
   q('.simpler').addEventListener('click', () => withLesson(card, openSimplerSheet));
   q('.deeper').addEventListener('click', () => withLesson(card, openDeeperSheet));
+  q('.ask').addEventListener('click', () => withLesson(card, openAskSheet));
   q('.save').addEventListener('click', () => {
     const on = store.toggleSaved(meta.id);
     feed.querySelectorAll(`.card[data-id="${meta.id}"]`).forEach(paintSave);
@@ -185,6 +189,10 @@ function createCard(meta) {
 }
 
 const BOOKMARK = '<path d="M7 4h10v16l-5-3.5L7 20z"/>';
+function paintAsk(card) {
+  const n = store.questions(card.meta.id).length;
+  card.querySelector('.ask').textContent = n ? `Ask (${n})` : 'Ask';
+}
 function paintSave(card) {
   const on = store.isSaved(card.meta.id);
   const b = card.querySelector('.save');
@@ -408,6 +416,11 @@ function openDeeperSheet(lesson) {
   });
   openSheet({ kicker: 'Go deeper', title: lesson.title, body });
   show(0);
+}
+
+function openAskSheet(lesson, card) {
+  const repaint = () => feed.querySelectorAll(`.card[data-id="${card.meta.id}"]`).forEach(paintAsk);
+  openSheet({ kicker: 'Ask a question', title: lesson.title, body: askBody(lesson, card.meta, repaint) });
 }
 
 function openFilterSheet() {

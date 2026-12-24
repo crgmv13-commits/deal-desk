@@ -59,6 +59,9 @@ const mockVoice = () => {
   };
   Object.defineProperty(window, 'speechSynthesis', { value: synth, configurable: true });
   window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } };
+  // Stand-in for the iPhone share menu.
+  window.__shared = [];
+  Object.defineProperty(navigator, 'share', { value: d => { window.__shared.push(d.text); return Promise.resolve(); }, configurable: true });
 };
 
 let failures = 0;
@@ -168,6 +171,23 @@ await page.locator('.segmented button', { hasText: 'Level 3' }).click();
 await wait(200);
 check((await page.textContent('.sheet-body')).includes('ASU 2021-08'), 'Go deeper has three levels');
 await page.screenshot({ path: join(shots, '09-ib-deeper.png') });
+await page.click('.sheet-close');
+await wait(350);
+
+// Ask a question: it goes to Claude with the lesson; a pasted answer is kept.
+await page.click('.card .ask');
+await wait(400);
+await page.fill('.ask-input', 'Why does cash go down?');
+await page.click('.ask-send');
+await wait(300);
+const sent = await page.evaluate(() => window.__shared[0] || '');
+check(sent.includes('Why does cash go down?') && sent.includes('Cash before revenue') && sent.includes('A gym sells'), 'Ask shares the question with the lesson');
+await page.fill('.ask-answer', 'Because of **tax**:\n- tax leaves the business');
+await page.locator('.ask-link', { hasText: 'Save answer' }).click();
+await wait(200);
+check((await page.textContent('.ask-list')).includes('tax leaves the business'), 'a pasted answer is kept with the question');
+check(await page.textContent('.card .ask') === 'Ask (1)', 'the Ask button counts your questions');
+await page.screenshot({ path: join(shots, '09b-ask.png') });
 await page.click('.sheet-close');
 await wait(350);
 

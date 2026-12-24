@@ -444,6 +444,20 @@ button:focus-visible, .stage:focus-visible, a:focus-visible { outline: 2px solid
 .filter-actions { margin-top: 26px; }
 .muted { color: var(--muted); }
 
+/* ---------- ask a question ---------- */
+.ask-label { display: block; font-size: 17px; font-weight: 800; margin-bottom: 10px; }
+.ask-input { width: 100%; resize: vertical; font: inherit; font-size: 17px; line-height: 1.45; color: #fff; background: var(--panel-2); border: 1px solid var(--line); border-radius: 14px; padding: 12px; }
+.ask-input:focus { outline: 2px solid var(--purple); outline-offset: 1px; }
+.ask-send { display: block; width: 100%; margin-top: 10px; }
+.ask-help { font-size: 14px; line-height: 1.5; color: var(--muted); margin-top: 10px; }
+.ask-help.ask-status { color: #fff; background: var(--purple-soft); border-radius: 12px; padding: 10px 12px; }
+.ask-list h3 { font-size: 18px; font-weight: 900; margin: 24px 0 4px; }
+.ask-answer { margin-top: 10px; font-size: 16px; }
+.ask-actions { display: flex; gap: 18px; margin-top: 6px; }
+.ask-link { font-weight: 800; font-size: 14px; color: var(--purple-bright); padding: 8px 0; }
+.ask-link.muted { color: var(--dim); }
+.qa-a.lesson-text { font-size: 16px; margin-top: 8px; }
+
 /* ---------- stop screen ---------- */
 .stop { position: fixed; inset: 0; z-index: 30; background: #000; display: grid; place-items: center; padding: 28px; text-align: center; }
 .stop-inner { display: flex; flex-direction: column; align-items: center; gap: 14px; max-width: 340px; width: 100%; }

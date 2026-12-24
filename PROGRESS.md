@@ -9,7 +9,7 @@ A mobile web app (iPhone) that replaces TikTok and teaches investment banking an
 - Tabs across the top: IB Q&A, News, Terms, Fun Facts (current one purple).
 - Feed: full-screen vertical swipe, one video per screen; "Got it" / "Missed it" (missed ones come back); stop after 10; saved progress, bookmarks, topic filter.
 - Videos: made in the app, 2-4 minutes, tappable chapters, labeled animations, large captions, voiceover; autoplay after first tap; pause, replay, speed.
-  - Owner's feedback (2026-12-24), with a sample TikTok clip: **animate like that clip** (pure black, thin white line art, spaced capital letters, soft glow, white pill labels, words appearing as spoken) and **use a voice like its narrator** (a brisk, higher-pitched woman). Owner picked **voice C**: Kokoro `af_heart` raised about 2 semitones. Never copy the clip's own voice or footage, and never commit the clip.
+  - Owner's feedback (2026-12-24), with a sample TikTok clip: **animate like that clip** (pure black, thin white line art, spaced capital letters, soft glow, white pill labels, words appearing as spoken) and **use a voice like its narrator** (a brisk, higher-pitched woman). Owner picked **voice C**: Kokoro `af_heart` raised about 2 semitones; after trying it, asked for it a little slower (now stretched 10%). Never copy the clip's own voice or footage, and never commit the clip.
   - The original ask said "the phone's voice"; lessons now ship recorded narration, and the phone voice is only the fallback (and for the imported guide, which stays on the phone).
 - Lessons: deep, plain English, full written lesson under each video. No one-sentence or vague answers.
   - IB questions and terms: full answer and big picture, every term defined, step-by-step how and why, worked number example, common mistakes, how to say it in an interview, follow-ups with full answers.
@@ -37,7 +37,10 @@ A mobile web app (iPhone) that replaces TikTok and teaches investment banking an
 - [x] GitHub connected; project pushed to this repo (2026-12-24).
 - [x] GitHub Pages on; site live and first deploy checked (2026-12-24).
 - [x] Sound test on the owner's iPhone (Safari) passed, 2026-12-24.
-- [ ] Add to Home Screen, test sound and swiping from the icon (instructions sent), owner approves the new style and voice. **Waiting here.**
+- [x] Owner tried the new style and voice: "everything looks great" (2026-12-24), with two requests: voice slightly slower, and a way to type a question about a lesson.
+- [x] Both done: slower recordings; **Ask** button (`js/ask.js`) shares the question plus lesson context to the owner's Claude app (free, their plan); they can paste the answer back. Saved on the device only.
+- [ ] Owner tests the slower voice and Ask on the iPhone (does Claude show in the share menu?), then approves building the rest. **Waiting here.**
+- [ ] Home Screen icon: instructions sent; not yet confirmed.
 - [ ] Owner's PDF guide: **not received yet** (needed to match its style, build the reader and confirm the count).
 - [ ] Import button (pdf.js vendored into `vendor/`, IndexedDB, on-device only).
 - [ ] IB library (target below), Terms (40), Fun Facts (25).
@@ -63,7 +66,7 @@ Accounting 30 · Enterprise/equity value 12 · Comps and precedents 18 · DCF 24
 - `icons/`, `manifest.webmanifest`, `.nojekyll` (GitHub Pages serves files as is).
 - `tools/validate.mjs` (run before every commit), `tools/make-icons.mjs`, `tests/smoke.mjs`.
 - `tools/narrate.py` (records narration; `tools/sentences.mjs` feeds it). Audio and timing live in `content/<tab>/audio/`; the index entry gets `"audio"`.
-- `js/audio.js` (one shared audio element), `js/scenes.js` (drawing library).
+- `js/audio.js` (one shared audio element), `js/scenes.js` (drawing library), `js/ask.js` (ask a question).
 
 ## Writing a lesson
 Copy an existing JSON file. Fields: `id`, `title`, `question` (IB), `video` (chapters with a `scene` and `steps`), `lesson` (sections with `h` and `body`, `terms` or `qa`), `simpler`, `deeper` (exactly 3), `checks` (every calculation as `["expression", result]`), and for news and facts `date` and `sources`.

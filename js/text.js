@@ -62,7 +62,7 @@ const yearWords = y => {
 };
 // Spellings checked against a speech-to-text model (letters with dots are read one by one).
 const ACRONYMS = {
-  EBITDA: 'eebit-duh', EBIT: 'eebit', WACC: 'wack', ESOP: 'ee-sop', NOPAT: 'no-pat',
+  EBITDA: 'eebitda', EBIT: 'eebit', WACC: 'wack', ESOP: 'ee-sop', NOPAT: 'no-pat',
   BAC: 'B.A.C.', ASC: 'A.S.C.', DCF: 'D.C.F.', LBO: 'L.B.O.', EPS: 'E.P.S.', NPV: 'N.P.V.', IRR: 'I.R.R.', EV: 'E.V.'
 };
 
@@ -79,9 +79,14 @@ export function toNarration(text) {
     .replace(/([+−-])?\$(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d+))?(\s(?:thousand|million|billion|trillion))?/g, (m, sign, whole, dec, unit) => {
       const lead = sign === '+' ? 'plus ' : sign ? 'minus ' : '';
       if (dec && dec.length === 2 && !unit) return `${lead}${whole} dollars${dec === '00' ? '' : ` and ${Number(dec)} cents`}`;
+      const value = Number(whole.replace(/,/g, ''));
+      if (!dec && !unit && value > 1000 && value < 10000 && value % 100 === 0 && value % 1000 !== 0) {
+        return `${lead}${twoDigits(value / 100)} hundred dollars`;   // "twelve hundred dollars"
+      }
       return `${lead}${whole}${dec ? '.' + dec : ''}${unit || ''} dollars`;
     })
     .replace(/(\d)\s?%/g, '$1 percent')
+    .replace(/\b(\d+\.\d*[1-9])0+\b/g, '$1')   // 1.10 is read "one point one"
     .replace(/\b(January|February|March|April|May|June|July|August|September|October|November|December) (\d{1,2})(?:st|nd|rd|th)?\b/g,
       (m, month, day) => `${month} ${ORDINAL[Number(day)] || day}`)
     .replace(/(?<![\d,.$])(19|20)\d\d(?![\d,.]\d|\d)/g, y => yearWords(Number(y)))

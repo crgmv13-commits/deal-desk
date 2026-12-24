@@ -10,6 +10,7 @@ const blank = () => ({
   lessons: {},   // id -> { r: 'got' | 'missed', at: ms }
   saved: {},     // id -> ms
   filters: {},   // tab -> { topics: [], saved: bool, missed: bool }
+  questions: {}, // lesson id -> [{ id, q, a, at }]
   round: { ids: [], at: 0 }
 });
 
@@ -43,6 +44,20 @@ export const store = {
     if (state.saved[id]) delete state.saved[id]; else state.saved[id] = Date.now();
     write();
     return !!state.saved[id];
+  },
+
+  questions(id) { return state.questions[id] || []; },
+  addQuestion(id, q) {
+    (state.questions[id] ||= []).push({ id: Date.now().toString(36), q, a: '', at: Date.now() });
+    write();
+  },
+  saveAnswer(id, qid, a) {
+    const item = (state.questions[id] || []).find(x => x.id === qid);
+    if (item) { item.a = a; write(); }
+  },
+  deleteQuestion(id, qid) {
+    state.questions[id] = (state.questions[id] || []).filter(x => x.id !== qid);
+    write();
   },
 
   filters(tab) { return state.filters[tab] || { topics: [], saved: false, missed: false }; },
