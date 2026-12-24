@@ -1,0 +1,274 @@
+{
+  "id": "ib-acc-001",
+  "title": "Cash before revenue",
+  "question": "A gym sells a one-year membership for $1,200 and collects all of the cash on January 1. Walk me through the three financial statements on that day. Then walk me through what changes between January 1 and March 31. Assume a 25% tax rate and ignore any costs.",
+  "video": [
+    {
+      "chapter": "Question",
+      "scene": { "type": "title", "kicker": "Interview question", "heading": "Cash before revenue", "sub": "A gym is paid for a full year up front", "tags": ["$1,200 cash", "January 1", "25% tax"] },
+      "steps": [
+        { "say": "Here is a classic style of interview question about the three financial statements.", "show": ["kicker", "heading"] },
+        { "say": "A gym sells a one-year membership for $1,200, and collects all of the cash on January 1.", "show": ["sub", "tag1", "tag2"], "focus": ["tag1", "tag2"] },
+        { "say": "What happens to the statements that day? And what changes over the next three months? Assume a 25% tax rate.", "show": ["tag3"], "focus": ["tag3"] }
+      ]
+    },
+    {
+      "chapter": "Big picture",
+      "scene": {
+        "type": "cells",
+        "heading": "12 months of access",
+        "cells": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "counters": [
+          { "id": "earned", "label": "Earned (revenue)", "value": "$0" },
+          { "id": "owed", "label": "Still owed (liability)", "value": "$1,200" }
+        ]
+      },
+      "steps": [
+        { "say": "The big idea is called accrual accounting. Revenue counts when you earn it, not when you get paid.", "show": ["earned", "owed"] },
+        { "say": "On January 1 the gym has the cash, but it hasn't done anything for it yet. It still owes the member 12 months of access.", "focus": ["owed"] },
+        { "say": "That promise is a liability called deferred revenue. You may also hear it called unearned revenue.", "focus": ["owed"] },
+        { "say": "Each month the gym keeps its promise, one twelfth of that liability turns into revenue. That is $100 a month.", "fill": 1, "set": { "earned": "$100", "owed": "$1,100" }, "focus": ["earned"] },
+        { "say": "After January, February and March, $300 is earned and $900 is still owed.", "fill": 3, "set": { "earned": "$300", "owed": "$900" }, "focus": ["earned", "owed"] }
+      ]
+    },
+    {
+      "chapter": "Day one",
+      "scene": {
+        "type": "statements",
+        "blocks": [
+          { "name": "Income statement", "rows": [["rev", "Revenue", "$0"], ["tax", "Taxes (25%)", "$0"], ["ni", "Net income", "$0"]] },
+          { "name": "Cash flow statement", "rows": [["cni", "Net income", "$0"], ["cdr", "Change in deferred revenue", "$0"], ["ccash", "Change in cash", "$0"]] },
+          { "name": "Balance sheet: what changed", "rows": [["cash", "Cash (asset)", "$0"], ["dr", "Deferred revenue (liability)", "$0"], ["re", "Retained earnings (equity)", "$0"]] }
+        ],
+        "check": "chk"
+      },
+      "steps": [
+        { "say": "Day one. Start with the income statement. Nothing happens: no revenue, no profit and no tax, because nothing has been earned yet.", "show": ["rev", "tax", "ni"], "focus": ["rev", "tax", "ni"] },
+        { "say": "Next, the cash flow statement. Net income is zero, but deferred revenue went up by $1,200.", "show": ["cni", "cdr"], "set": { "cdr": "+$1,200" }, "focus": ["cni", "cdr"] },
+        { "say": "When a liability like this goes up, you add it as a source of cash. So cash rises by $1,200.", "show": ["ccash"], "set": { "ccash": "+$1,200" }, "focus": ["ccash"] },
+        { "say": "Last, the balance sheet. Cash is up $1,200 on the asset side. Deferred revenue is up $1,200 on the liability side.", "show": ["cash", "dr", "re"], "set": { "cash": "+$1,200", "dr": "+$1,200" }, "focus": ["cash", "dr"] },
+        { "say": "Both sides went up by $1,200, so the balance sheet balances.", "show": ["chk"], "set": { "chk": "Assets +$1,200 = Liabilities + Equity +$1,200 ✓" } }
+      ]
+    },
+    {
+      "chapter": "Three months",
+      "scene": {
+        "type": "statements",
+        "blocks": [
+          { "name": "Income statement", "rows": [["rev", "Revenue", "$0"], ["tax", "Taxes (25%)", "$0"], ["ni", "Net income", "$0"]] },
+          { "name": "Cash flow statement", "rows": [["cni", "Net income", "$0"], ["cdr", "Change in deferred revenue", "$0"], ["ccash", "Change in cash", "$0"]] },
+          { "name": "Balance sheet: what changed", "rows": [["cash", "Cash (asset)", "$0"], ["dr", "Deferred revenue (liability)", "$0"], ["re", "Retained earnings (equity)", "$0"]] }
+        ],
+        "check": "chk"
+      },
+      "steps": [
+        { "say": "Now look at what changes from January 1 to March 31. The gym has delivered three months, so it earns three twelfths of $1,200. That is $300.", "show": ["rev"], "set": { "rev": "+$300" }, "focus": ["rev"] },
+        { "say": "Taxes at 25% are $75, so net income goes up by $225. We are leaving out costs to keep it clean.", "show": ["tax", "ni"], "set": { "tax": "−$75", "ni": "+$225" }, "focus": ["tax", "ni"] },
+        { "say": "Cash flow statement: start with net income of $225. Deferred revenue fell by $300, and a falling liability is subtracted.", "show": ["cni", "cdr"], "set": { "cni": "+$225", "cdr": "−$300" }, "focus": ["cni", "cdr"] },
+        { "say": "So cash goes down by $75. Notice what that is: the tax bill. The revenue brought in no new cash, but the profit is still taxed.", "show": ["ccash"], "set": { "ccash": "−$75" }, "focus": ["ccash"] },
+        { "say": "Balance sheet: cash is down $75. Deferred revenue is down $300. Retained earnings are up $225.", "show": ["cash", "dr", "re"], "set": { "cash": "−$75", "dr": "−$300", "re": "+$225" }, "focus": ["cash", "dr", "re"] },
+        { "say": "Minus 300 plus 225 is minus 75, which matches the fall in cash. It balances.", "show": ["chk"], "set": { "chk": "Assets −$75 = Liabilities −$300 + Equity +$225 ✓" } }
+      ]
+    },
+    {
+      "chapter": "Mistakes",
+      "scene": {
+        "type": "points",
+        "heading": "Three traps",
+        "items": [
+          ["m1", "Booking $1,200 of revenue on day one", "Cash received is not revenue earned."],
+          ["m2", "Saying cash rises as revenue is booked", "The cash already came in. Only tax goes out."],
+          ["m3", "Not stating your tax assumption", "Tax can be due before revenue is earned."]
+        ]
+      },
+      "steps": [
+        { "say": "Watch for three common mistakes. The first is booking all $1,200 as revenue on day one.", "show": ["m1"], "focus": ["m1"] },
+        { "say": "The second is saying cash goes up when revenue is recognized. That cash already came in. Only the tax goes out.", "show": ["m2"], "focus": ["m2"] },
+        { "say": "The third is skipping your assumption. We assumed tax is paid as revenue is earned. If tax is due when the cash arrives, you get a deferred tax asset.", "show": ["m3"], "focus": ["m3"] }
+      ]
+    },
+    {
+      "chapter": "Say it",
+      "scene": {
+        "type": "points",
+        "heading": "Your interview answer",
+        "numbered": false,
+        "items": [
+          ["a1", "Day one", "Cash +$1,200 and deferred revenue +$1,200. No income statement change."],
+          ["a2", "Through March 31", "Revenue +$300, net income +$225, cash −$75, deferred revenue −$300."],
+          ["a3", "Check", "Cash −$75 = deferred revenue −$300 + retained earnings +$225."]
+        ]
+      },
+      "steps": [
+        { "say": "Here is a clean answer you could say out loud." },
+        { "say": "On day one there is no income statement impact. Cash goes up $1,200, and so does deferred revenue.", "show": ["a1"], "focus": ["a1"] },
+        { "say": "Over the next three months we recognize $300 of revenue. After 25% tax, net income is up $225.", "show": ["a2"], "focus": ["a2"] },
+        { "say": "On the cash flow statement, $225 of net income, less the $300 drop in deferred revenue, means cash falls $75.", "focus": ["a2"] },
+        { "say": "On the balance sheet, cash is down $75 and deferred revenue is down $300. Retained earnings are up $225. It balances.", "show": ["a3"], "focus": ["a3"] }
+      ]
+    }
+  ],
+  "lesson": [
+    {
+      "h": "The full answer",
+      "body": [
+        "**On January 1:** the income statement doesn't change, because the gym hasn't earned anything yet. On the cash flow statement, net income is $0 and the $1,200 increase in deferred revenue is added, so cash rises by $1,200. On the balance sheet, cash (an asset) is up $1,200 and deferred revenue (a liability) is up $1,200. Both sides rise by the same amount.",
+        "**From January 1 to March 31:** the gym has now provided 3 of the 12 months, so it recognizes $300 of revenue. At a 25% tax rate, tax is $75 and net income is $225. On the cash flow statement, net income of $225 minus the $300 decrease in deferred revenue gives a $75 decrease in cash, which is the tax payment. On the balance sheet, cash is down $75, deferred revenue is down $300 and retained earnings are up $225, so both sides fall by $75."
+      ]
+    },
+    {
+      "h": "The big picture",
+      "body": [
+        "Many companies get paid before they do the work: gyms, software subscriptions, insurers and airlines all collect cash up front. **Accrual accounting** separates two events that beginners tend to treat as one: receiving cash and earning revenue. The income statement shows what the business earned over a period. The cash flow statement shows what happened to its cash. The balance sheet shows what it owns and owes at one moment.",
+        "Interviewers like this kind of question because you can't answer it by memorizing one rule about profit. You have to keep all three statements connected and keep the timing straight. A company that collects cash early is in a good position: customers are funding it, interest-free. But it also carries an obligation, and that's why the money shows up as a liability rather than as profit."
+      ]
+    },
+    {
+      "h": "Every term, defined",
+      "terms": [
+        ["Income statement", "A report of revenue, expenses and profit over a period, such as a quarter or a year."],
+        ["Cash flow statement", "A report of cash coming in and going out over a period, split into operating, investing and financing activities."],
+        ["Balance sheet", "A snapshot of what a company owns (**assets**), what it owes (**liabilities**) and what belongs to the owners (**equity**) on one date. Assets always equal liabilities plus equity."],
+        ["Accrual accounting", "Recording revenue when it is earned and expenses when they are incurred, whether or not cash has moved yet."],
+        ["Revenue recognition", "Deciding when revenue has been earned and can appear on the income statement. For customer contracts, US companies follow an accounting standard called ASC 606."],
+        ["Deferred revenue", "Cash received for goods or services not yet delivered. Also called unearned revenue or a contract liability."],
+        ["Liability", "Something the company owes: money, goods or services."],
+        ["Retained earnings", "Profit the company has kept over its life instead of paying it out as dividends. It is part of equity."],
+        ["Net income", "Profit after all expenses and taxes."],
+        ["Cash from operations", "Cash produced by the day-to-day business. Under the common indirect method, you start with net income and adjust for things that didn't involve cash at the same time."],
+        ["Working capital", "The short-term assets and liabilities used to run the business, such as receivables, inventory, payables and deferred revenue."]
+      ]
+    },
+    {
+      "h": "How and why it works, step by step",
+      "body": [
+        "1. **Cash arrives.** The gym receives $1,200. Cash is an asset, so assets go up.",
+        "2. **Ask whether anything has been earned.** No. The gym still owes 12 months of access. If it closed tomorrow, it would owe that money back. So the other side of the entry is a liability (deferred revenue), not revenue.",
+        "3. **Leave the income statement alone.** Revenue is recognized as the service is delivered. Booking it all on day one would inflate January and leave 11 months with costs but no sales.",
+        "4. **Build the cash flow statement.** It starts with net income, which is $0. Then you adjust for working capital. When an operating liability goes up, the company has received cash that isn't in net income, so you add it: +$1,200.",
+        "5. **Check the balance sheet.** Assets +$1,200 and liabilities +$1,200. It balances.",
+        "6. **Earn it over time.** Each month, one twelfth of the promise is kept: $1,200 ÷ 12 = $100 moves from deferred revenue to revenue. Three months is $300.",
+        "7. **Tax the profit.** With no costs, pre-tax profit is $300 and tax at 25% is $75, leaving $225 of net income. We assume the tax is paid in cash right away.",
+        "8. **Fix the cash.** Net income says +$225, but that revenue brought in no new cash: it was collected in January. Subtract the $300 fall in deferred revenue. Cash changes by $225 − $300 = −$75.",
+        "9. **Check again.** Assets fall $75. Liabilities fall $300 and equity rises $225, a net fall of $75. It balances."
+      ]
+    },
+    {
+      "h": "Worked example with numbers",
+      "body": [
+        "| | On Jan 1 | Jan 1 to Mar 31 | Total by Mar 31 |",
+        "| Revenue | $0 | $300 | $300 |",
+        "| Tax at 25% | $0 | $75 | $75 |",
+        "| Net income | $0 | $225 | $225 |",
+        "| Change in deferred revenue | +$1,200 | −$300 | +$900 |",
+        "| Change in cash | +$1,200 | −$75 | +$1,125 |",
+        "**Check the totals at March 31:** cash is up $1,125. On the other side, deferred revenue is $900 and retained earnings are $225, which add to $1,125.",
+        "**Carry it to December 31:** the gym has recognized all $1,200 of revenue, paid $300 of tax and earned $900 of net income. Cash is up $900, deferred revenue is back to $0 and retained earnings are up $900."
+      ]
+    },
+    {
+      "h": "Common mistakes",
+      "body": [
+        "- **Booking revenue when cash arrives.** Cash received is not the same as revenue earned.",
+        "- **Saying cash goes up when the revenue is recognized.** The cash came in on day one. Recognizing revenue moves an amount from a liability into profit, and the only new cash movement is tax.",
+        "- **Getting the sign wrong on the cash flow statement.** An operating liability going up adds cash. Going down, it subtracts cash.",
+        "- **Forgetting retained earnings.** Without the +$225, the balance sheet won't balance.",
+        "- **Mixing up the change and the total.** \"From January 1 to March 31\" asks for the change during those three months. \"Compared with before the sale\" asks for the total. Say which one you are answering.",
+        "- **Not stating the tax assumption.** Say that you're assuming tax is paid as revenue is earned."
+      ]
+    },
+    {
+      "h": "How to say it in an interview",
+      "body": [
+        "Go in statement order (income statement, cash flow statement, balance sheet) and finish with the check. For example:",
+        "\"On day one nothing hits the income statement, because the service hasn't been delivered. On the cash flow statement, deferred revenue goes up $1,200, so cash is up $1,200. On the balance sheet, cash and deferred revenue are both up $1,200.\"",
+        "\"Over the next three months we recognize $300 of revenue. With a 25% tax rate, net income is up $225. On the cash flow statement, $225 of net income less the $300 decrease in deferred revenue means cash is down $75. On the balance sheet, cash is down $75, deferred revenue is down $300 and retained earnings are up $225, so it balances.\""
+      ]
+    },
+    {
+      "h": "Follow-up questions",
+      "qa": [
+        ["Why is deferred revenue a liability if the company already has the money?", "Because the company still owes something: the service, or a refund if it can't deliver. The money isn't profit until the promise is kept. The balance sheet shows both facts at once: the cash the company holds and the obligation that came with it."],
+        ["What do the statements look like over the full year?", "Revenue is $1,200, tax is $300 and net income is $900. On the cash flow statement, deferred revenue rose $1,200 and then fell $1,200, so it has no net effect, and cash is up by the $900 of net income. On the balance sheet, cash and retained earnings are both up $900."],
+        ["How is deferred revenue different from accounts receivable?", "They are opposite timing gaps. **Accounts receivable** means you have earned the revenue but haven't been paid yet (an asset). **Deferred revenue** means you have been paid but haven't earned it yet (a liability)."],
+        ["How does a growing deferred revenue balance affect free cash flow?", "Free cash flow is roughly the cash left after running the business and investing in it. A rising deferred revenue balance adds to operating cash flow, because customers are paying ahead. That is one reason growing subscription companies can produce more cash than their net income suggests. If growth slows, the balance stops rising and the boost fades."],
+        ["Suppose the gym also spent $40 a month serving this member. What changes over the three months?", "Costs of $120 are added. Pre-tax income becomes $300 − $120 = $180, tax is $45 and net income is $135. Cash changes by $135 − $300 = −$165, which is the $120 of costs plus $45 of tax. On the balance sheet, cash is down $165, deferred revenue is down $300 and retained earnings are up $135."]
+      ]
+    }
+  ],
+  "simpler": [
+    "Your neighbor hands you **$120 in January** to walk their dog once a month for a year. That's $10 a walk.",
+    "You have $120 in your pocket today. But have you earned it? Not yet. If you moved away tomorrow, you'd have to give it back. So right now you have **$120 of cash and a $120 promise**.",
+    "After three walks you have earned **$30**. You still owe nine walks, worth **$90**.",
+    "Now suppose you must hand over a quarter of whatever you **earn** as tax. On $30 earned, that's $7.50. The tax leaves your pocket, even though no new money came in when you walked the dog. You were paid back in January.",
+    "So over those three walks:",
+    "- **Earned:** $30 (that's revenue)",
+    "- **Tax:** $7.50",
+    "- **Profit:** $22.50 (that's net income)",
+    "- **Promise left:** down $30 (that's deferred revenue)",
+    "- **Cash in your pocket:** down $7.50",
+    "The gym question is exactly this, with numbers ten times bigger."
+  ],
+  "deeper": [
+    {
+      "title": "Why the rules work this way",
+      "body": [
+        "Accrual accounting tries to show **performance in the period it happens**. If the gym booked all $1,200 in January, January would look amazing and the other months would show costs with no sales. Nobody could tell whether the business was getting better or worse.",
+        "Under ASC 606, companies work through five questions: (1) Is there a contract with a customer? (2) What separate promises does it contain? (3) What is the total price? (4) How much of the price belongs to each promise? (5) Has each promise been delivered, either at one moment or gradually? The gym makes one promise, access, delivered evenly over time, so it recognizes revenue evenly.",
+        "## Harder example: add the cost of serving the member",
+        "Suppose the gym spends $40 a month in cash to serve this member. Over three months:",
+        "| Line | Amount |",
+        "| Revenue | $300 |",
+        "| Costs | −$120 |",
+        "| Pre-tax income | $180 |",
+        "| Tax at 25% | −$45 |",
+        "| Net income | $135 |",
+        "| Change in deferred revenue | −$300 |",
+        "| Change in cash | −$165 |",
+        "The check: cash −$165 equals deferred revenue −$300 plus retained earnings +$135. The business is profitable in these months while its cash is falling. That is why analysts never look at net income alone."
+      ]
+    },
+    {
+      "title": "One payment, two promises",
+      "body": [
+        "Real contracts often bundle things. Suppose a member pays **$1,500** for a one-year membership plus **10 personal training sessions**. Sold separately, the membership costs $1,200 and the sessions cost $600, a total of $1,800.",
+        "The discount belongs to the whole bundle, so the price is split in proportion to what each item sells for on its own (its **standalone selling price**):",
+        "- Membership: $1,200 ÷ $1,800 × $1,500 = **$1,000**",
+        "- Training: $600 ÷ $1,800 × $1,500 = **$500**",
+        "By March 31 the member has had 3 of 12 months and used 4 of 10 sessions:",
+        "- Membership revenue: $1,000 × 3/12 = $250",
+        "- Training revenue: $500 × 4/10 = $200",
+        "- Total revenue: **$450**",
+        "At 25% tax and no costs, net income is $337.50. Deferred revenue falls from $1,500 to $1,050. Cash changes by $337.50 − $450 = **−$112.50**, which is again the tax. Check: −$112.50 = −$450 + $337.50.",
+        "**Why investors care:** revenue now depends on how fast customers use the sessions, not only on the calendar. Two companies with identical sales can report different revenue in a quarter because their customers use what they bought at different speeds."
+      ]
+    },
+    {
+      "title": "Taxes, acquisitions and debt-like items",
+      "body": [
+        "## 1. When tax comes early",
+        "Our answer assumed tax follows the books. In the US, a company using accrual accounting for tax generally counts an advance payment as taxable income when it receives it. It can elect to push the part it hasn't yet earned into the **next** tax year, but no later.",
+        "Take a three-year membership for $3,600 paid on January 1. The books show $1,200 of revenue a year. With that election, taxable income is $1,200 in year 1 and the remaining $2,400 in year 2. At 25%:",
+        "| | Year 1 | Year 2 | Year 3 |",
+        "| Tax expense on the income statement | $300 | $300 | $300 |",
+        "| Tax actually paid | $300 | $600 | $0 |",
+        "| Deferred tax asset at year-end | $0 | $300 | $0 |",
+        "In year 2 the company pays $300 more than its books show. It records that as a **deferred tax asset**, like a prepayment of tax, which reverses in year 3.",
+        "## 2. Buying a company that has deferred revenue",
+        "Buyers used to restate the target's deferred revenue at **fair value**, often a lower number than on the target's books. Some revenue the target would have reported after the deal simply vanished. This was called the deferred revenue \"haircut\". An accounting update (ASU 2021-08) changed the rule: the buyer now generally measures these contract liabilities under ASC 606, as if it had made the contracts itself. It applied to US public companies for fiscal years starting after December 15, 2022. Older study material may still describe the haircut, so say which rule you mean.",
+        "## 3. Is it debt?",
+        "Private deals are often priced **cash-free, debt-free**: the seller keeps the cash and pays off the debt. A buyer may argue that deferred revenue is **debt-like**, because the seller keeps the customers' cash while the buyer still has to deliver the service. This is negotiated, not a fixed rule.",
+        "**Example:** the headline enterprise value is $500 million. The company has $20 million of cash and $50 million of debt. It also has $15 million of deferred revenue that will cost $6 million to deliver, and both sides agree to treat that $6 million as debt-like.",
+        "Price paid for the equity = $500M + $20M − $50M − $6M = **$464 million**."
+      ]
+    }
+  ],
+  "checks": [
+    ["1200*3/12", 300], ["1200/12", 100], ["1200-300", 900], ["300*0.25", 75], ["300-75", 225], ["225-300", -75],
+    ["1200-75", 1125], ["900+225", 1125], ["1200*0.25", 300], ["1200-300", 900],
+    ["300-40*3", 180], ["180*0.25", 45], ["180-45", 135], ["135-300", -165],
+    ["1200/1800*1500", 1000], ["600/1800*1500", 500], ["1000*3/12", 250], ["500*4/10", 200], ["450*0.25", 112.5], ["450-112.5", 337.5], ["1500-450", 1050], ["337.5-450", -112.5],
+    ["2400*0.25", 600], ["600-300", 300], ["500+20-50-6", 464],
+    ["120/12", 10], ["30*0.25", 7.5], ["30-7.5", 22.5]
+  ]
+}

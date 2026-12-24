@@ -1,0 +1,10 @@
+# Deal Desk
+
+Read `PROGRESS.md` first: it holds the owner's requirements, status and next steps.
+
+- The owner is a beginner: plain English, one step at a time when they need to act.
+- Never add personal information to any file, commit or page.
+- Never put the owner's PDF guide, or any of its text, in this repository or website.
+- Never invent facts. Every news story and fun fact needs a real source you checked, and every calculation goes in the lesson's `checks`.
+- Run `node tools/validate.mjs` and `node tests/smoke.mjs` before committing.
+- Pushing to `main` publishes the site (GitHub Pages).

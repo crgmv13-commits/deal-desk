@@ -1,0 +1,79 @@
+# Deal Desk: progress and handoff notes
+
+Read this first in any new session. It is public once pushed, so it must never hold personal information.
+
+## What the owner asked for
+A mobile web app (iPhone) that replaces TikTok and teaches investment banking and Wall Street to a complete beginner who has never built an app. Be plain-spoken. When the owner must do something, give **one step at a time**, say exactly what to tap, and wait.
+
+- Look: black background, white text, purple accents; clean, bold, readable.
+- Tabs across the top: IB Q&A, News, Terms, Fun Facts (current one purple).
+- Feed: full-screen vertical swipe, one video per screen; "Got it" / "Missed it" (missed ones come back); stop after 10; saved progress, bookmarks, topic filter.
+- Videos: made in the app, 2-4 minutes, tappable chapters, labeled animations, large captions, phone's voice; autoplay after first tap; pause, replay, speed.
+- Lessons: deep, plain English, full written lesson under each video. No one-sentence or vague answers.
+  - IB questions and terms: full answer and big picture, every term defined, step-by-step how and why, worked number example, common mistakes, how to say it in an interview, follow-ups with full answers.
+  - Every lesson: **Simpler** (everyday example, no knowledge assumed) and **Go deeper** (3 levels, more why and harder examples).
+- IB technicals: match the topics, difficulty and interview style of the owner's 400-question guide with **completely original** questions (never copy or lightly reword). Accounting, equity vs enterprise value, comps, precedents, DCF, M&A, LBO, plus anything else in the guide. At least 100 to start, then keep adding until every topic is well covered.
+- Import my guide: a button that reads the PDF **on the phone** and shows its questions and answers word for word in IB Q&A with voiceover, stored only on the device. **Never put the file or its text in the code, repository or website.** Add original animation, Simpler and Go deeper for each imported question. Confirm the question count matches.
+- News: 3-5 stories each weekday: what happened, background, why it matters, interview angle, date, source link. Fun Facts: full story, why it matters, source. Double-check all math and facts; never invent anything.
+- Free beyond the Claude plan: GitHub Pages, no paid APIs. News via a Claude Code scheduled task, and updates must reach the live app.
+- No personal info anywhere. Keep this file current.
+- At the end: live link, help adding to the Home Screen with its own icon, and test sound, swiping and import together.
+
+## Order of work (approved plan)
+1. Plan: **approved**.
+2. Set up GitHub: **done**. This public repo (`deal-desk`) is the project and the website; push straight to `main`, no pull request. Turning on GitHub Pages: see below.
+3. Three samples (IB Q&A, News, Terms) on the owner's phone: **built and tested here, not yet online**.
+4. Owner approves the samples. Then build the rest in small batches, checking each.
+5. Home Screen icon, then test sound, swiping and import together.
+
+## Status
+- [x] App shell: tabs, snap feed, Got it / Missed it with requeue, stop-after-10 (hold 3 s for 10 more; new round after 2 h away), save, topic/saved/missed filter, progress in localStorage.
+- [x] Video engine: chapters, captions per sentence, Web Speech voice with silent fallback, pause/replay/speed, wake lock.
+- [x] Samples: `ib-acc-001` (deferred revenue), `term-tvm`, `news-2026-12-21-trane-bac`.
+- [x] Icon, web manifest, content checker, browser test.
+- [x] GitHub connected; project pushed to this repo (2026-12-24).
+- [ ] GitHub Pages switched on by the owner (see Publishing).
+- [ ] Owner's PDF guide: **not received yet** (needed to match its style, build the reader and confirm the count).
+- [ ] Import button (pdf.js vendored into `vendor/`, IndexedDB, on-device only).
+- [ ] IB library (target below), Terms (40), Fun Facts (25).
+- [ ] News scheduled task (7:30 a.m. New York time, weekdays).
+- [ ] Add to Home Screen + joint testing. Note: iPhone keeps the Home Screen app's storage separate from Safari, so import the PDF **from the Home Screen icon**.
+
+## Publishing
+This repository started empty, so its history holds only commits made with a generic author. Keep it that way: never add commits under a personal name or address, and never copy history from another repository into it. The owner switches on Pages once (Settings, Pages, branch `main`, folder `/ (root)`), because the GitHub Pages API is blocked by the session proxy. The site address is this repository's GitHub Pages address. The owner's private `Smarts` repo held an early copy and is no longer used.
+
+## Questions still open
+- App name: keep "Deal Desk" or call it "Smarts"? Ask before the Home Screen step.
+
+## Plan told to the owner for imported questions
+For each imported question: a tailored animation, Simpler and Go deeper, delivered to the owner as a **private second file** they import on the phone. Nothing from the guide goes on the website or in this repo.
+
+## IB content target (first 120, then grow)
+Accounting 30 · Enterprise/equity value 12 · Comps and precedents 18 · DCF 24 · M&A 18 · LBO 18. Adjust to the guide's topics and difficulty once received.
+
+## Files
+- `index.html`, `css/app.css`, `js/` (app, player, scenes, speech, text, store).
+- `content/<tab>/index.json` lists lessons; one JSON file per lesson.
+- `icons/`, `manifest.webmanifest`, `.nojekyll` (GitHub Pages serves files as is).
+- `tools/validate.mjs` (run before every commit), `tools/make-icons.mjs`, `tests/smoke.mjs`.
+
+## Writing a lesson
+Copy an existing JSON file. Fields: `id`, `title`, `question` (IB), `video` (chapters with a `scene` and `steps`), `lesson` (sections with `h` and `body`, `terms` or `qa`), `simpler`, `deeper` (exactly 3), `checks` (every calculation as `["expression", result]`), and for news and facts `date` and `sources`.
+- Scene types: title, points, statements, flow, bars, timeline, formula, cells, table, compare. Steps use `show`, `focus`, `set`, `fill`.
+- Narration about 420-550 words (2-4 minutes); keep sentences under 120 characters so captions stay large.
+- Then add the entry to that tab's `index.json` (news: with `date`).
+
+## Before committing
+    node tools/validate.mjs
+    node tests/smoke.mjs
+Commit as a generic identity (no personal name or email). Never commit PDFs.
+
+## Research notes
+- WebSearch works (server side). The web-fetch tool could not resolve hosts in this environment; `curl` works for allowed hosts.
+- The owner approved adding to the Default environment: www.sec.gov, www.federalreserve.gov, www.federalreservehistory.org, www.prnewswire.com, www.businesswire.com, www.globenewswire.com. (apnews.com could not be added with the tool.)
+- www.sec.gov refuses automated readers that don't declare contact details. **Never send the owner's email.** www.businesswire.com also refused. For these, verify through WebSearch limited to the official domains, and say so.
+- Trane/BAC facts were verified that way (press release + 8-K): $6.75B, $6.23B net of tax benefits, 16.3x FY2027E adj. EBITDA, cash and debt, close late Q2 2027, signed Dec 19, announced Dec 21, 2026.
+
+## Decisions
+- Name "Deal Desk" (owner can change). Icon: purple bars with a rising white arrow.
+- No build step, no frameworks, no service worker (so updates show up quickly).

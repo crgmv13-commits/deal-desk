@@ -1,0 +1,269 @@
+{
+  "id": "term-tvm",
+  "title": "Time value of money",
+  "video": [
+    {
+      "chapter": "Big idea",
+      "scene": {
+        "type": "compare",
+        "heading": "Which would you pick?",
+        "cards": [
+          { "id": "now", "title": "Option A", "big": "$100", "sub": "today" },
+          { "id": "later", "title": "Option B", "big": "$100", "sub": "one year from now" }
+        ],
+        "lines": [
+          { "id": "why1", "text": "1. Money today can earn more money" },
+          { "id": "why2", "text": "2. Prices tend to rise" },
+          { "id": "why3", "text": "3. Promises can break" }
+        ]
+      },
+      "steps": [
+        { "say": "Would you rather have $100 today, or $100 one year from now?", "show": ["now", "later"] },
+        { "say": "Take it today. First, you can put it to work and earn something on it.", "show": ["why1"], "focus": ["now", "why1"] },
+        { "say": "Second, prices tend to rise, so $100 usually buys less next year.", "show": ["why2"], "focus": ["why2"] },
+        { "say": "Third, a promise can be broken. Money in your hand can't fail to show up.", "show": ["why3"], "focus": ["why3"] },
+        { "say": "That is the time value of money: a dollar today is worth more than a dollar later.", "focus": ["now"] }
+      ]
+    },
+    {
+      "chapter": "Growing it",
+      "scene": {
+        "type": "timeline",
+        "heading": "Money growing at 10% a year",
+        "points": [
+          { "id": "t0", "time": "Today", "value": "$100" },
+          { "id": "t1", "time": "Year 1", "value": "?" },
+          { "id": "t2", "time": "Year 2", "value": "?" }
+        ],
+        "arrows": [ { "id": "a1", "label": "× 1.10" }, { "id": "a2", "label": "× 1.10" } ],
+        "lines": [ { "id": "l1", "text": "Future value = money today × (1 + rate), once per year" } ]
+      },
+      "steps": [
+        { "say": "Start with $100 and earn 10% a year.", "show": ["t0"], "focus": ["t0"] },
+        { "say": "After one year you have $110. That is your $100, plus $10.", "show": ["a1", "t1"], "set": { "t1": "$110" }, "focus": ["t1"] },
+        { "say": "In year two you earn 10% on $110, not just on $100, so you finish with $121.", "show": ["a2", "t2"], "set": { "t2": "$121" }, "focus": ["t2"] },
+        { "say": "Earning a return on your earlier returns is called compounding.", "focus": ["t2"] },
+        { "say": "The shortcut is this. Future value equals money today, multiplied by one plus the rate, once for every year.", "show": ["l1"], "focus": ["l1"] }
+      ]
+    },
+    {
+      "chapter": "Shrinking it",
+      "scene": {
+        "type": "timeline",
+        "heading": "What is $100 later worth today?",
+        "points": [
+          { "id": "t0", "time": "Today", "value": "?" },
+          { "id": "t1", "time": "Year 1", "value": "?" },
+          { "id": "t2", "time": "Year 2", "value": "$100" }
+        ],
+        "arrows": [ { "id": "a1", "label": "÷ 1.10", "dir": "left" }, { "id": "a2", "label": "÷ 1.10", "dir": "left" } ],
+        "lines": [ { "id": "l1", "text": "Present value = future money ÷ (1 + rate), once per year" } ]
+      },
+      "steps": [
+        { "say": "Now run it backward. Someone promises you $100 in two years. What is that worth today?", "show": ["t2"], "focus": ["t2"] },
+        { "say": "Divide by 1.10 to step back one year, and you get $90.91.", "show": ["a2", "t1"], "set": { "t1": "$90.91" }, "focus": ["t1"] },
+        { "say": "Divide by 1.10 again, and today's value is $82.64.", "show": ["a1", "t0"], "set": { "t0": "$82.64" }, "focus": ["t0"] },
+        { "say": "This is called discounting. The answer is the present value, and the 10% you used is the discount rate.", "show": ["l1"], "focus": ["l1"] },
+        { "say": "Check it. Put $82.64 to work at 10% for two years, and you are back to about $100.", "focus": ["t0", "t2"] }
+      ]
+    },
+    {
+      "chapter": "A decision",
+      "scene": {
+        "type": "table",
+        "heading": "Is this investment worth it?",
+        "head": ["At 10%", "Cash", "Worth today"],
+        "rows": [
+          { "id": "r0", "cells": ["Pay today", "−$1,000", "−$1,000.00"] },
+          { "id": "r1", "cells": ["Get in year 1", "+$600", "$545.45"] },
+          { "id": "r2", "cells": ["Get in year 2", "+$600", "$495.87"] },
+          { "id": "r3", "cells": ["Net present value", "", "+$41.32"] }
+        ],
+        "lines": [ { "id": "l1", "text": "Same cash at a **15%** discount rate: NPV = **−$24.57**" } ]
+      },
+      "steps": [
+        { "say": "Here is why it matters. You can pay $1,000 today to get $600 at the end of each of the next two years.", "show": ["r0"], "focus": ["r0"] },
+        { "say": "At a 10% discount rate, the first $600 is worth $545.45 today. The second is worth $495.87.", "show": ["r1", "r2"], "focus": ["r1", "r2"] },
+        { "say": "Add those up, subtract the $1,000 you paid, and you get a net present value of positive $41.32.", "show": ["r3"], "focus": ["r3"] },
+        { "say": "Positive means the investment beats your 10% requirement.", "focus": ["r3"] },
+        { "say": "But require 15%, and the same cash gives negative $24.57. The discount rate can flip the decision.", "show": ["l1"], "focus": ["l1"] }
+      ]
+    },
+    {
+      "chapter": "Wall Street",
+      "scene": {
+        "type": "points",
+        "heading": "Where you will see it",
+        "items": [
+          ["p1", "Valuing companies", "A DCF adds up future cash flows in today's money."],
+          ["p2", "Pricing bonds", "A bond's price is the present value of its payments."],
+          ["p3", "Interest rates", "Higher rates shrink present values, most for far-off cash."]
+        ]
+      },
+      "steps": [
+        { "say": "Wall Street runs on this one idea." },
+        { "say": "To value a company, analysts forecast its future cash flows and discount them. That is a DCF, a discounted cash flow analysis.", "show": ["p1"], "focus": ["p1"] },
+        { "say": "A bond's price is the present value of its interest and principal payments.", "show": ["p2"], "focus": ["p2"] },
+        { "say": "And when interest rates rise, discount rates tend to rise too, so future money is worth less today.", "show": ["p3"], "focus": ["p3"] },
+        { "say": "Companies whose profits are far in the future tend to feel that the most.", "focus": ["p3"] }
+      ]
+    },
+    {
+      "chapter": "Say it",
+      "scene": {
+        "type": "points",
+        "heading": "Your interview answer",
+        "numbered": false,
+        "items": [
+          ["a1", "The idea", "A dollar today beats a dollar later."],
+          ["a2", "The reasons", "It can earn a return, inflation erodes it, and there is risk."],
+          ["a3", "The tool", "Discount future cash at a rate that matches its risk."]
+        ]
+      },
+      "steps": [
+        { "say": "If someone asks you to explain it, you can say this." },
+        { "say": "A dollar today is worth more than a dollar in the future. It can earn a return, inflation erodes what money buys, and future payments carry risk.", "show": ["a1", "a2"], "focus": ["a1", "a2"] },
+        { "say": "So we discount future cash flows back to today, at a rate that reflects how risky they are.", "show": ["a3"], "focus": ["a3"] },
+        { "say": "A higher rate means a lower value today.", "focus": ["a3"] }
+      ]
+    }
+  ],
+  "lesson": [
+    {
+      "h": "The full answer",
+      "body": [
+        "**The time value of money** means a sum of money today is worth more than the same sum in the future. To compare money from different dates, you convert it all to one date, usually today, using a rate of return.",
+        "Moving money forward in time is **compounding**: multiply by (1 + rate) once for each period. Moving it backward is **discounting**: divide by (1 + rate) once for each period. The value today of everything you expect to receive, minus what you pay, is the **net present value**. If it is positive, the investment earns more than the rate you required."
+      ]
+    },
+    {
+      "h": "The big picture",
+      "body": [
+        "Nearly everything in finance is a swap of money now for money later. A loan, a bond, a share of stock, a new factory and the purchase of a whole company all work this way. You can't judge any of them by adding up the future dollars, because a dollar arriving in ten years is worth much less than one in your hand.",
+        "The rate you use carries your judgment. It reflects what else you could do with the money (**opportunity cost**) and how unsure the payments are (**risk**). Safe cash flows get a low rate. Risky ones get a high rate and are worth less today. This is why bankers argue so much about one percentage point."
+      ]
+    },
+    {
+      "h": "Every term, defined",
+      "terms": [
+        ["Present value (PV)", "What a future amount is worth today."],
+        ["Future value (FV)", "What an amount today will grow to by a later date."],
+        ["Rate of return", "The gain on an investment as a percentage of what you put in."],
+        ["Discount rate", "The rate used to turn future money into today's value: the return you require for waiting and taking risk."],
+        ["Compounding", "Earning returns on your original money and on earlier returns."],
+        ["Discounting", "The reverse of compounding: working out today's value of future money."],
+        ["Cash flow", "Money actually received or paid at a point in time."],
+        ["Net present value (NPV)", "The present value of the money coming in, minus the present value of the money going out."],
+        ["Internal rate of return (IRR)", "The discount rate that makes NPV exactly zero: in effect, the yearly return the investment earns."],
+        ["Opportunity cost", "What you give up by choosing one use of money over the next best one."],
+        ["Inflation", "A general rise in prices, which means each dollar buys less."],
+        ["DCF", "Discounted cash flow analysis: valuing something by the present value of the cash it is expected to produce."]
+      ]
+    },
+    {
+      "h": "How and why it works, step by step",
+      "body": [
+        "1. **Pick the date for comparing.** Usually today, so every amount becomes a present value.",
+        "2. **Pick the rate.** Ask what you could earn elsewhere on something equally risky.",
+        "3. **To go forward, multiply.** $100 at 10% becomes $100 × 1.10 = $110, then $110 × 1.10 = $121. The second year earns more because it earns on $110.",
+        "4. **To go backward, divide.** The value today of $121 in two years is $121 ÷ 1.10 ÷ 1.10 = $100, because $100 invested today would grow into exactly that.",
+        "5. **Do this for every cash flow**, using the number of periods until each one arrives, then add them up.",
+        "6. **Subtract what you pay today.** What's left is the NPV. Positive means you earn more than your required rate; negative means less.",
+        "7. **Test other rates.** If a small change in the rate flips the answer, the decision is fragile."
+      ]
+    },
+    {
+      "h": "Worked example with numbers",
+      "body": [
+        "You pay $1,000 today and receive $600 at the end of year 1 and $600 at the end of year 2. Your required return is 10%.",
+        "| When | Cash | Math | Worth today |",
+        "| Today | −$1,000 | none needed | −$1,000.00 |",
+        "| Year 1 | +$600 | $600 ÷ 1.10 | $545.45 |",
+        "| Year 2 | +$600 | $600 ÷ 1.21 | $495.87 |",
+        "| NPV | | | +$41.32 |",
+        "**At 15% instead:** $600 ÷ 1.15 = $521.74 and $600 ÷ 1.3225 = $453.69. Together that is $975.43, less than the $1,000 you pay, so NPV = −$24.57.",
+        "The rate where NPV is zero (the IRR) is about **13.1%**. If your required return is below that, the investment passes. If above, it fails."
+      ]
+    },
+    {
+      "h": "Common mistakes",
+      "body": [
+        "- **Multiplying the rate by the number of years.** 10% for two years is a 21% total gain, not 20%.",
+        "- **Mixing periods.** A monthly rate needs a count of months, not years.",
+        "- **Using one rate for everything.** A government bond and a startup do not deserve the same discount rate.",
+        "- **Adding up dollars from different years** without discounting them first.",
+        "- **Ignoring inflation consistently.** Cash flows that include inflation need a rate that includes it too.",
+        "- **Calling NPV the profit.** NPV is the value created **beyond** your required return."
+      ]
+    },
+    {
+      "h": "How to say it in an interview",
+      "body": [
+        "\"A dollar today is worth more than a dollar tomorrow because I can invest it, inflation reduces what it will buy, and there's a risk I never receive it. That's why in a DCF we discount future cash flows at a rate that reflects their risk, for example the weighted average cost of capital for a company's free cash flows.\""
+      ]
+    },
+    {
+      "h": "Follow-up questions",
+      "qa": [
+        ["What discount rate would you use to value a company?", "In a DCF of **unlevered free cash flow** (the cash available to both lenders and shareholders), use the **weighted average cost of capital (WACC)**: the blend of the returns lenders and shareholders require, weighted by how much of each the company uses. For cash that goes only to shareholders, use the **cost of equity**."],
+        ["If interest rates rise, what happens to valuations?", "All else equal, discount rates rise and present values fall, and cash flows far in the future are hit hardest. In real life all else may not be equal: rates often rise when the economy is strong, which can also raise expected cash flows."],
+        ["What's the difference between nominal and real rates?", "A nominal rate includes inflation; a real rate removes it. (1 + nominal) = (1 + real) × (1 + inflation). With a 10% nominal rate and 3% inflation, the real rate is about 6.8%."],
+        ["Would you rather have $1,000 today or $1,500 in five years?", "It depends on your discount rate. At 5%, $1,500 in five years is worth $1,175.29 today, so wait. At 10%, it is worth $931.38, so take the $1,000 now. The break-even rate is about 8.45% a year."]
+      ]
+    }
+  ],
+  "simpler": [
+    "A friend owes you $10 and offers a choice: \"I can pay you now, or in a year.\"",
+    "Take it now. With $10 today you could buy lemons and sugar, run a lemonade stand and turn it into $11. If you wait, you miss that chance.",
+    "Also, a cup of lemonade that costs $1 today might cost $1.10 next year, so the same $10 buys less. And your friend might forget, move away or run out of money.",
+    "So how much would you need a year from now to make waiting fair? If your money can grow 10% in a year, you'd need $11. Turn that around: **$11 next year is worth about $10 today**.",
+    "Working out what future money is worth today is called **discounting**. That's the whole idea. Everything else is practice."
+  ],
+  "deeper": [
+    {
+      "title": "Compounding more often, and the Rule of 72",
+      "body": [
+        "**Why timing within the year matters:** interest added sooner starts earning sooner.",
+        "A rate of 12% a year added **monthly** means 1% a month. $10,000 after a year becomes $10,000 × 1.01¹² = $11,268.25, compared with $11,200 if interest is added once. The **effective annual rate** is 12.68%, not 12%.",
+        "**The Rule of 72:** to estimate how long money takes to double, divide 72 by the yearly rate. At 6%, about 12 years. At 9%, about 8. It is an approximation that works well for ordinary rates.",
+        "## Harder example",
+        "You invest $1,000 at 8% for 30 years. With compounding it becomes $1,000 × 1.08³⁰ = **$10,062.66**. With simple interest (only ever earning on the first $1,000) you would have $80 × 30 + $1,000 = **$3,400**. The difference is returns earning returns."
+      ]
+    },
+    {
+      "title": "Annuities, perpetuities and growth",
+      "body": [
+        "Many cash flows repeat, so finance has shortcuts.",
+        "- **Annuity:** the same amount each year for a set number of years. $100 a year for 3 years at 10% is worth about **$248.69** today.",
+        "- **Perpetuity:** the same amount forever. Value = payment ÷ rate. $100 a year at 10% is worth **$1,000**. It works because $1,000 invested at 10% pays $100 every year without ever touching the $1,000.",
+        "- **Growing perpetuity:** a payment that grows forever at rate g. Value = next year's payment ÷ (r − g). $100 next year, growing 3%, discounted at 10%: $100 ÷ 0.07 = **$1,428.57**.",
+        "## Why bankers care",
+        "In a DCF, the value of all the years after the forecast (the **terminal value**) is often estimated with the growing perpetuity formula.",
+        "**Harder example:** free cash flow of $100 million next year, a 10% discount rate and 3% growth gives $1,428.6 million. Raise growth to 4% and it becomes $100 ÷ 0.06 = $1,666.7 million. **One point of growth adds about 17%.** That sensitivity is why interviewers ask you to defend assumptions. The formula only works when r is bigger than g."
+      ]
+    },
+    {
+      "title": "Inflation, long horizons and mid-year timing",
+      "body": [
+        "## Nominal and real",
+        "With a 10% nominal rate and 3% inflation, the real rate is 1.10 ÷ 1.03 − 1 = **6.80%**, not exactly 7%. The rule that matters: discount cash flows that include inflation with a nominal rate, and cash flows with inflation removed with a real rate.",
+        "## Why far-off money is so sensitive",
+        "| $1,000 received in | At 5% | At 6% | Change |",
+        "| 1 year | $952.38 | $943.40 | down about 1% |",
+        "| 30 years | $231.38 | $174.11 | down about 25% |",
+        "The same one-point rise barely touches next year's money and takes a quarter off money 30 years away. It's why long-term bonds, and companies whose profits are far off, swing more when rates move.",
+        "## When cash arrives during the year",
+        "A business earns cash all year, not only on December 31. Many DCFs use the **mid-year convention**, discounting year 1 by half a year: $100 ÷ 1.10^0.5 = **$95.35**, compared with $90.91 at year-end. Expect the follow-up: does it raise or lower the valuation? It **raises** it, because the cash is treated as arriving sooner."
+      ]
+    }
+  ],
+  "checks": [
+    ["100*1.1", 110], ["110*1.1", 121], ["100/1.1", 90.91], ["100/1.1**2", 82.64], ["82.64*1.1**2", 99.99],
+    ["600/1.1", 545.45], ["600/1.1**2", 495.87], ["600/1.1+600/1.1**2-1000", 41.32], ["600/1.15", 521.74], ["600/1.15**2", 453.69], ["600/1.15+600/1.15**2-1000", -24.57],
+    ["600/1.131+600/1.131**2", 1000.01],
+    ["10000*1.01**12", 11268.25], ["(1.01**12-1)*100", 12.68], ["1000*1.08**30", 10062.66], ["80*30+1000", 3400],
+    ["100/1.1+100/1.1**2+100/1.1**3", 248.69], ["100/0.10", 1000], ["100/(0.10-0.03)", 1428.57], ["100/(0.10-0.04)", 1666.67],
+    ["(1.10/1.03-1)*100", 6.8], ["1000/1.05", 952.38], ["1000/1.06", 943.4], ["1000/1.05**30", 231.38], ["1000/1.06**30", 174.11],
+    ["100/1.1**0.5", 95.35], ["1500/1.05**5", 1175.29], ["1500/1.1**5", 931.38], ["(1.5**0.2-1)*100", 8.45], ["121/1.1/1.1", 100]
+  ]
+}
