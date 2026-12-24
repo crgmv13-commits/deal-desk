@@ -1,5 +1,5 @@
 {
   "lessons": [
-    { "id": "ib-acc-001", "file": "ib-acc-001.json", "title": "Cash before revenue", "topic": "Accounting", "level": "Basic" }
+    {"id": "ib-acc-001", "file": "ib-acc-001.json", "title": "Cash before revenue", "topic": "Accounting", "level": "Basic", "audio": "audio/ib-acc-001.json"}
   ]
 }

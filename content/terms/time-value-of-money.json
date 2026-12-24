@@ -28,14 +28,14 @@
     {
       "chapter": "Growing it",
       "scene": {
-        "type": "timeline",
+        "type": "stairs",
         "heading": "Money growing at 10% a year",
-        "points": [
-          { "id": "t0", "time": "Today", "value": "$100" },
-          { "id": "t1", "time": "Year 1", "value": "?" },
-          { "id": "t2", "time": "Year 2", "value": "?" }
+        "steps": [
+          { "id": "t0", "label": "TODAY", "value": "$100" },
+          { "id": "t1", "label": "YEAR 1", "value": "?" },
+          { "id": "t2", "label": "YEAR 2", "value": "?" }
         ],
-        "arrows": [ { "id": "a1", "label": "× 1.10" }, { "id": "a2", "label": "× 1.10" } ],
+        "links": [ { "id": "a1", "label": "× 1.10" }, { "id": "a2", "label": "× 1.10" } ],
         "lines": [ { "id": "l1", "text": "Future value = money today × (1 + rate), once per year" } ]
       },
       "steps": [
@@ -49,14 +49,14 @@
     {
       "chapter": "Shrinking it",
       "scene": {
-        "type": "timeline",
+        "type": "stairs",
         "heading": "What is $100 later worth today?",
-        "points": [
-          { "id": "t0", "time": "Today", "value": "?" },
-          { "id": "t1", "time": "Year 1", "value": "?" },
-          { "id": "t2", "time": "Year 2", "value": "$100" }
+        "steps": [
+          { "id": "t0", "label": "TODAY", "value": "?" },
+          { "id": "t1", "label": "YEAR 1", "value": "?" },
+          { "id": "t2", "label": "YEAR 2", "value": "$100" }
         ],
-        "arrows": [ { "id": "a1", "label": "÷ 1.10", "dir": "left" }, { "id": "a2", "label": "÷ 1.10", "dir": "left" } ],
+        "links": [ { "id": "a1", "label": "÷ 1.10" }, { "id": "a2", "label": "÷ 1.10" } ],
         "lines": [ { "id": "l1", "text": "Present value = future money ÷ (1 + rate), once per year" } ]
       },
       "steps": [
@@ -113,7 +113,7 @@
       "scene": {
         "type": "points",
         "heading": "Your interview answer",
-        "numbered": false,
+        "icon": "check",
         "items": [
           ["a1", "The idea", "A dollar today beats a dollar later."],
           ["a2", "The reasons", "It can earn a return, inflation erodes it, and there is risk."],

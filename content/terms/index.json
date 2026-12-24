@@ -1,5 +1,5 @@
 {
   "lessons": [
-    { "id": "term-tvm", "file": "time-value-of-money.json", "title": "Time value of money", "topic": "Valuation basics", "level": "Basic" }
+    {"id": "term-tvm", "file": "time-value-of-money.json", "title": "Time value of money", "topic": "Valuation basics", "level": "Basic", "audio": "audio/term-tvm.json"}
   ]
 }

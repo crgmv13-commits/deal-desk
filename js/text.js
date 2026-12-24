@@ -50,6 +50,52 @@ export function toSpeech(text) {
   return SPOKEN.reduce((t, [re, to]) => t.replace(re, to), text).replace(/\*\*/g, '');
 }
 
+// Spelled out for the recorded narrator (tools/narrate.py), which reads text literally.
+const ORDINAL = ['', 'first', 'second', 'third', 'fourth', 'fifth', 'sixth', 'seventh', 'eighth', 'ninth', 'tenth', 'eleventh', 'twelfth', 'thirteenth', 'fourteenth', 'fifteenth', 'sixteenth', 'seventeenth', 'eighteenth', 'nineteenth', 'twentieth', 'twenty-first', 'twenty-second', 'twenty-third', 'twenty-fourth', 'twenty-fifth', 'twenty-sixth', 'twenty-seventh', 'twenty-eighth', 'twenty-ninth', 'thirtieth', 'thirty-first'];
+const ONES = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
+const TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
+const twoDigits = n => n < 20 ? ONES[n] : TENS[Math.floor(n / 10)] + (n % 10 ? '-' + ONES[n % 10] : '');
+const yearWords = y => {
+  if (y >= 2000 && y < 2010) return 'two thousand' + (y % 100 ? ' ' + ONES[y % 100] : '');
+  const first = twoDigits(Math.floor(y / 100)), last = y % 100;
+  return `${first} ${last === 0 ? 'hundred' : last < 10 ? 'oh ' + ONES[last] : twoDigits(last)}`;
+};
+// Spellings checked against a speech-to-text model (letters with dots are read one by one).
+const ACRONYMS = {
+  EBITDA: 'eebit-duh', EBIT: 'eebit', WACC: 'wack', ESOP: 'ee-sop', NOPAT: 'no-pat',
+  BAC: 'B.A.C.', ASC: 'A.S.C.', DCF: 'D.C.F.', LBO: 'L.B.O.', EPS: 'E.P.S.', NPV: 'N.P.V.', IRR: 'I.R.R.', EV: 'E.V.'
+};
+
+export function toNarration(text) {
+  return String(text)
+    .replace(/\*\*/g, '')
+    .replace(/\bEV\/EBITDA\b/g, 'E V to EBITDA')
+    .replace(/\bEV\/EBIT\b/g, 'E V to EBIT')
+    .replace(/\bP\/E\b/g, 'P to E')
+    .replace(/M&A/g, 'M and A')
+    .replace(/Q&A/g, 'Q and A')
+    .replace(/\bAircoil\b/g, 'Air Coil')
+    .replace(/\bvs\.?(?=\s)/g, 'versus')
+    .replace(/([+−-])?\$(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d+))?(\s(?:thousand|million|billion|trillion))?/g, (m, sign, whole, dec, unit) => {
+      const lead = sign === '+' ? 'plus ' : sign ? 'minus ' : '';
+      if (dec && dec.length === 2 && !unit) return `${lead}${whole} dollars${dec === '00' ? '' : ` and ${Number(dec)} cents`}`;
+      return `${lead}${whole}${dec ? '.' + dec : ''}${unit || ''} dollars`;
+    })
+    .replace(/(\d)\s?%/g, '$1 percent')
+    .replace(/\b(January|February|March|April|May|June|July|August|September|October|November|December) (\d{1,2})(?:st|nd|rd|th)?\b/g,
+      (m, month, day) => `${month} ${ORDINAL[Number(day)] || day}`)
+    .replace(/(?<![\d,.$])(19|20)\d\d(?![\d,.]\d|\d)/g, y => yearWords(Number(y)))
+    .replace(/\b(EBITDA|EBIT|WACC|ESOP|NOPAT|BAC|ASC|DCF|LBO|EPS|NPV|IRR|EV)\b/g, a => ACRONYMS[a])
+    .replace(/×/g, ' times ')
+    .replace(/÷/g, ' divided by ')
+    .replace(/≈/g, ' about ')
+    .replace(/=/g, ' equals ')
+    .replace(/(^|\s)[−-](?=\d)/g, '$1minus ')
+    .replace(/(^|\s)\+(?=\d)/g, '$1plus ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
 // Roughly how long a sentence takes to say, in seconds, at a given speed.
 export function estimateSeconds(text, rate = 1) {
   const words = toSpeech(text).split(/\s+/).filter(Boolean);

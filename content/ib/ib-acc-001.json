@@ -5,7 +5,7 @@
   "video": [
     {
       "chapter": "Question",
-      "scene": { "type": "title", "kicker": "Interview question", "heading": "Cash before revenue", "sub": "A gym is paid for a full year up front", "tags": ["$1,200 cash", "January 1", "25% tax"] },
+      "scene": { "type": "title", "kicker": "Interview question", "icon": "dumbbell", "heading": "Cash before revenue", "sub": "A gym is paid for a full year up front", "tags": ["$1,200 cash", "January 1", "25% tax"] },
       "steps": [
         { "say": "Here is a classic style of interview question about the three financial statements.", "show": ["kicker", "heading"] },
         { "say": "A gym sells a one-year membership for $1,200, and collects all of the cash on January 1.", "show": ["sub", "tag1", "tag2"], "focus": ["tag1", "tag2"] },
@@ -74,6 +74,7 @@
       "chapter": "Mistakes",
       "scene": {
         "type": "points",
+        "icon": "cross",
         "heading": "Three traps",
         "items": [
           ["m1", "Booking $1,200 of revenue on day one", "Cash received is not revenue earned."],
@@ -92,7 +93,7 @@
       "scene": {
         "type": "points",
         "heading": "Your interview answer",
-        "numbered": false,
+        "icon": "check",
         "items": [
           ["a1", "Day one", "Cash +$1,200 and deferred revenue +$1,200. No income statement change."],
           ["a2", "Through March 31", "Revenue +$300, net income +$225, cash −$75, deferred revenue −$300."],

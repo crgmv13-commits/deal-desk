@@ -76,6 +76,14 @@ export class Narrator {
     });
   }
 
+  // A silent utterance, spoken inside the first tap, lets later videos use the voice.
+  prime() {
+    if (!this.synth) return;
+    const u = new SpeechSynthesisUtterance(' ');
+    u.volume = 0;
+    try { this.synth.speak(u); } catch { /* ignore */ }
+  }
+
   cancel() {
     const settle = this._settle;
     this._settle = null;

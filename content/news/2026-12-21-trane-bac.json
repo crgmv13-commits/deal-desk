@@ -8,11 +8,11 @@
       "scene": {
         "type": "flow",
         "items": [
-          { "node": "seller", "label": "Amsted Industries", "sub": "the seller, employee-owned" },
+          { "node": "seller", "icon": "building", "label": "Amsted Industries", "sub": "the seller, employee-owned" },
           { "arrow": "a1", "label": "sells" },
-          { "node": "target", "label": "Baltimore Aircoil (BAC)", "sub": "cooling towers and coolers", "style": "accent" },
+          { "node": "target", "icon": "tower", "label": "Baltimore Aircoil (BAC)", "sub": "cooling towers and coolers", "style": "accent" },
           { "arrow": "a2", "label": "for $6.75 billion to" },
-          { "node": "buyer", "label": "Trane Technologies", "sub": "the buyer" }
+          { "node": "buyer", "icon": "building", "label": "Trane Technologies", "sub": "the buyer" }
         ]
       },
       "steps": [
@@ -28,11 +28,11 @@
         "type": "flow",
         "heading": "Getting heat out",
         "items": [
-          { "node": "dc", "label": "Data center", "sub": "rows of computers making heat" },
+          { "node": "dc", "icon": "server", "label": "Data center", "sub": "rows of computers making heat" },
           { "arrow": "h1", "label": "heat" },
-          { "node": "chill", "label": "Cooling equipment", "sub": "chillers and controls: Trane's ground" },
+          { "node": "chill", "icon": "chiller", "label": "Cooling equipment", "sub": "chillers and controls: Trane's ground" },
           { "arrow": "h2", "label": "heat" },
-          { "node": "tower", "label": "Heat rejection, outdoors", "sub": "towers and coolers: BAC's ground", "style": "accent" }
+          { "node": "tower", "icon": "tower", "label": "Heat rejection, outdoors", "sub": "towers and coolers: BAC's ground", "style": "accent" }
         ]
       },
       "steps": [
@@ -86,6 +86,7 @@
       "chapter": "Interview angle",
       "scene": {
         "type": "points",
+        "icon": "check",
         "heading": "Talking about this deal",
         "items": [
           ["i1", "The facts", "Trane buying BAC from Amsted for $6.75B, with cash and debt."],

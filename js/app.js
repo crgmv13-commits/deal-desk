@@ -27,11 +27,24 @@ async function getJSON(url) {
 
 function loadLesson(meta) {
   if (!lessonCache.has(meta.id)) {
-    const p = getJSON(`content/${tab}/${meta.file}`);
+    const p = Promise.all([getJSON(`content/${tab}/${meta.file}`), loadRecording(meta)]);
     p.catch(() => lessonCache.delete(meta.id));
     lessonCache.set(meta.id, p);
   }
   return lessonCache.get(meta.id);
+}
+
+// The recorded narration's timing, if the lesson has one.
+async function loadRecording(meta) {
+  if (!meta.audio) return null;
+  const folder = `content/${tab}/${meta.audio.slice(0, meta.audio.lastIndexOf('/') + 1)}`;
+  try {
+    const r = await getJSON(`content/${tab}/${meta.audio}`);
+    return { ...r, url: `${folder}${r.src}?v=${r.duration}` };
+  } catch (e) {
+    console.warn('No recording; using the phone voice', e);
+    return null;
+  }
 }
 
 // ---------- tabs ----------
@@ -190,11 +203,12 @@ const paintAllRounds = () => feed.querySelectorAll('.card[data-id]').forEach(pai
 function ready(card) {
   if (!card?.meta) return Promise.resolve(null);
   if (!card.ready) {
-    card.ready = loadLesson(card.meta).then(lesson => {
+    card.ready = loadLesson(card.meta).then(([lesson, recording]) => {
       card.lesson = lesson;
       card.querySelector('.peek-text').textContent = preview(lesson);
       card.player = createPlayer({
         lesson,
+        recording,
         mount: card.querySelector('.player'),
         narrator,
         getRate: () => store.rate,

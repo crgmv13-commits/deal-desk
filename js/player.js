@@ -1,6 +1,9 @@
-// The in-app "video": animation + large captions + voiceover, with chapters.
+// The in-app "video": animation + large word-by-word captions + voiceover,
+// with chapters. Lessons play their recorded narration; anything without a
+// recording (like an imported guide) uses the phone's built-in voice.
 import { buildScene, sceneState } from './scenes.js';
 import { splitSentences, estimateSeconds, keepSigns } from './text.js';
+import { audioEl, primeAudio } from './audio.js';
 
 export const RATES = [0.8, 1, 1.25, 1.5];
 const GAP_SENTENCE = 120;
@@ -33,9 +36,19 @@ const ICONS = {
 };
 export const svg = body => `<svg viewBox="0 0 24 24" aria-hidden="true">${body}</svg>`;
 
-export function createPlayer({ lesson, mount, narrator, getRate, setRate, onEnded }) {
+export function createPlayer({ lesson, recording, mount, narrator, getRate, setRate, onEnded }) {
   const video = lesson.video;
-  const { steps, total } = timeline(video);
+  const { steps, total: estimatedTotal } = timeline(video);
+  const lines = steps.flatMap((st, i) => st.sentences.map((text, k) => ({ text, step: i, k })));
+  const firstLine = i => lines.findIndex(l => l.step === i);
+
+  // A recording is only used if it still matches the script.
+  let recorded = !!(audioEl && recording && recording.sentences.length === lines.length
+    && recording.sentences.every((r, i) => r[0] === lines[i].text));
+  const total = () => recorded ? recording.duration : estimatedTotal;
+  const startOf = i => recorded ? recording.sentences[i][1]
+    : steps[lines[i].step].start + steps[lines[i].step].durations.slice(0, lines[i].k).reduce((a, b) => a + b, 0);
+  const lengthOf = i => recorded ? recording.sentences[i][2] - recording.sentences[i][1] : estimateSeconds(lines[i].text);
 
   mount.innerHTML = `
     <div class="stage" role="button" tabindex="0" aria-label="Play or pause">
@@ -69,21 +82,23 @@ export function createPlayer({ lesson, mount, narrator, getRate, setRate, onEnde
     chips.append(b);
   });
 
-  let pos = 0;            // step index
-  let sent = 0;           // sentence within the step
+  let cur = 0;            // current sentence
   let gen = 0;            // bumps to stop an old playback loop
   let playing = false;
   let ended = false;
+  let pausedAt = null;    // position in the recording when paused
   let scene = null;
   let shownChapter = -1;
   let shownStep = -1;
+  let shownLine = -1;
+  let ticker = null;
   let wakeLock = null;
 
-  function show(i) {
+  function showStep(i) {
     const st = steps[i];
     const ch = video[st.c];
     if (st.c !== shownChapter || st.s < shownStep) {
-      scene = buildScene(ch.scene);
+      scene = buildScene(ch.scene, ch.chapter);
       host.replaceChildren(scene.el);
       shownChapter = st.c;
       [...chips.children].forEach((b, c) => {
@@ -92,85 +107,154 @@ export function createPlayer({ lesson, mount, narrator, getRate, setRate, onEnde
       });
       const active = chips.children[st.c];
       chips.scrollTo({ left: active.offsetLeft - chips.clientWidth / 2 + active.clientWidth / 2, behavior: 'smooth' });
-    }
+    } else if (st.s === shownStep) return;
     shownStep = st.s;
     // Apply on the next frame so new items animate in.
     const sc = scene;
     requestAnimationFrame(() => { if (sc === scene) sc.apply(sceneState(ch, st.s)); });
   }
 
-  // Large captions that shrink only if a sentence would be cut off.
-  function setCaption(text) {
-    caption.textContent = keepSigns(text);
+  // Words appear as they are spoken; long sentences shrink to fit.
+  function setCaption(text, timing) {
+    const list = keepSigns(text).split(' ');
+    const chars = list.reduce((a, w) => a + w.length + 1, 0);
+    let before = 0;
+    const line = document.createElement('div');
+    line.append(...list.flatMap(w => {
+      const span = document.createElement('span');
+      span.className = /\d/.test(w) ? 'w w-num' : 'w';
+      span.textContent = w;
+      if (timing) span.style.animationDelay = `${((before / chars) * timing.duration * 0.92 - (timing.elapsed || 0)).toFixed(2)}s`;
+      before += w.length + 1;
+      return [span, ' '];
+    }));
+    caption.replaceChildren(line);
+    caption.classList.toggle('static', !timing);
     caption.style.fontSize = '';
     let size = parseFloat(getComputedStyle(caption).fontSize);
-    while (size > 13 && caption.scrollHeight > caption.clientHeight + 1) caption.style.fontSize = `${--size}px`;
+    while (size > 13 && line.scrollHeight > caption.clientHeight - 2) caption.style.fontSize = `${--size}px`;
   }
 
-  function progress() {
-    const st = steps[pos];
-    const elapsed = ended ? total : st.start + st.durations.slice(0, sent).reduce((a, b) => a + b, 0);
+  function showLine(i, { animate = false, elapsed = 0 } = {}) {
+    cur = i;
+    shownLine = i;
+    showStep(lines[i].step);
     const rate = getRate();
-    $('.bar-done').style.width = `${Math.min(100, (elapsed / total) * 100)}%`;
-    $('.time').textContent = `${clock(elapsed / rate)} / ${clock(total / rate)}`;
+    setCaption(lines[i].text, animate ? { duration: lengthOf(i) / rate, elapsed: elapsed / rate } : null);
+  }
+
+  function progress(at) {
+    const elapsed = ended ? total() : at ?? startOf(cur);
+    const rate = getRate();
+    $('.bar-done').style.width = `${Math.min(100, (elapsed / total()) * 100)}%`;
+    $('.time').textContent = `${clock(elapsed / rate)} / ${clock(total() / rate)}`;
   }
 
   function setUI() {
     playBtn.innerHTML = svg(playing ? ICONS.pause : ICONS.play);
     playBtn.setAttribute('aria-label', playing ? 'Pause' : 'Play');
     speedBtn.textContent = `${getRate()}×`;
-    progress();
+    progress(recorded && audioEl.dataset.src === recording.url && playing ? audioEl.currentTime : pausedAt ?? undefined);
   }
 
   const sleep = ms => new Promise(r => setTimeout(r, ms));
-
-  async function run(myGen) {
-    for (let i = pos; i < steps.length; i++) {
-      pos = i;
-      show(i);
-      const { sentences } = steps[i];
-      for (let k = sent; k < sentences.length; k++) {
-        sent = k;
-        setCaption(sentences[k]);
-        progress();
-        const result = await narrator.speak(sentences[k], getRate());
-        if (myGen !== gen) return;
-        if (result === 'canceled') { playing = false; setUI(); return; }
-        await sleep(GAP_SENTENCE);
-        if (myGen !== gen) return;
-      }
-      sent = 0;
-      const nextChapter = steps[i + 1] && steps[i + 1].c !== steps[i].c;
-      await sleep((nextChapter ? GAP_CHAPTER : GAP_STEP) / getRate());
-      if (myGen !== gen) return;
-    }
-    playing = false;
-    ended = true;
-    sent = steps[pos].sentences.length - 1;
-    releaseWake();
-    setUI();
-    onEnded?.();
-  }
 
   async function holdWake() {
     try { wakeLock = await navigator.wakeLock?.request('screen'); } catch { /* not supported */ }
   }
   function releaseWake() { wakeLock?.release().catch(() => {}); wakeLock = null; }
 
+  function finish() {
+    stopTicker();
+    playing = false;
+    ended = true;
+    pausedAt = null;
+    releaseWake();
+    setUI();
+    onEnded?.();
+  }
+
+  // ----- recorded narration -----
+  function stopTicker() { clearInterval(ticker); ticker = null; }
+
+  function lineAt(t) {
+    let i = 0;
+    while (i + 1 < lines.length && recording.sentences[i + 1][1] <= t + 0.05) i++;
+    return i;
+  }
+
+  function startRecording(myGen, from) {
+    if (audioEl.dataset.src !== recording.url) {
+      audioEl.src = recording.url;
+      audioEl.dataset.src = recording.url;
+    }
+    const seek = () => { audioEl.currentTime = from; };
+    seek();
+    if (audioEl.readyState < 1) audioEl.addEventListener('loadedmetadata', () => { if (myGen === gen) seek(); }, { once: true });
+    audioEl.defaultPlaybackRate = audioEl.playbackRate = getRate();
+    audioEl.onended = () => { if (myGen === gen) finish(); };
+    const fallBack = () => {
+      if (myGen !== gen || !recorded) return;
+      recorded = false;
+      stopTicker();
+      audioEl.removeAttribute('data-src');
+      runSpeech(myGen);
+    };
+    audioEl.onerror = fallBack;
+    audioEl.play()?.catch(err => {
+      if (myGen !== gen) return;
+      if (err.name === 'NotAllowedError') { api.pause(); api.showTapToStart(true); } else fallBack();
+    });
+    shownLine = -1;
+    stopTicker();
+    ticker = setInterval(() => {
+      if (myGen !== gen || audioEl.dataset.src !== recording.url) return;
+      const t = audioEl.currentTime;
+      const i = lineAt(t);
+      if (i !== shownLine) showLine(i, { animate: true, elapsed: Math.max(0, t - recording.sentences[i][1]) });
+      progress(t);
+    }, 80);
+  }
+
+  // ----- phone voice -----
+  async function runSpeech(myGen) {
+    for (let i = cur; i < lines.length; i++) {
+      showLine(i, { animate: true });
+      progress();
+      const result = await narrator.speak(lines[i].text, getRate());
+      if (myGen !== gen) return;
+      if (result === 'canceled') { playing = false; setUI(); return; }
+      const next = lines[i + 1];
+      const gap = !next ? 0 : next.step === lines[i].step ? GAP_SENTENCE
+        : steps[next.step].c !== steps[lines[i].step].c ? GAP_CHAPTER : GAP_STEP;
+      await sleep(gap / getRate());
+      if (myGen !== gen) return;
+    }
+    finish();
+  }
+
   const api = {
     get playing() { return playing; },
     get ended() { return ended; },
-    total,
+    get recorded() { return recorded; },
 
-    // Must start speaking synchronously when called from a tap.
-    // (Autoplay only calls this after the first tap.)
+    // Must start sound synchronously when called from a tap.
     play() {
+      const resumeAt = pausedAt;
+      if (ended) { cur = 0; ended = false; shownChapter = -1; pausedAt = null; }
+      const firstTap = !narrator.unlocked;
       narrator.unlocked = true;
-      if (ended) { pos = 0; sent = 0; ended = false; shownChapter = -1; }
       playing = true;
       tapStart.hidden = true;
       const myGen = ++gen;
-      run(myGen);
+      if (recorded) {
+        if (firstTap) narrator.prime();
+        startRecording(myGen, resumeAt ?? startOf(cur));
+      } else {
+        if (firstTap) primeAudio();
+        runSpeech(myGen);
+      }
+      pausedAt = null;
       setUI();
       holdWake();
     },
@@ -179,7 +263,12 @@ export function createPlayer({ lesson, mount, narrator, getRate, setRate, onEnde
       if (!playing) return;
       playing = false;
       gen++;
-      narrator.cancel();
+      if (recorded && audioEl.dataset.src === recording.url) {
+        pausedAt = audioEl.currentTime;
+        audioEl.pause();
+        stopTicker();
+      } else narrator.cancel();
+      caption.classList.add('static');   // paused: show the whole sentence
       releaseWake();
       setUI();
     },
@@ -187,44 +276,38 @@ export function createPlayer({ lesson, mount, narrator, getRate, setRate, onEnde
     toggle() { playing ? api.pause() : api.play(); },
 
     replay() {
-      gen++;
-      narrator.cancel();
-      pos = 0; sent = 0; ended = false; shownChapter = -1;
+      api.pause();
+      cur = 0; ended = false; pausedAt = null; shownChapter = -1;
       api.play();
     },
 
     jump(c) {
       const wasPlaying = playing || !narrator.unlocked;
-      gen++;
-      narrator.cancel();
-      pos = steps.findIndex(s => s.c === c);
-      sent = 0; ended = false; shownChapter = -1;
+      api.pause();
+      cur = firstLine(steps.findIndex(s => s.c === c));
+      ended = false; pausedAt = null; shownChapter = -1;
       if (wasPlaying) api.play();
-      else { playing = false; show(pos); setCaption(steps[pos].sentences[0]); setUI(); }
+      else { showLine(cur); setUI(); }
     },
 
     // Jump to one step without sound (used by tests).
     seek(i) {
       api.pause();
-      pos = Math.max(0, Math.min(steps.length - 1, i));
-      sent = 0;
-      ended = false;
-      shownChapter = -1;
-      show(pos);
-      setCaption(steps[pos].sentences[0]);
+      cur = firstLine(Math.max(0, Math.min(steps.length - 1, i)));
+      ended = false; pausedAt = null; shownChapter = -1;
+      showLine(cur);
       setUI();
     },
     steps,
 
-    // Show the first frame without sound.
+    // Show the current frame without sound.
     poster() {
-      show(pos);
-      setCaption(steps[pos].sentences[sent]);
+      showLine(cur);
       setUI();
     },
 
     showTapToStart(on) { tapStart.hidden = !on; },
-    showCaption: setCaption   // used by tests
+    showCaption: text => setCaption(text, null)   // used by tests
   };
 
   stage.addEventListener('click', () => api.toggle());
@@ -232,10 +315,16 @@ export function createPlayer({ lesson, mount, narrator, getRate, setRate, onEnde
   playBtn.addEventListener('click', () => api.toggle());
   $('.ctl.replay').addEventListener('click', () => api.replay());
   speedBtn.addEventListener('click', () => {
-    const next = RATES[(RATES.indexOf(getRate()) + 1) % RATES.length];
-    setRate(next);
-    if (playing) { gen++; narrator.cancel(); api.play(); }
-    else setUI();
+    setRate(RATES[(RATES.indexOf(getRate()) + 1) % RATES.length]);
+    if (!playing) return setUI();
+    if (recorded) {
+      audioEl.playbackRate = getRate();
+      showLine(cur, { animate: true, elapsed: Math.max(0, audioEl.currentTime - recording.sentences[cur][1]) });
+      setUI();
+    } else {
+      api.pause();
+      api.play();
+    }
   });
 
   api.poster();

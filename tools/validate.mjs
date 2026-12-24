@@ -66,7 +66,9 @@ for (const tab of ['ib', 'news', 'terms', 'facts']) {
       }
     }
     const { total, steps } = timeline(video);
-    if (total < 125 || total > 235) err(where, `video runs about ${clock(total)}; keep it between 2 and 4 minutes`);
+    const rec = meta.audio && existsSync(join(root, 'content', tab, meta.audio)) ? readJSON(join(root, 'content', tab, meta.audio)) : null;
+    const length = rec?.duration || total;
+    if (length < 120 || length > 240) err(where, `video runs ${clock(length)}; keep it between 2 and 4 minutes`);
     const long = steps.flatMap(s => s.sentences).filter(s => s.length > 120);
     long.forEach(s => warn(where, `long caption (${s.length} characters): "${s.slice(0, 60)}…"`));
 
@@ -86,7 +88,21 @@ for (const tab of ['ib', 'news', 'terms', 'facts']) {
     if ((tab === 'ib' || tab === 'terms' || tab === 'news') && !lesson.checks?.length) warn(where, 'no math checks listed');
     arithmetic(where, lesson.checks);
 
-    console.log(`ok  ${relative(root, path).padEnd(40)} video ~${clock(total)}  ${steps.length} steps`);
+    // Recorded narration must match the script, or the app falls back to the phone voice.
+    if (meta.audio) {
+      const timingPath = join(root, 'content', tab, meta.audio);
+      if (!existsSync(timingPath)) err(where, `recording listed but missing: ${meta.audio}`);
+      else {
+        const rec = readJSON(timingPath);
+        const spoken = steps.flatMap(s => s.sentences);
+        if (rec.sentences.length !== spoken.length || rec.sentences.some((r, i) => r[0] !== spoken[i])) {
+          err(where, 'recording is out of date: run python3 tools/narrate.py');
+        }
+        if (!existsSync(join(dirname(timingPath), rec.src))) err(where, `audio file missing: ${rec.src}`);
+      }
+    } else warn(where, 'no recording yet (python3 tools/narrate.py)');
+
+    console.log(`ok  ${relative(root, path).padEnd(40)} video ${rec ? clock(rec.duration) + ' recorded' : '~' + clock(total)}  ${steps.length} steps`);
   }
 }
 
@@ -101,7 +117,7 @@ function walk(dir) {
 for (const file of walk(root)) {
   const name = relative(root, file);
   if (/\.pdf$/i.test(name)) err(name, 'PDF files must never be in the project');
-  if (/\.(png|jpg|ico)$/i.test(name) || name.startsWith('vendor/')) continue;
+  if (/\.(png|jpg|ico|mp3)$/i.test(name) || name.startsWith('vendor/')) continue;
   const found = readFileSync(file, 'utf8').match(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g);
   const personal = (found || []).filter(e => !/@(anthropic\.com|example\.com)$/i.test(e));
   if (personal.length) err(name, `looks like an email address: ${personal[0]}`);

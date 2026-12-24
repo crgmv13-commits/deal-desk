@@ -8,7 +8,9 @@ A mobile web app (iPhone) that replaces TikTok and teaches investment banking an
 - Look: black background, white text, purple accents; clean, bold, readable.
 - Tabs across the top: IB Q&A, News, Terms, Fun Facts (current one purple).
 - Feed: full-screen vertical swipe, one video per screen; "Got it" / "Missed it" (missed ones come back); stop after 10; saved progress, bookmarks, topic filter.
-- Videos: made in the app, 2-4 minutes, tappable chapters, labeled animations, large captions, phone's voice; autoplay after first tap; pause, replay, speed.
+- Videos: made in the app, 2-4 minutes, tappable chapters, labeled animations, large captions, voiceover; autoplay after first tap; pause, replay, speed.
+  - Owner's feedback (2026-12-24), with a sample TikTok clip: **animate like that clip** (pure black, thin white line art, spaced capital letters, soft glow, white pill labels, words appearing as spoken) and **use a voice like its narrator** (a brisk, higher-pitched woman). Owner picked **voice C**: Kokoro `af_heart` raised about 2 semitones. Never copy the clip's own voice or footage, and never commit the clip.
+  - The original ask said "the phone's voice"; lessons now ship recorded narration, and the phone voice is only the fallback (and for the imported guide, which stays on the phone).
 - Lessons: deep, plain English, full written lesson under each video. No one-sentence or vague answers.
   - IB questions and terms: full answer and big picture, every term defined, step-by-step how and why, worked number example, common mistakes, how to say it in an interview, follow-ups with full answers.
   - Every lesson: **Simpler** (everyday example, no knowledge assumed) and **Go deeper** (3 levels, more why and harder examples).
@@ -28,13 +30,14 @@ A mobile web app (iPhone) that replaces TikTok and teaches investment banking an
 
 ## Status
 - [x] App shell: tabs, snap feed, Got it / Missed it with requeue, stop-after-10 (hold 3 s for 10 more; new round after 2 h away), save, topic/saved/missed filter, progress in localStorage.
-- [x] Video engine: chapters, captions per sentence, Web Speech voice with silent fallback, pause/replay/speed, wake lock.
+- [x] Video engine: chapters, word-by-word captions, recorded narration (phone voice as fallback), pause/replay/speed, wake lock.
+- [x] Restyled to the owner's reference clip and recorded the three samples in voice C (2026-12-24).
 - [x] Samples: `ib-acc-001` (deferred revenue), `term-tvm`, `news-2026-12-21-trane-bac`.
 - [x] Icon, web manifest, content checker, browser test.
 - [x] GitHub connected; project pushed to this repo (2026-12-24).
 - [x] GitHub Pages on; site live and first deploy checked (2026-12-24).
 - [x] Sound test on the owner's iPhone (Safari) passed, 2026-12-24.
-- [ ] Add to Home Screen, test sound and swiping from the icon, owner approves the three samples. **Waiting here.**
+- [ ] Add to Home Screen, test sound and swiping from the icon (instructions sent), owner approves the new style and voice. **Waiting here.**
 - [ ] Owner's PDF guide: **not received yet** (needed to match its style, build the reader and confirm the count).
 - [ ] Import button (pdf.js vendored into `vendor/`, IndexedDB, on-device only).
 - [ ] IB library (target below), Terms (40), Fun Facts (25).
@@ -59,12 +62,14 @@ Accounting 30 · Enterprise/equity value 12 · Comps and precedents 18 · DCF 24
 - `content/<tab>/index.json` lists lessons; one JSON file per lesson.
 - `icons/`, `manifest.webmanifest`, `.nojekyll` (GitHub Pages serves files as is).
 - `tools/validate.mjs` (run before every commit), `tools/make-icons.mjs`, `tests/smoke.mjs`.
+- `tools/narrate.py` (records narration; `tools/sentences.mjs` feeds it). Audio and timing live in `content/<tab>/audio/`; the index entry gets `"audio"`.
+- `js/audio.js` (one shared audio element), `js/scenes.js` (drawing library).
 
 ## Writing a lesson
 Copy an existing JSON file. Fields: `id`, `title`, `question` (IB), `video` (chapters with a `scene` and `steps`), `lesson` (sections with `h` and `body`, `terms` or `qa`), `simpler`, `deeper` (exactly 3), `checks` (every calculation as `["expression", result]`), and for news and facts `date` and `sources`.
-- Scene types: title, points, statements, flow, bars, timeline, formula, cells, table, compare. Steps use `show`, `focus`, `set`, `fill`.
+- Scene types: title, points, statements, flow, bars, stairs, formula, cells, table, compare. Steps use `show`, `focus`, `set`, `fill`. Every scene gets a pill label (its `kicker`, `heading` or the chapter name). `title`, `flow` nodes and `points` take icon names from `js/scenes.js` (person, building, tower, server, chiller, dumbbell, money, check, cross, star).
 - Narration about 420-550 words (2-4 minutes); keep sentences under 120 characters so captions stay large.
-- Then add the entry to that tab's `index.json` (news: with `date`).
+- Then add the entry to that tab's `index.json` (news: with `date`), and record it: `pip install -r tools/requirements-tts.txt` once, then `python3 tools/narrate.py`. The model (about 350 MB, from the kokoro-onnx GitHub release) downloads once. Add pronunciations to `ACRONYMS` in `js/text.js` if a name sounds wrong.
 
 ## Before committing
     node tools/validate.mjs
@@ -78,5 +83,6 @@ Commit as a generic identity (no personal name or email). Never commit PDFs.
 - Trane/BAC facts were verified that way (press release + 8-K): $6.75B, $6.23B net of tax benefits, 16.3x FY2027E adj. EBITDA, cash and debt, close late Q2 2027, signed Dec 19, announced Dec 21, 2026.
 
 ## Decisions
+- Recorded narration costs nothing (open-source model run in the session) but adds about 1 MB per lesson to the repo. For daily news, consider deleting audio older than about 30 days later (the app falls back to the phone voice).
 - Name "Deal Desk" (owner can change). Icon: purple bars with a rising white arrow.
 - No build step, no frameworks, no service worker (so updates show up quickly).

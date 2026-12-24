@@ -10,14 +10,22 @@ const { chromium } = require('playwright');
 
 const root = join(fileURLToPath(import.meta.url), '../..');
 const shots = join(root, 'tests/shots');
-const types = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.webmanifest': 'application/manifest+json' };
+const types = { '.mp3': 'audio/mpeg', '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.webmanifest': 'application/manifest+json' };
 
 const server = createServer(async (req, res) => {
   const path = normalize(decodeURIComponent(new URL(req.url, 'http://x').pathname)).replace(/^\/+/, '') || 'index.html';
   try {
     const body = await readFile(join(root, path));
-    res.writeHead(200, { 'content-type': types[extname(path)] || 'application/octet-stream' });
-    res.end(body);
+    const headers = { 'content-type': types[extname(path)] || 'application/octet-stream', 'accept-ranges': 'bytes' };
+    const range = /bytes=(\d*)-(\d*)/.exec(req.headers.range || '');
+    if (range) { // audio seeking
+      const start = Number(range[1] || 0), end = range[2] ? Number(range[2]) : body.length - 1;
+      res.writeHead(206, { ...headers, 'content-range': `bytes ${start}-${end}/${body.length}`, 'content-length': end - start + 1 });
+      res.end(body.subarray(start, end + 1));
+    } else {
+      res.writeHead(200, { ...headers, 'content-length': body.length });
+      res.end(body);
+    }
   } catch {
     res.writeHead(404);
     res.end('not found');
@@ -61,15 +69,21 @@ await mkdir(shots, { recursive: true });
 const browser = await chromium.launch();
 const errors = [];
 
-async function open({ width = 393, height = 852 } = {}) {
+const audio = page => page.evaluate(async () => {
+  const { audioEl } = await import('./js/audio.js');
+  return { time: audioEl.currentTime, paused: audioEl.paused, src: audioEl.getAttribute('src') || '', rate: audioEl.playbackRate };
+});
+
+async function open({ width = 393, height = 852, noRecordings = false } = {}) {
   const context = await browser.newContext({
     viewport: { width, height }, deviceScaleFactor: 2, hasTouch: true, isMobile: true,
     userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1'
   });
   await context.addInitScript(mockVoice);
+  if (noRecordings) await context.route('**/*.mp3*', r => r.fulfill({ status: 404, body: '' }));
   const page = await context.newPage();
   page.on('pageerror', e => errors.push(e.message));
-  page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
+  page.on('console', m => { if (m.type() === 'error' && !(noRecordings && /404/.test(m.text()))) errors.push(m.text()); });
   await page.goto(url);
   await page.waitForSelector('.card .stage');
   await wait(600);
@@ -87,27 +101,30 @@ let { context, page } = await open();
 check(await page.isVisible('.tap-start'), 'first video shows "Tap to start"');
 await page.screenshot({ path: join(shots, '01-start.png') });
 await page.click('.card .stage');
-await wait(900);
-const spoken = await page.evaluate(() => window.__spoken.length);
-check(spoken >= 2, `voice started speaking (${spoken} sentences so far)`);
-check(await page.evaluate(() => document.querySelector('.card .caption').textContent.length > 10), 'caption shows the sentence being spoken');
+await wait(1500);
+let sound = await audio(page);
+check(!sound.paused && sound.time > 0.5 && sound.src.includes('ib-acc-001.mp3'), `recorded voice plays (${sound.time.toFixed(1)}s in)`);
+check(await page.evaluate(() => document.querySelector('.card .caption .w') !== null), 'captions appear word by word');
 check(!(await page.isVisible('.tap-start')), '"Tap to start" goes away');
 
 // Pause and resume by tapping the video.
 await page.click('.card .stage');
-const before = await page.evaluate(() => window.__spoken.length);
-await wait(500);
-check(before === await page.evaluate(() => window.__spoken.length), 'tap pauses');
+const pausedTime = (await audio(page)).time;
+await wait(600);
+sound = await audio(page);
+check(sound.paused && Math.abs(sound.time - pausedTime) < 0.05, 'tap pauses');
 await page.click('.card .stage');
-await wait(300);
-check(await page.evaluate(() => window.__spoken.length) > before, 'tap again resumes');
+await wait(600);
+sound = await audio(page);
+check(!sound.paused && sound.time > pausedTime, 'tap again resumes where it stopped');
 
 // Chapters and speed.
 await page.locator('.card .chip', { hasText: 'Day one' }).first().click();
-await wait(150);
-check(await page.evaluate(() => document.querySelector('.card .chip.active').textContent) === 'Day one', 'tapping a chapter jumps to it');
+await wait(500);
+sound = await audio(page);
+check(await page.evaluate(() => document.querySelector('.card .chip.active').textContent) === 'Day one' && sound.time > 40, `tapping a chapter jumps to it (${sound.time.toFixed(0)}s)`);
 await page.click('.card .ctl.speed');
-check((await page.textContent('.card .ctl.speed')).includes('1.25'), 'speed button cycles 1× → 1.25×');
+check((await page.textContent('.card .ctl.speed')).includes('1.25') && (await audio(page)).rate === 1.25, 'speed button cycles 1× → 1.25×');
 await page.click('.card .ctl.speed'); await page.click('.card .ctl.speed'); await page.click('.card .ctl.speed');
 
 // Screenshot the last step of chosen chapters.
@@ -184,13 +201,14 @@ await page.click('#filter-btn'); await wait(300); await page.click('.filter-acti
 
 // Other tabs autoplay after the first tap.
 for (const [tab, name, chapter] of [['news', '13-news', 'The price'], ['terms', '14-terms', 'Shrinking it']]) {
-  const n = await page.evaluate(() => window.__spoken.length);
   await page.click(`.tabs button[data-tab="${tab}"]`);
   await page.waitForSelector('.card .stage');
-  await wait(900);
-  check(await page.evaluate(() => window.__spoken.length) > n, `${tab} video autoplays`);
+  await wait(1500);
+  const s = await audio(page);
+  check(!s.paused && s.time > 0.3 && s.src.includes(`content/${tab}/audio/`), `${tab} video autoplays`);
   await frame(name, chapter);
 }
+await frame('14b-terms-growing', 'Growing it');
 await frame('15-terms-table', 'A decision');
 await page.click('.tabs button[data-tab="news"]');
 await page.waitForSelector('.card .stage');
@@ -259,7 +277,7 @@ for (const tab of ['ib', 'news', 'terms']) {
     for (let i = 0; i < p.steps.length; i++) {
       for (const sentence of p.steps[i].sentences) {
         p.showCaption(sentence);
-        if (cap.scrollHeight > cap.clientHeight + 1) clipped++;
+        if (cap.firstElementChild.offsetHeight > cap.clientHeight) clipped++;
       }
       p.seek(i);
       await new Promise(r => setTimeout(r, 60));
@@ -271,6 +289,13 @@ for (const tab of ['ib', 'news', 'terms']) {
   check(report.clipped === 0, `${tab}: no caption is cut off (${report.frames} steps)`);
   check(report.smallest >= 0.75, `${tab}: animations stay readable (smallest scale ${report.smallest})`);
 }
+await context.close();
+
+// 4. If a recording is missing, the phone's voice takes over.
+({ context, page } = await open({ noRecordings: true }));
+await page.click('.card .stage');
+await wait(2500);
+check(await page.evaluate(() => window.__spoken.length) >= 2, 'without a recording, the phone voice reads instead');
 await context.close();
 
 check(errors.length === 0, `no errors in the browser${errors.length ? `: ${errors.slice(0, 3).join(' | ')}` : ''}`);
