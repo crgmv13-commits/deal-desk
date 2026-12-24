@@ -32,7 +32,8 @@ A mobile web app (iPhone) that replaces TikTok and teaches investment banking an
 - [x] Samples: `ib-acc-001` (deferred revenue), `term-tvm`, `news-2026-12-21-trane-bac`.
 - [x] Icon, web manifest, content checker, browser test.
 - [x] GitHub connected; project pushed to this repo (2026-12-24).
-- [ ] GitHub Pages switched on by the owner (see Publishing).
+- [x] GitHub Pages on; site live and first deploy checked (2026-12-24).
+- [ ] Owner's iPhone: sound test, Add to Home Screen, approve the three samples. **Waiting here.**
 - [ ] Owner's PDF guide: **not received yet** (needed to match its style, build the reader and confirm the count).
 - [ ] Import button (pdf.js vendored into `vendor/`, IndexedDB, on-device only).
 - [ ] IB library (target below), Terms (40), Fun Facts (25).
@@ -41,6 +42,7 @@ A mobile web app (iPhone) that replaces TikTok and teaches investment banking an
 
 ## Publishing
 This repository started empty, so its history holds only commits made with a generic author. Keep it that way: never add commits under a personal name or address, and never copy history from another repository into it. The owner switches on Pages once (Settings, Pages, branch `main`, folder `/ (root)`), because the GitHub Pages API is blocked by the session proxy. The site address is this repository's GitHub Pages address. The owner's private `Smarts` repo held an early copy and is no longer used.
+To check a deploy (github.io is not reachable from the session): `gh api repos/{owner}/{repo}/actions/runs` should show "pages build and deployment" succeeded for the pushed commit; `.../deployments` gives the site address.
 
 ## Questions still open
 - App name: keep "Deal Desk" or call it "Smarts"? Ask before the Home Screen step.
