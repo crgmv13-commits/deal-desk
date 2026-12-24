@@ -1,38 +1,20 @@
 // End-to-end check in an iPhone-sized browser. Run: node tests/smoke.mjs
 // Uses a stand-in voice so playback can be tested without sound.
-import { createServer } from 'node:http';
-import { readFile, mkdir } from 'node:fs/promises';
-import { join, extname, normalize } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { readFileSync } from 'node:fs';
+import { mkdir } from 'node:fs/promises';
+import { join } from 'node:path';
 import { createRequire } from 'node:module';
+import { serve, root } from './server.mjs';
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 
-const root = join(fileURLToPath(import.meta.url), '../..');
 const shots = join(root, 'tests/shots');
-const types = { '.mp3': 'audio/mpeg', '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.webmanifest': 'application/manifest+json' };
-
-const server = createServer(async (req, res) => {
-  const path = normalize(decodeURIComponent(new URL(req.url, 'http://x').pathname)).replace(/^\/+/, '') || 'index.html';
-  try {
-    const body = await readFile(join(root, path));
-    const headers = { 'content-type': types[extname(path)] || 'application/octet-stream', 'accept-ranges': 'bytes' };
-    const range = /bytes=(\d*)-(\d*)/.exec(req.headers.range || '');
-    if (range) { // audio seeking
-      const start = Number(range[1] || 0), end = range[2] ? Number(range[2]) : body.length - 1;
-      res.writeHead(206, { ...headers, 'content-range': `bytes ${start}-${end}/${body.length}`, 'content-length': end - start + 1 });
-      res.end(body.subarray(start, end + 1));
-    } else {
-      res.writeHead(200, { ...headers, 'content-length': body.length });
-      res.end(body);
-    }
-  } catch {
-    res.writeHead(404);
-    res.end('not found');
-  }
-});
-await new Promise(r => server.listen(0, r));
-const url = `http://localhost:${server.address().port}/`;
+// Test with just the three samples, so new lessons don't change what is checked.
+const SAMPLES = { ib: 'ib-acc-001', news: 'news-2026-12-21-trane-bac', terms: 'term-tvm', facts: null };
+const sampleIndex = tab => ({ lessons: JSON.parse(readFileSync(join(root, 'content', tab, 'index.json'))).lessons.filter(l => l.id === SAMPLES[tab]) });
+const pinSamples = context => context.route('**/content/*/index.json', r => r.fulfill({ json: sampleIndex(r.request().url().match(/content\/(\w+)\//)[1]) }));
+const site = await serve();
+const url = site.url;
 
 const mockVoice = () => {
   window.__spoken = [];
@@ -86,6 +68,7 @@ async function open({ width = 393, height = 852, noRecordings = false } = {}) {
     userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1'
   });
   await context.addInitScript(mockVoice);
+  await pinSamples(context);
   if (noRecordings) await context.route('**/*.mp3*', r => r.fulfill({ status: 404, body: '' }));
   const page = await context.newPage();
   page.on('pageerror', e => errors.push(e.message));
@@ -326,6 +309,7 @@ await context.close();
 {
   const context = await browser.newContext({ viewport: { width: 1280, height: 720 } });
   await context.addInitScript(mockVoice);
+  await pinSamples(context);
   await context.route('https://claude.ai/**', r => r.fulfill({ contentType: 'text/html', body: 'stub' }));
   const page = await context.newPage();
   page.on('pageerror', e => errors.push(e.message));
@@ -344,6 +328,6 @@ await context.close();
 
 check(errors.length === 0, `no errors in the browser${errors.length ? `: ${errors.slice(0, 3).join(' | ')}` : ''}`);
 await browser.close();
-server.close();
+site.close();
 console.log(failures ? `\n${failures} check(s) failed` : '\nAll checks passed');
 process.exit(failures ? 1 : 0);

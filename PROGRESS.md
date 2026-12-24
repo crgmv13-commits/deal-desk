@@ -39,7 +39,8 @@ A mobile web app (iPhone) that replaces TikTok and teaches investment banking an
 - [x] Sound test on the owner's iPhone (Safari) passed, 2026-12-24.
 - [x] Owner tried the new style and voice: "everything looks great" (2026-12-24), with two requests: voice slightly slower, and a way to type a question about a lesson.
 - [x] Both done: slower recordings; **Ask** button (`js/ask.js`) sends the question plus lesson context to the owner's own Claude (free, their plan) and copies it too; they can paste the answer back. Saved on the device only. The share menu was removed: on the owner's laptop it offered Outlook email instead of Claude. Phones open `claude://claude.ai/new?q=` (the app; prefill on phones is undocumented), computers open `https://claude.ai/new?q=` (prefill unconfirmed).
-- [ ] Owner tests Ask (laptop first: is the question pre-filled on claude.ai?; then iPhone), then approves building the rest. **Waiting here.**
+- [x] Owner tested Ask on the iPhone: "It worked" (2026-12-24). Samples and both changes approved; **now building the rest in small batches**.
+- [ ] Daily news: instructions in `NEWS.md`; scheduled task (weekdays ~7:12 a.m. New York) with a test run.
 - [ ] Home Screen icon: instructions sent; not yet confirmed.
 - [ ] Owner's PDF guide: **not received yet** (needed to match its style, build the reader and confirm the count).
 - [ ] Import button (pdf.js vendored into `vendor/`, IndexedDB, on-device only).
@@ -64,7 +65,7 @@ Accounting 30 · Enterprise/equity value 12 · Comps and precedents 18 · DCF 24
 - `index.html`, `css/app.css`, `js/` (app, player, scenes, speech, text, store).
 - `content/<tab>/index.json` lists lessons; one JSON file per lesson.
 - `icons/`, `manifest.webmanifest`, `.nojekyll` (GitHub Pages serves files as is).
-- `tools/validate.mjs` (run before every commit), `tools/make-icons.mjs`, `tests/smoke.mjs`.
+- `tools/validate.mjs` (run before every commit), `tools/make-icons.mjs`, `tests/smoke.mjs` (app behavior, pinned to the three samples), `tests/lessons.mjs` (renders every lesson; `--shots folder` for screenshots), `NEWS.md` (daily news run).
 - `tools/stamp.mjs` (stamps index.html with the code version; run after code or style changes, the checker enforces it).
 - `tools/narrate.py` (records narration; `tools/sentences.mjs` feeds it). Audio and timing live in `content/<tab>/audio/`; the index entry gets `"audio"`.
 - `js/audio.js` (one shared audio element), `js/scenes.js` (drawing library), `js/ask.js` (ask a question).
