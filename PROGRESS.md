@@ -38,8 +38,8 @@ A mobile web app (iPhone) that replaces TikTok and teaches investment banking an
 - [x] GitHub Pages on; site live and first deploy checked (2026-12-24).
 - [x] Sound test on the owner's iPhone (Safari) passed, 2026-12-24.
 - [x] Owner tried the new style and voice: "everything looks great" (2026-12-24), with two requests: voice slightly slower, and a way to type a question about a lesson.
-- [x] Both done: slower recordings; **Ask** button (`js/ask.js`) shares the question plus lesson context to the owner's Claude app (free, their plan); they can paste the answer back. Saved on the device only.
-- [ ] Owner tests the slower voice and Ask on the iPhone (does Claude show in the share menu?), then approves building the rest. **Waiting here.**
+- [x] Both done: slower recordings; **Ask** button (`js/ask.js`) sends the question plus lesson context to the owner's own Claude (free, their plan) and copies it too; they can paste the answer back. Saved on the device only. The share menu was removed: on the owner's laptop it offered Outlook email instead of Claude. Phones open `claude://claude.ai/new?q=` (the app; prefill on phones is undocumented), computers open `https://claude.ai/new?q=` (prefill unconfirmed).
+- [ ] Owner tests Ask (laptop first: is the question pre-filled on claude.ai?; then iPhone), then approves building the rest. **Waiting here.**
 - [ ] Home Screen icon: instructions sent; not yet confirmed.
 - [ ] Owner's PDF guide: **not received yet** (needed to match its style, build the reader and confirm the count).
 - [ ] Import button (pdf.js vendored into `vendor/`, IndexedDB, on-device only).

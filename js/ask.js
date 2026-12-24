@@ -19,21 +19,35 @@ export function buildPrompt(lesson, meta, question) {
   ].filter(Boolean).join('\n\n');
 }
 
-// Must run directly from a tap: copies the text, then opens the share menu.
-export function sendToClaude(prompt) {
-  const copied = navigator.clipboard?.writeText(prompt).then(() => true, () => false) ?? Promise.resolve(false);
-  if (!navigator.share) return copied.then(ok => (ok ? 'copied' : 'failed'));
-  return navigator.share({ text: prompt }).then(
-    () => 'shared',
-    () => copied.then(ok => (ok ? 'copied' : 'failed'))
-  );
-}
+// The share menu is not used: on laptops it offers email instead of Claude.
+// A phone opens the Claude app; a computer opens claude.ai in a new tab. The
+// question is also copied, in case the message box arrives empty.
+export const onPhone = () => /Android|iPhone|iPad|iPod/.test(navigator.userAgent)
+  || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
-const STATUS = {
-  shared: 'Sent. When Claude answers, you can copy the answer and paste it below to keep it with this lesson.',
-  copied: 'Your question is copied. Open the Claude app, paste it into a new chat and send it.',
-  failed: 'Couldn’t share or copy. Press and hold your question above to copy it.'
-};
+export const claudeLink = prompt => `${onPhone() ? 'claude://claude.ai' : 'https://claude.ai'}/new?q=${encodeURIComponent(prompt)}`;
+
+const HELP = () => onPhone()
+  ? 'Opens the Claude app. If the message box is empty, press and hold it and tap Paste: your question is already copied. Answers come from your own Claude plan.'
+  : 'Opens Claude in a new tab. If the message box is empty, paste with Ctrl+V (Cmd+V on a Mac): your question is already copied. Answers come from your own Claude plan.';
+
+const SENT = 'Saved and copied. When Claude answers, copy the answer and paste it below to keep it with this lesson.';
+
+// A real link, so the browser opens it straight from the tap.
+function askLink(cls, label, question, onAsk) {
+  const link = h('a', cls, label);
+  link.target = '_blank';
+  link.rel = 'noopener';
+  link.href = '#';
+  link.addEventListener('click', e => {
+    const q = question();
+    if (!q) { e.preventDefault(); return; }
+    const prompt = onAsk(q);
+    navigator.clipboard?.writeText(prompt).catch(() => {});
+    link.href = claudeLink(prompt);
+  });
+  return link;
+}
 
 function h(tag, cls, text) {
   const n = document.createElement(tag);
@@ -52,16 +66,25 @@ export function askBody(lesson, meta, onChange) {
   const input = body.appendChild(h('textarea', 'ask-input'));
   input.rows = 3;
   input.placeholder = 'For example: why does cash go down when revenue goes up?';
-  const send = body.appendChild(h('button', 'btn got ask-send', 'Ask Claude'));
-  send.type = 'button';
-  const help = body.appendChild(h('p', 'ask-help',
-    'Opens your share menu: choose Claude. If Claude isn’t listed, your question is already copied, so open the Claude app and paste. Answers come from your own Claude plan.'));
+  const send = body.appendChild(askLink('btn got ask-send', 'Ask Claude', () => {
+    const q = input.value.trim();
+    if (!q) input.focus();
+    return q;
+  }, question => {
+    store.addQuestion(meta.id, question);   // saved before leaving the app
+    input.value = '';
+    draw();
+    onChange?.();
+    return sent(question);
+  }));
+  const help = body.appendChild(h('p', 'ask-help', HELP()));
   const list = body.appendChild(h('div', 'ask-list'));
 
-  const ask = question => {
-    const result = sendToClaude(buildPrompt(lesson, meta, question));
-    result.then(r => { help.textContent = STATUS[r]; help.classList.add('ask-status'); });
-  };
+  function sent(question) {
+    help.textContent = SENT;
+    help.classList.add('ask-status');
+    return buildPrompt(lesson, meta, question);
+  }
 
   function draw() {
     const items = store.questions(meta.id);
@@ -85,23 +108,12 @@ export function askBody(lesson, meta, onChange) {
         });
       }
       const row = box.appendChild(h('div', 'ask-actions'));
-      const again = row.appendChild(h('button', 'ask-link', 'Ask again'));
+      row.appendChild(askLink('ask-link', 'Ask again', () => item.q, sent));
       const remove = row.appendChild(h('button', 'ask-link muted', 'Delete'));
-      again.type = remove.type = 'button';
-      again.addEventListener('click', () => ask(item.q));
+      remove.type = 'button';
       remove.addEventListener('click', () => { store.deleteQuestion(meta.id, item.id); draw(); onChange?.(); });
     }
   }
-
-  send.addEventListener('click', () => {
-    const question = input.value.trim();
-    if (!question) return input.focus();
-    store.addQuestion(meta.id, question);   // saved before leaving the app
-    ask(question);
-    input.value = '';
-    draw();
-    onChange?.();
-  });
 
   draw();
   return body;

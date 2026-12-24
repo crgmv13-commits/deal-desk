@@ -59,9 +59,12 @@ const mockVoice = () => {
   };
   Object.defineProperty(window, 'speechSynthesis', { value: synth, configurable: true });
   window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } };
-  // Stand-in for the iPhone share menu.
-  window.__shared = [];
-  Object.defineProperty(navigator, 'share', { value: d => { window.__shared.push(d.text); return Promise.resolve(); }, configurable: true });
+  // Record links to the Claude app instead of leaving the test.
+  window.__opened = [];
+  document.addEventListener('click', e => {
+    const a = e.target.closest?.('a[href^="claude:"]');
+    if (a) { window.__opened.push(a.href); e.preventDefault(); }
+  });
 };
 
 let failures = 0;
@@ -180,8 +183,9 @@ await wait(400);
 await page.fill('.ask-input', 'Why does cash go down?');
 await page.click('.ask-send');
 await wait(300);
-const sent = await page.evaluate(() => window.__shared[0] || '');
-check(sent.includes('Why does cash go down?') && sent.includes('Cash before revenue') && sent.includes('A gym sells'), 'Ask shares the question with the lesson');
+const link = await page.evaluate(() => window.__opened[0] || '');
+const sent = decodeURIComponent(link.split('?q=')[1] || '');
+check(link.startsWith('claude://claude.ai/new?q=') && sent.includes('Why does cash go down?') && sent.includes('Cash before revenue') && sent.includes('A gym sells'), 'on a phone, Ask opens the Claude app with the question and lesson');
 await page.fill('.ask-answer', 'Because of **tax**:\n- tax leaves the business');
 await page.locator('.ask-link', { hasText: 'Save answer' }).click();
 await wait(200);
@@ -317,6 +321,26 @@ await page.click('.card .stage');
 await wait(2500);
 check(await page.evaluate(() => window.__spoken.length) >= 2, 'without a recording, the phone voice reads instead');
 await context.close();
+
+// 5. On a laptop, Ask opens claude.ai in a new tab.
+{
+  const context = await browser.newContext({ viewport: { width: 1280, height: 720 } });
+  await context.addInitScript(mockVoice);
+  await context.route('https://claude.ai/**', r => r.fulfill({ contentType: 'text/html', body: 'stub' }));
+  const page = await context.newPage();
+  page.on('pageerror', e => errors.push(e.message));
+  await page.goto(url);
+  await page.waitForSelector('.card .stage');
+  await page.click('.card .ask');
+  await wait(400);
+  await page.fill('.ask-input', 'What is deferred revenue?');
+  const popup = context.waitForEvent('page', { timeout: 5000 }).catch(() => null);
+  await page.click('.ask-send');
+  const tab = await popup;
+  const target = decodeURIComponent(tab?.url() || '');
+  check(target.startsWith('https://claude.ai/new?q=') && target.includes('What is deferred revenue?'), 'on a laptop, Ask opens claude.ai in a new tab');
+  await context.close();
+}
 
 check(errors.length === 0, `no errors in the browser${errors.length ? `: ${errors.slice(0, 3).join(' | ')}` : ''}`);
 await browser.close();
