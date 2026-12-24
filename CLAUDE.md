@@ -6,5 +6,6 @@ Read `PROGRESS.md` first: it holds the owner's requirements, status and next ste
 - Never add personal information to any file, commit or page.
 - Never put the owner's PDF guide, or any of its text, in this repository or website.
 - Never invent facts. Every news story and fun fact needs a real source you checked, and every calculation goes in the lesson's `checks`.
+- After changing code or styles, run `node tools/stamp.mjs` (so browsers load the new files).
 - After changing narration, run `python3 tools/narrate.py`. Run `node tools/validate.mjs` and `node tests/smoke.mjs` before committing.
 - Pushing to `main` publishes the site (GitHub Pages).

@@ -6,6 +6,7 @@ import { join, dirname, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { timeline, clock } from '../js/player.js';
 import { sceneIds } from '../js/scenes.js';
+import { stamped } from './stamp.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const errors = [];
@@ -105,6 +106,10 @@ for (const tab of ['ib', 'news', 'terms', 'facts']) {
     console.log(`ok  ${relative(root, path).padEnd(40)} video ${rec ? clock(rec.duration) + ' recorded' : '~' + clock(total)}  ${steps.length} steps`);
   }
 }
+
+// index.html must point at the current code.
+const html = readFileSync(join(root, 'index.html'), 'utf8');
+if (stamped(html) !== html) err('index.html', 'out of date: run node tools/stamp.mjs');
 
 // Privacy guard: no PDFs (the imported guide must never be committed) and no email addresses.
 function walk(dir) {

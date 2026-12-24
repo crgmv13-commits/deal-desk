@@ -65,6 +65,7 @@ Accounting 30 · Enterprise/equity value 12 · Comps and precedents 18 · DCF 24
 - `content/<tab>/index.json` lists lessons; one JSON file per lesson.
 - `icons/`, `manifest.webmanifest`, `.nojekyll` (GitHub Pages serves files as is).
 - `tools/validate.mjs` (run before every commit), `tools/make-icons.mjs`, `tests/smoke.mjs`.
+- `tools/stamp.mjs` (stamps index.html with the code version; run after code or style changes, the checker enforces it).
 - `tools/narrate.py` (records narration; `tools/sentences.mjs` feeds it). Audio and timing live in `content/<tab>/audio/`; the index entry gets `"audio"`.
 - `js/audio.js` (one shared audio element), `js/scenes.js` (drawing library), `js/ask.js` (ask a question).
 
