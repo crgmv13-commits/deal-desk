@@ -33,7 +33,8 @@ A mobile web app (iPhone) that replaces TikTok and teaches investment banking an
 - [x] Icon, web manifest, content checker, browser test.
 - [x] GitHub connected; project pushed to this repo (2026-12-24).
 - [x] GitHub Pages on; site live and first deploy checked (2026-12-24).
-- [ ] Owner's iPhone: sound test, Add to Home Screen, approve the three samples. **Waiting here.**
+- [x] Sound test on the owner's iPhone (Safari) passed, 2026-12-24.
+- [ ] Add to Home Screen, test sound and swiping from the icon, owner approves the three samples. **Waiting here.**
 - [ ] Owner's PDF guide: **not received yet** (needed to match its style, build the reader and confirm the count).
 - [ ] Import button (pdf.js vendored into `vendor/`, IndexedDB, on-device only).
 - [ ] IB library (target below), Terms (40), Fun Facts (25).
