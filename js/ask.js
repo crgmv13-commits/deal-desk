@@ -36,7 +36,7 @@ const SENT = 'Saved and copied. When Claude answers, copy the answer and paste i
 // A real link, so the browser opens it straight from the tap.
 function askLink(cls, label, question, onAsk) {
   const link = h('a', cls, label);
-  link.target = '_blank';
+  if (!onPhone()) link.target = '_blank';   // on a phone the Claude app opens over this page
   link.rel = 'noopener';
   link.href = '#';
   link.addEventListener('click', e => {
