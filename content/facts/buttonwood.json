@@ -1,0 +1,177 @@
+{
+  "id": "fact-buttonwood",
+  "title": "The tree that started Wall Street",
+  "video": [
+    {
+      "chapter": "A crash",
+      "scene": {"type": "title", "kicker": "New York, 1792", "icon": "money", "heading": "Chaos on Wall Street", "sub": "Trading in government bonds had just collapsed", "tags": ["Prices down as much as 30%", "Street trading banned"]},
+      "steps": [
+        {"say": "Picture New York in the early 1790s. The new United States had just started issuing bonds.", "show": ["heading"]},
+        {"say": "Trading them was wild. In 1791 and early 1792, government bond prices fell as much as 30% in weeks.", "show": ["sub", "tag1"], "focus": ["tag1"]},
+        {"say": "A speculator named William Duer had borrowed heavily and couldn't pay. The panic spread.", "focus": ["sub"]},
+        {"say": "New York reacted by banning street trading and some risky kinds of betting.", "show": ["tag2"], "focus": ["tag2"]},
+        {"say": "With street trading banned, brokers needed a new way to do business with each other.", "focus": ["tag2"]}
+      ]
+    },
+    {
+      "chapter": "The pact",
+      "scene": {"type": "flow", "heading": "The Buttonwood Agreement", "items": [{"node": "b", "icon": "person", "label": "24 brokers", "sub": "May 17, 1792"}, {"arrow": "a1", "label": "promise"}, {"node": "p1", "icon": "check", "label": "Trade with each other", "sub": "a trusted circle"}, {"arrow": "a2", "label": "and"}, {"node": "p2", "icon": "money", "label": "A minimum fee", "sub": "widely reported as 0.25%", "style": "accent"}]},
+      "steps": [
+        {"say": "On May 17, 1792, 24 brokers signed a short agreement.", "show": ["b"], "focus": ["b"]},
+        {"say": "Legend says they signed it under a buttonwood tree on Wall Street.", "focus": ["b"]},
+        {"say": "They promised to deal mainly with each other.", "show": ["a1", "p1"], "focus": ["p1"]},
+        {"say": "And they agreed not to charge less than a set commission, widely reported as a quarter of 1%.", "show": ["a2", "p2"], "focus": ["p2"]},
+        {"say": "Think of it as an early rulebook: who you trade with, and what you charge.", "focus": ["p1", "p2"]},
+        {"say": "In other words: a private club, with rules, to rebuild trust.", "focus": ["b"]}
+      ]
+    },
+    {
+      "chapter": "The exchange",
+      "scene": {"type": "stairs", "heading": "From a pact to an exchange", "steps": [{"id": "s1", "label": "1792", "value": "Pact"}, {"id": "s2", "label": "1817", "value": "Board"}, {"id": "s3", "label": "1975", "value": "May Day"}]},
+      "steps": [
+        {"say": "Twenty-five years later, on March 8, 1817, a group of brokers formed an organized board.", "show": ["s1", "s2"], "focus": ["s2"]},
+        {"say": "It was called the New York Stock and Exchange Board. Four of the Buttonwood signers were in it.", "focus": ["s2"]},
+        {"say": "Today we know it as the New York Stock Exchange.", "focus": ["s2"]},
+        {"say": "Fixed commissions lasted until May 1, 1975, a day brokers still call May Day.", "show": ["s3"], "focus": ["s3"]},
+        {"say": "That day, the government's securities regulator ended fixed rates. Fees fell fast.", "focus": ["s3"]},
+        {"say": "So the idea of a fixed fee lasted 183 years, from 1792 to 1975.", "focus": ["s1", "s3"]}
+      ]
+    },
+    {
+      "chapter": "Why it matters",
+      "scene": {"type": "points", "heading": "Why it matters", "items": [["w1", "Markets need trust", "Rules let strangers trade with confidence."], ["w2", "Clubs can lock in prices", "A fee floor also protected the members."], ["w3", "Competition changes things", "Ending fixed fees made trading far cheaper."]]},
+      "steps": [
+        {"say": "Why should a future banker care?", "show": []},
+        {"say": "First, markets run on trust. The pact was a way to know who you were dealing with.", "show": ["w1"], "focus": ["w1"]},
+        {"say": "Second, a club with a minimum fee also protects its members from competition.", "show": ["w2"], "focus": ["w2"]},
+        {"say": "Third, when fixed fees ended in 1975, price competition reshaped the whole brokerage business.", "show": ["w3"], "focus": ["w3"]},
+        {"say": "Today many brokers charge no commission at all, which would have stunned the Buttonwood traders.", "focus": ["w3"]},
+        {"say": "One caution: some historians say the tree story has grown bigger in the retelling.", "focus": ["w1"]}
+      ]
+    }
+  ],
+  "lesson": [
+    {
+      "h": "The story",
+      "body": [
+        "In the early 1790s, Americans had a new kind of thing to trade: **government bonds** (loans to the new federal government). Trading was feverish. In 1791 and early 1792 the market collapsed, with government bond prices falling as much as 30% in a matter of weeks, and the speculator William Duer's heavy borrowing and defaults are tied to the panic. New York responded by banning street trading and some speculative practices, such as options trading.",
+        "On **May 17, 1792**, **24 brokers** signed what became known as the **Buttonwood Agreement**. As legend has it, they met under a buttonwood (sycamore) tree on Wall Street. They agreed to deal primarily with one another and to honor a **minimum commission**, widely reported as 0.25%. It was a private circle designed to rebuild confidence.",
+        "In **1817**, a group that included four of the signers organized the **New York Stock and Exchange Board**, which the New York Stock Exchange counts as its official founding. The idea of fixed minimum commissions survived for 183 years, until **May 1, 1975** (\"May Day\"), when rules from the Securities and Exchange Commission ended them.",
+        "**A caution on the legend:** historians have questioned how directly the agreement led to the exchange, and the tree story should be taken as tradition."
+      ]
+    },
+    {
+      "h": "Why it matters",
+      "body": [
+        "- **Trust is infrastructure.** Exchanges exist so strangers can trade knowing the rules, the fees and who is on the other side.",
+        "- **Rules can protect insiders.** A minimum fee helped members avoid competing on price. Regulators and customers later objected.",
+        "- **Competition reshapes industries.** After May Day, commission rates dropped, which pushed brokers to find new ways to earn money and opened the door to discount brokers."
+      ]
+    },
+    {
+      "h": "Every term, defined",
+      "terms": [
+        [
+          "Broker",
+          "A person or firm that buys and sells securities for others, for a fee."
+        ],
+        [
+          "Commission",
+          "The fee paid to a broker for making a trade."
+        ],
+        [
+          "Bond",
+          "A loan that can be bought and sold; the borrower pays interest."
+        ],
+        [
+          "Exchange",
+          "An organized marketplace with rules for trading."
+        ],
+        [
+          "Speculation",
+          "Buying mainly to profit from price changes, often with high risk."
+        ]
+      ]
+    }
+  ],
+  "simpler": [
+    "Imagine a school yard where kids trade cards. It gets out of control: some kids promise cards they don't have, and fights break out.",
+    "So 24 kids make a deal: \"We'll trade with each other, we'll keep our promises, and nobody does the trade for less than one sticker.\"",
+    "Over time that little club grows into the official trading club of the whole school. That's roughly how the New York Stock Exchange began."
+  ],
+  "deeper": [
+    {
+      "title": "How much was a quarter of one percent?",
+      "body": [
+        "A commission of 0.25% on a $1,000 trade is $1,000 × 0.0025 = **$2.50**.",
+        "## Why a floor matters",
+        "If brokers may not charge less than $2.50, no rival can win your business by offering $2. That is **price fixing** by agreement: good for members, expensive for customers."
+      ]
+    },
+    {
+      "title": "From fixed fees to price competition",
+      "body": [
+        "For large investors, fixed commissions became a big cost, because the fee did not fall much even when the order was huge. Pressure from institutions and regulators built during the 1960s and early 1970s.",
+        "The Securities and Exchange Commission adopted a rule in January 1975 ending fixed rates from May 1. Congress then wrote the change into law with the Securities Acts Amendments of 1975.",
+        "## Harder example",
+        "If an institution traded $10 million and its commission rate fell from 0.25% to 0.10% (made-up rates), the fee would drop from $25,000 to $10,000: **a 60% cut**."
+      ]
+    },
+    {
+      "title": "What banks learned",
+      "body": [
+        "When one source of revenue shrinks, financial firms look for others. After commissions fell, many firms leaned more on trading with their own money, underwriting, advising on mergers and managing assets.",
+        "That matters for interviews: investment banks earn **advisory fees** for M&A and **underwriting fees** for raising money. Knowing how revenue mixes changed helps explain why deal advice is such an important business today.",
+        "**Caution:** that shift had several causes over decades. It is too simple to credit May Day alone."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "How the New York Stock Exchange Started Under a Tree",
+      "publisher": "History.com",
+      "url": "https://www.history.com/articles/new-york-stock-exchange-origin-buttonwood-agreement-tree"
+    },
+    {
+      "title": "Protecting the Members and the Market",
+      "publisher": "SEC Historical Society",
+      "url": "https://sechistorical.org/exhibition/the-institution-of-experience-self-regulatory-organizations-in-the-securities-industry-1792-2010/rules-of-the-club/protecting-the-members-and-the-market/"
+    },
+    {
+      "title": "The History of NYSE",
+      "publisher": "NYSE",
+      "url": "https://www.nyse.com/history-of-nyse"
+    },
+    {
+      "title": "Securities Exchange Commission Historical Society: ending fixed commissions",
+      "publisher": "SEC Historical Society",
+      "url": "https://www.sechistorical.org/museum/galleries/rev/rev02e.php"
+    }
+  ],
+  "checks": [
+    [
+      "1817-1792",
+      25
+    ],
+    [
+      "1975-1792",
+      183
+    ],
+    [
+      "1000*0.0025",
+      2.5
+    ],
+    [
+      "10000000*0.0025",
+      25000
+    ],
+    [
+      "10000000*0.001",
+      10000
+    ],
+    [
+      "(25000-10000)/25000*100",
+      60
+    ]
+  ]
+}

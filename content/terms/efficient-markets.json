@@ -1,0 +1,241 @@
+{
+  "id": "term-emh",
+  "title": "Efficient markets",
+  "video": [
+    {
+      "chapter": "The idea",
+      "scene": {"type": "flow", "heading": "News becomes price", "items": [{"node": "news", "icon": "star", "label": "News arrives", "sub": "a company beats expectations"}, {"arrow": "a1", "label": "seen by"}, {"node": "traders", "icon": "person", "label": "Thousands of investors", "sub": "racing to act first"}, {"arrow": "a2", "label": "trading moves"}, {"node": "price", "icon": "money", "label": "The price", "sub": "jumps to reflect the news", "style": "accent"}]},
+      "steps": [
+        {"say": "Here is a big idea in finance: the efficient market hypothesis.", "show": []},
+        {"say": "Suppose a company announces much better profits than anyone expected.", "show": ["news"], "focus": ["news"]},
+        {"say": "Thousands of investors see it and race to buy.", "show": ["a1", "traders"], "focus": ["traders"]},
+        {"say": "The price jumps, often within seconds, until buying is no longer a bargain.", "show": ["a2", "price"], "focus": ["price"]},
+        {"say": "The hypothesis says prices already reflect the information available. So beating the market is very hard.", "focus": ["price"]},
+        {"say": "That doesn't mean prices are always right. It means it's hard to know which way they are wrong.", "focus": ["price"]}
+      ]
+    },
+    {
+      "chapter": "Three forms",
+      "scene": {"type": "points", "heading": "How much do prices know?", "items": [["w", "Weak form", "Past prices and trading data are already in the price."], ["s", "Semi-strong form", "All public information is already in the price."], ["g", "Strong form", "Even private, inside information is already in the price."]]},
+      "steps": [
+        {"say": "The economist Eugene Fama described three versions in a 1970 review.", "show": []},
+        {"say": "Weak form: past price patterns won't help you predict the next move.", "show": ["w"], "focus": ["w"]},
+        {"say": "Semi strong form: studying public news and reports won't give you an edge either.", "show": ["s"], "focus": ["s"]},
+        {"say": "Strong form: not even inside information would help. Few people believe this one.", "show": ["g"], "focus": ["g"]}
+      ]
+    },
+    {
+      "chapter": "Luck",
+      "scene": {"type": "bars", "heading": "1,000 managers flip coins", "max": 1000, "bars": [{"id": "y0", "label": "Start", "value": 1000, "text": "1,000"}, {"id": "y1", "label": "Year 1", "value": 500, "text": "500"}, {"id": "y3", "label": "Year 3", "value": 125, "text": "125"}, {"id": "y5", "label": "Year 5", "value": 31, "text": "31"}], "note": {"id": "n", "text": ""}},
+      "steps": [
+        {"say": "A thought experiment. A thousand fund managers pick stocks by flipping a coin.", "show": ["y0"], "focus": ["y0"]},
+        {"say": "Each year, about half beat the market by luck.", "show": ["y1"], "focus": ["y1"]},
+        {"say": "After three years, about 125 have beaten it every single year.", "show": ["y3"], "focus": ["y3"]},
+        {"say": "After five years, about 31 are still perfect. They may look like geniuses, but it was luck.", "show": ["y5", "n"], "set": {"n": "1,000 × ½ × ½ × ½ × ½ × ½ ≈ **31**"}, "focus": ["y5"]},
+        {"say": "So before you call someone a genius, ask how many people were trying.", "focus": ["y0", "y5"]}
+      ]
+    },
+    {
+      "chapter": "The pushback",
+      "scene": {"type": "points", "heading": "Why people argue", "icon": "cross", "items": [["c1", "Bubbles and crashes", "In 1987 the Dow fell 22.6% in one day."], ["c2", "Prices swing a lot", "Robert Shiller found they move more than dividends explain."], ["c3", "A paradox", "If prices were perfect, why would anyone research them?"]]},
+      "steps": [
+        {"say": "Not everyone agrees.", "show": []},
+        {"say": "In 1987 the stock market fell more than 22% in a single day. Did the facts change that much?", "show": ["c1"], "focus": ["c1"]},
+        {"say": "Economist Robert Shiller found that prices swing far more than dividends would justify.", "show": ["c2"], "focus": ["c2"]},
+        {"say": "And there is a paradox. If prices were perfect, nobody would pay to research them. Then they couldn't stay perfect.", "show": ["c3"], "focus": ["c3"]},
+        {"say": "Fama and Shiller shared a Nobel Prize in 2013, with Lars Peter Hansen.", "focus": ["c2"]}
+      ]
+    },
+    {
+      "chapter": "Say it",
+      "scene": {"type": "points", "heading": "Your interview answer", "icon": "check", "items": [["a1", "Claim", "Prices reflect available information quickly."], ["a2", "Result", "Consistently beating the market, after costs, is very hard."], ["a3", "Nuance", "Markets are mostly efficient, not perfectly."]]},
+      "steps": [
+        {"say": "A balanced answer sounds like this.", "show": []},
+        {"say": "The efficient market hypothesis says prices quickly reflect available information.", "show": ["a1"], "focus": ["a1"]},
+        {"say": "So beating the market consistently, after fees, is very hard.", "show": ["a2"], "focus": ["a2"]},
+        {"say": "But markets aren't perfect. Bubbles and mispricing happen, which is why analysts still have jobs.", "show": ["a3"], "focus": ["a3"]},
+        {"say": "That is why many investors simply buy a low cost index fund that holds the whole market.", "focus": ["a2"]}
+      ]
+    }
+  ],
+  "lesson": [
+    {
+      "h": "The full answer",
+      "body": [
+        "The **efficient market hypothesis (EMH)** says that the prices of traded assets, such as stocks, already reflect the information available. If they do, you cannot reliably earn more than the market for the same level of risk by using that information, because it is already priced in. Prices then move mainly when genuinely new information arrives, which by definition cannot be predicted."
+      ]
+    },
+    {
+      "h": "The big picture",
+      "body": [
+        "Eugene Fama's 1970 review in the Journal of Finance set out the idea in three forms, depending on what information is assumed to be in prices. The idea changed investing: if beating the market is very hard, especially after fees, then a cheap **index fund** that simply holds the market is a sensible choice for many people.",
+        "It also matters in banking. A public company's share price is treated as the market's best estimate of its value, and a buyer must usually offer a **premium** above it. Critics argue that prices can be wrong for long periods, which is why deals, activist investors and stock pickers exist."
+      ]
+    },
+    {
+      "h": "Every term, defined",
+      "terms": [
+        [
+          "Efficient market",
+          "A market where prices quickly reflect available information."
+        ],
+        [
+          "Hypothesis",
+          "An idea put forward to be tested."
+        ],
+        [
+          "Information",
+          "Anything that changes what an asset is likely to be worth."
+        ],
+        [
+          "Weak form",
+          "Prices reflect past prices and trading data."
+        ],
+        [
+          "Semi-strong form",
+          "Prices reflect all public information."
+        ],
+        [
+          "Strong form",
+          "Prices reflect all information, including private."
+        ],
+        [
+          "Technical analysis",
+          "Predicting prices from past price patterns."
+        ],
+        [
+          "Fundamental analysis",
+          "Estimating value from a company's business and finances."
+        ],
+        [
+          "Index fund",
+          "A fund that holds all (or a representative slice) of a market index."
+        ],
+        [
+          "Mispricing",
+          "A price that differs from what an asset is really worth."
+        ],
+        [
+          "Premium",
+          "The extra a buyer pays above the current market price."
+        ]
+      ]
+    },
+    {
+      "h": "How and why it works, step by step",
+      "body": [
+        "1. **New information appears**, such as an earnings report.",
+        "2. **Many investors analyze it**, each trying to profit first.",
+        "3. **Those who see value buy** (or sell those they think are overpriced).",
+        "4. **Their trading moves the price** until the easy profit disappears.",
+        "5. **What's left is unpredictable**: the next price change depends on the next surprise.",
+        "Notice the irony: the market becomes efficient because people try hard to beat it."
+      ]
+    },
+    {
+      "h": "Worked example with numbers",
+      "body": [
+        "A stock trades at $50. A company announces it is being bought for $65 a share in cash, expected to close in a few months.",
+        "- Under semi-strong efficiency, the price jumps quickly to near $65, say $64.",
+        "- The remaining $1 reflects the wait and the small risk the deal fails.",
+        "- Buying after the news at $64 to earn $1 is not free money: if the deal collapses and the stock returns to $50, you lose $14.",
+        "**Luck versus skill:** 1,000 managers who beat the market with 50% odds each year would leave about 1,000 × (1/2)^5 ≈ 31 with five straight winning years, by chance alone."
+      ]
+    },
+    {
+      "h": "Common mistakes",
+      "body": [
+        "- **Saying efficient means prices are always right.** It means they use available information; they can still turn out wrong.",
+        "- **Saying nobody ever beats the market.** Some do; the question is whether it can be done reliably, after costs and risk.",
+        "- **Mixing up the three forms.** Know which information each includes.",
+        "- **Treating it as a proven law.** It is a hypothesis that is still debated."
+      ]
+    },
+    {
+      "h": "How to say it in an interview",
+      "body": [
+        "\"The efficient market hypothesis says prices quickly incorporate available information, so it's hard to earn excess returns consistently. Fama described weak, semi-strong and strong forms. In practice I think large, heavily followed markets are quite efficient, but bubbles and behavioral biases show they aren't perfectly so, especially in less followed areas.\""
+      ]
+    },
+    {
+      "h": "Follow-up questions",
+      "qa": [
+        [
+          "If markets are efficient, how can a stock drop 10% on \"good\" earnings?",
+          "Prices react to the surprise compared with expectations. If investors expected even better results, or the company cut its forecast for the future, good numbers can still be bad news."
+        ],
+        [
+          "What does market efficiency mean for M&A?",
+          "The target's share price reflects the market's view of it as a standalone company. A buyer offers a premium because it expects extra value from combining the businesses (synergies) or from changing how the target is run."
+        ],
+        [
+          "Is insider trading consistent with the strong form?",
+          "Under the strong form, inside information would already be in prices, so insiders could not profit. In reality they can, which is one reason insider trading is illegal, and evidence against the strong form."
+        ]
+      ]
+    }
+  ],
+  "simpler": [
+    "Imagine a huge crowd at a farmers market, and one stall sells apples for far less than everyone else.",
+    "What happens? People rush over, and the seller quickly raises the price (or sells out). The bargain disappears almost as soon as it's noticed.",
+    "The stock market is a giant version with millions of people and fast computers hunting bargains. So by the time you hear good news, the price has usually already moved.",
+    "That's why finding an easy bargain is so hard, though not impossible."
+  ],
+  "deeper": [
+    {
+      "title": "Why luck fools us",
+      "body": [
+        "With enough people trying, some will succeed by chance. Looking only at the winners, after the fact, makes luck look like skill. This is called **survivorship bias**.",
+        "## Harder example",
+        "Out of 1,000 coin-flipping managers, the expected number with a perfect record after 10 years is 1,000 × (1/2)^10 ≈ 1. With 10,000 managers, about 10. A ten-year streak sounds extraordinary, yet across a whole industry it can happen by chance.",
+        "To judge skill, you need to know how many tried, and whether the winners kept winning afterwards."
+      ]
+    },
+    {
+      "title": "The paradox of perfect efficiency",
+      "body": [
+        "Sanford Grossman and Joseph Stiglitz (1980) pointed out that markets can't be perfectly efficient. Gathering and studying information costs money and time. If prices already reflected everything, no one would pay that cost, and prices would stop reflecting new information.",
+        "So there must be some mispricing left over as a reward for research. Markets are efficient **enough** that the easy money is gone, but not so efficient that research is worthless.",
+        "**Example:** if studying a small company costs a fund $100,000 and the expected extra profit is $150,000, research happens and pushes the price toward fair value. As more funds do it, the extra profit shrinks toward the cost."
+      ]
+    },
+    {
+      "title": "Bubbles, behavior and what bankers believe",
+      "body": [
+        "**Behavioral finance** studies how real people stray from perfect reasoning: they chase recent winners, fear losses more than they value gains, and follow the crowd. These habits can push prices far from sensible values for a while.",
+        "Robert Shiller showed that stock prices move much more than later dividends can justify, and that high prices relative to dividends tend to be followed by weaker returns.",
+        "In banking practice, market prices are respected (comparable company multiples are built from them), but not treated as the whole truth: that's why analysts also run a **DCF** to estimate value from the business itself. An interviewer may ask why a DCF and comps disagree: one says what the business's cash flows suggest, the other what the market is paying now."
+      ]
+    }
+  ],
+  "checks": [
+    [
+      "1000*0.5",
+      500
+    ],
+    [
+      "1000*0.5**3",
+      125
+    ],
+    [
+      "1000*0.5**5",
+      31.25
+    ],
+    [
+      "1000*0.5**10",
+      0.977
+    ],
+    [
+      "10000*0.5**10",
+      9.77
+    ],
+    [
+      "64-50",
+      14
+    ],
+    [
+      "65-64",
+      1
+    ]
+  ]
+}

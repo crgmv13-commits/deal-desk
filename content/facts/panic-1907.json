@@ -1,0 +1,156 @@
+{
+  "id": "fact-panic-1907",
+  "title": "The banker who stopped a panic",
+  "video": [
+    {
+      "chapter": "The spark",
+      "scene": {"type": "flow", "heading": "October 1907", "items": [{"node": "c", "icon": "money", "label": "A failed stock corner", "sub": "United Copper, Oct 16"}, {"arrow": "a1", "label": "fear spreads"}, {"node": "b", "icon": "building", "label": "Linked banks", "sub": "depositors rush to withdraw"}, {"arrow": "a2", "label": "then"}, {"node": "k", "icon": "building", "label": "Knickerbocker Trust", "sub": "a huge run", "style": "accent"}]},
+      "steps": [
+        {"say": "October 1907. Two speculators tried to corner the stock of a copper company, and failed badly.", "show": ["c"], "focus": ["c"]},
+        {"say": "Banks connected to them faced runs: crowds of depositors pulling out their money.", "show": ["a1", "b"], "focus": ["b"]},
+        {"say": "Banks keep only part of deposits as cash. A rush to withdraw can sink even a healthy one.", "focus": ["b"]},
+        {"say": "Then news linked the president of a big trust company, Knickerbocker, to one of them.", "show": ["a2", "k"], "focus": ["k"]},
+        {"say": "Depositors pulled nearly $8 million, and on October 22 Knickerbocker stopped operating.", "focus": ["k"]}
+      ]
+    },
+    {
+      "chapter": "Money freezes",
+      "scene": {"type": "bars", "heading": "Overnight borrowing rate", "max": 100, "bars": [{"id": "r1", "label": "Oct 21", "value": 9.5, "text": "9.5%"}, {"id": "r2", "label": "Oct 22", "value": 70, "text": "70%"}, {"id": "r3", "label": "Oct 24", "value": 100, "text": "100%"}], "note": {"id": "n", "text": ""}},
+      "steps": [
+        {"say": "Now lenders got scared. Brokers borrow overnight, using stocks as collateral.", "show": ["r1"], "focus": ["r1"]},
+        {"say": "The yearly rate on those loans was about 9.5 percent. On October 22 it jumped to 70 percent.", "show": ["r2"], "focus": ["r2"]},
+        {"say": "Two days later it hit 100 percent, and at times nobody would lend at all.", "show": ["r3"], "focus": ["r3"]},
+        {"say": "That is a liquidity crisis: not enough ready cash, even for sound firms.", "show": ["n"], "set": {"n": "**Liquidity** means having cash available right now"}},
+        {"say": "Borrowers who can't get loans must sell stocks fast, which pushes prices down even more.", "focus": ["r3"]}
+      ]
+    },
+    {
+      "chapter": "Morgan",
+      "scene": {"type": "flow", "heading": "One man steps in", "items": [{"node": "m", "icon": "person", "label": "J.P. Morgan", "sub": "Wall Street's most powerful banker", "style": "accent"}, {"arrow": "a1", "label": "gathers cash"}, {"node": "x", "icon": "money", "label": "Big banks and companies", "sub": "put money in"}, {"arrow": "a2", "label": "sends it to"}, {"node": "e", "icon": "building", "label": "The stock exchange", "sub": "so lending could continue"}]},
+      "steps": [
+        {"say": "There was no central bank. So Wall Street turned to J.P. Morgan.", "show": ["m"], "focus": ["m"]},
+        {"say": "At first Morgan refused to help Knickerbocker, because its finances couldn't be judged in time.", "focus": ["m"]},
+        {"say": "A banker named Benjamin Strong checked Knickerbocker's books. He later led the New York Fed.", "focus": ["m"]},
+        {"say": "But as runs hit other trusts, he changed course and sent money in.", "show": ["a1", "x"], "focus": ["x"]},
+        {"say": "He also collected cash from big financial and industrial firms and had it delivered to the stock exchange.", "show": ["a2", "e"], "focus": ["e"]},
+        {"say": "Largely thanks to that, the exchange stayed open.", "focus": ["e"]}
+      ]
+    },
+    {
+      "chapter": "Why it matters",
+      "scene": {"type": "points", "heading": "The aftermath", "items": [["w1", "The economy was hit hard", "Industrial output fell 17% in 1908."], ["w2", "The country noticed", "It relied on one private banker in a crisis."], ["w3", "The Federal Reserve", "Created by law on December 23, 1913."]]},
+      "steps": [
+        {"say": "The panic did real damage. Industrial output fell 17 percent in 1908, before recovering fairly quickly.", "show": ["w1"], "focus": ["w1"]},
+        {"say": "Knickerbocker itself reopened in March 1908, after new money was put in.", "focus": ["w1"]},
+        {"say": "Many people were uneasy that the country had depended on one private banker.", "show": ["w2"], "focus": ["w2"]},
+        {"say": "After years of debate, President Wilson signed the Federal Reserve Act in December 1913.", "show": ["w3"], "focus": ["w3"]},
+        {"say": "Today, the Federal Reserve is the lender of last resort, the role Morgan played.", "focus": ["w3"]}
+      ]
+    }
+  ],
+  "lesson": [
+    {
+      "h": "The story",
+      "body": [
+        "On **October 16, 1907**, speculators F. Augustus Heinze and Charles W. Morse lost heavily trying to **corner** (buy up control of) the stock of the United Copper company. Depositors rushed to pull money from banks linked to them. The New York Clearing House, a group of member banks, vouched for those banks and forced their managers out.",
+        "The runs then spread to **trust companies**, which were not Clearing House members. News linked Charles Barney, president of the **Knickerbocker Trust**, to Morse. After depositors withdrew nearly $8 million, Knickerbocker suspended operations on October 22. Panic followed, and the overnight borrowing rate for brokers leapt from 9.5% to 70% that day and to 100% two days later.",
+        "**J.P. Morgan** had at first declined to aid Knickerbocker. As runs hit other trusts, especially the Trust Company of America, he and the Clearing House banks released help. Morgan also gathered cash from large financial and industrial institutions and had it delivered to the stock exchange's loan desk, which helped keep the exchange open. Knickerbocker reopened in March 1908 with $2.4 million of new capital."
+      ]
+    },
+    {
+      "h": "Why it matters",
+      "body": [
+        "The economy suffered: industrial output fell 17% in 1908 and real national output fell 12%, though the recovery took only a little over a year. The crisis showed that the United States, without a central bank, had relied on private bankers to stop a panic.",
+        "That argument fed into the **Federal Reserve Act**, signed by President Woodrow Wilson on **December 23, 1913**. A central bank can lend to sound institutions in a panic (the **lender of last resort**), so one person doesn't have to."
+      ]
+    },
+    {
+      "h": "Every term, defined",
+      "terms": [
+        [
+          "Bank run",
+          "Many depositors trying to withdraw at once."
+        ],
+        [
+          "Trust company",
+          "In 1907, a kind of financial firm that took deposits but worked outside the main clearing system."
+        ],
+        [
+          "Clearing House",
+          "An organization of banks that settled payments and could support its members."
+        ],
+        [
+          "Corner",
+          "Buying enough of something to control its price."
+        ],
+        [
+          "Collateral",
+          "Something pledged to a lender that can be taken if the loan isn't repaid."
+        ],
+        [
+          "Liquidity",
+          "How easily you can get cash when you need it."
+        ],
+        [
+          "Lender of last resort",
+          "An institution that lends when others will not, to stop panics."
+        ]
+      ]
+    }
+  ],
+  "simpler": [
+    "Imagine everyone in town hears that one shop might run out of gift card money. People race to cash in their cards. Then they worry about other shops too, and race there as well.",
+    "Even good shops can fail if everyone wants cash at the same moment.",
+    "In 1907, a very rich banker, J.P. Morgan, got together enough money to calm things down. Afterward, the country built a permanent \"backup lender\": the Federal Reserve."
+  ],
+  "deeper": [
+    {
+      "title": "Why a healthy bank can fail in a run",
+      "body": [
+        "Banks keep only part of deposits as ready cash and lend out the rest. That works as long as not everyone asks for money at once.",
+        "**Example:** a bank has $100 of deposits, keeps $10 as cash and lends $90 for a year. If depositors suddenly want $30, the bank cannot call in the loans. It must borrow or sell loans cheaply, even if every borrower will repay.",
+        "A lender of last resort solves this by lending against those good loans until calm returns."
+      ]
+    },
+    {
+      "title": "Why the rate jumped so high",
+      "body": [
+        "The **call money rate** was the interest on overnight loans to brokers, backed by stocks. When lenders fear they need cash themselves, they stop lending, and the price of borrowing shoots up.",
+        "A rate quoted as 100% per year sounds impossible, but for one night it costs about 100% ÷ 365 = **0.27%**. On $100,000 that is about **$274 a night**. Borrowers paid it because the alternative was selling stocks into a falling market."
+      ]
+    },
+    {
+      "title": "Then and now",
+      "body": [
+        "Federal Reserve historians compare 1907 with 2008: in both, trouble started in lightly protected institutions outside the main safety net (trusts then, \"shadow banks\" such as investment banks later) and spread to the core of the system.",
+        "**Interview angle:** if asked about a financial crisis, explain the mechanism: short-term funding can vanish quickly, forced selling lowers prices, and losses spread. A central bank's ability to lend against good collateral is designed to break that chain."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Panic of 1907",
+      "publisher": "Federal Reserve History",
+      "url": "https://www.federalreservehistory.org/essays/panic-of-1907"
+    },
+    {
+      "title": "Federal Reserve Act Signed into Law",
+      "publisher": "Federal Reserve History",
+      "url": "https://www.federalreservehistory.org/essays/federal-reserve-act-signed"
+    }
+  ],
+  "checks": [
+    [
+      "100/365",
+      0.274
+    ],
+    [
+      "100000*100/100/365",
+      273.97
+    ],
+    [
+      "100-90",
+      10
+    ]
+  ]
+}

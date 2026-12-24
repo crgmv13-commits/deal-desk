@@ -1,0 +1,176 @@
+{
+  "id": "fact-black-monday",
+  "title": "The Dow's worst day ever",
+  "video": [
+    {
+      "chapter": "Black Monday",
+      "scene": {"type": "title", "kicker": "October 19, 1987", "heading": "Black Monday", "sub": "The Dow fell 508 points in one day", "tags": ["−22.6%", "Still the record one-day % drop"]},
+      "steps": [
+        {"say": "Monday, October 19, 1987. Stock markets around the world started falling.", "show": ["heading"]},
+        {"say": "Markets in Asia were already plunging before New York even opened for the day.", "focus": ["heading"]},
+        {"say": "In New York, the Dow Jones Industrial Average finished down 508 points.", "show": ["sub"], "focus": ["sub"]},
+        {"say": "That was 22.6 percent, gone in a single day.", "show": ["tag1"], "focus": ["tag1"]},
+        {"say": "It is still the largest one day percentage fall in the Dow's history.", "show": ["tag2"], "focus": ["tag2"]}
+      ]
+    },
+    {
+      "chapter": "Build-up",
+      "scene": {"type": "bars", "heading": "Before the fall", "max": 44, "bars": [{"id": "up", "label": "Dow gain, Jan to late Aug", "value": 44, "text": "+44%"}, {"id": "fri", "label": "Friday, Oct 16", "value": 4.6, "text": "−4.6%", "style": "ghost"}, {"id": "mon", "label": "Monday, Oct 19", "value": 22.6, "text": "−22.6%"}]},
+      "steps": [
+        {"say": "It didn't come from nowhere. By late August, the Dow had gained 44 percent in seven months.", "show": ["up"], "focus": ["up"]},
+        {"say": "Some worried it was a bubble. In mid October, bad news about trade and the dollar shook confidence.", "focus": ["up"]},
+        {"say": "On Saturday, the Treasury Secretary publicly threatened to let the dollar's value fall.", "focus": ["up"]},
+        {"say": "On Friday, October 16, the Dow lost 4.6 percent.", "show": ["fri"], "focus": ["fri"]},
+        {"say": "Then came Monday.", "show": ["mon"], "focus": ["mon"]}
+      ]
+    },
+    {
+      "chapter": "Why so fast",
+      "scene": {"type": "points", "heading": "What made it worse", "icon": "cross", "items": [["c1", "Portfolio insurance", "A strategy that sold more as prices fell."], ["c2", "Worldwide links", "Falls in Asia spread before New York opened."], ["c3", "No circuit breakers", "Exchanges couldn't pause the selling."]]},
+      "steps": [
+        {"say": "Why was it so violent? Several reasons.", "show": []},
+        {"say": "A popular strategy called portfolio insurance sold more as prices fell, feeding the drop.", "show": ["c1"], "focus": ["c1"]},
+        {"say": "Markets were connected: selling hit Asia before New York even opened.", "show": ["c2"], "focus": ["c2"]},
+        {"say": "And exchanges had no way to pause trading during a rout.", "show": ["c3"], "focus": ["c3"]},
+        {"say": "Stock and futures markets also settled trades on different schedules, adding strain.", "focus": ["c3"]}
+      ]
+    },
+    {
+      "chapter": "After",
+      "scene": {"type": "points", "heading": "What happened next", "icon": "check", "items": [["a1", "The Fed stepped in", "It promised to supply cash to the financial system."], ["a2", "A fast bounce", "The Dow regained 288 points in two days."], ["a3", "New circuit breakers", "Today: pauses at 7%, 13% and 20% falls."]]},
+      "steps": [
+        {"say": "The next day, the Federal Reserve said it was ready to supply cash to keep the system working.", "show": ["a1"], "focus": ["a1"]},
+        {"say": "Chairman Alan Greenspan's statement was short. In a panic, clear words can calm people.", "focus": ["a1"]},
+        {"say": "In two days the Dow won back 288 points, more than half of Monday's loss.", "show": ["a2"], "focus": ["a2"]},
+        {"say": "There was no recession and no banking crisis afterwards. In under two years, stocks passed their old highs.", "focus": ["a2"]},
+        {"say": "Regulators added circuit breakers. Today, big falls in the S and P 500 trigger trading pauses.", "show": ["a3"], "focus": ["a3"]}
+      ]
+    },
+    {
+      "chapter": "Say it",
+      "scene": {"type": "points", "heading": "In an interview", "items": [["s1", "What happened", "The Dow fell 22.6% on October 19, 1987."], ["s2", "Why it spread", "Selling strategies, global links, no pauses."], ["s3", "What changed", "The Fed supplied cash; circuit breakers were added."]]},
+      "steps": [
+        {"say": "If 1987 comes up in an interview, keep it simple.", "show": []},
+        {"say": "Say what happened: the Dow fell 22.6 percent in one day.", "show": ["s1"], "focus": ["s1"]},
+        {"say": "Say why it spread: selling strategies that fed on themselves, linked global markets, and no pauses.", "show": ["s2"], "focus": ["s2"]},
+        {"say": "Then what changed: the Fed stood ready to supply cash, and exchanges added circuit breakers.", "show": ["s3"], "focus": ["s3"]}
+      ]
+    }
+  ],
+  "lesson": [
+    {
+      "h": "The story",
+      "body": [
+        "On **October 19, 1987**, known as **Black Monday**, the Dow Jones Industrial Average fell **508 points, or 22.6%**, in a single session, which remains its largest one-day percentage drop. Markets around the world plunged.",
+        "Stocks had risen sharply earlier in the year: by late August the Dow was up 44% in seven months, raising fears of a bubble. In mid-October, a larger-than-expected trade deficit, a falling dollar and rising worry pushed prices lower, including a 4.6% drop on Friday, October 16.",
+        "Other problems made it worse. Stock, options and futures markets settled trades on different timetables, and exchanges had no way to pause trading during a rush of selling. On Saturday, October 17, Treasury Secretary James Baker had publicly threatened to let the dollar fall to shrink the trade deficit, adding to the worry before Monday's open. Markets in Asia were already falling hard before New York opened.",
+        "On Monday, selling overwhelmed buyers. A strategy called **portfolio insurance**, which used futures and options to sell as markets fell, added to the slide. The next day, Federal Reserve Chairman Alan Greenspan issued a short statement affirming the Fed's readiness to provide **liquidity** to the financial system, and the Fed encouraged banks to keep lending."
+      ]
+    },
+    {
+      "h": "Why it matters",
+      "body": [
+        "- **Markets can fall very fast**, especially when many investors follow rules that sell at the same time.",
+        "- **Central banks matter in a panic.** Calm and cash can stop a crash from becoming a banking crisis.",
+        "- **The rules changed.** Exchanges added **circuit breakers** that pause trading after large falls. Under current NYSE rules, pauses are triggered when the S&P 500 drops 7%, 13% or 20%.",
+        "- **Losses recovered.** The Dow regained 288 points (about 57% of Monday's fall) within two sessions, and markets passed their previous highs in less than two years."
+      ]
+    },
+    {
+      "h": "How to talk about it in an interview",
+      "body": [
+        "\"On October 19, 1987 the Dow fell 22.6% in one day. Stocks had run up sharply, confidence cracked, and selling strategies like portfolio insurance fed on themselves across linked global markets with no circuit breakers. The Fed signaled it would provide liquidity, markets recovered much of the loss quickly, and exchanges added trading pauses. The lesson for me is how fast liquidity can vanish.\""
+      ]
+    },
+    {
+      "h": "Every term, defined",
+      "terms": [
+        [
+          "Dow Jones Industrial Average",
+          "An index of 30 large US companies, often used as shorthand for \"the market\"."
+        ],
+        [
+          "Point",
+          "The unit an index is measured in."
+        ],
+        [
+          "Bubble",
+          "Prices rising far above what fundamentals justify."
+        ],
+        [
+          "Portfolio insurance",
+          "A 1980s strategy meant to limit losses by selling futures as prices fell."
+        ],
+        [
+          "Circuit breaker",
+          "An automatic pause in trading after a large move."
+        ],
+        [
+          "Liquidity",
+          "Ready access to cash, or how easily something can be sold."
+        ]
+      ]
+    }
+  ],
+  "simpler": [
+    "Imagine a crowded theatre where someone shouts \"Fire!\". Everyone rushes for the same small door at once.",
+    "On Black Monday, a huge number of investors wanted to sell at the same moment, and there weren't enough buyers. Prices fell and fell.",
+    "Then the Federal Reserve said, \"We'll make sure banks have cash.\" People calmed down, and the market bounced back over time.",
+    "Afterwards, markets added a \"pause button\" for days when selling gets out of control."
+  ],
+  "deeper": [
+    {
+      "title": "Why a 22.6% fall needs more than 22.6% to recover",
+      "body": [
+        "Percentages work from a new, smaller base after a fall.",
+        "If something worth $100 falls 22.6%, it is worth $77.40. Getting back to $100 requires a gain of $22.60 on $77.40, which is **29.2%**.",
+        "## Harder example",
+        "A 50% fall needs a **100%** gain to recover: $100 → $50 → $100. That's why avoiding big losses matters so much in investing."
+      ]
+    },
+    {
+      "title": "How portfolio insurance fed on itself",
+      "body": [
+        "The idea: if prices fall, sell stock index futures to protect the portfolio; sell more if they fall further. For one investor, sensible. But when many follow the same rule, their selling pushes prices down, which triggers more selling.",
+        "**Simplified example:** a model says sell $10 million of futures for each 1% fall. If many funds use it, a 5% fall forces large extra sales, which cause another fall, which forces more.",
+        "Banks and regulators now watch for strategies that can create this kind of **feedback loop**."
+      ]
+    },
+    {
+      "title": "Lessons for valuation and interviews",
+      "body": [
+        "Did the real value of American businesses fall by more than a fifth on one day? Many doubt it, which is why 1987 comes up in debates about whether markets are efficient.",
+        "For interviews: a sharp market fall raises the returns investors demand, which raises discount rates and lowers valuations, and can freeze deals, because buyers and sellers disagree on price. Connecting history to what it does to M&A and IPOs is a strong answer."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stock Market Crash of 1987",
+      "publisher": "Federal Reserve History",
+      "url": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1987"
+    }
+  ],
+  "checks": [
+    [
+      "508/22.6*100",
+      2247.8
+    ],
+    [
+      "288/508*100",
+      56.7
+    ],
+    [
+      "100-22.6",
+      77.4
+    ],
+    [
+      "22.6/77.4*100",
+      29.2
+    ],
+    [
+      "(100-50)/50*100",
+      100
+    ]
+  ]
+}

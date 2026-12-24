@@ -1,0 +1,239 @@
+{
+  "id": "term-debt-equity",
+  "title": "Debt vs. equity",
+  "video": [
+    {
+      "chapter": "Two ways",
+      "scene": {
+        "type": "compare",
+        "heading": "Two ways to get money",
+        "cards": [
+          { "id": "debt", "title": "Debt", "big": "Borrow", "sub": "pay it back, with interest" },
+          { "id": "equity", "title": "Equity", "big": "Share", "sub": "sell a piece of the business" }
+        ],
+        "lines": [
+          { "id": "l1", "text": "Every company is funded by some mix of these two" }
+        ]
+      },
+      "steps": [
+        { "say": "A business needs money. It has two basic ways to get it.", "show": ["debt", "equity"] },
+        { "say": "It can borrow. That is debt. It must pay the money back, with interest.", "focus": ["debt"] },
+        { "say": "Or it can sell a piece of itself. That is equity. The buyer becomes a part owner.", "focus": ["equity"] },
+        { "say": "Almost every company uses a mix of the two. Choosing that mix is a big part of finance.", "show": ["l1"] }
+      ]
+    },
+    {
+      "chapter": "Who gets what",
+      "scene": {
+        "type": "flow",
+        "heading": "What each side gets",
+        "items": [
+          { "node": "lender", "icon": "building", "label": "Lender", "sub": "fixed interest, then money back" },
+          { "arrow": "a1", "label": "lends" },
+          { "node": "co", "icon": "building", "label": "The company", "sub": "uses the money to grow", "style": "accent" },
+          { "arrow": "a2", "label": "sells shares", "dir": "up" },
+          { "node": "owner", "icon": "person", "label": "Shareholder", "sub": "whatever is left over" }
+        ]
+      },
+      "steps": [
+        { "say": "A lender gets a promise. A fixed interest payment, and the loan back on a set date.", "show": ["lender", "a1", "co"], "focus": ["lender"] },
+        { "say": "The lender does not share in the upside. If the company does brilliantly, the interest stays the same.", "focus": ["lender"] },
+        { "say": "A shareholder gets no promise at all. They own whatever is left after everyone else is paid.", "show": ["a2", "owner"], "focus": ["owner"] },
+        { "say": "That leftover can be huge, or it can be nothing. More risk, and more possible reward.", "focus": ["owner"] }
+      ]
+    },
+    {
+      "chapter": "In trouble",
+      "scene": {
+        "type": "points",
+        "heading": "If the company fails",
+        "items": [
+          ["p1", "Lenders are paid first", "Especially those whose loans are backed by assets."],
+          ["p2", "Then other lenders and bills", "Such as bondholders and suppliers."],
+          ["p3", "Shareholders are paid last", "Often they get nothing."]
+        ]
+      },
+      "steps": [
+        { "say": "The difference matters most when things go wrong.", "show": [] },
+        { "say": "If a company fails and is sold off, lenders stand at the front of the line.", "show": ["p1", "p2"], "focus": ["p1"] },
+        { "say": "Shareholders stand at the very back. Often there is nothing left for them.", "show": ["p3"], "focus": ["p3"] },
+        { "say": "That is why equity investors demand a higher return than lenders do. They take more risk.", "focus": ["p3"] }
+      ]
+    },
+    {
+      "chapter": "Example",
+      "scene": {
+        "type": "table",
+        "heading": "Buying a $100 business",
+        "head": ["", "All equity", "Half debt"],
+        "rows": [
+          { "id": "r0", "cells": ["Your money", "$100", "$50"] },
+          { "id": "r1", "cells": ["Loan at 8%", "$0", "$50"] },
+          { "id": "r2", "cells": ["Good year: profit", "$20", "$20"] },
+          { "id": "r3", "cells": ["After interest", "$20", "$16"] },
+          { "id": "r4", "cells": ["Your return", "20%", "32%"] },
+          { "id": "r5", "cells": ["Bad year: your return", "2%", "−4%"] }
+        ]
+      },
+      "steps": [
+        { "say": "Here is an example. You buy a business for $100. Ignore taxes to keep it simple.", "show": ["r0"], "focus": ["r0"] },
+        { "say": "Option one: use your own $100. Option two: put in $50 and borrow $50 at 8% interest.", "show": ["r1"], "focus": ["r0", "r1"] },
+        { "say": "In a good year the business makes $20. With the loan, you pay $4 of interest and keep $16.", "show": ["r2", "r3"], "focus": ["r3"] },
+        { "say": "$16 on $50 is a 32% return, far better than 20% on $100.", "show": ["r4"], "focus": ["r4"] },
+        { "say": "Now a bad year, with only $2 of profit. Without debt you make 2%. With debt you lose 4%.", "show": ["r5"], "focus": ["r5"] },
+        { "say": "That is leverage. Borrowing magnifies both the gains and the losses.", "focus": ["r4", "r5"] }
+      ]
+    },
+    {
+      "chapter": "Say it",
+      "scene": {
+        "type": "points",
+        "heading": "Your interview answer",
+        "icon": "check",
+        "items": [
+          ["a1", "Claim", "Debt is a fixed claim. Equity is the leftover claim."],
+          ["a2", "Cost", "Debt is cheaper: paid first, and interest is usually tax-deductible."],
+          ["a3", "Trade-off", "More debt raises returns in good times and risk in bad times."]
+        ]
+      },
+      "steps": [
+        { "say": "Here is how to say it in an interview.", "show": [] },
+        { "say": "Debt is a fixed claim that is paid first. Equity owns what is left over.", "show": ["a1"], "focus": ["a1"] },
+        { "say": "Debt usually costs less, because lenders take less risk and interest is often tax deductible.", "show": ["a2"], "focus": ["a2"] },
+        { "say": "But more debt means fixed payments, so it raises both the return and the risk for owners.", "show": ["a3"], "focus": ["a3"] }
+      ]
+    }
+  ],
+  "lesson": [
+    {
+      "h": "The full answer",
+      "body": [
+        "**Debt** is borrowed money. The company promises to pay interest on a schedule and repay the amount borrowed (the **principal**) by a set date. **Equity** is ownership. The company sells shares, gets cash it never has to repay, and the buyers own part of the business, including part of its future profits.",
+        "The key difference is the **order of payment** and the **shape of the reward**. Lenders have a fixed claim and are paid first. Shareholders have a **residual claim**: they get what is left after everyone else, which can be enormous or nothing."
+      ]
+    },
+    {
+      "h": "The big picture",
+      "body": [
+        "Deciding how much of each to use is called the company's **capital structure**. Debt is usually the cheaper source: lenders accept a lower return because they are safer, and interest is generally deductible from taxable income. Equity costs more because shareholders take the most risk and expect to be rewarded for it.",
+        "But debt comes with obligations that don't go away in a bad year. Miss a payment and lenders can take control of the business, or force it into bankruptcy. So a company with steady, predictable cash (a utility, say) can usually carry more debt than one whose profits swing wildly (a young software firm). This idea sits behind leveraged buyouts, credit ratings and much of what investment bankers advise on."
+      ]
+    },
+    {
+      "h": "Every term, defined",
+      "terms": [
+        ["Debt", "Money borrowed that must be repaid, usually with interest."],
+        ["Equity", "Ownership of a business; what belongs to owners after debts."],
+        ["Principal", "The amount borrowed, not counting interest."],
+        ["Interest", "The price of borrowing, usually a yearly percentage of the principal."],
+        ["Shareholder", "Someone who owns shares, and therefore part of the company."],
+        ["Residual claim", "A right to whatever is left after everyone with a fixed claim has been paid."],
+        ["Capital structure", "The mix of debt and equity a company uses to fund itself."],
+        ["Leverage", "Using borrowed money, which magnifies gains and losses."],
+        ["Bond", "A debt security: the company borrows from investors, who can usually sell the bond to others."],
+        ["Dividend", "Profit a company pays to shareholders. Unlike interest, it is optional."],
+        ["Tax shield", "The tax saved because interest is deductible."],
+        ["Bankruptcy", "A legal process for a company that cannot pay what it owes."]
+      ]
+    },
+    {
+      "h": "How and why it works, step by step",
+      "body": [
+        "1. **The company needs cash** to start, grow or buy another company.",
+        "2. **If it borrows**, it agrees to fixed payments. Lenders check whether the business can make them, and charge more if it looks risky.",
+        "3. **If it sells shares**, there is nothing to repay, but existing owners now own a smaller slice. This is called **dilution**.",
+        "4. **Each year**, profit goes first to interest. What is left (after taxes) belongs to shareholders.",
+        "5. **Because interest is fixed**, a small change in operating profit becomes a bigger percentage change in what owners earn. That is leverage.",
+        "6. **If the company fails**, its assets are used to pay lenders and other creditors first. Shareholders receive anything only after they are paid in full."
+      ]
+    },
+    {
+      "h": "Worked example with numbers",
+      "body": [
+        "A business costs $100. Compare paying all cash with borrowing half at 8% interest (ignoring taxes):",
+        "| | All equity | Half debt |",
+        "| Your money | $100 | $50 |",
+        "| Good year: operating profit | $20 | $20 |",
+        "| Interest | $0 | $4 |",
+        "| Profit to you | $20 | $16 |",
+        "| Your return | 20% | 32% |",
+        "| Bad year: operating profit | $2 | $2 |",
+        "| Profit to you | $2 | −$2 |",
+        "| Your return | 2% | −4% |",
+        "**With taxes:** at a 25% tax rate, the $4 of interest reduces taxable income by $4 and saves $1 of tax. That saving is the **tax shield**, one reason debt looks cheap."
+      ]
+    },
+    {
+      "h": "Common mistakes",
+      "body": [
+        "- **Saying equity is free** because there is no interest bill. Owners expect a return; it is usually the most expensive money.",
+        "- **Saying debt is always better** because it is cheaper. Too much raises the chance of failure and can raise the cost of both debt and equity.",
+        "- **Forgetting dilution.** Selling new shares shrinks each existing owner's share of the company.",
+        "- **Confusing dividends and interest.** Interest must be paid and is usually deductible; dividends are optional and are not."
+      ]
+    },
+    {
+      "h": "How to say it in an interview",
+      "body": [
+        "\"Debt is a fixed claim: the company pays interest and repays principal, and lenders are paid first. Equity is ownership, a residual claim on whatever is left. Debt is usually cheaper because it's less risky for investors and interest is tax-deductible, but it adds fixed obligations. More leverage raises returns to shareholders when things go well and magnifies losses when they don't.\""
+      ]
+    },
+    {
+      "h": "Follow-up questions",
+      "qa": [
+        ["Why is the cost of equity higher than the cost of debt?", "Shareholders take more risk: they are paid last, their returns are not promised, and they can lose everything. To accept that, they require a higher expected return. Debt also gets a tax benefit because interest is deductible, which lowers its cost to the company further."],
+        ["Why wouldn't a company use as much debt as possible?", "Because the risk of not being able to pay rises with debt. Lenders charge higher rates, shareholders demand even higher returns, and customers and suppliers may get nervous. A company also loses flexibility to invest in a downturn. There is a sweet spot, and it depends on how stable the cash flows are."],
+        ["Which would you use to pay for an acquisition: debt or stock?", "It depends on cost and risk. Debt is often cheaper and keeps ownership intact, but the combined company must be able to carry it. Stock shares the risk and reward with the target's owners and protects the balance sheet, but it dilutes existing shareholders, and it makes most sense when the buyer's shares are valued highly."]
+      ]
+    }
+  ],
+  "simpler": [
+    "You want to open a lemonade stand that costs **$100**.",
+    "**Debt:** your aunt lends you $100. You promise to give her back $108 next summer. If your stand makes a fortune, she still gets $108. If it flops, you still owe her $108.",
+    "**Equity:** your friend gives you $100 and in return owns half the stand. You never have to pay it back. But every dollar of profit, forever, is half theirs.",
+    "If the stand closes and you sell the table and jug for $30, your aunt (the lender) gets paid first. Your friend (the owner) only gets what's left, which is probably nothing.",
+    "So: lending is safer and pays a set amount. Owning is riskier but can pay much more."
+  ],
+  "deeper": [
+    {
+      "title": "Why leverage cuts both ways",
+      "body": [
+        "Interest is a fixed cost. Because it doesn't shrink in a bad year, the owners absorb every swing in profit.",
+        "Using the $100 business with a $50 loan at 8%: operating profit falling from $20 to $2 is a 90% drop. The owner's profit falls from $16 to −$2, a drop of more than 100%.",
+        "## Harder example",
+        "Now borrow $80 and put in only $20. Interest is $80 × 8% = $6.40.",
+        "| Operating profit | Profit to owner | Return on $20 |",
+        "| $20 | $13.60 | 68% |",
+        "| $6.40 | $0 | 0% |",
+        "| $2 | −$4.40 | −22% |",
+        "The **break-even** profit is exactly the interest bill: $6.40. Every dollar below it comes out of the owner's $20."
+      ]
+    },
+    {
+      "title": "Why the cost of debt isn't the whole story",
+      "body": [
+        "It is tempting to think swapping equity for debt always makes a company cheaper to fund. A famous idea in finance (from economists Franco Modigliani and Merton Miller) says that, in a perfect world with no taxes or bankruptcy costs, the mix would not change the company's value at all: as you add cheap debt, the remaining equity becomes riskier and more expensive, offsetting the gain.",
+        "In the real world, taxes make some debt valuable (the tax shield), while the risk of distress makes too much of it costly. The best mix balances the two.",
+        "## Harder example",
+        "A company with $1,000 of debt at 8% pays $80 of interest a year. At a 25% tax rate, the tax shield is $80 × 25% = **$20 a year**. So its after-tax cost of debt is 8% × (1 − 25%) = **6%**."
+      ]
+    },
+    {
+      "title": "Putting it together: the WACC",
+      "body": [
+        "Bankers blend the two costs into the **weighted average cost of capital (WACC)**: the cost of each source, weighted by how much of it is used.",
+        "**Example:** a company funded 30% by debt and 70% by equity, with a 7% pre-tax cost of debt, a 12% cost of equity and a 25% tax rate:",
+        "- After-tax cost of debt: 7% × (1 − 25%) = 5.25%",
+        "- Debt part: 30% × 5.25% = 1.575%",
+        "- Equity part: 70% × 12% = 8.4%",
+        "- WACC = 1.575% + 8.4% = **9.975%**, about 10%",
+        "That is the rate often used to discount the company's future cash flows in a DCF. Interview follow-up: what happens to WACC if you add debt? At first it usually falls, because cheap debt replaces expensive equity; past a point it rises, as both lenders and shareholders demand more."
+      ]
+    }
+  ],
+  "checks": [
+    ["20/100*100", 20], ["(20-4)/50*100", 32], ["2/100*100", 2], ["(2-4)/50*100", -4], ["50*0.08", 4], ["4*0.25", 1],
+    ["80*0.08", 6.4], ["20-6.4", 13.6], ["13.6/20*100", 68], ["2-6.4", -4.4], ["-4.4/20*100", -22],
+    ["1000*0.08", 80], ["80*0.25", 20], ["8*(1-0.25)", 6], ["7*(1-0.25)", 5.25], ["0.3*5.25", 1.575], ["0.7*12", 8.4], ["1.575+8.4", 9.975]
+  ]
+}

@@ -74,6 +74,7 @@ for (const { tab, meta } of lessons) {
           let last = 0;
           p.steps.forEach((s, i) => { if (s.c === c) last = i; });
           p.seek(last);
+          p.showTapToStart(false);
         }, c);
         await big.page.waitForTimeout(1300);
         await (await big.page.$('.card .stage')).screenshot({ path: join(shots, `${meta.id}-${c}.png`) });

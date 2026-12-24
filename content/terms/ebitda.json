@@ -1,0 +1,284 @@
+{
+  "id": "term-ebitda",
+  "title": "EBITDA",
+  "video": [
+    {
+      "chapter": "What it is",
+      "scene": {"type": "title", "kicker": "Finance term", "heading": "EBITDA", "sub": "Earnings before interest, taxes, depreciation and amortization", "tags": ["Interest", "Taxes", "Depreciation", "Amortization"]},
+      "steps": [
+        {"say": "You will hear this word constantly on Wall Street: EBITDA.", "show": ["heading"]},
+        {"say": "It stands for earnings before interest, taxes, depreciation and amortization.", "show": ["sub"]},
+        {"say": "In plain words, it is profit from running the business, before those four costs are taken out.", "show": ["tag1", "tag2", "tag3", "tag4"]},
+        {"say": "It isn't an official accounting measure, so companies work it out themselves. Read their definitions.", "focus": ["heading"]}
+      ]
+    },
+    {
+      "chapter": "Build it",
+      "scene": {"type": "table", "heading": "From sales to EBITDA", "rows": [{"id": "r1", "cells": ["Revenue (sales)", "$1,000"]}, {"id": "r2", "cells": ["Cost of goods", "−$500"]}, {"id": "r3", "cells": ["Running costs", "−$200"]}, {"id": "r4", "cells": ["EBITDA", "$300"]}, {"id": "r5", "cells": ["Depreciation and amortization", "−$80"]}, {"id": "r6", "cells": ["Interest and taxes", "−$85"]}, {"id": "r7", "cells": ["Net income", "$135"]}]},
+      "steps": [
+        {"say": "Start with sales of $1,000.", "show": ["r1"], "focus": ["r1"]},
+        {"say": "Take away the cost of the goods, and the costs of running the business.", "show": ["r2", "r3"], "focus": ["r2", "r3"]},
+        {"say": "What is left is $300 of EBITDA.", "show": ["r4"], "focus": ["r4"]},
+        {"say": "Then subtract depreciation and amortization. That is the wearing out of equipment and other assets.", "show": ["r5"], "focus": ["r5"]},
+        {"say": "Then interest and taxes. The bottom line, net income, is $135.", "show": ["r6", "r7"], "focus": ["r7"]},
+        {"say": "So EBITDA is well above net income. That is normal.", "focus": ["r4", "r7"]}
+      ]
+    },
+    {
+      "chapter": "Why use it",
+      "scene": {"type": "points", "heading": "Why bankers like it", "items": [["p1", "Ignores how it's funded", "Lots of debt or none, EBITDA is the same."], ["p2", "Ignores tax differences", "Countries and structures tax differently."], ["p3", "Ignores accounting wear-and-tear", "Depreciation depends on past spending and rules."]]},
+      "steps": [
+        {"say": "Why do bankers use it? To compare businesses fairly.", "show": []},
+        {"say": "It ignores how a company is financed. A heavily indebted firm and a debt free one can be compared.", "show": ["p1"], "focus": ["p1"]},
+        {"say": "It ignores tax differences between places and structures.", "show": ["p2"], "focus": ["p2"]},
+        {"say": "And it ignores depreciation, which depends on past spending and accounting choices.", "show": ["p3"], "focus": ["p3"]},
+        {"say": "That is why prices are often quoted as a multiple of EBITDA, such as eight times EBITDA.", "focus": ["p1", "p2", "p3"]}
+      ]
+    },
+    {
+      "chapter": "The catch",
+      "scene": {"type": "bars", "heading": "Same EBITDA, different cash", "max": 300, "bars": [{"id": "e", "label": "EBITDA, both firms", "value": 300, "text": "$300"}, {"id": "a", "label": "Software firm's cash", "value": 185, "text": "$185"}, {"id": "b", "label": "Factory firm's cash", "value": 15, "text": "$15"}], "note": {"id": "n", "text": ""}},
+      "steps": [
+        {"say": "Here is the catch. EBITDA is not cash.", "show": ["e"], "focus": ["e"]},
+        {"say": "Both companies pay $45 of tax and $40 of interest.", "set": {"n": "Both pay $45 tax and $40 interest"}, "show": ["n"]},
+        {"say": "The software firm spends only $30 on equipment, so it keeps $185 of cash.", "show": ["a"], "focus": ["a"]},
+        {"say": "The factory firm spends $200 on machines, so it keeps only $15.", "show": ["b"], "focus": ["b"]},
+        {"say": "Same EBITDA, very different businesses. Always ask what it costs to keep the machine running.", "set": {"n": "Money spent on equipment is called **capital expenditure**"}, "focus": ["a", "b"]}
+      ]
+    },
+    {
+      "chapter": "Say it",
+      "scene": {"type": "points", "heading": "Your interview answer", "icon": "check", "items": [["a1", "What", "Operating profit before D&A; a rough proxy for operating cash."], ["a2", "Why", "Compares firms regardless of debt, taxes and D&A."], ["a3", "Limit", "Ignores capital spending, working capital, interest and taxes."]]},
+      "steps": [
+        {"say": "In an interview, say this.", "show": []},
+        {"say": "EBITDA is operating profit before depreciation and amortization. It is a rough proxy for operating cash flow.", "show": ["a1"], "focus": ["a1"]},
+        {"say": "It is useful for comparing companies and for valuation multiples.", "show": ["a2"], "focus": ["a2"]},
+        {"say": "But it ignores capital spending, working capital, interest and taxes, so it is not free cash flow.", "show": ["a3"], "focus": ["a3"]}
+      ]
+    }
+  ],
+  "lesson": [
+    {
+      "h": "The full answer",
+      "body": [
+        "**EBITDA** means **earnings before interest, taxes, depreciation and amortization**. It is a company's profit from its operations before the costs of its financing (interest), its taxes, and the non-cash charges that spread the cost of past investments over time (depreciation and amortization).",
+        "You can calculate it from the top (revenue minus operating costs, excluding depreciation and amortization) or from the bottom (net income plus taxes, plus interest, plus depreciation and amortization)."
+      ]
+    },
+    {
+      "h": "The big picture",
+      "body": [
+        "EBITDA is popular because it strips out things that differ between companies for reasons unrelated to the business itself: how much debt they carry, where they pay tax, and how old their equipment is. That makes it a handy yardstick for comparing companies and for quoting prices, as in \"the buyer paid 10× EBITDA\". Lenders also use it to limit borrowing, for example no more than 5× EBITDA in debt.",
+        "It is also widely criticised. It is not a measure defined by US accounting rules, so companies can adjust it in flattering ways (\"adjusted EBITDA\"). And it leaves out very real costs: equipment wears out and has to be replaced."
+      ]
+    },
+    {
+      "h": "Every term, defined",
+      "terms": [
+        [
+          "Revenue",
+          "Money earned from selling goods or services."
+        ],
+        [
+          "Operating costs",
+          "The costs of running the business, such as materials, wages and rent."
+        ],
+        [
+          "Interest",
+          "The cost of borrowed money."
+        ],
+        [
+          "Depreciation",
+          "Spreading the cost of a physical asset, like a machine, over the years it is used."
+        ],
+        [
+          "Amortization",
+          "The same idea for intangible assets, such as patents or acquired customer lists."
+        ],
+        [
+          "EBIT",
+          "Earnings before interest and taxes, often called operating profit. It is after depreciation and amortization."
+        ],
+        [
+          "Net income",
+          "Profit after every cost, including interest and taxes."
+        ],
+        [
+          "Capital expenditure (capex)",
+          "Cash spent on long-lived assets like equipment and buildings."
+        ],
+        [
+          "Working capital",
+          "Money tied up in day-to-day operations, such as inventory and amounts customers owe."
+        ],
+        [
+          "Free cash flow",
+          "Cash left after running the business and investing in it."
+        ],
+        [
+          "Multiple",
+          "A value divided by a measure like EBITDA, used to compare companies."
+        ],
+        [
+          "EBITDA margin",
+          "EBITDA divided by revenue."
+        ]
+      ]
+    },
+    {
+      "h": "How and why it works, step by step",
+      "body": [
+        "1. **Start with revenue.**",
+        "2. **Subtract operating costs** except depreciation and amortization. The result is EBITDA.",
+        "3. **Subtract depreciation and amortization** to get EBIT (operating profit).",
+        "4. **Subtract interest** to get pre-tax income.",
+        "5. **Subtract taxes** to get net income.",
+        "**Working backwards** reverses these steps: net income + taxes + interest + D&A = EBITDA. Interviewers often give you net income and ask for EBITDA."
+      ]
+    },
+    {
+      "h": "Worked example with numbers",
+      "body": [
+        "| Line | Amount |",
+        "| Revenue | $1,000 |",
+        "| Cost of goods (excluding D&A) | −$500 |",
+        "| Other operating costs (excluding D&A) | −$200 |",
+        "| **EBITDA** | **$300** |",
+        "| Depreciation and amortization | −$80 |",
+        "| EBIT | $220 |",
+        "| Interest | −$40 |",
+        "| Pre-tax income | $180 |",
+        "| Tax at 25% | −$45 |",
+        "| Net income | $135 |",
+        "**Check from the bottom:** $135 + $45 + $40 + $80 = $300. **Margin:** $300 ÷ $1,000 = 30%.",
+        "**Cash is different:** two firms with this EBITDA, tax and interest, but capital spending of $30 versus $200 (and no change in working capital), keep about $185 versus $15 of cash."
+      ]
+    },
+    {
+      "h": "Common mistakes",
+      "body": [
+        "- **Treating EBITDA as cash flow.** It ignores capex, working capital, interest and taxes.",
+        "- **Subtracting depreciation before EBITDA.** D is one of the letters that stays in the pile until later.",
+        "- **Forgetting to add back taxes or interest** when starting from net income.",
+        "- **Trusting adjusted EBITDA blindly.** Ask what was added back and whether it really is a one-time cost."
+      ]
+    },
+    {
+      "h": "How to say it in an interview",
+      "body": [
+        "\"EBITDA is earnings before interest, taxes, depreciation and amortization. I think of it as operating profit plus D&A, a rough proxy for operating cash that lets you compare companies regardless of capital structure, taxes or asset age. It's used in multiples like EV/EBITDA. Its limits are that it ignores capital expenditures, changes in working capital, interest and taxes, so it isn't free cash flow.\""
+      ]
+    },
+    {
+      "h": "Follow-up questions",
+      "qa": [
+        [
+          "How do you get from net income to EBITDA?",
+          "Add back taxes, then interest, then depreciation and amortization. Using the example: $135 + $45 + $40 + $80 = $300."
+        ],
+        [
+          "Why is EV/EBITDA used more than price-to-earnings for comparing companies?",
+          "Enterprise value covers both debt and equity, and EBITDA is measured before interest, so the two match: both belong to all capital providers. That makes it less distorted by different debt levels and tax rates than the P/E ratio, which looks only at shareholders' earnings."
+        ],
+        [
+          "When would EBITDA be a poor measure?",
+          "When a business needs heavy, constant capital spending (airlines, telecom, manufacturing), when it ties up a lot of cash in working capital, or for banks and insurers, where interest is part of the business itself rather than a financing cost."
+        ]
+      ]
+    }
+  ],
+  "simpler": [
+    "You run a food truck. This year you sold **$1,000** of tacos.",
+    "Ingredients, fuel and pay for your helper cost **$700**. That leaves **$300**. That's your EBITDA: what the truck makes from doing its job.",
+    "But you also: paid interest on the loan for the truck, paid taxes, and your truck lost some value as it got older (that's depreciation). After those, you keep much less.",
+    "EBITDA is useful for asking \"is the taco business itself any good?\" It's not useful for asking \"how much money can I take home?\" Because one day you'll need a new truck."
+  ],
+  "deeper": [
+    {
+      "title": "Why the add-backs differ",
+      "body": [
+        "**Depreciation and amortization** are added back because no cash leaves the business when they are recorded; the cash went out when the asset was bought. **Interest** is added back because it depends on financing choices. **Taxes** are added back because they depend on structure and location.",
+        "## Harder example",
+        "A company reports net income of $90, tax expense of $30, interest expense of $25, depreciation of $40 and amortization of $15.",
+        "EBITDA = $90 + $30 + $25 + $40 + $15 = **$200**. EBIT = $200 − $40 − $15 = **$145**."
+      ]
+    },
+    {
+      "title": "Adjusted EBITDA and why bankers argue about it",
+      "body": [
+        "Companies often report **adjusted EBITDA**, removing items they call one-time: restructuring costs, legal settlements, or deal expenses. Some add back stock-based pay, which is a real cost even though no cash leaves.",
+        "In a sale, every add-back can move the price. **Example:** a business reports $50 million of EBITDA and argues for $8 million of add-backs. At a 10× multiple, that argument is worth $8M × 10 = **$80 million** of value.",
+        "A good banker (and buyer) asks of each add-back: will this cost happen again?"
+      ]
+    },
+    {
+      "title": "From EBITDA to free cash flow",
+      "body": [
+        "A common shortcut in interviews is to walk from EBITDA to the cash available to all investors (**unlevered free cash flow**):",
+        "EBITDA − taxes on EBIT − capital expenditure − increase in working capital",
+        "**Example:** EBITDA $300, D&A $80 (so EBIT $220), tax rate 25%, capex $90, working capital up $20:",
+        "- Taxes on EBIT: $220 × 25% = $55",
+        "- Unlevered free cash flow: $300 − $55 − $90 − $20 = **$135**",
+        "Why tax EBIT instead of actual taxes? Because this measure pretends there is no debt, so it can be compared across companies and discounted at a rate that blends debt and equity."
+      ]
+    }
+  ],
+  "checks": [
+    [
+      "1000-500-200",
+      300
+    ],
+    [
+      "300-80",
+      220
+    ],
+    [
+      "220-40",
+      180
+    ],
+    [
+      "180*0.25",
+      45
+    ],
+    [
+      "180-45",
+      135
+    ],
+    [
+      "135+45+40+80",
+      300
+    ],
+    [
+      "300/1000*100",
+      30
+    ],
+    [
+      "300-45-40-30",
+      185
+    ],
+    [
+      "300-45-40-200",
+      15
+    ],
+    [
+      "90+30+25+40+15",
+      200
+    ],
+    [
+      "200-40-15",
+      145
+    ],
+    [
+      "8*10",
+      80
+    ],
+    [
+      "220*0.25",
+      55
+    ],
+    [
+      "300-55-90-20",
+      135
+    ]
+  ]
+}

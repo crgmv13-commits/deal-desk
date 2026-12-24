@@ -1,5 +1,8 @@
 {
   "lessons": [
-    {"id": "term-tvm", "file": "time-value-of-money.json", "title": "Time value of money", "topic": "Valuation basics", "level": "Basic", "audio": "audio/term-tvm.json"}
+    {"id": "term-tvm", "file": "time-value-of-money.json", "title": "Time value of money", "topic": "Valuation basics", "level": "Basic", "audio": "audio/term-tvm.json"},
+    {"id": "term-debt-equity", "file": "debt-vs-equity.json", "title": "Debt vs. equity", "topic": "Corporate finance", "level": "Basic", "audio": "audio/term-debt-equity.json"},
+    {"id": "term-ebitda", "file": "ebitda.json", "title": "EBITDA", "topic": "Accounting", "level": "Basic", "audio": "audio/term-ebitda.json"},
+    {"id": "term-emh", "file": "efficient-markets.json", "title": "Efficient markets", "topic": "Big theories", "level": "Intermediate", "audio": "audio/term-emh.json"}
   ]
 }

@@ -1,3 +1,7 @@
 {
-  "lessons": []
+  "lessons": [
+    {"id": "fact-buttonwood", "file": "buttonwood.json", "title": "The tree that started Wall Street", "topic": "Origins", "audio": "audio/fact-buttonwood.json"},
+    {"id": "fact-panic-1907", "file": "panic-1907.json", "title": "The banker who stopped a panic", "topic": "Crises", "audio": "audio/fact-panic-1907.json"},
+    {"id": "fact-black-monday", "file": "black-monday.json", "title": "The Dow's worst day ever", "topic": "Crashes", "audio": "audio/fact-black-monday.json"}
+  ]
 }
