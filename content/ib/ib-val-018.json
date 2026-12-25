@@ -1,0 +1,773 @@
+{
+ "id": "ib-val-018",
+ "title": "When comps and DCF disagree",
+ "question": "Your comps say a company is worth $800 million, but your DCF says $1,200 million. How do you resolve it? The DCF uses a 10% discount rate, $60 million of next year's cash flow and 5% long-term growth.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Two answers",
+    "sub": "Comps $800M, DCF $1,200M",
+    "tags": [
+     "Rate 10%",
+     "Cash $60M",
+     "Growth 5%"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Comps say $800 million and your DCF says $1,200 million.",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "The DCF assumes a 10% rate, $60 million of cash and 5% growth.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Check",
+   "scene": {
+    "type": "formula",
+    "heading": "Start by checking the DCF",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Value = $60M ÷ (10% − 5%)"
+     },
+     {
+      "id": "f2",
+      "text": "= $1,200M",
+      "big": true
+     },
+     {
+      "id": "f3",
+      "text": "Tiny changes move it a lot",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Confirm your own arithmetic first."
+    },
+    {
+     "say": "$60 million over 10% minus 5%.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "$1,200 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "With a gap of only 5 points, small changes swing the answer.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Reverse",
+   "scene": {
+    "type": "formula",
+    "heading": "What does $800M assume?",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "$60M ÷ (10% − g) = $800M"
+     },
+     {
+      "id": "f2",
+      "text": "10% − g = 7.5%"
+     },
+     {
+      "id": "f3",
+      "text": "g = 2.5%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now ask what the market price assumes."
+    },
+    {
+     "say": "Solve for the growth that gives $800 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "The rate minus growth must be 7.5%.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "So the market assumes 2.5% growth, half your 5%.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Argue",
+   "scene": {
+    "type": "points",
+    "heading": "Which assumption is wrong?",
+    "items": [
+     [
+      "r1",
+      "Growth",
+      "Is 5% forever realistic?"
+     ],
+     [
+      "r2",
+      "Rate",
+      "Is 10% right for the risk?"
+     ],
+     [
+      "r3",
+      "Cash flow",
+      "Is $60M normal?"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Test each assumption."
+    },
+    {
+     "say": "Long-run growth of 5% is high, above the usual pace of an economy.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Check the discount rate against the risk.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And check whether $60 million is a normal year.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Sens",
+   "scene": {
+    "type": "table",
+    "heading": "Value by growth and rate, $M",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "r = 10%",
+       "$750",
+       "$857",
+       "$1,200"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "r = 11%",
+       "$667",
+       "$750",
+       "$1,000"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "g = 2%",
+     "g = 3%",
+     "g = 5%"
+    ]
+   },
+   "steps": [
+    {
+     "say": "A sensitivity table shows the spread."
+    },
+    {
+     "say": "At 10%, value runs from $750 to $1,200 as growth changes.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At 11%, from $667 to $1,000.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Comps",
+   "scene": {
+    "type": "points",
+    "heading": "Now test the comps",
+    "items": [
+     [
+      "r1",
+      "Are peers similar?",
+      "Growth and risk."
+     ],
+     [
+      "r2",
+      "Is the market gloomy?",
+      "Or euphoric."
+     ],
+     [
+      "r3",
+      "Same definitions?",
+      "Accounting and periods."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "The comps can be wrong too."
+    },
+    {
+     "say": "The peers may grow more slowly than your company.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "The whole sector may be out of favor.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Or the profit figures may not be defined alike.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Conclude",
+   "scene": {
+    "type": "compare",
+    "heading": "Reaching a view",
+    "cards": [
+     {
+      "id": "m",
+      "title": "Market is right",
+      "big": "$800M",
+      "sub": "Growth 2.5%"
+     },
+     {
+      "id": "y",
+      "title": "You are right",
+      "big": "$1,200M",
+      "sub": "Growth 5%"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Show the range and the evidence"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Then take a position.",
+     "show": [
+      "m",
+      "y"
+     ]
+    },
+    {
+     "say": "If 5% growth is not defensible, lean toward the market.",
+     "show": [
+      "m"
+     ],
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "If you have strong evidence for it, explain why the market is missing it.",
+     "show": [
+      "y"
+     ],
+     "focus": [
+      "y"
+     ]
+    },
+    {
+     "say": "Present a range, not a false precision.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Rate",
+   "scene": {
+    "type": "formula",
+    "heading": "Or is it the discount rate?",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Keep growth 5%"
+     },
+     {
+      "id": "f2",
+      "text": "$60M ÷ (r − 5%) = $800M"
+     },
+     {
+      "id": "f3",
+      "text": "r = 12.5%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The gap could also be about risk."
+    },
+    {
+     "say": "Keep growth at 5% and solve for the rate.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "The market would need a 12.5% rate to reach $800 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "So the disagreement may be about risk, not just growth."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Averaging the two",
+      "Find the cause."
+     ],
+     [
+      "m2",
+      "Blaming the market",
+      "Check your inputs."
+     ],
+     [
+      "m3",
+      "Tweaking to agree",
+      "Be honest."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, don't just average them.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, check your own assumptions before blaming the market.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, don't adjust inputs just to make them match.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Check",
+      "Arithmetic and assumptions."
+     ],
+     [
+      "a2",
+      "Reverse",
+      "Market implies 2.5%."
+     ],
+     [
+      "a3",
+      "Conclude",
+      "Argue with evidence."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "First I check my DCF assumptions and arithmetic.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Then I work out what the market is assuming: about 2.5% growth.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "I explain the gap and take a view with a range.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Find the cause.** Check the DCF ($60 ÷ 5% = $1,200M), **reverse-engineer** the market's assumption (growth 2.5% gives $800M), then test assumptions and peers. **Do not average blindly.**"
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Two friends who disagree about a price usually disagree about the future, even if they do not say so. Finding the one or two beliefs that explain the whole gap is more useful than arguing over the final figure.",
+    "A good candidate shows they can solve backwards from a price to the assumptions inside it, then judge whether those are reasonable.",
+    "Disagreement is information. It points to assumptions that differ between you and the market, and the job is to identify and test them.",
+    "A DCF is very sensitive when the gap between discount rate and growth is small, so scrutinize the terminal assumptions.",
+    "Interviewers want a method and a willingness to conclude, not a fixed rule about which method wins."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Implied growth",
+     "The growth rate a price assumes."
+    ],
+    [
+     "Sensitivity",
+     "How value changes with inputs."
+    ],
+    [
+     "Terminal growth",
+     "Assumed long-term growth."
+    ],
+    [
+     "Relative valuation",
+     "Using market multiples."
+    ],
+    [
+     "Intrinsic valuation",
+     "Using the company's own cash."
+    ],
+    [
+     "Reverse DCF",
+     "Solving for the assumptions behind a price."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Verify** calculations and data.",
+    "2. **Line up** definitions and periods.",
+    "3. **Reverse-engineer** the price.",
+    "4. **Test** growth, margins, rate and cash.",
+    "5. **Check** the peers and market mood.",
+    "6. **Run sensitivities.**",
+    "7. **Conclude** with a range and reasons."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Required evidence for 5% growth.",
+    "| Claim | Evidence needed |",
+    "| Sales grow faster | Contracts, market size |",
+    "| Margins hold | Pricing power |",
+    "| Little investment needed | Capex history |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Splitting the difference.**",
+    "- **Defending the DCF because you built it.**",
+    "- **Ignoring why peers are cheap.**",
+    "- **Using growth above long-run economic growth without argument.**",
+    "- **Hiding the range.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Method and a view.",
+    "\"I'd check the DCF, then solve for what the market is assuming. Here $800 million implies about 2.5% growth against my 5%. 5% forever is aggressive, so I'd need strong evidence; otherwise I lean toward the market, and I'd show a sensitivity range.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is the single most useful step?",
+     "Solving for the assumptions the market price implies, because it turns a vague disagreement into a testable claim."
+    ],
+    [
+     "Why should the range be shown?",
+     "It tells the reader how uncertain the answer is and which assumptions matter."
+    ],
+    [
+     "Would you ever change the DCF after seeing comps?",
+     "Yes, if the comps reveal that an assumption was unrealistic, and say why."
+    ],
+    [
+     "What if the peers are very different businesses?",
+     "Then weight them less and explain that the comparison is weak."
+    ],
+    [
+     "Which inputs drive the DCF most?",
+     "The discount rate, the terminal growth rate and the margin in the final forecast year."
+    ],
+    [
+     "Could the peers be the better guide?",
+     "Yes, if they are close peers and the company's prospects match theirs."
+    ],
+    [
+     "What would you do if the client wants the higher number?",
+     "Show the evidence honestly and the assumptions it requires; do not tune the model to a wish."
+    ],
+    [
+     "Would a precedent analysis help?",
+     "It adds another market-based view, though it includes a control premium."
+    ],
+    [
+     "Why is 5% long-term growth aggressive?",
+     "It is usually above long-run growth of a mature economy, which would mean the company eventually outgrows everything."
+    ],
+    [
+     "What if the DCF were lower than comps?",
+     "The market may be optimistic, or your forecast too cautious. Reverse it the same way."
+    ],
+    [
+     "Which would you trust for a stable utility?",
+     "The DCF, if the cash flows are predictable, checked against peers."
+    ],
+    [
+     "Which for a fast-growing firm?",
+     "Both are uncertain; use scenarios."
+    ],
+    [
+     "How would you present it to a client?",
+     "A football field with each range and the assumptions behind the gap."
+    ],
+    [
+     "What rate gives $800M with 5% growth?",
+     "$60 ÷ $800 = 7.5%, so the rate would be 12.5%."
+    ],
+    [
+     "Is the market ever wrong for long?",
+     "It can stay mispriced for years, so timing matters for an investor."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "One friend says your bike is worth **$80**, another says **$120**.",
+  "Don't just say $100.",
+  "Ask: what does each **believe** that the other doesn't?",
+  "Then decide who's more likely right."
+ ],
+ "deeper": [
+  {
+   "title": "Implied rate",
+   "body": [
+    "Keep growth 5% and solve for r: $800 = $60 ÷ (r − 5%), so r = **12.5%**.",
+    "The gap could be a disagreement about risk, not growth."
+   ]
+  },
+  {
+   "title": "Both wrong",
+   "body": [
+    "If growth is 3% and the rate 10.5%, value is $60 ÷ 7.5% = $800M, the same as the comps.",
+    "Several assumption pairs explain one price, so triangulate with evidence."
+   ]
+  },
+  {
+   "title": "Near-term",
+   "body": [
+    "If the DCF's early years are also optimistic, terminal fixes won't help.",
+    "Compare the forecast with history and analyst consensus, year by year."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "60/0.05",
+   1200
+  ],
+  [
+   "60/800",
+   0.075
+  ],
+  [
+   "(0.10-0.075)*100",
+   2.5
+  ],
+  [
+   "60/0.08",
+   750
+  ],
+  [
+   "60/0.07",
+   857.14
+  ],
+  [
+   "60/0.09",
+   666.67
+  ],
+  [
+   "60/0.08",
+   750
+  ],
+  [
+   "60/0.06",
+   1000
+  ],
+  [
+   "(0.05+0.075)*100",
+   12.5
+  ],
+  [
+   "60/0.075",
+   800
+  ]
+ ]
+}

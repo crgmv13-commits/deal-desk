@@ -1,0 +1,864 @@
+{
+ "id": "ib-val-016",
+ "title": "Discounts for private companies",
+ "question": "Public peers trade at 10 times EBITDA. You're valuing a small private company with $20 million of EBITDA. Would you use 10 times? What discounts or premiums might apply, and when is a private company worth more than a public one?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Private and smaller",
+    "sub": "Should it get the public multiple?",
+    "tags": [
+     "Peers 10×",
+     "EBITDA $20M"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "Public peers trade at 10 times EBITDA.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1"
+     ]
+    },
+    {
+     "say": "A small private company earns $20 million. Would you use 10 times?",
+     "show": [
+      "sub",
+      "tag2"
+     ],
+     "focus": [
+      "sub",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Naive",
+   "scene": {
+    "type": "formula",
+    "heading": "The naive answer",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "$20M × 10"
+     },
+     {
+      "id": "f2",
+      "text": "= $200M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The naive answer is $20 million times 10,",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "or $200 million. But is that right?",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why lower",
+   "scene": {
+    "type": "points",
+    "heading": "Reasons for a discount",
+    "items": [
+     [
+      "r1",
+      "Hard to sell",
+      "No public market."
+     ],
+     [
+      "r2",
+      "Smaller",
+      "More fragile, fewer customers."
+     ],
+     [
+      "r3",
+      "Key person",
+      "Depends on the owner."
+     ],
+     [
+      "r4",
+      "Less information",
+      "Weaker reporting."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "A private stake can't be sold on a market, so it is worth less.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Small firms are more fragile.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Many depend heavily on the owner.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "And their financial reports may be less reliable.",
+     "show": [
+      "r4"
+     ],
+     "focus": [
+      "r4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Apply",
+   "scene": {
+    "type": "table",
+    "heading": "Applying a discount",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Public-style value",
+       "$200M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Illiquidity discount 25%",
+       "−$50M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Value",
+       "$150M"
+      ]
+     }
+    ],
+    "head": [
+     "Step",
+     "Amount"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Rule of thumb, not a law"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A common shortcut is a discount for being hard to sell, often quoted near 20 to 30%."
+    },
+    {
+     "say": "Take 25%: $200 million falls by $50 million.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "The value becomes $150 million.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "This is a rule of thumb, not a law, so explain it.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Control",
+   "scene": {
+    "type": "compare",
+    "heading": "Are you buying control?",
+    "cards": [
+     {
+      "id": "m",
+      "title": "Small stake",
+      "big": "Discount",
+      "sub": "No say"
+     },
+     {
+      "id": "c",
+      "title": "Whole company",
+      "big": "Premium",
+      "sub": "Full control"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Know what is being valued"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Next, ask how much is being bought.",
+     "show": [
+      "m",
+      "c"
+     ]
+    },
+    {
+     "say": "A small minority stake deserves a discount for no control.",
+     "show": [
+      "m"
+     ],
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "A whole company comes with control, which can justify a premium.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "So the same company can be worth different amounts per share.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Owner",
+   "scene": {
+    "type": "table",
+    "heading": "Normalize the profit first",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Reported EBITDA",
+       "$20"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "+ Excess owner salary",
+       "$3"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "+ Personal expenses",
+       "$1"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Adjusted EBITDA",
+       "$24"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "$ millions"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Before any multiple, clean the profit."
+    },
+    {
+     "say": "Owners may pay themselves more than a hired manager would cost.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "Some personal spending may be in the business.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Adjusted, profit is $24 million.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Higher",
+   "scene": {
+    "type": "points",
+    "heading": "When private is worth more",
+    "items": [
+     [
+      "r1",
+      "Scarce asset",
+      "Few like it."
+     ],
+     [
+      "r2",
+      "Synergies",
+      "A buyer with cost savings."
+     ],
+     [
+      "r3",
+      "Lots of buyers",
+      "Funds hunting for deals."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "A private company can also sell for more than public peers."
+    },
+    {
+     "say": "When it is a rare asset.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "When a buyer expects big synergies.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Or when many buyers compete for it.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Method",
+   "scene": {
+    "type": "formula",
+    "heading": "Put it together",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "$24M × 10× = $240M"
+     },
+     {
+      "id": "f2",
+      "text": "25% discount: $180M"
+     },
+     {
+      "id": "f3",
+      "text": "Control premium on top, if buying all",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Combining the steps:"
+    },
+    {
+     "say": "$24 million at 10 times is $240 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Less 25% is $180 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "If you're buying control, argue for a premium on top.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Owner",
+   "scene": {
+    "type": "points",
+    "heading": "Ask about the owner",
+    "items": [
+     [
+      "r1",
+      "Do customers follow them?",
+      "Key-person risk."
+     ],
+     [
+      "r2",
+      "Is there a second in command?",
+      "Continuity."
+     ],
+     [
+      "r3",
+      "Will they stay?",
+      "Earnouts help."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Key-person risk deserves its own questions."
+    },
+    {
+     "say": "Do customers buy because of the owner?",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Is there someone who can take over?",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And will the owner stay through a handover? Buyers often tie part of the price to that.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Applying discounts blindly",
+      "Explain each one."
+     ],
+     [
+      "m2",
+      "Double counting risk",
+      "Peers and discount."
+     ],
+     [
+      "m3",
+      "Skipping normalization",
+      "Clean profit first."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, justify every discount.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not count the same risk twice.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, adjust owner items before applying a multiple.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Adjust",
+      "Clean the profit."
+     ],
+     [
+      "a2",
+      "Discount",
+      "Size and liquidity."
+     ],
+     [
+      "a3",
+      "Control",
+      "Premium if buying all."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I would normalize EBITDA first.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Then consider discounts for size, liquidity and dependence on the owner.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "If buying the whole company, a control premium may apply.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Not automatically 10×.** Normalize EBITDA (here $24M), then consider **discounts** for lack of marketability, size, concentration and key-person risk, and a **premium** if control or synergies are involved.",
+    "**Example:** $24M × 10 = $240M, less 25% = **$180M**, before any control premium."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine buying a small local business that runs smoothly only because its founder knows every customer. The same profit from a big, listed rival is safer and easier to sell. A sensible buyer pays less for the first, and explains why.",
+    "The interview point is judgment: name the adjustments, explain each and avoid counting one weakness twice.",
+    "Public multiples come from stakes that can be sold in seconds. A private company is a different asset: harder to sell, often smaller and often tied to its founder.",
+    "Discounts are judgments. Good valuers explain the reason and avoid stacking discounts that measure the same weakness twice.",
+    "Deal reality can differ from theory: in a hot market, buyers may pay full or higher multiples for good private firms."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Illiquidity discount",
+     "A reduction because a stake is hard to sell."
+    ],
+    [
+     "Control premium",
+     "Extra for the right to run the company."
+    ],
+    [
+     "Minority discount",
+     "Reduction for having no control."
+    ],
+    [
+     "Normalization",
+     "Adjusting profit to a typical, fair basis."
+    ],
+    [
+     "Key-person risk",
+     "Dependence on one individual."
+    ],
+    [
+     "Customer concentration",
+     "Reliance on few customers."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Normalize earnings.**",
+    "2. **Choose peers** close in size and type.",
+    "3. **Set discounts** with reasons.",
+    "4. **Decide control or minority.**",
+    "5. **Cross-check** with a DCF and private deals.",
+    "6. **Present a range.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "The same company under different views.",
+    "| View | Value |",
+    "| Public-style, unadjusted | $200M |",
+    "| Normalized, public-style | $240M |",
+    "| Minority stake basis (25% off) | $180M |",
+    "| Whole-company sale at 30% premium on $180M | $234M |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using the listed multiple without thought.**",
+    "- **Taking owner-adjusted profit at the seller's word.**",
+    "- **Applying both a size discount and a high discount rate for the same size.**",
+    "- **Forgetting debt and cash in the bridge.**",
+    "- **Treating rules of thumb as facts.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Normalize, discount with reasons, control.",
+    "\"I wouldn't just use 10 times. I'd adjust EBITDA for owner items, then consider a discount for illiquidity, smaller size and reliance on the owner, and a premium if the buyer gets control. I'd cross-check against private transactions.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Would you apply the same discount to a large private company?",
+     "A smaller one, if it is well run, widely known and could list its shares; size and saleability matter more than the legal form."
+    ],
+    [
+     "What is the order of the steps?",
+     "Normalize profit, choose the multiple, then apply discounts or premiums, then bridge to equity."
+    ],
+    [
+     "How big is an illiquidity discount?",
+     "It varies widely by study and situation; figures of about 20 to 30% are often quoted, so treat them as a starting point for judgment, not a rule."
+    ],
+    [
+     "Would a public buyer value a private target differently?",
+     "It may, since it can use its own lower cost of capital and add synergies."
+    ],
+    [
+     "What makes a private company more saleable?",
+     "Clean audited accounts, a management team beyond the founder and a broad customer base."
+    ],
+    [
+     "How does debt affect the discount?",
+     "It should be handled in the bridge to equity; extra financial risk may also raise the discount rate."
+    ],
+    [
+     "Why is illiquidity costly?",
+     "Holders cannot sell quickly, or only at a lower price, so they demand a higher return."
+    ],
+    [
+     "What would you check about key-person risk?",
+     "Whether customers and know-how stay if the owner leaves."
+    ],
+    [
+     "Does the discount apply in a full sale?",
+     "Less so: a buyer of the whole company can control the exit."
+    ],
+    [
+     "How do you adjust the DCF instead?",
+     "Raise the discount rate for size and specific risk, without also applying a separate discount for the same risk."
+    ],
+    [
+     "How would owners push back?",
+     "They may argue their pay is justified or that growth is strong. Ask for evidence."
+    ],
+    [
+     "What data supports private multiples?",
+     "Private transaction databases, though often incomplete."
+    ],
+    [
+     "What if it is a rare leader in a niche?",
+     "It may attract strong bids, pushing the multiple above peers."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Two lemonade stands earn the same.",
+  "One you could **sell to anyone tomorrow**. The other only your **neighbor** could buy.",
+  "You'd pay **less** for the second.",
+  "But if you got to run it all yourself, you might pay a bit **extra**."
+ ],
+ "deeper": [
+  {
+   "title": "Discount rate route",
+   "body": [
+    "Public cost of equity 10%. Add 3 points for size and illiquidity: 13%.",
+    "With next cash flow $15M growing 3%: at 10%, value $214M; at 13%, **$150M**."
+   ]
+  },
+  {
+   "title": "Double counting",
+   "body": [
+    "Using a small-company peer set and then a size discount counts size twice.",
+    "Decide whether peers already reflect smallness."
+   ]
+  },
+  {
+   "title": "Negotiation",
+   "body": [
+    "Seller asks 12× adjusted $24M = $288M. Buyer offers 9× $20M = $180M.",
+    "The gap of **$108M** is mostly about which EBITDA and which discount. Agreeing the facts often matters more than the multiple."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "20*10",
+   200
+  ],
+  [
+   "200*0.25",
+   50
+  ],
+  [
+   "200-50",
+   150
+  ],
+  [
+   "20+3+1",
+   24
+  ],
+  [
+   "24*10",
+   240
+  ],
+  [
+   "240*0.75",
+   180
+  ],
+  [
+   "180*1.3",
+   234
+  ],
+  [
+   "15/0.07",
+   214.29
+  ],
+  [
+   "15/0.10",
+   150
+  ],
+  [
+   "12*24",
+   288
+  ],
+  [
+   "9*20",
+   180
+  ],
+  [
+   "288-180",
+   108
+  ]
+ ]
+}

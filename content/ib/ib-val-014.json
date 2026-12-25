@@ -1,0 +1,879 @@
+{
+ "id": "ib-val-014",
+ "title": "Sum of the parts",
+ "question": "A company has three divisions: software earning $50 million of EBITDA, hardware earning $80 million and services earning $40 million. Peers trade at 16, 7 and 10 times respectively. Head office costs $10 million a year, and net debt is $300 million. What is it worth per share with 40 million shares, and why might the market value it lower?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Three businesses in one",
+    "sub": "Value each part separately",
+    "tags": [
+     "Software $50M",
+     "Hardware $80M",
+     "Services $40M"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "A company has three divisions, each with its own peer multiple.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    },
+    {
+     "say": "Head office costs $10 million, net debt is $300 million and there are 40 million shares.",
+     "show": [
+      "sub"
+     ],
+     "focus": [
+      "sub"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "points",
+    "heading": "Why not one multiple?",
+    "items": [
+     [
+      "r1",
+      "Different growth",
+      "Software grows faster."
+     ],
+     [
+      "r2",
+      "Different risk",
+      "Hardware swings with the economy."
+     ],
+     [
+      "r3",
+      "Different peers",
+      "Each has its own."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "A single blended multiple would fit none of the three."
+    },
+    {
+     "say": "Software grows faster.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Hardware rises and falls with the economy.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "So each division is valued against its own peers, and the results are added.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Values",
+   "scene": {
+    "type": "table",
+    "heading": "Each division, $ millions",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Software",
+       "$50",
+       "16×",
+       "$800"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Hardware",
+       "$80",
+       "7×",
+       "$560"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Services",
+       "$40",
+       "10×",
+       "$400"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Total",
+       "$170",
+       "",
+       "$1,760"
+      ]
+     }
+    ],
+    "head": [
+     "Division",
+     "EBITDA",
+     "Multiple",
+     "Value"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Software: $50 million times 16 is $800 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Hardware: $80 million times 7 is $560.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Services: $40 million times 10 is $400.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Together, $1,760 million.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Overhead",
+   "scene": {
+    "type": "formula",
+    "heading": "Take off head office",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Head office costs $10M a year"
+     },
+     {
+      "id": "f2",
+      "text": "At 10 times: −$100M"
+     },
+     {
+      "id": "f3",
+      "text": "Enterprise value = $1,660M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The divisions don't carry the cost of head office.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Capitalize it at a multiple, say 10 times, which removes $100 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Enterprise value is $1,660 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Share",
+   "scene": {
+    "type": "table",
+    "heading": "To a price per share",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Enterprise value",
+       "$1,660"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "− Net debt",
+       "−$300"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Equity value",
+       "$1,360"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "÷ 40M shares",
+       "$34.00"
+      ]
+     }
+    ],
+    "head": [
+     "Step",
+     "$ millions"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Subtract $300 million of net debt.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "Equity is $1,360 million.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Over 40 million shares, that is $34 a share.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Blend",
+   "scene": {
+    "type": "compare",
+    "heading": "One multiple instead?",
+    "cards": [
+     {
+      "id": "s",
+      "title": "Sum of parts",
+      "big": "$1,660M",
+      "sub": "Own multiple each"
+     },
+     {
+      "id": "b",
+      "title": "Blended 8×",
+      "big": "$1,360M",
+      "sub": "$170M × 8"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "The method changes the answer"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Compare with a single multiple of 8 times.",
+     "show": [
+      "s",
+      "b"
+     ]
+    },
+    {
+     "say": "That would give $1,360 million, far below the $1,660.",
+     "show": [
+      "b",
+      "s"
+     ],
+     "focus": [
+      "b",
+      "s"
+     ]
+    },
+    {
+     "say": "The high growth of software gets lost in the average.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Discount",
+   "scene": {
+    "type": "points",
+    "heading": "Why the market may pay less",
+    "items": [
+     [
+      "r1",
+      "Conglomerate discount",
+      "Harder to analyze."
+     ],
+     [
+      "r2",
+      "Capital allocation",
+      "Cash may go to weak units."
+     ],
+     [
+      "r3",
+      "Tax and costs",
+      "Separating is not free."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "The market often values conglomerates below the sum of their parts."
+    },
+    {
+     "say": "Investors find them harder to judge.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Profits from a strong unit may fund a weak one.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And splitting up would cost money and possibly tax.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Spin",
+   "scene": {
+    "type": "formula",
+    "heading": "Is breaking it up worth it?",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Gap: $34 modeled vs $28 market"
+     },
+     {
+      "id": "f2",
+      "text": "$6 × 40M shares = $240M"
+     },
+     {
+      "id": "f3",
+      "text": "Subtract separation costs and taxes",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Suppose shares trade at $28, not $34.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "That gap is $240 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "A split is only worth it if the costs and taxes are smaller than what investors would pay up.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Sense",
+   "scene": {
+    "type": "compare",
+    "heading": "A change in one multiple",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Software at 16×",
+      "big": "$34.00",
+      "sub": "Per share"
+     },
+     {
+      "id": "b",
+      "title": "Software at 14×",
+      "big": "$31.50",
+      "sub": "Per share"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "The fastest grower matters most"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Test the biggest lever.",
+     "show": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "At 16 times for software, the share is worth $34.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At 14 times, it falls to $31.50.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "So spend your effort on the peer set for the fastest growing part.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Forgetting head office",
+      "Deduct it."
+     ],
+     [
+      "m2",
+      "Using one multiple",
+      "Each unit its own."
+     ],
+     [
+      "m3",
+      "Ignoring friction",
+      "Separation has a cost."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not forget central costs.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not use one multiple for very different businesses.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, the sum of parts is not automatically reachable.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Method",
+      "Value each division."
+     ],
+     [
+      "a2",
+      "Adjust",
+      "Overhead and net debt."
+     ],
+     [
+      "a3",
+      "Answer",
+      "$34 a share."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I value each division with its own peers and add them.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "I deduct head office costs and net debt.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "That gives $34 a share, though the market may discount it.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Divisions:** $800M + $560M + $400M = $1,760M. **Less head office** ($10M × 10 = $100M): EV **$1,660M**. **Less net debt** $300M: equity $1,360M, or **$34 a share**.",
+    "**Why lower in the market:** conglomerate discount, weak capital allocation, limited analyst attention, taxes and costs of separation, and lost shared benefits."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Picture a family with a bakery, a bike shop and a small software side business. Asking what the family business is worth with one price per dollar of profit would make no sense; each trade has its own going rate. You would price each, then subtract what the shared office costs.",
+    "The interviewer is checking that you see why one company can deserve several multiples, and that you can finish the job through to a share price.",
+    "A sum-of-the-parts treats a company as a portfolio of businesses. It reveals where value sits, and whether the whole is worth less than the pieces.",
+    "It is popular with activists and boards considering a sale or spin-off, because it shows what might be unlocked.",
+    "It depends heavily on picking the right peers and on estimating each division's profit fairly, especially shared costs."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Sum of the parts",
+     "Valuing divisions separately and adding them."
+    ],
+    [
+     "Conglomerate",
+     "A company with several unrelated businesses."
+    ],
+    [
+     "Conglomerate discount",
+     "Market value below the sum of the parts."
+    ],
+    [
+     "Unallocated costs",
+     "Head office costs not assigned to divisions."
+    ],
+    [
+     "Spin-off",
+     "Making a division into a separate public company."
+    ],
+    [
+     "Segment reporting",
+     "Disclosure of results by division."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Find segment data** in filings.",
+    "2. **Pick peers** for each segment.",
+    "3. **Apply multiples** to each.",
+    "4. **Deduct central costs.**",
+    "5. **Adjust for net debt and other claims.**",
+    "6. **Compare with the market price.**",
+    "7. **Consider friction** before recommending a split."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Sensitivity: software at 14× instead of 16×.",
+    "| | 16× | 14× |",
+    "| Software | $800M | $700M |",
+    "| Equity | $1,360M | $1,260M |",
+    "| Per share | $34.00 | $31.50 |",
+    "A small change in the high-multiple unit moves the result."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Ignoring shared services** between divisions.",
+    "- **Applying a premium multiple without evidence.**",
+    "- **Forgetting debt assigned to particular units.**",
+    "- **Assuming a spin-off is free.**",
+    "- **Using EBITDA for a unit where it is not the usual measure.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Parts, overhead, bridge, discount.",
+    "\"I'd value each segment against its own peers, add them, deduct the capitalized head office cost and then net debt to reach equity. Here that's about $34 a share. If the market trades below that, it might reflect a conglomerate discount, and a split would only help if the value beats the separation costs.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Where would you find the division profits?",
+     "In the segment note of the annual report, which shows revenue and a profit measure for each segment."
+    ],
+    [
+     "What if a division has losses?",
+     "Value it on revenue or a future profit, or note that it could be closed, and be careful: a negative multiple is meaningless."
+    ],
+    [
+     "How would an activist use this analysis?",
+     "To argue that selling or spinning off a division would unlock value, by showing the sum of parts above the market price."
+    ],
+    [
+     "What is a tracking stock?",
+     "A share that follows one division's results without separating it legally. It is one way to show a unit's value."
+    ],
+    [
+     "How do you handle shared costs?",
+     "Estimate what each unit would need on its own, and keep the rest as a central cost."
+    ],
+    [
+     "Which method suits a financial arm inside an industrial company?",
+     "Price to book for the financial unit, since it is like a lender."
+    ],
+    [
+     "Would you use a DCF for a division?",
+     "Yes, if you have its cash flows. It helps where peers are poor."
+    ],
+    [
+     "What can make the sum of parts overstate value?",
+     "Optimistic peers, lost synergies and ignored taxes."
+    ],
+    [
+     "How do you treat minority stakes?",
+     "Value them separately and add them."
+    ],
+    [
+     "Why might a conglomerate trade at a premium?",
+     "If management allocates capital very well or the units support each other."
+    ],
+    [
+     "The market price is $40, above $34. What then?",
+     "Investors may expect more growth or believe the parts are worth more; revisit assumptions."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A shop sells **toys, books and candy**.",
+  "Each kind earns different money and people would pay differently for each.",
+  "Price each shelf on its own, add them up.",
+  "Then take away what the manager's office costs."
+ ],
+ "deeper": [
+  {
+   "title": "Breaking a unit out",
+   "body": [
+    "If separated, software might need $8M of its own overhead, lowering EBITDA to $42M: at 16×, **$672M**.",
+    "The stand-alone value is lower than it looked."
+   ]
+  },
+  {
+   "title": "Tax",
+   "body": [
+    "A sale of a unit at a gain can be taxed. A $300M gain at 25% costs $75M.",
+    "A spin-off can sometimes avoid this if it meets strict rules; check with tax experts."
+   ]
+  },
+  {
+   "title": "Holding discount",
+   "body": [
+    "A company whose parts are worth $1,760M trading at $1,500M has a **14.8%** discount.",
+    "Activists may push for change; boards weigh it against benefits of staying whole."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "50*16",
+   800
+  ],
+  [
+   "80*7",
+   560
+  ],
+  [
+   "40*10",
+   400
+  ],
+  [
+   "800+560+400",
+   1760
+  ],
+  [
+   "1760-10*10",
+   1660
+  ],
+  [
+   "1660-300",
+   1360
+  ],
+  [
+   "1360/40",
+   34
+  ],
+  [
+   "170*8",
+   1360
+  ],
+  [
+   "(34-28)*40",
+   240
+  ],
+  [
+   "700+560+400-100-300",
+   1260
+  ],
+  [
+   "1260/40",
+   31.5
+  ],
+  [
+   "42*16",
+   672
+  ],
+  [
+   "300*0.25",
+   75
+  ],
+  [
+   "(1760-1500)/1760*100",
+   14.77
+  ]
+ ]
+}

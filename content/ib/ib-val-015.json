@@ -1,0 +1,913 @@
+{
+ "id": "ib-val-015",
+ "title": "Valuing banks",
+ "question": "Why do banks use price-to-book rather than EV/EBITDA? A bank earns a 15% return on equity, its shareholders require 10% and it grows 3% a year. Book value is $1,000 million. What price-to-book multiple would you expect?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Why banks differ",
+    "sub": "Price to book and return on equity",
+    "tags": [
+     "ROE 15%",
+     "Cost 10%",
+     "Growth 3%"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Why do banks use price to book instead of EV to EBITDA?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "A bank earns 15% on equity, shareholders require 10% and growth is 3%.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Different",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "person",
+      "label": "Depositors and lenders",
+      "sub": "Money comes in"
+     },
+     {
+      "arrow": "a1",
+      "label": "lent out as"
+     },
+     {
+      "node": "b",
+      "icon": "building",
+      "label": "The bank",
+      "sub": "Loans are the product"
+     },
+     {
+      "arrow": "a2",
+      "label": "earns"
+     },
+     {
+      "node": "c",
+      "icon": "money",
+      "label": "Interest spread",
+      "sub": "Its revenue"
+     }
+    ],
+    "heading": "Money is the raw material"
+   },
+   "steps": [
+    {
+     "say": "For a bank, borrowing is not just financing. It is the raw material.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Money comes in as deposits and goes out as loans.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "The gap between the interest earned and paid is its core income.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "So",
+   "scene": {
+    "type": "compare",
+    "heading": "Which measures work?",
+    "cards": [
+     {
+      "id": "e",
+      "title": "EV ÷ EBITDA",
+      "big": "Breaks",
+      "sub": "Interest is core, not financing"
+     },
+     {
+      "id": "p",
+      "title": "Price ÷ book",
+      "big": "Works",
+      "sub": "Equity is the key resource"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Also price to earnings"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "So enterprise value and EBITDA stop making sense.",
+     "show": [
+      "e",
+      "p"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "Instead, look at equity, either book value or earnings.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "Price to earnings is used too.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Spread",
+   "scene": {
+    "type": "formula",
+    "heading": "Return above the cost",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Price ÷ book = (ROE − g) ÷ (r − g)"
+     },
+     {
+      "id": "f2",
+      "text": "(15% − 3%) ÷ (10% − 3%)"
+     },
+     {
+      "id": "f3",
+      "text": "= 12 ÷ 7 = 1.71 times",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A neat formula links them.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Return on equity minus growth, over the required return minus growth.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "15 minus 3, divided by 10 minus 3.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "That is about 1.71 times book.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "table",
+    "heading": "Value of the bank",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Book equity",
+       "$1,000M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Price to book",
+       "1.71×"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Value of equity",
+       "$1,714M"
+      ]
+     }
+    ],
+    "head": [
+     "Line",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Multiply book value of $1,000 million",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "by 1.71.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "The equity is worth about $1,714 million.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Test",
+   "scene": {
+    "type": "table",
+    "heading": "Different returns",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "8%",
+       "0.71×"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "10%",
+       "1.00×"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "15%",
+       "1.71×"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "20%",
+       "2.43×"
+      ]
+     }
+    ],
+    "head": [
+     "ROE",
+     "Price ÷ book"
+    ]
+   },
+   "steps": [
+    {
+     "say": "See how return on equity drives it."
+    },
+    {
+     "say": "Earning less than the required 10% means a price below book.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Earning exactly 10% means a price equal to book.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Above that, the bank is worth more than its book.",
+     "show": [
+      "c",
+      "d"
+     ],
+     "focus": [
+      "c",
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Watch",
+   "scene": {
+    "type": "points",
+    "heading": "Look behind the number",
+    "items": [
+     [
+      "r1",
+      "Loan quality",
+      "Bad loans erase equity."
+     ],
+     [
+      "r2",
+      "Capital rules",
+      "Regulators require a cushion."
+     ],
+     [
+      "r3",
+      "Tangible book",
+      "Remove goodwill."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Two banks with the same return can differ in safety."
+    },
+    {
+     "say": "Bad loans can wipe out book equity.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Regulators require capital, which limits growth and dividends.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Analysts often use tangible book value, leaving out goodwill.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Also",
+   "scene": {
+    "type": "compare",
+    "heading": "Other methods",
+    "cards": [
+     {
+      "id": "d",
+      "title": "Dividend discount",
+      "big": "Common",
+      "sub": "Value the payouts"
+     },
+     {
+      "id": "e",
+      "title": "Excess return",
+      "big": "Common",
+      "sub": "Book plus returns above cost"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Cash flow to equity, not enterprise"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Banks are also valued on dividends.",
+     "show": [
+      "d",
+      "e"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Or on excess return: book value plus the value of earning more than the cost of equity.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "All of these look at cash to shareholders.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Check",
+   "scene": {
+    "type": "table",
+    "heading": "The dividend route agrees",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Earnings: 15% of $1,000M",
+       "$150M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Keep to grow 3%: 20%",
+       "$30M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Dividend",
+       "$120M"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "$120M ÷ (10% − 3%)",
+       "$1,714M"
+      ]
+     }
+    ],
+    "head": [
+     "Line",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is a check using dividends."
+    },
+    {
+     "say": "Earnings are $150 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "To grow 3% at a 15% return, the bank must keep 20% of it.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "It can pay out $120 million.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Discounted, that is the same $1,714 million.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Using EBITDA",
+      "Meaningless for banks."
+     ],
+     [
+      "m2",
+      "Forgetting the growth limit",
+      "Capital constrains."
+     ],
+     [
+      "m3",
+      "Ignoring risk",
+      "High return may mean high risk."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not use EBITDA for a bank.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, growth needs capital, so it is not free.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, a high return on equity can reflect risky lending.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Why",
+      "Interest is operations."
+     ],
+     [
+      "a2",
+      "Formula",
+      "(ROE − g) ÷ (r − g)."
+     ],
+     [
+      "a3",
+      "Answer",
+      "About 1.7×."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "For banks, interest is part of operations, so EV measures break down.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Price to book depends on return on equity against the cost of equity.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Here that is about 1.71 times, or $1.7 billion.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Banks use equity measures** because borrowing and lending are their business, so enterprise value and EBITDA don't separate operations from financing.",
+    "**Price to book** = (15% − 3%) ÷ (10% − 3%) = **1.71×**, about **$1,714M** of equity on $1,000M of book."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of two banks each with a dollar of owners' money. One earns fifteen cents on it each year, the other eight cents, and owners want ten. You would gladly pay more than a dollar for the first and less for the second. Price to book just expresses that.",
+    "Interviewers ask this to see that you know valuation tools depend on how a business makes money, not just on a list of ratios.",
+    "A bank is a machine for turning equity into earnings through borrowed money, under strict capital rules. What shareholders care about is the return on their equity compared with what they require.",
+    "Book value is more meaningful for banks than for most companies, since many of their assets are financial and carried near fair value, though not all.",
+    "The formula is a shortcut that assumes a steady return and growth; real banks face cycles."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Book value",
+     "Equity on the balance sheet."
+    ],
+    [
+     "Tangible book value",
+     "Book value without goodwill and other intangibles."
+    ],
+    [
+     "Return on equity",
+     "Net income ÷ equity."
+    ],
+    [
+     "Cost of equity",
+     "Return shareholders require."
+    ],
+    [
+     "Net interest margin",
+     "Interest earned less interest paid, relative to earning assets."
+    ],
+    [
+     "Capital ratio",
+     "Capital compared with risk-weighted assets."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Judge sustainable return on equity.**",
+    "2. **Estimate cost of equity** from risk.",
+    "3. **Pick a realistic growth rate.**",
+    "4. **Apply the formula** or discount dividends.",
+    "5. **Check loan quality and capital.**",
+    "6. **Compare with peers** on price to tangible book and P/E."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Growth and return check: with 3% growth and 15% ROE, what share of earnings can be paid out?",
+    "| | Value |",
+    "| Reinvestment share: g ÷ ROE | 20% |",
+    "| Payout share | 80% |",
+    "| Earnings: 15% × $1,000M | $150M |",
+    "| Dividend | $120M |",
+    "| Next dividend × (1+g): $123.6M | |",
+    "| Value: $120M ÷ (10% − 3%) | $1,714M |",
+    "The dividend discount model gives the same answer."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Ignoring regulation on capital.**",
+    "- **Taking a peak-year return as sustainable.**",
+    "- **Using enterprise value.**",
+    "- **Forgetting goodwill in book value.**",
+    "- **Comparing banks with very different risk without adjustment.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Why different, formula, caveats.",
+    "\"Interest is a bank's core business, so I value the equity directly, using price to book and price to earnings. With a 15% return, a 10% cost of equity and 3% growth, price to book is about 1.7. I'd also check asset quality and capital.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you summarize bank valuation in one line?",
+     "Price a bank on its equity, according to how far its return on that equity exceeds what shareholders require."
+    ],
+    [
+     "What return would justify twice book value here?",
+     "Solve (ROE − 3%) ÷ 7% = 2, so ROE = 17%."
+    ],
+    [
+     "Why is leverage so important for banks?",
+     "A small loss on loans is large compared with the thin layer of equity, so risk rises quickly with leverage."
+    ],
+    [
+     "How does a dividend cut affect value?",
+     "It lowers cash to owners now and may signal trouble, though keeping capital can protect the bank."
+    ],
+    [
+     "What does a price below book suggest?",
+     "That investors expect returns below the cost of equity or doubt the asset values."
+    ],
+    [
+     "Why does price to book equal 1 when ROE equals cost of equity?",
+     "The bank earns just what shareholders require, so it creates no extra value beyond its book."
+    ],
+    [
+     "What happens if interest rates fall sharply?",
+     "Lending margins often come under pressure, which can lower return on equity, though effects vary."
+    ],
+    [
+     "Why use tangible book?",
+     "Goodwill can't absorb losses the way cash and capital can."
+    ],
+    [
+     "Would you use EBIT?",
+     "No, because interest is central to operating results."
+    ],
+    [
+     "How would loan losses change the value?",
+     "They reduce earnings and equity and can push ROE below the cost of equity."
+    ],
+    [
+     "Which insurers measures are similar?",
+     "Insurers are often valued on price to book and return on equity too."
+    ],
+    [
+     "If growth is 0%, what multiple?",
+     "15 ÷ 10 = 1.5×."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A bank is like a friend who **borrows coins** from some and **lends** to others, keeping the difference.",
+  "You judge them by how much they earn on **their own** money.",
+  "Earning **15 cents** per dollar when you'd expect 10 is good.",
+  "So you'd pay more than a dollar for each dollar of their own money."
+ ],
+ "deeper": [
+  {
+   "title": "Excess return",
+   "body": [
+    "Excess return = (15% − 10%) × $1,000M = $50M a year, growing 3%.",
+    "Value = $1,000M + $50M ÷ 7% = $1,000M + **$714M** = $1,714M, matching the formula."
+   ]
+  },
+  {
+   "title": "Capital rules",
+   "body": [
+    "A required cushion limits lending. If a bank must hold more capital, ROE falls unless margins rise.",
+    "With the same $150M of profit on $1,200M of equity, ROE drops from 15% to **12.5%**."
+   ]
+  },
+  {
+   "title": "Loan losses",
+   "body": [
+    "A $100M loss after tax cuts book value from $1,000M to $900M and ROE if earnings stay low.",
+    "At 1.71× on the new book, value would be about $1,540M, before any change in outlook."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "(15-3)/(10-3)",
+   1.714
+  ],
+  [
+   "1000*12/7",
+   1714.29
+  ],
+  [
+   "(8-3)/(10-3)",
+   0.714
+  ],
+  [
+   "(10-3)/(10-3)",
+   1
+  ],
+  [
+   "(20-3)/(10-3)",
+   2.429
+  ],
+  [
+   "3/15*100",
+   20
+  ],
+  [
+   "0.15*1000",
+   150
+  ],
+  [
+   "0.8*150",
+   120
+  ],
+  [
+   "120*1.03",
+   123.6
+  ],
+  [
+   "120/0.07",
+   1714.29
+  ],
+  [
+   "0.05*1000",
+   50
+  ],
+  [
+   "1000+50/0.07",
+   1714.29
+  ],
+  [
+   "150/1200*100",
+   12.5
+  ],
+  [
+   "900*12/7",
+   1542.86
+  ],
+  [
+   "15/10",
+   1.5
+  ]
+ ]
+}

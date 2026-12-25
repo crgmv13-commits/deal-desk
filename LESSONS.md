@@ -112,11 +112,11 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [x] 11 B EV/EBITDA vs. EV/EBIT vs. P/E
 - [x] 12 A valuing a company with no profits
 - [x] 13 B the football field chart
-- [ ] 14 A sum-of-the-parts
-- [ ] 15 A valuing banks (price to book and return on equity)
-- [ ] 16 A discounts for private companies
-- [ ] 17 A adjusting EBITDA before using multiples
-- [ ] 18 A when comps and DCF disagree
+- [x] 14 A sum-of-the-parts
+- [x] 15 A valuing banks (price to book and return on equity)
+- [x] 16 A discounts for private companies
+- [x] 17 A adjusting EBITDA before using multiples
+- [x] 18 A when comps and DCF disagree
 
 ### DCF (key dcf)
 - [x] 1 B walking through a DCF

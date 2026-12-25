@@ -1,0 +1,913 @@
+{
+ "id": "ib-val-017",
+ "title": "Adjusting EBITDA",
+ "question": "Reported EBITDA is $100 million. It includes a $10 million restructuring charge, a $5 million lawsuit cost, an $8 million gain on selling land and a $3 million yearly fee to a departing founder that will end. What is adjusted EBITDA, and which adjustments would you question?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Clean the profit",
+    "sub": "Reported versus adjusted",
+    "tags": [
+     "Reported $100M",
+     "One-offs inside"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Reported EBITDA is $100 million, but it has unusual items inside.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "What is adjusted EBITDA, and which changes would you question?",
+     "show": [
+      "sub"
+     ],
+     "focus": [
+      "sub"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "money",
+      "label": "Reported profit",
+      "sub": "Includes odd events"
+     },
+     {
+      "arrow": "a1",
+      "label": "adjust for"
+     },
+     {
+      "node": "b",
+      "icon": "cross",
+      "label": "One-off items",
+      "sub": "Not repeated"
+     },
+     {
+      "arrow": "a2",
+      "label": "to get"
+     },
+     {
+      "node": "c",
+      "icon": "check",
+      "label": "Normal earnings",
+      "sub": "What a buyer can expect"
+     }
+    ],
+    "heading": "Why adjust?"
+   },
+   "steps": [
+    {
+     "say": "Buyers pay for future earnings, so they want the normal level.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Unusual items get removed.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "The result is called adjusted EBITDA.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Add",
+   "scene": {
+    "type": "table",
+    "heading": "Start and add back costs",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Reported EBITDA",
+       "$100"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "+ Restructuring",
+       "$10"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "+ Lawsuit",
+       "$5"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "+ Founder fee that ends",
+       "$3"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Subtotal",
+       "$118"
+      ]
+     }
+    ],
+    "head": [
+     "Item",
+     "$ millions"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Add back costs that will not recur."
+    },
+    {
+     "say": "Restructuring, $10 million.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "A lawsuit, $5 million.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "The founder's fee that stops, $3 million.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Subtotal, $118 million.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Subtract",
+   "scene": {
+    "type": "formula",
+    "heading": "Remove one-off gains",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Gain on land sale: $8M"
+     },
+     {
+      "id": "f2",
+      "text": "$118M − $8M"
+     },
+     {
+      "id": "f3",
+      "text": "Adjusted EBITDA = $110M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Adjusting works both ways. The land sale gain of $8 million is not normal.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Take it off.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Adjusted EBITDA is $110 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "table",
+    "heading": "At 8 times",
+    "rows": [
+     {
+      "id": "r",
+      "cells": [
+       "Reported $100M",
+       "$800M"
+      ]
+     },
+     {
+      "id": "a",
+      "cells": [
+       "Adjusted $110M",
+       "$880M"
+      ]
+     }
+    ],
+    "head": [
+     "EBITDA basis",
+     "Value"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why does it matter so much?"
+    },
+    {
+     "say": "At 8 times, the reported figure gives $800 million.",
+     "show": [
+      "r"
+     ],
+     "focus": [
+      "r"
+     ]
+    },
+    {
+     "say": "The adjusted one gives $880 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Every dollar of adjustment is worth eight."
+    }
+   ]
+  },
+  {
+   "chapter": "Doubt",
+   "scene": {
+    "type": "points",
+    "heading": "Question these",
+    "items": [
+     [
+      "r1",
+      "Recurring 'one-offs'",
+      "Restructuring every year."
+     ],
+     [
+      "r2",
+      "Promised savings",
+      "Not yet achieved."
+     ],
+     [
+      "r3",
+      "Stock pay",
+      "A real cost."
+     ],
+     [
+      "r4",
+      "Only add-backs",
+      "Where are the gains?"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Be skeptical."
+    },
+    {
+     "say": "A restructuring charge every year is not one-off.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Savings not yet achieved should not be counted as earned.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Adding back stock pay hides a real cost.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "And if every adjustment only raises profit, ask why.",
+     "show": [
+      "r4"
+     ],
+     "focus": [
+      "r4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Test",
+   "scene": {
+    "type": "table",
+    "heading": "A history test, restructuring",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "2023",
+       "$8M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "2024",
+       "$11M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "2025",
+       "$10M"
+      ]
+     }
+    ],
+    "head": [
+     "Year",
+     "Charge"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Check the history."
+    },
+    {
+     "say": "Charges of $8, $11 and $10 million in three years",
+     "show": [
+      "a",
+      "b",
+      "c"
+     ],
+     "focus": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "are a normal cost of running this business."
+    }
+   ]
+  },
+  {
+   "chapter": "Same",
+   "scene": {
+    "type": "points",
+    "heading": "Apply to peers too",
+    "items": [
+     [
+      "r1",
+      "Same rules",
+      "All companies alike."
+     ],
+     [
+      "r2",
+      "Disclose",
+      "List each item."
+     ],
+     [
+      "r3",
+      "Match the price",
+      "Adjusted to adjusted."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Comparisons only work if every company is adjusted the same way."
+    },
+    {
+     "say": "Use the same rules.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "List what you changed.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And never divide an adjusted value by an unadjusted profit.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Cash",
+   "scene": {
+    "type": "table",
+    "heading": "Check it against cash",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Adjusted EBITDA",
+       "$110"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "− Capital spending",
+       "−$40"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "− Tax",
+       "−$15"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "− Working capital rise",
+       "−$20"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Cash",
+       "$35"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "$ millions"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Always check adjusted profit against cash.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Take off capital spending, tax and working capital.",
+     "show": [
+      "b",
+      "c",
+      "d"
+     ],
+     "focus": [
+      "b",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "say": "Only $35 million is left.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "A big gap between adjusted profit and cash deserves an explanation."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Only adding back",
+      "Remove gains too."
+     ],
+     [
+      "m2",
+      "Trusting management's list",
+      "Test it."
+     ],
+     [
+      "m3",
+      "Forgetting cash",
+      "Adjusted is not cash."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, remove one-off gains as well as costs.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, test management's list.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, adjusted EBITDA is not cash.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Method",
+      "Add back, subtract."
+     ],
+     [
+      "a2",
+      "Number",
+      "$110M."
+     ],
+     [
+      "a3",
+      "Test",
+      "History and peers."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I add back non-recurring costs and remove non-recurring gains.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here that gives $110 million.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "I test items against history and apply the same rules to peers.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Adjusted EBITDA** = $100 + $10 + $5 + $3 − $8 = **$110M**.",
+    "**Question:** restructuring if it recurs; savings not yet achieved; stock-based pay add-backs; any adjustment with no evidence. Remove gains as well as add back costs."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Picture selling a house and telling buyers that the leak last year does not count because it was unusual. A sensible buyer asks whether the roof has leaked before. Adjustments are the same: they must survive questions.",
+    "Because price is a multiple of this figure, every accepted adjustment is money, which is why both sides argue hard over them.",
+    "Profit used for valuation should represent what the business can repeatedly earn. Adjustments try to get there, but they are also where sellers can dress up results.",
+    "In many sale processes, a quality-of-earnings report from accountants examines these items. Buyers and lenders often accept only some of them.",
+    "Since price is often a multiple of adjusted EBITDA, small arguments move large sums."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Adjusted EBITDA",
+     "EBITDA after removing items seen as unusual."
+    ],
+    [
+     "Normalization",
+     "Restating profit to a typical level."
+    ],
+    [
+     "Non-recurring",
+     "Not expected to happen again."
+    ],
+    [
+     "Pro forma",
+     "Shown as if a change had already occurred."
+    ],
+    [
+     "Quality of earnings",
+     "A review of how reliable and repeatable profit is."
+    ],
+    [
+     "Run-rate savings",
+     "Savings expected once fully in place."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Start with reported EBITDA.**",
+    "2. **List unusual items** from the notes.",
+    "3. **Test each** against history.",
+    "4. **Add back costs; remove gains.**",
+    "5. **Compare** to the cash flow.",
+    "6. **Disclose** every change.",
+    "7. **Apply the same rules** to peers."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "A stricter buyer's version.",
+    "| Item | Seller | Buyer |",
+    "| Reported | $100M | $100M |",
+    "| Restructuring | +$10M | $0 |",
+    "| Lawsuit | +$5M | +$5M |",
+    "| Founder fee | +$3M | +$3M |",
+    "| Land gain | −$8M | −$8M |",
+    "| Adjusted | $110M | $100M |",
+    "The dispute is worth $80M at 8×."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Treating recurring costs as one-off.**",
+    "- **Adding back costs of normal growth.**",
+    "- **Counting expected synergies as current earnings.**",
+    "- **Changing definitions between years.**",
+    "- **Using adjusted EBITDA to measure cash.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Arithmetic, then judgment.",
+    "\"I'd add back non-recurring costs and remove one-off gains, giving $110 million here. But I'd check history: if restructuring shows up every year, it's recurring. I'd apply the same rules to comparables, and remember adjusted EBITDA is not cash.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is pro forma adjustment for an acquisition?",
+     "Adding the acquired business's profit for the full year, as if owned all year, so the figure reflects today's company."
+    ],
+    [
+     "Why can a lender's definition differ from a buyer's?",
+     "Each has its own risk: a lender wants cash to pay interest, a buyer wants future earnings."
+    ],
+    [
+     "How would you answer a seller who says all items are one-time?",
+     "Ask for the history and evidence, and accept only what is supported."
+    ],
+    [
+     "What is a normal owner salary?",
+     "What it would cost to hire a capable manager to do the same job."
+    ],
+    [
+     "Would you add back a failed product launch?",
+     "Rarely. Launches are part of running a business, and failures recur."
+    ],
+    [
+     "How do you treat costs of being a new public company?",
+     "They recur, so they belong in normal earnings, not as a one-off."
+    ],
+    [
+     "What would a lender accept?",
+     "Loan agreements define EBITDA in detail and often cap add-backs."
+    ],
+    [
+     "Why compare adjustments across years?",
+     "If the same type appears each year, it is part of normal business."
+    ],
+    [
+     "Why do lenders care?",
+     "Loan limits are often set as a multiple of EBITDA, so add-backs can raise how much a company may borrow."
+    ],
+    [
+     "Is a CEO's severance a fair add-back?",
+     "Often yes, if it is clearly one time."
+    ],
+    [
+     "What about a new contract won last month?",
+     "Pro forma revenue from it is speculative; most buyers won't count it in full."
+    ],
+    [
+     "How does adjustment affect multiple analysis?",
+     "If peers' figures aren't adjusted the same way, the comparison is distorted."
+    ],
+    [
+     "Is rent an add-back?",
+     "No. It is an ongoing cost, unless moving to a pre-rent measure consistently."
+    ],
+    [
+     "Why check cash flow?",
+     "If adjusted profit rises but cash does not, something is wrong."
+    ],
+    [
+     "The seller refuses to give history. What do you do?",
+     "Discount unsupported add-backs or walk away."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You earned **$100**, but that includes **$8** from selling an old toy, which won't happen again.",
+  "It also has **$10** you spent fixing a broken window, also unusual.",
+  "Your **normal** earnings are $100 − $8 + $10 = **$102**.",
+  "That's what a friend should expect next time."
+ ],
+ "deeper": [
+  {
+   "title": "Value at stake",
+   "body": [
+    "A $10M dispute at 10× is **$100M** of price.",
+    "That is why quality-of-earnings work is a big part of deal diligence."
+   ]
+  },
+  {
+   "title": "Run-rate synergy",
+   "body": [
+    "A seller shows $12M of savings from a new system still being built.",
+    "If only $6M is likely, at 8× the difference is **$48M** of value."
+   ]
+  },
+  {
+   "title": "Cash check",
+   "body": [
+    "Adjusted EBITDA $110M, capex $40M, tax $15M, working capital up $20M: cash **$35M**.",
+    "A buyer sees cash, not labels."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100+10+5+3",
+   118
+  ],
+  [
+   "118-8",
+   110
+  ],
+  [
+   "100*8",
+   800
+  ],
+  [
+   "110*8",
+   880
+  ],
+  [
+   "10*8",
+   80
+  ],
+  [
+   "100+5+3-8",
+   100
+  ],
+  [
+   "100-8+10",
+   102
+  ],
+  [
+   "10*10",
+   100
+  ],
+  [
+   "6*8",
+   48
+  ],
+  [
+   "110-40-15-20",
+   35
+  ]
+ ]
+}
