@@ -1,0 +1,807 @@
+{
+ "id": "ib-acc-020",
+ "title": "Deferred tax from faster tax depreciation",
+ "question": "A company buys a $100 machine. For its books it depreciates it evenly over 5 years. For tax it may deduct $40 in the first year. With a 25% tax rate, what appears on the balance sheet at the end of year one, and what happens to cash and net income?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Two sets of books",
+    "sub": "Faster depreciation for tax",
+    "tags": [
+     "$100 machine",
+     "Books $20",
+     "Tax $40"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "A $100 machine is depreciated over 5 years on the books, so $20 a year.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "For tax, the company may deduct $40 in year one. Tax is 25%. What happens?",
+     "show": [
+      "sub",
+      "tag3"
+     ],
+     "focus": [
+      "sub",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "compare",
+    "heading": "Two calculations",
+    "cards": [
+     {
+      "id": "b",
+      "title": "For investors",
+      "big": "$20",
+      "sub": "Book depreciation"
+     },
+     {
+      "id": "t",
+      "title": "For the tax return",
+      "big": "$40",
+      "sub": "Tax depreciation"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Legal and normal: the rules differ"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Companies follow one set of rules for investors and another for the tax authority."
+    },
+    {
+     "say": "On the books, depreciation is $20.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "For tax, it is $40.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "This is legal and very common.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Tax",
+   "scene": {
+    "type": "table",
+    "heading": "Year one, before other items: profit $100 before depreciation",
+    "rows": [
+     {
+      "id": "p",
+      "cells": [
+       "Before depreciation",
+       "$100",
+       "$100"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Depreciation",
+       "−$20",
+       "−$40"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Taxable profit",
+       "$80",
+       "$60"
+      ]
+     },
+     {
+      "id": "x",
+      "cells": [
+       "Tax at 25%",
+       "$20",
+       "$15"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Books",
+     "Tax return"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Say the company earns $100 before depreciation.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "The books show $80 of profit, and the tax return shows $60.",
+     "show": [
+      "d",
+      "t"
+     ],
+     "focus": [
+      "d",
+      "t"
+     ]
+    },
+    {
+     "say": "The books record a tax expense of $20. But only $15 is actually paid now.",
+     "show": [
+      "x"
+     ],
+     "focus": [
+      "x"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Liability",
+   "scene": {
+    "type": "formula",
+    "heading": "The difference",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Tax expense $20 − tax paid $15 = $5"
+     },
+     {
+      "id": "f2",
+      "text": "Deferred tax liability: +$5",
+      "big": true
+     },
+     {
+      "id": "f3",
+      "text": "Shortcut: ($40 − $20) × 25% = $5",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The $5 gap is not forgiven. It will be paid in later years.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "So it is recorded as a deferred tax liability.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "A quick way: the extra deduction, $20, times 25%.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Statements",
+   "scene": {
+    "type": "table",
+    "heading": "What it looks like",
+    "rows": [
+     {
+      "id": "ni",
+      "cells": [
+       "Net income",
+       "$60"
+      ]
+     },
+     {
+      "id": "add",
+      "cells": [
+       "+ Depreciation",
+       "$20"
+      ]
+     },
+     {
+      "id": "dt",
+      "cells": [
+       "+ Deferred tax",
+       "$5"
+      ]
+     },
+     {
+      "id": "cf",
+      "cells": [
+       "Operating cash",
+       "$85"
+      ]
+     }
+    ],
+    "head": [
+     "Line",
+     "Year one"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Check: $100 earned − $15 tax paid = $85"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Net income is $60, which is $80 less $20 of tax expense.",
+     "show": [
+      "ni"
+     ],
+     "focus": [
+      "ni"
+     ]
+    },
+    {
+     "say": "Add back $20 of depreciation, and the $5 of tax not yet paid.",
+     "show": [
+      "add",
+      "dt"
+     ],
+     "focus": [
+      "add",
+      "dt"
+     ]
+    },
+    {
+     "say": "Operating cash is $85.",
+     "show": [
+      "cf"
+     ],
+     "focus": [
+      "cf"
+     ]
+    },
+    {
+     "say": "That matches $100 earned less $15 of tax actually paid.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Reversal",
+   "scene": {
+    "type": "table",
+    "heading": "Five years, $40 then $15 a year",
+    "rows": [
+     {
+      "id": "y1",
+      "cells": [
+       "1",
+       "$40",
+       "$5.00"
+      ]
+     },
+     {
+      "id": "y2",
+      "cells": [
+       "2",
+       "$15",
+       "$3.75"
+      ]
+     },
+     {
+      "id": "y3",
+      "cells": [
+       "3",
+       "$15",
+       "$2.50"
+      ]
+     },
+     {
+      "id": "y4",
+      "cells": [
+       "4",
+       "$15",
+       "$1.25"
+      ]
+     },
+     {
+      "id": "y5",
+      "cells": [
+       "5",
+       "$15",
+       "$0"
+      ]
+     }
+    ],
+    "head": [
+     "Year",
+     "Tax dep.",
+     "Liability"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Both methods deduct $100 in total. Here, tax takes $15 in each of the last four years.",
+     "show": [
+      "y1"
+     ],
+     "focus": [
+      "y1"
+     ]
+    },
+    {
+     "say": "In those years the books deduct more than tax, so the liability shrinks by $1.25 a year.",
+     "show": [
+      "y2",
+      "y3",
+      "y4"
+     ],
+     "focus": [
+      "y2",
+      "y3",
+      "y4"
+     ]
+    },
+    {
+     "say": "By year five it is back to zero.",
+     "show": [
+      "y5"
+     ],
+     "focus": [
+      "y5"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Worth",
+   "scene": {
+    "type": "formula",
+    "heading": "Why companies like it",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Pay $5 later, not now"
+     },
+     {
+      "id": "f2",
+      "text": "Money kept can earn a return"
+     },
+     {
+      "id": "f3",
+      "text": "Like an interest-free loan from the tax office",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "So why does a company want this? Total tax is the same."
+    },
+    {
+     "say": "Because $5 paid later is better than $5 paid today.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "In the meantime, the money can earn a return.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "It works much like an interest-free loan from the tax authority.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying tax is avoided",
+      "It is delayed."
+     ],
+     [
+      "m2",
+      "Confusing with a deferred tax asset",
+      "Asset means pay early."
+     ],
+     [
+      "m3",
+      "Using books for cash tax",
+      "Cash follows the tax return."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, the tax is postponed, not cancelled.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, a liability means you pay later. An asset means you paid early.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, cash paid follows the tax return, not the books.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Result",
+      "A $5 deferred tax liability."
+     ],
+     [
+      "a2",
+      "Cash",
+      "Tax paid $15, not $20."
+     ],
+     [
+      "a3",
+      "Later",
+      "It reverses to zero."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "At the end of year one there is a deferred tax liability of $5.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Book tax expense is $20 but cash tax is $15.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "The liability reverses as book depreciation later exceeds tax depreciation.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Balance sheet at the end of year one:** machine at $80 net of book depreciation, and a **deferred tax liability of $5**.",
+    "**Income statement:** pre-tax profit $80, tax expense $20, net income $60.",
+    "**Cash:** only $15 of tax is paid, so operating cash is $85. The $5 is added back on the cash flow statement as deferred tax.",
+    "**Over five years** total depreciation and total tax are the same; only the timing differs."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine two diaries. One tells investors how the business really performed, spreading the machine's cost evenly. The other follows the tax law, which may let the company claim the cost sooner. The deferred tax liability is the note that says the two diaries will meet again later.",
+    "Governments often allow faster write-offs to encourage investment. The company gets to hold on to cash for longer, which is worth money because of the time value of money.",
+    "Analysts care because book tax and cash tax can differ for years. A valuation should use the cash taxes actually expected."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Book depreciation",
+     "Depreciation in the financial statements."
+    ],
+    [
+     "Tax depreciation",
+     "Depreciation allowed on the tax return."
+    ],
+    [
+     "Deferred tax liability",
+     "Tax expected to be paid later on differences that will reverse."
+    ],
+    [
+     "Deferred tax asset",
+     "Tax saving expected later."
+    ],
+    [
+     "Temporary difference",
+     "A gap between book and tax values that will close over time."
+    ],
+    [
+     "Bonus depreciation",
+     "A US rule allowing an extra share of an asset's cost to be deducted early; the percentage has changed by law over time."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Book depreciation:** $100 ÷ 5 = $20.",
+    "2. **Tax depreciation:** $40.",
+    "3. **Difference:** $20 of extra deduction.",
+    "4. **Times the tax rate:** $5.",
+    "5. **Book tax expense** includes the $5 although it isn't paid.",
+    "6. **Liability** equals (book value − tax value) × rate: ($80 − $60) × 25% = $5.",
+    "7. **Reversal** happens when book depreciation exceeds tax depreciation."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "| Year | Book dep. | Tax dep. | Tax paid (on $100 before dep.) | Liability at end |",
+    "| 1 | $20 | $40 | $15.00 | $5.00 |",
+    "| 2 | $20 | $15 | $21.25 | $3.75 |",
+    "| 3 | $20 | $15 | $21.25 | $2.50 |",
+    "| 4 | $20 | $15 | $21.25 | $1.25 |",
+    "| 5 | $20 | $15 | $21.25 | $0 |",
+    "Total tax paid: $100. Total book expense: $20 × 5 = $100."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Calling the deferral permanent.**",
+    "- **Forgetting the add-back** on the cash flow statement.",
+    "- **Using the wrong sign:** faster tax depreciation creates a liability.",
+    "- **Mixing it up with permanent differences,** such as some expenses that are never deductible; those create no deferred tax."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Name the liability, explain the timing.",
+    "\"Books deduct $20, tax deducts $40. Book tax expense is $20 but we only pay $15, so we record a $5 deferred tax liability and add it back in operating cash flow. It reverses over years two to five as book depreciation exceeds tax depreciation.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Where does the liability appear?",
+     "On the balance sheet among liabilities, generally classified as non-current under US GAAP."
+    ],
+    [
+     "Why is it worth anything if the tax is still paid later?",
+     "Money saved now can earn a return before it has to be paid. At 8%, $5 kept for three years grows to about $6.30."
+    ],
+    [
+     "Would you treat a deferred tax liability as debt?",
+     "Usually not automatically. If the company keeps investing, the balance may not reverse for a long time. It depends on the case."
+    ],
+    [
+     "The tax rate falls to 21%. What happens to the liability?",
+     "It is remeasured at the new rate: $20 × 21% = $4.20, and the $0.80 reduction goes through tax expense as a gain."
+    ],
+    [
+     "What creates a deferred tax asset instead?",
+     "Paying tax before the books record the expense or after the books record the revenue, for example warranty provisions or some advance payments."
+    ],
+    [
+     "Does this change EBITDA?",
+     "No. It affects taxes, which are below EBITDA."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Your parents let you pay your **chore tax** later.",
+  "Your notebook says you owe **$20** this month. The rules let you hand over only **$15** now.",
+  "You still owe the **$5**. You write it down as \"pay later.\"",
+  "Meanwhile the $5 sits in your jar and you can use it."
+ ],
+ "deeper": [
+  {
+   "title": "Balance sheet method",
+   "body": [
+    "Accounting actually compares values. Book value of the machine is $80; its tax value is $60.",
+    "The $20 gap times 25% is the **$5** liability. At the end of year two: $60 book, $45 tax, gap $15, liability **$3.75**."
+   ]
+  },
+  {
+   "title": "A growing company never catches up",
+   "body": [
+    "Buy a new $100 machine every year. Each creates a $5 liability that later unwinds.",
+    "After five years of steady buying the balances are $1.25 × (0+1+2+3+4) = **$12.50** and stay there while purchases continue.",
+    "That is why some analysts see it as close to permanent for steady investors."
+   ]
+  },
+  {
+   "title": "The value of timing",
+   "body": [
+    "Tax paid: $15 then $21.25 four times, against a level $20.",
+    "At 8%, the early $5 saving is worth $5 ÷ 1.08 = $4.63 today, and the four later extra payments of $1.25 are worth $3.83. The gain is about **$0.80** on a $100 machine.",
+    "Small here, large for a company spending billions."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100/5",
+   20
+  ],
+  [
+   "100-20",
+   80
+  ],
+  [
+   "100-40",
+   60
+  ],
+  [
+   "80*0.25",
+   20
+  ],
+  [
+   "60*0.25",
+   15
+  ],
+  [
+   "20-15",
+   5
+  ],
+  [
+   "80-20",
+   60
+  ],
+  [
+   "60+20+5",
+   85
+  ],
+  [
+   "100-15",
+   85
+  ],
+  [
+   "(100-15)*0.25",
+   21.25
+  ],
+  [
+   "15+4*21.25",
+   100
+  ],
+  [
+   "20*0.21",
+   4.2
+  ],
+  [
+   "5-4.2",
+   0.8
+  ],
+  [
+   "5*1.08**3",
+   6.3
+  ],
+  [
+   "60-45",
+   15
+  ],
+  [
+   "15*0.25",
+   3.75
+  ],
+  [
+   "1.25*(0+1+2+3+4)",
+   12.5
+  ],
+  [
+   "5/1.08",
+   4.63
+  ],
+  [
+   "1.25/1.08**2+1.25/1.08**3+1.25/1.08**4+1.25/1.08**5",
+   3.83
+  ],
+  [
+   "4.63-3.83",
+   0.8
+  ]
+ ]
+}

@@ -1,0 +1,811 @@
+{
+ "id": "ib-acc-019",
+ "title": "Paying insurance in advance",
+ "question": "A company pays $120 for one year of insurance in advance. Walk me through the statements on the day it pays, and after three months. Use a 25% tax rate and assume the deduction follows the books.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Paid in advance",
+    "sub": "A year of insurance, up front",
+    "tags": [
+     "$120",
+     "25% tax"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "A company pays $120 for a full year of insurance in advance.",
+     "show": [
+      "kicker",
+      "heading",
+      "sub",
+      "tag1"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub",
+      "tag1"
+     ]
+    },
+    {
+     "say": "Walk me through day one, then three months later. Tax is 25%.",
+     "show": [
+      "tag2"
+     ],
+     "focus": [
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "cells",
+    "heading": "12 months of cover",
+    "cells": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "counters": [
+     {
+      "id": "used",
+      "label": "Used up (expense)",
+      "value": "$0"
+     },
+     {
+      "id": "left",
+      "label": "Still to come (asset)",
+      "value": "$120"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The company has paid for protection it has not yet received.",
+     "show": [
+      "used",
+      "left"
+     ],
+     "focus": [
+      "used",
+      "left"
+     ]
+    },
+    {
+     "say": "So the $120 is an asset, called a prepaid expense.",
+     "focus": [
+      "left"
+     ]
+    },
+    {
+     "say": "Each month, one twelfth is used up and becomes an expense.",
+     "focus": [
+      "used"
+     ],
+     "set": {
+      "used": "$10",
+      "left": "$110"
+     },
+     "fill": 1
+    },
+    {
+     "say": "After three months, $30 is used and $90 remains.",
+     "focus": [
+      "used",
+      "left"
+     ],
+     "set": {
+      "used": "$30",
+      "left": "$90"
+     },
+     "fill": 3
+    }
+   ]
+  },
+  {
+   "chapter": "Day one",
+   "scene": {
+    "type": "table",
+    "heading": "The day it pays",
+    "rows": [
+     {
+      "id": "is",
+      "cells": [
+       "Net income",
+       "$0"
+      ]
+     },
+     {
+      "id": "cf",
+      "cells": [
+       "Operating cash flow",
+       "−$120"
+      ]
+     },
+     {
+      "id": "cash",
+      "cells": [
+       "Cash",
+       "−$120"
+      ]
+     },
+     {
+      "id": "pre",
+      "cells": [
+       "Prepaid expense",
+       "+$120"
+      ]
+     }
+    ],
+    "head": [
+     "Statement",
+     "Change"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Total assets unchanged"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Day one: nothing on the income statement.",
+     "show": [
+      "is"
+     ],
+     "focus": [
+      "is"
+     ]
+    },
+    {
+     "say": "The payment is an operating cash outflow of $120, because the prepaid asset went up.",
+     "show": [
+      "cf"
+     ],
+     "focus": [
+      "cf"
+     ]
+    },
+    {
+     "say": "On the balance sheet, cash falls and prepaid expense rises by $120.",
+     "show": [
+      "cash",
+      "pre"
+     ],
+     "focus": [
+      "cash",
+      "pre"
+     ]
+    },
+    {
+     "say": "One asset swapped for another, so the total is unchanged.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Three months",
+   "scene": {
+    "type": "statements",
+    "blocks": [
+     {
+      "name": "Income statement",
+      "rows": [
+       [
+        "x",
+        "Insurance expense",
+        "$0"
+       ],
+       [
+        "t",
+        "Tax saved (25%)",
+        "$0"
+       ],
+       [
+        "ni",
+        "Net income",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Cash flow statement",
+      "rows": [
+       [
+        "cni",
+        "Net income",
+        "$0"
+       ],
+       [
+        "p",
+        "Prepaid expense falls",
+        "$0"
+       ],
+       [
+        "cc",
+        "Change in cash",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Balance sheet: what changed",
+      "rows": [
+       [
+        "cash",
+        "Cash",
+        "$0"
+       ],
+       [
+        "pre",
+        "Prepaid expense",
+        "$0"
+       ],
+       [
+        "re",
+        "Retained earnings",
+        "$0"
+       ]
+      ]
+     }
+    ],
+    "check": "chk"
+   },
+   "steps": [
+    {
+     "say": "Over three months, $30 is expensed. Tax falls $7.50, and net income is down $22.50.",
+     "show": [
+      "x",
+      "t",
+      "ni"
+     ],
+     "focus": [
+      "x",
+      "t",
+      "ni"
+     ],
+     "set": {
+      "x": "−$30",
+      "t": "+$7.50",
+      "ni": "−$22.50"
+     }
+    },
+    {
+     "say": "Cash flow: start at minus $22.50, and add back the $30 drop in prepaid expense.",
+     "show": [
+      "cni",
+      "p"
+     ],
+     "focus": [
+      "cni",
+      "p"
+     ],
+     "set": {
+      "cni": "−$22.50",
+      "p": "+$30"
+     }
+    },
+    {
+     "say": "Cash rises $7.50, the tax saved.",
+     "show": [
+      "cc"
+     ],
+     "focus": [
+      "cc"
+     ],
+     "set": {
+      "cc": "+$7.50"
+     }
+    },
+    {
+     "say": "Balance sheet: cash up $7.50, prepaid down $30, retained earnings down $22.50.",
+     "show": [
+      "cash",
+      "pre",
+      "re"
+     ],
+     "focus": [
+      "cash",
+      "pre",
+      "re"
+     ],
+     "set": {
+      "cash": "+$7.50",
+      "pre": "−$30",
+      "re": "−$22.50"
+     }
+    },
+    {
+     "say": "Assets fall $22.50, matching equity.",
+     "show": [
+      "chk"
+     ],
+     "focus": [
+      "chk"
+     ],
+     "set": {
+      "chk": "Assets −$22.50 = Equity −$22.50 ✓"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Mirror",
+   "scene": {
+    "type": "compare",
+    "heading": "Two mirror images",
+    "cards": [
+     {
+      "id": "p",
+      "title": "Prepaid expense",
+      "big": "Asset",
+      "sub": "Cash paid before the cost"
+     },
+     {
+      "id": "d",
+      "title": "Deferred revenue",
+      "big": "Liability",
+      "sub": "Cash received before the sale"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Notice this is the mirror image of deferred revenue.",
+     "show": [
+      "p",
+      "d"
+     ],
+     "focus": [
+      "p",
+      "d"
+     ]
+    },
+    {
+     "say": "Here you paid early, so you hold an asset.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "When a customer pays you early, you hold a liability.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Year",
+   "scene": {
+    "type": "table",
+    "heading": "After the full year",
+    "rows": [
+     {
+      "id": "x",
+      "cells": [
+       "Expense",
+       "$120"
+      ]
+     },
+     {
+      "id": "ni",
+      "cells": [
+       "Net income",
+       "−$90"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Cash",
+       "−$90"
+      ]
+     },
+     {
+      "id": "p",
+      "cells": [
+       "Prepaid left",
+       "$0"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Total"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Carry it to the end of the year."
+    },
+    {
+     "say": "The full $120 has become an expense, and net income is down $90 after tax.",
+     "show": [
+      "x",
+      "ni"
+     ],
+     "focus": [
+      "x",
+      "ni"
+     ]
+    },
+    {
+     "say": "Cash is also down $90: the $120 paid, less $30 of tax saved.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "The prepaid balance is zero.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Expensing $120 at once",
+      "Spread it over the cover."
+     ],
+     [
+      "m2",
+      "Showing no cash outflow later",
+      "The cash already left."
+     ],
+     [
+      "m3",
+      "Calling it investing",
+      "It is operating."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not expense the whole year on day one.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, later months have no new payment, only an expense.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, a prepaid expense is an operating item, not an investment.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Day one",
+      "Cash −$120, prepaid +$120."
+     ],
+     [
+      "a2",
+      "Three months",
+      "NI −$22.50, cash +$7.50."
+     ],
+     [
+      "a3",
+      "Balance",
+      "Prepaid −$30, cash +$7.50, RE −$22.50."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "On day one cash falls $120 and a prepaid asset appears, with no income effect.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "After three months, expense is $30, net income down $22.50 and cash up $7.50.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Prepaid is down $30 and equity down $22.50.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Day one:** no income statement effect. Operating cash flow −$120. Cash −$120, prepaid expense +$120.",
+    "**After three months:** expense $30, tax saving $7.50, net income −$22.50. Cash flow: −$22.50 + $30 = +$7.50. Balance sheet: cash +$7.50, prepaid −$30, retained earnings −$22.50.",
+    "**Assumption:** the tax deduction is taken as the expense is recorded."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of a gym pass paid for in January. You have spent the money, but you still own the right to visit. As the months pass you use up that right. Accounting records exactly this: an asset that shrinks into expense over time.",
+    "The question is a quick way to test whether you can separate the day money leaves from the period the benefit is used.",
+    "Insurance, rent and software are often paid up front. Accounting spreads the cost over the months that benefit, so profit is not distorted by when the cheque happened to be written.",
+    "For cash, the timing is the opposite: the company parts with money early, which ties up working capital."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Prepaid expense",
+     "A payment made before the benefit is received; an asset."
+    ],
+    [
+     "Amortize",
+     "Spread a cost over time."
+    ],
+    [
+     "Current asset",
+     "Expected to be used or turned into cash within a year."
+    ],
+    [
+     "Operating cash flow",
+     "Cash from the everyday business."
+    ],
+    [
+     "Deferred revenue",
+     "Cash received before delivery; a liability."
+    ],
+    [
+     "Accrual accounting",
+     "Matching costs to the periods that benefit."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Pay:** swap cash for a prepaid asset.",
+    "2. **Each month** move $10 from the asset to expense.",
+    "3. **Tax** the expense: $2.50 saved a month.",
+    "4. **Cash flow:** a falling operating asset is added back.",
+    "5. **Check** the balance sheet each time.",
+    "6. **By year-end** the prepaid is zero."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "| | Day one | After 3 months | After 12 months |",
+    "| Expense so far | $0 | $30 | $120 |",
+    "| Net income effect | $0 | −$22.50 | −$90 |",
+    "| Prepaid on balance sheet | $120 | $90 | $0 |",
+    "| Cash since before payment | −$120 | −$112.50 | −$90 |",
+    "Over the whole year, cash and profit each fall by $90, the after-tax cost."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Treating the payment as an expense immediately.**",
+    "- **Forgetting the tax assumption.** Tax rules on prepayments can differ from the books.",
+    "- **Mixing up 'change over three months' with 'total since payment'.** Since before payment, cash is down $112.50."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Two snapshots and the assumption.",
+    "\"On day one it's an asset swap: cash down $120, prepaid up $120. Over three months we expense $30, so net income is down $22.50; adding back the drop in the prepaid, cash is up $7.50. That assumes we deduct it as it's expensed.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you forecast prepaid expenses in a model?",
+     "Usually as a share of operating costs, or held in line with history if the balance is small."
+    ],
+    [
+     "If the policy is cancelled and nothing is refunded, what happens?",
+     "The remaining $90 of prepaid is expensed at once. Net income falls $67.50 after tax, the non-cash $90 is added back, and cash rises $22.50 from the tax saving, if the deduction is allowed."
+    ],
+    [
+     "Why is the payment an operating cash flow and not investing?",
+     "Insurance is a running cost of the business. The prepaid balance is a short-term operating asset, so changes in it belong with working capital."
+    ],
+    [
+     "Does the expense affect EBITDA?",
+     "Yes. Insurance is an ordinary operating cost, so the $30 reduces EBITDA over the three months."
+    ],
+    [
+     "Where does the prepaid sit if it covers three years?",
+     "The part used within a year is a current asset and the rest is non-current."
+    ],
+    [
+     "The insurer refunds $90 after three months. What happens?",
+     "Cash +$90 and prepaid −$90, with no income effect. It is an operating inflow."
+    ],
+    [
+     "How does a rising prepaid balance affect free cash flow?",
+     "It reduces it, since cash is paid ahead of the expense."
+    ],
+    [
+     "Is prepaid rent treated the same way?",
+     "A simple rent prepayment works similarly, though longer leases now create right-of-use assets and lease liabilities."
+    ],
+    [
+     "Who records deferred revenue here?",
+     "The insurer. It received the cash before providing cover."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You pay **$12** in January for a **year of comic books**.",
+  "Your money is gone, but the comics are **still owed to you**. That's something you own.",
+  "Each month one comic arrives, and **$1** of what you own gets used up.",
+  "After March you've used $3, and $9 is still to come."
+ ],
+ "deeper": [
+  {
+   "title": "Timing and value",
+   "body": [
+    "Paying $120 up front instead of $10 a month costs you the return on money paid early.",
+    "If the insurer offers $120 now or $10.50 a month, compare. Monthly totals $126, $6 more, but you keep your money longer.",
+    "At a low interest rate, paying up front is usually the better deal here."
+   ]
+  },
+  {
+   "title": "Ongoing balances",
+   "body": [
+    "A company renews $120 every January. Its prepaid runs from $120 down to $0 and back.",
+    "A year-end balance sheet dated 31 December shows **$0**, while a June one shows $60. Snapshots in different months aren't comparable."
+   ]
+  },
+  {
+   "title": "Tax timing",
+   "body": [
+    "If tax rules let the whole $120 be deducted when paid, $30 of tax is saved on day one while the books expense it slowly.",
+    "The books then carry a deferred tax **liability** that unwinds by $7.50 each quarter."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "120/12",
+   10
+  ],
+  [
+   "10*3",
+   30
+  ],
+  [
+   "120-30",
+   90
+  ],
+  [
+   "30*0.25",
+   7.5
+  ],
+  [
+   "30-7.5",
+   22.5
+  ],
+  [
+   "30-22.5",
+   7.5
+  ],
+  [
+   "120*0.75",
+   90
+  ],
+  [
+   "-120+7.5",
+   -112.5
+  ],
+  [
+   "10*0.25",
+   2.5
+  ],
+  [
+   "12*10.5",
+   126
+  ],
+  [
+   "126-120",
+   6
+  ],
+  [
+   "120*0.25",
+   30
+  ],
+  [
+   "90*0.75",
+   67.5
+  ],
+  [
+   "90*0.25",
+   22.5
+  ],
+  [
+   "120/2",
+   60
+  ]
+ ]
+}

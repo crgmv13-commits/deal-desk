@@ -1,0 +1,659 @@
+{
+ "id": "ib-acc-016",
+ "title": "Only one statement: which one?",
+ "question": "If you could see only one of the three financial statements to judge a company's health, which would you choose and why? What if you could have two?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Pick just one",
+    "sub": "Which financial statement, and why?",
+    "tags": [
+     "Choose one",
+     "Then two"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "If you could see only one financial statement, which would you pick?",
+     "show": [
+      "kicker",
+      "heading"
+     ],
+     "focus": [
+      "kicker",
+      "heading"
+     ]
+    },
+    {
+     "say": "And what if you were allowed two? The reasoning matters more than the choice.",
+     "show": [
+      "sub",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "sub",
+      "tag1",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Options",
+   "scene": {
+    "type": "points",
+    "heading": "What each one tells you",
+    "items": [
+     [
+      "r1",
+      "Income statement",
+      "Is it profitable?"
+     ],
+     [
+      "r2",
+      "Balance sheet",
+      "What does it own and owe?"
+     ],
+     [
+      "r3",
+      "Cash flow statement",
+      "Is it producing cash?"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "The income statement tells you whether the business is profitable.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "The balance sheet tells you what it owns and what it owes on one date.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "The cash flow statement tells you whether real money is coming in and where it goes.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "My pick",
+   "scene": {
+    "type": "formula",
+    "heading": "The usual answer",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Cash flow statement",
+      "big": true
+     },
+     {
+      "id": "f2",
+      "text": "Cash pays wages, suppliers and lenders",
+      "muted": true
+     },
+     {
+      "id": "f3",
+      "text": "Profit includes non-cash items and estimates",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Most candidates choose the cash flow statement, and it is a strong choice.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "A company survives on cash. Wages and lenders cannot be paid with accounting profit.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Profit depends on estimates such as depreciation and when revenue counts. Cash is harder to dress up.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Example",
+   "scene": {
+    "type": "table",
+    "heading": "Two companies, same $100 profit",
+    "rows": [
+     {
+      "id": "ni",
+      "cells": [
+       "Net income",
+       "$100",
+       "$100"
+      ]
+     },
+     {
+      "id": "o",
+      "cells": [
+       "Cash from operations",
+       "$120",
+       "−$40"
+      ]
+     },
+     {
+      "id": "why",
+      "cells": [
+       "Receivables rose",
+       "$0",
+       "$150"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Company A",
+     "Company B"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is why it matters. Both of these companies report $100 of profit.",
+     "show": [
+      "ni"
+     ],
+     "focus": [
+      "ni"
+     ]
+    },
+    {
+     "say": "Company A collects $120 of cash from operations.",
+     "show": [
+      "o"
+     ],
+     "focus": [
+      "o"
+     ]
+    },
+    {
+     "say": "Company B loses $40 of cash, because its customers have not paid.",
+     "show": [
+      "o",
+      "why"
+     ],
+     "focus": [
+      "o",
+      "why"
+     ]
+    },
+    {
+     "say": "From profit alone, you would never see the difference."
+    }
+   ]
+  },
+  {
+   "chapter": "Limits",
+   "scene": {
+    "type": "points",
+    "heading": "What it misses",
+    "items": [
+     [
+      "r1",
+      "Debt on the books",
+      "You see payments, not the total owed."
+     ],
+     [
+      "r2",
+      "Timing games",
+      "Delaying bills flatters one year."
+     ],
+     [
+      "r3",
+      "Non-cash costs",
+      "Stock pay and wear are real."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "A good answer admits the weakness. The cash flow statement does not show how much the company owes.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "A company can flatter a single year by paying suppliers late.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And it leaves out real costs that use no cash today, such as pay in shares.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Two",
+   "scene": {
+    "type": "compare",
+    "heading": "With two statements",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Income + balance sheet",
+      "big": "Best pair",
+      "sub": "Two balance sheets let you rebuild cash"
+     },
+     {
+      "id": "b",
+      "title": "Cash flow only",
+      "big": "One view",
+      "sub": "Misses the debt total"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "With two, choose the income statement and the balance sheet, at the start and the end of the year.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "From the profit and the changes in the balance sheet, you can rebuild the cash flow statement.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "So that pair gives you nearly everything.",
+     "focus": [
+      "a"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Lender",
+   "scene": {
+    "type": "compare",
+    "heading": "Would a lender choose differently?",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Investor",
+      "big": "Cash flow",
+      "sub": "Can it make money?"
+     },
+     {
+      "id": "b",
+      "title": "Lender",
+      "big": "Balance sheet",
+      "sub": "Can it repay?"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "The best choice depends on your question"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is a twist. Would a lender pick the same one?",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "A lender may care most about what is owed, and what could be sold to repay it.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "So the best statement depends on the question you are trying to answer.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Naming one without reasons",
+      "Say why."
+     ],
+     [
+      "m2",
+      "Claiming cash cannot be managed",
+      "Timing can be."
+     ],
+     [
+      "m3",
+      "Forgetting debt",
+      "Mention the gap."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not just name a statement. Explain the choice.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not claim cash is impossible to manipulate. Timing can be managed.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, mention what your choice leaves out.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Choose",
+      "Cash flow statement."
+     ],
+     [
+      "a2",
+      "Admit",
+      "It misses the debt balance."
+     ],
+     [
+      "a3",
+      "Two",
+      "Income statement and balance sheet."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I would pick the cash flow statement, because a business lives or dies on cash.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Its weakness is that it doesn't show the total debt or assets.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "With two, I would take the income statement and balance sheets, and derive the cash flow.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**One statement:** the cash flow statement. It shows whether the business produces cash, how much goes into investment, and whether it relies on borrowing or selling shares. Cash pays the bills, and it depends less on accounting estimates than profit does.",
+    "**Weakness:** it does not show the stock of debt and assets, or costs that use no cash.",
+    "**Two statements:** income statement plus beginning and ending balance sheets, from which most of the cash flow can be rebuilt.",
+    "Other choices can be defended. A lender worried about solvency might argue for the balance sheet. What matters is the reasoning."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine a doctor allowed only one test. Each test shows something the others miss, so the doctor picks the one that reveals the most urgent danger, and says what it cannot show. Do the same here.",
+    "This is a judgment question wearing an accounting costume. The interviewer wants to hear that you know what each statement is for, can weigh trade-offs and can admit a limitation.",
+    "It is also a chance to show how you would look at a real company: cash first, then profit quality, then the debt load."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Cash from operations",
+     "Cash produced by the everyday business."
+    ],
+    [
+     "Quality of earnings",
+     "How well profit is backed by real, repeatable cash."
+    ],
+    [
+     "Solvency",
+     "The ability to meet long-term obligations."
+    ],
+    [
+     "Liquidity",
+     "The ability to meet bills due soon."
+    ],
+    [
+     "Accrual",
+     "Recording revenue and costs when earned or incurred, not when cash moves."
+    ],
+    [
+     "Balance sheet",
+     "A snapshot of assets, liabilities and equity."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Say your choice** in one sentence.",
+    "2. **Give the main reason:** survival depends on cash.",
+    "3. **Contrast with profit,** which depends on timing rules and estimates.",
+    "4. **Give an example** of profit without cash.",
+    "5. **Admit a limit:** no debt total, and timing can flatter it.",
+    "6. **Answer the two-statement version:** income statement and balance sheets."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Rebuilding cash from the other two, with made-up numbers.",
+    "| Item | Source | Amount |",
+    "| Net income | Income statement | $50 |",
+    "| Depreciation | Income statement | +$20 |",
+    "| Rise in receivables | Balance sheets | −$15 |",
+    "| Rise in payables | Balance sheets | +$5 |",
+    "| Equipment bought | PP&E change + depreciation | −$30 |",
+    "| New debt | Balance sheets | +$10 |",
+    "| Change in cash | | **$40** |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Answering 'all three are important' and stopping.** Choose.",
+    "- **Saying profit is meaningless.** It isn't; it smooths timing and shows performance.",
+    "- **Forgetting that one year of cash can mislead,** for example after a big asset sale.",
+    "- **Not mentioning debt,** which is often what kills a company."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Choose, justify, qualify.",
+    "\"I'd take the cash flow statement. It shows whether the business actually generates cash and how it funds itself, and it's less dependent on accounting judgment than earnings. The gap is that it doesn't show the debt balance. If I could have two, I'd take the income statement and balance sheets, because I could rebuild the cash flow from them.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What would make you distrust a strong cash flow figure?",
+     "A one-time asset sale, a big advance payment from a customer, delaying suppliers, or cutting necessary investment."
+    ],
+    [
+     "Which statement would a lender look at first?",
+     "Often the cash flow and the balance sheet together: can the business pay interest, and how much does it already owe."
+    ],
+    [
+     "A company shows profits but negative operating cash for three years. What do you think?",
+     "Look at receivables and inventory. It may be growing fast, which can be healthy, or booking sales it can't collect."
+    ],
+    [
+     "Can a company with negative cash flow be healthy?",
+     "Yes. A young or fast-growing firm may invest more than it earns. Check that it has funding and that the investment earns a return."
+    ],
+    [
+     "What can you learn from the income statement that cash flow misses?",
+     "Margins and the trend in underlying performance, smoothed for the timing of payments."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You can ask your friend **one thing** about their lemonade stand.",
+  "\"Did you **make money** on paper?\" \"What do you **own and owe**?\" or \"Are **coins actually coming in**?\"",
+  "If the coins stop, they can't buy lemons, even if their notebook says they're winning.",
+  "So ask about the **coins** first."
+ ],
+ "deeper": [
+  {
+   "title": "Cash conversion",
+   "body": [
+    "A quick test of earnings quality is operating cash flow divided by net income.",
+    "Company A: $120 ÷ $100 = **1.2**. Company B: −$40 ÷ $100 = **−0.4**.",
+    "Many stable businesses run around 1 or higher over several years, though it depends on the industry and growth."
+   ]
+  },
+  {
+   "title": "When the balance sheet wins",
+   "body": [
+    "A bank, insurer or distressed company is a different case. What matters is the value and quality of assets against what is owed.",
+    "A company with $900 of debt due next year and $50 of cash is in trouble, whatever last year's cash flow said."
+   ]
+  },
+  {
+   "title": "A rebuild with a twist",
+   "body": [
+    "Retained earnings rose $20 and a $10 dividend was paid, so net income was **$30**.",
+    "If PP&E was unchanged and depreciation was $25, the company bought **$25** of equipment.",
+    "Two balance sheets and one extra line tell a great deal."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "50+20-15+5-30+10",
+   40
+  ],
+  [
+   "120/100",
+   1.2
+  ],
+  [
+   "-40/100",
+   -0.4
+  ],
+  [
+   "100+10-150",
+   -40
+  ],
+  [
+   "20+10",
+   30
+  ]
+ ]
+}

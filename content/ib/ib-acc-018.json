@@ -1,0 +1,744 @@
+{
+ "id": "ib-acc-018",
+ "title": "Working capital, and when negative is good",
+ "question": "What is working capital? Can negative working capital be a good thing? Calculate it for a company with $50 of receivables, $80 of inventory, $90 of payables and $60 of deferred revenue.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Working capital",
+    "sub": "Can a negative number be good news?",
+    "tags": [
+     "Receivables $50",
+     "Inventory $80",
+     "Payables $90"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "What is working capital, and can a negative figure be a good thing?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "A company has $50 of receivables, $80 of inventory, $90 of payables and $60 of deferred revenue.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Definition",
+   "scene": {
+    "type": "formula",
+    "heading": "What it measures",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Textbook: current assets − current liabilities",
+      "muted": true
+     },
+     {
+      "id": "f2",
+      "text": "In analysis: leave out cash and debt"
+     },
+     {
+      "id": "f3",
+      "text": "Operating assets − operating liabilities",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The textbook definition is current assets minus current liabilities.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Bankers usually leave out cash and debt, to see just the operations.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "So it is operating assets minus operating liabilities: the money tied up in running the business.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Calculate",
+   "scene": {
+    "type": "table",
+    "heading": "Operating working capital",
+    "rows": [
+     {
+      "id": "r",
+      "cells": [
+       "Receivables",
+       "+$50"
+      ]
+     },
+     {
+      "id": "i",
+      "cells": [
+       "Inventory",
+       "+$80"
+      ]
+     },
+     {
+      "id": "p",
+      "cells": [
+       "Payables",
+       "−$90"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Deferred revenue",
+       "−$60"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Working capital",
+       "−$20"
+      ]
+     }
+    ],
+    "head": [
+     "Item",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Add what is tied up: $50 of receivables and $80 of inventory, $130.",
+     "show": [
+      "r",
+      "i"
+     ],
+     "focus": [
+      "r",
+      "i"
+     ]
+    },
+    {
+     "say": "Take away what others are funding: $90 owed to suppliers and $60 paid in advance by customers.",
+     "show": [
+      "p",
+      "d"
+     ],
+     "focus": [
+      "p",
+      "d"
+     ]
+    },
+    {
+     "say": "The result is minus $20.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Meaning",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "person",
+      "label": "Customers pay first",
+      "sub": "Deferred revenue"
+     },
+     {
+      "arrow": "a1",
+      "label": "and"
+     },
+     {
+      "node": "b",
+      "icon": "building",
+      "label": "Suppliers wait",
+      "sub": "Payables"
+     },
+     {
+      "arrow": "a2",
+      "label": "so"
+     },
+     {
+      "node": "c",
+      "icon": "money",
+      "label": "Company holds cash",
+      "sub": "Before it must pay"
+     }
+    ],
+    "heading": "Others pay for the business"
+   },
+   "steps": [
+    {
+     "say": "Negative means customers and suppliers are financing the company.",
+     "show": [
+      "a",
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "It gets money before it has to pay it out, like a supermarket or a subscription business.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Growth",
+   "scene": {
+    "type": "table",
+    "heading": "Sales double",
+    "rows": [
+     {
+      "id": "w",
+      "cells": [
+       "Negative company",
+       "−$20",
+       "−$40"
+      ]
+     },
+     {
+      "id": "p",
+      "cells": [
+       "Positive company",
+       "+$20",
+       "+$40"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Cash effect of growth",
+       "",
+       "±$20"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Today",
+     "Doubled"
+    ]
+   },
+   "steps": [
+    {
+     "say": "If it stays in proportion, doubling sales takes working capital from minus $20 to minus $40.",
+     "show": [
+      "w"
+     ],
+     "focus": [
+      "w"
+     ]
+    },
+    {
+     "say": "That frees $20 of cash. Growth pays for itself.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "A company with positive $20 would instead need another $20.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Danger",
+   "scene": {
+    "type": "points",
+    "heading": "When negative is a warning",
+    "items": [
+     [
+      "r1",
+      "Can't pay suppliers",
+      "Payables swell from distress."
+     ],
+     [
+      "r2",
+      "Sales shrinking",
+      "Cash flows out as balances unwind."
+     ],
+     [
+      "r3",
+      "Seasonal snapshot",
+      "One date can mislead."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "But negative is not always good."
+    },
+    {
+     "say": "It may be that the company simply cannot pay its suppliers.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "If sales fall, the advantage runs in reverse and cash drains away.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And one date in a seasonal business can mislead.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Days",
+   "scene": {
+    "type": "formula",
+    "heading": "The cash conversion cycle",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Days of stock + days to collect − days to pay"
+     },
+     {
+      "id": "f2",
+      "text": "30 + 5 − 50"
+     },
+     {
+      "id": "f3",
+      "text": "= −15 days",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "You can also measure it in days."
+    },
+    {
+     "say": "Take days goods sit in stock, plus days to collect, minus days you take to pay.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "For example, 30 plus 5 minus 50.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "That is minus 15 days: the company holds cash for two weeks before it must pay.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Including cash and debt",
+      "Leave them out in analysis."
+     ],
+     [
+      "m2",
+      "Saying negative is bad",
+      "It depends why."
+     ],
+     [
+      "m3",
+      "Mixing up level and change",
+      "Cash flow uses the change."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, say whether you include cash and debt. Usually not.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, negative is not automatically a problem.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, cash flow depends on the change, not the level.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Define",
+      "Operating assets less operating liabilities."
+     ],
+     [
+      "a2",
+      "Number",
+      "$130 − $150 = −$20."
+     ],
+     [
+      "a3",
+      "Judge",
+      "Good if customers and suppliers fund growth."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Working capital is the cash tied up in operations, excluding cash and debt.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here it is $130 minus $150, or minus $20.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Negative is good when customers and suppliers fund the business, and bad when it reflects unpaid bills.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Working capital** is current assets minus current liabilities. In analysis, **operating working capital** excludes cash and debt.",
+    "**Here:** $50 + $80 − $90 − $60 = **−$20**.",
+    "**Negative can be good** when customers pay early and suppliers are paid later, so growth releases cash. **It can be bad** when the company is stretching suppliers because it cannot pay, or when sales are shrinking."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of working capital as money parked inside the business. Goods on shelves and unpaid bills from customers trap your money. Bills you have not paid yet, and payments received early, let you use someone else's. The balance between the two is what you are measuring.",
+    "Interviewers ask the negative case because a beginner assumes negative is bad. Showing when it is a strength, and when it is a warning, is what earns credit.",
+    "Working capital explains much of the gap between profit and cash. It is also a source of bargaining power: large retailers and subscription firms often collect before they pay.",
+    "In a DCF, only the change in working capital moves cash flow, so a forecast must say how each item grows with sales."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Current assets",
+     "Assets expected to turn into cash within about a year."
+    ],
+    [
+     "Current liabilities",
+     "Obligations due within about a year."
+    ],
+    [
+     "Receivables",
+     "Money customers owe."
+    ],
+    [
+     "Inventory",
+     "Goods held for sale."
+    ],
+    [
+     "Payables",
+     "Money owed to suppliers."
+    ],
+    [
+     "Deferred revenue",
+     "Payment received before delivery."
+    ],
+    [
+     "Cash conversion cycle",
+     "Days of inventory plus receivable days minus payable days."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **List operating current assets.**",
+    "2. **List operating current liabilities,** including accrued costs.",
+    "3. **Subtract.**",
+    "4. **Compare with sales** to see the pattern.",
+    "5. **In cash flow, use the change:** a rise in working capital uses cash.",
+    "6. **Ask why it is negative** before judging."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Two business models with sales of $1,000. All numbers are examples.",
+    "| | Supermarket | Machine maker |",
+    "| Receivables | $10 | $200 |",
+    "| Inventory | $80 | $250 |",
+    "| Payables and advances | $150 | $120 |",
+    "| Working capital | −$60 | $330 |",
+    "If each grows 10% with the same ratios, the supermarket **gains $6** of cash and the machine maker **uses $33**."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Judging only by the sign.**",
+    "- **Counting cash in one company and not another** when comparing.",
+    "- **Forgetting accrued expenses** and other operating items.",
+    "- **Projecting a one-off squeeze on suppliers forever.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Define, compute, interpret.",
+    "\"Working capital is the money tied up in day-to-day operations: operating current assets less operating current liabilities. Here it's minus $20. That's a good sign if it's because customers pay up front and suppliers give terms, since growth then generates cash. It's a bad sign if it comes from not being able to pay bills.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Walk me through what happens to cash if receivables rise $10, inventory falls $5 and payables rise $8.",
+     "Receivables use $10, lower inventory frees $5 and higher payables add $8, so cash is up $3 from working capital."
+    ],
+    [
+     "How would you forecast working capital?",
+     "Usually item by item in days or as a share of sales or costs, using the company's history and any planned change in terms."
+    ],
+    [
+     "Which way does an increase in deferred revenue move working capital?",
+     "Down, since it is an operating liability, and cash is higher as a result."
+    ],
+    [
+     "What businesses often have negative working capital?",
+     "Supermarkets, restaurants and many subscription or insurance-like businesses, though it varies company by company."
+    ],
+    [
+     "How does an increase in working capital show in cash flow?",
+     "As a subtraction in operating activities."
+    ],
+    [
+     "A company cuts inventory by $30. What happens?",
+     "Cash from operations rises by $30, once. It doesn't repeat unless inventory keeps falling."
+    ],
+    [
+     "Does working capital matter in an acquisition?",
+     "Yes. Buyers usually require a normal level to be delivered at closing, and adjust the price for any shortfall or excess."
+    ],
+    [
+     "Is a current ratio below 1 always a problem?",
+     "No. It can simply reflect this pattern. Look at cash generation and available credit too."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A **lunch club**: your friends pay you **Monday** for Friday's lunch.",
+  "You buy the food on **Thursday**, and pay the shop **next week**.",
+  "All week you are **holding other people's money**.",
+  "That's negative working capital, and it's handy, as long as you can still pay the shop."
+ ],
+ "deeper": [
+  {
+   "title": "Cycle in days",
+   "body": [
+    "Inventory days 30, receivable days 5, payable days 50.",
+    "Cycle = 30 + 5 − 50 = **−15 days**. The company has the customer's cash about two weeks before it pays.",
+    "With $3,650 of yearly costs, each day is about $10, so this gives roughly $150 of free funding."
+   ]
+  },
+  {
+   "title": "Unwinding",
+   "body": [
+    "A subscription business with deferred revenue of $60 sees sales fall 25%.",
+    "If the balance falls in proportion to $45, **$15** of cash flows out on top of the lost profit. The strength becomes a weakness."
+   ]
+  },
+  {
+   "title": "In a purchase price",
+   "body": [
+    "A deal sets a working capital target of −$20, the normal level. At closing it is −$35, because the seller collected early.",
+    "The buyer is $15 short, so the price is usually reduced by **$15**."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "50+80-90-60",
+   -20
+  ],
+  [
+   "50+80",
+   130
+  ],
+  [
+   "90+60",
+   150
+  ],
+  [
+   "10+80-150",
+   -60
+  ],
+  [
+   "200+250-120",
+   330
+  ],
+  [
+   "60*0.1",
+   6
+  ],
+  [
+   "330*0.1",
+   33
+  ],
+  [
+   "30+5-50",
+   -15
+  ],
+  [
+   "3650/365",
+   10
+  ],
+  [
+   "15*10",
+   150
+  ],
+  [
+   "60*0.75",
+   45
+  ],
+  [
+   "60-45",
+   15
+  ],
+  [
+   "35-20",
+   15
+  ]
+ ]
+}

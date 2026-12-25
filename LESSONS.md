@@ -66,11 +66,11 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [x] 13 A selling an asset for more than its book value
 - [x] 14 A goodwill impairment
 - [x] 15 B how the three statements connect
-- [ ] 16 B if you could see only one statement, which and why
-- [ ] 17 B profitable company that runs out of cash
-- [ ] 18 B working capital, and when negative is good
-- [ ] 19 B paying a year of insurance in advance
-- [ ] 20 A deferred tax liability from faster tax depreciation
+- [x] 16 B if you could see only one statement, which and why
+- [x] 17 B profitable company that runs out of cash
+- [x] 18 B working capital, and when negative is good
+- [x] 19 B paying a year of insurance in advance
+- [x] 20 A deferred tax liability from faster tax depreciation
 - [ ] 21 A tax losses carried forward
 - [ ] 22 A capitalizing vs. expensing a cost
 - [ ] 23 A operating vs. finance leases

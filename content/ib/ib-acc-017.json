@@ -1,0 +1,733 @@
+{
+ "id": "ib-acc-017",
+ "title": "Profitable but out of cash",
+ "question": "How can a company be profitable and still run out of cash? Give me a worked example, and tell me what you would do about it.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Rich on paper, broke in the bank",
+    "sub": "How can a profitable company run out of cash?",
+    "tags": [
+     "Profit: yes",
+     "Cash: no"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "How can a company be profitable and still run out of cash?",
+     "show": [
+      "kicker",
+      "heading"
+     ],
+     "focus": [
+      "kicker",
+      "heading"
+     ]
+    },
+    {
+     "say": "Give an example, and say what you would do about it.",
+     "show": [
+      "sub",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "sub",
+      "tag1",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Causes",
+   "scene": {
+    "type": "points",
+    "heading": "Four usual causes",
+    "items": [
+     [
+      "r1",
+      "Customers pay late",
+      "Sales booked, cash not in."
+     ],
+     [
+      "r2",
+      "Stock piles up",
+      "Cash sits on shelves."
+     ],
+     [
+      "r3",
+      "Heavy investment",
+      "Machines cost cash up front."
+     ],
+     [
+      "r4",
+      "Debt repayments",
+      "Principal is not an expense."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Profit and cash are measured differently. Here are four ways they split apart."
+    },
+    {
+     "say": "Customers pay late, so sales are profit on paper but not money yet.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Inventory piles up, with cash tied to goods on the shelf.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "The company buys equipment, paying now and expensing it slowly.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "And it repays debt, which uses cash but is not an expense.",
+     "show": [
+      "r4"
+     ],
+     "focus": [
+      "r4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Example",
+   "scene": {
+    "type": "table",
+    "heading": "A growing company, one year",
+    "rows": [
+     {
+      "id": "s",
+      "cells": [
+       "Net income",
+       "$40"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "+ Depreciation",
+       "$10"
+      ]
+     },
+     {
+      "id": "r",
+      "cells": [
+       "− More receivables",
+       "−$45"
+      ]
+     },
+     {
+      "id": "i",
+      "cells": [
+       "− More inventory",
+       "−$30"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "− New equipment",
+       "−$35"
+      ]
+     },
+     {
+      "id": "l",
+      "cells": [
+       "− Debt repaid",
+       "−$20"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Change in cash",
+       "−$80"
+      ]
+     }
+    ],
+    "head": [
+     "Line",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is a fast-growing company that earns $40.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "Add back $10 of depreciation.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Customers owe $45 more, and there is $30 more inventory.",
+     "show": [
+      "r",
+      "i"
+     ],
+     "focus": [
+      "r",
+      "i"
+     ]
+    },
+    {
+     "say": "It bought $35 of equipment and repaid $20 of debt.",
+     "show": [
+      "c",
+      "l"
+     ],
+     "focus": [
+      "c",
+      "l"
+     ]
+    },
+    {
+     "say": "Cash fell by $80, despite the profit.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Runway",
+   "scene": {
+    "type": "bars",
+    "heading": "Cash in the bank",
+    "bars": [
+     {
+      "id": "s",
+      "label": "Start",
+      "value": 100,
+      "text": "$100"
+     },
+     {
+      "id": "y1",
+      "label": "After year 1",
+      "value": 20,
+      "text": "$20"
+     },
+     {
+      "id": "y2",
+      "label": "Year 2, same again",
+      "value": 3,
+      "text": "−$60",
+      "style": "ghost"
+     }
+    ],
+    "max": 110
+   },
+   "steps": [
+    {
+     "say": "Suppose it started with $100 in the bank.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "After one year, only $20 is left.",
+     "show": [
+      "y1"
+     ],
+     "focus": [
+      "y1"
+     ]
+    },
+    {
+     "say": "Another year like that and it is $60 short. It cannot pay its bills.",
+     "show": [
+      "y2"
+     ],
+     "focus": [
+      "y2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Fixes",
+   "scene": {
+    "type": "points",
+    "heading": "What to do",
+    "items": [
+     [
+      "f1",
+      "Collect faster",
+      "Deposits, shorter terms, chasing."
+     ],
+     [
+      "f2",
+      "Hold less stock",
+      "Order closer to demand."
+     ],
+     [
+      "f3",
+      "Slow the spending",
+      "Delay or lease equipment."
+     ],
+     [
+      "f4",
+      "Raise money early",
+      "Loan or shares before it is urgent."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "The fixes follow the causes. Collect from customers faster.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Hold less inventory.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Slow the spending on equipment, or lease it.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "And arrange funding early. Lenders are kinder before the crisis than during it.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Measure",
+   "scene": {
+    "type": "formula",
+    "heading": "Spot it early",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Receivable days = receivables ÷ sales × 365"
+     },
+     {
+      "id": "f2",
+      "text": "$90 ÷ $730 × 365 = 45 days"
+     },
+     {
+      "id": "f3",
+      "text": "$135 ÷ $730 × 365 = 67.5 days",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "You can spot trouble early. Divide receivables by yearly sales, and multiply by 365.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "With $90 owed on $730 of sales, customers take 45 days.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "If receivables climb to $135, they take 67 and a half days.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "Same sales, much less cash. Watch that number."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying profit means cash",
+      "Timing differs."
+     ],
+     [
+      "m2",
+      "Forgetting debt repayment",
+      "It never shows in profit."
+     ],
+     [
+      "m3",
+      "Calling growth always good",
+      "Growth can eat cash."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, profit and cash are not the same thing.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, repaying debt uses cash without touching profit.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, fast growth can be what sinks a healthy-looking firm.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Why",
+      "Profit counts when earned, cash when paid."
+     ],
+     [
+      "a2",
+      "Example",
+      "Earns $40, loses $80 of cash."
+     ],
+     [
+      "a3",
+      "Fix",
+      "Working capital and funding."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Profit is recorded when earned, while cash moves when paid.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "A growing firm can earn $40 and lose $80 of cash through receivables, inventory, equipment and debt.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "I would tighten working capital, slow spending, and raise money before it is needed.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Profit is recorded when earned; cash moves when paid.** A company can run out of cash through slow customer payments, growing inventory, large equipment purchases, or debt repayments, none of which reduce profit in the same way.",
+    "**Example:** net income $40 + depreciation $10 − receivables $45 − inventory $30 − equipment $35 − debt repayment $20 = **−$80** of cash.",
+    "**Fixes:** faster collection, leaner inventory, staged investment, and funding arranged in advance."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Picture a bakery that wins a huge order from a supermarket. It must buy flour, hire bakers and deliver now, but the supermarket pays three months later. The order is profitable, yet the bakery may not survive long enough to collect.",
+    "Interviewers want you to name the causes, show the arithmetic and then act like a manager who can fix it.",
+    "Companies fail because they cannot pay what is due, not because a report shows a loss. That is why lenders study cash flow and upcoming maturities so closely.",
+    "Growth is a classic trap: each new sale needs stock and credit before any money comes back, so the faster the company grows, the more cash it needs."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Liquidity",
+     "Ability to pay bills when due."
+    ],
+    [
+     "Solvency",
+     "Ability to meet obligations over the long run."
+    ],
+    [
+     "Working capital",
+     "Cash tied up in receivables and inventory, less what suppliers are owed."
+    ],
+    [
+     "Capital expenditure",
+     "Spending on long-lived assets."
+    ],
+    [
+     "Debt service",
+     "Interest and principal payments."
+    ],
+    [
+     "Cash runway",
+     "How long current cash lasts at the current rate of use."
+    ],
+    [
+     "Credit line",
+     "A loan the company can draw when needed."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Start with profit.**",
+    "2. **Add back non-cash charges** such as depreciation.",
+    "3. **Subtract money tied up** in receivables and inventory, and add more payables.",
+    "4. **Subtract investment.**",
+    "5. **Subtract debt repayments and dividends.**",
+    "6. **Compare with cash on hand** to see how long it lasts.",
+    "7. **Act on the biggest lever first.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Levers for the example company.",
+    "| Action | Cash saved |",
+    "| Halve the rise in receivables | $22.50 |",
+    "| Halve the rise in inventory | $15 |",
+    "| Delay $20 of equipment | $20 |",
+    "| Total | $57.50 |",
+    "That turns −$80 into −$22.50. It helps, but the company may still need new money."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Blaming only losses** for failure.",
+    "- **Ignoring the timing of debt due.**",
+    "- **Counting profit from sales that will never be paid.**",
+    "- **Assuming a bank will lend** when cash is nearly gone."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Principle, example, remedy.",
+    "\"Profit is accrual-based, so it can be positive while cash is negative. A fast grower might earn $40 but tie up $75 in receivables and inventory, spend $35 on equipment and repay $20 of debt, losing $80 of cash. I'd collect faster, carry less stock, stage the capex and secure financing early.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is the difference between liquidity and solvency?",
+     "Liquidity is paying what is due soon. Solvency is being worth more than you owe over time. A solvent company can still fail from a lack of liquidity."
+    ],
+    [
+     "What would you look at first if a client said cash is tight?",
+     "A short weekly forecast of money in and out for the next few months, showing when the low point is and how big the gap will be."
+    ],
+    [
+     "Why can cutting investment be a poor fix?",
+     "It saves cash now, but worn equipment or lost capacity can reduce future sales. Cut what can wait, not what keeps the business running."
+    ],
+    [
+     "Which statement shows this problem first?",
+     "The cash flow statement, and the balance sheet, where receivables and inventory swell."
+    ],
+    [
+     "How do you measure collection speed?",
+     "Days sales outstanding: receivables ÷ annual revenue × 365. A rising figure is a warning."
+    ],
+    [
+     "Can a loss-making company have plenty of cash?",
+     "Yes, for a while: customers may pay up front, it may have raised money, or big costs may be non-cash."
+    ],
+    [
+     "What is factoring?",
+     "Selling receivables to get cash early, at a discount. It helps liquidity but costs money and can signal stress."
+    ],
+    [
+     "Sales are $730 and receivables rise from $90 to $135. How did collection change?",
+     "Days go from 45 to 67.5, a big slowdown that ties up $45 of extra cash."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You sell **$100 of cookies**, but your friends say, \"We'll pay **next month**.\"",
+  "You made money **on paper**.",
+  "But you need flour **today**, and your pockets are empty.",
+  "A winning notebook doesn't buy flour."
+ ],
+ "deeper": [
+  {
+   "title": "How fast can you grow?",
+   "body": [
+    "Suppose each extra $100 of sales needs $30 of working capital and earns $10 of profit in cash.",
+    "To fund growth from its own profit, extra working capital must not exceed profit. With sales of $1,000, profit is $100, supporting about **$333** of extra sales a year.",
+    "Grow faster and you need outside money."
+   ]
+  },
+  {
+   "title": "Maturity walls",
+   "body": [
+    "A company earns cash of $50 a year and has a $400 loan due in two years.",
+    "It cannot repay from operations: two years give $100. It must **refinance**, and if markets are closed then, a profitable business can default."
+   ]
+  },
+  {
+   "title": "Reading warning signs",
+   "body": [
+    "Look for receivables and inventory growing faster than sales, operating cash flow far below profit, and short-term borrowing rising.",
+    "Sales up 20% with receivables up 50% and inventory up 45% is a pattern worth questioning."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "40+10-45-30-35-20",
+   -80
+  ],
+  [
+   "100-80",
+   20
+  ],
+  [
+   "20-80",
+   -60
+  ],
+  [
+   "45/2",
+   22.5
+  ],
+  [
+   "30/2",
+   15
+  ],
+  [
+   "22.5+15+20",
+   57.5
+  ],
+  [
+   "-80+57.5",
+   -22.5
+  ],
+  [
+   "90/730*365",
+   45
+  ],
+  [
+   "135/730*365",
+   67.5
+  ],
+  [
+   "135-90",
+   45
+  ],
+  [
+   "100/0.3",
+   333.33
+  ],
+  [
+   "2*50",
+   100
+  ],
+  [
+   "45+30",
+   75
+  ]
+ ]
+}

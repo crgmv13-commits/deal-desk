@@ -366,6 +366,7 @@
     {
      "say": "A common follow-up: sell it for only $60 instead.",
      "show": [
+      "g",
       "l"
      ],
      "focus": [
