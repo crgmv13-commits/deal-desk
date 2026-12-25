@@ -1,0 +1,718 @@
+{
+ "id": "ib-ma-001",
+ "title": "Walk me through a merger model",
+ "question": "Walk me through a merger model. What are the main steps, what goes into combining the two income statements, and what is the output you are looking for?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "The merger model",
+    "sub": "What happens to earnings per share?",
+    "tags": [
+     "Buyer",
+     "Target"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "Walk me through a merger model. What are the steps?",
+     "show": [
+      "kicker",
+      "heading"
+     ],
+     "focus": [
+      "kicker",
+      "heading"
+     ]
+    },
+    {
+     "say": "In short, it asks what happens to the buyer's earnings per share after buying the target.",
+     "show": [
+      "sub",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "sub",
+      "tag1",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Steps",
+   "scene": {
+    "type": "points",
+    "heading": "Five steps",
+    "items": [
+     [
+      "s1",
+      "Assumptions",
+      "Price, and how it is paid."
+     ],
+     [
+      "s2",
+      "Sources and uses",
+      "Where money comes from and goes."
+     ],
+     [
+      "s3",
+      "Balance sheet",
+      "Write-ups and goodwill."
+     ],
+     [
+      "s4",
+      "Combine earnings",
+      "Add them, then adjust."
+     ],
+     [
+      "s5",
+      "Compare EPS",
+      "Before and after."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "First, set the price, and the mix of cash, new debt and new shares.",
+     "show": [
+      "s1"
+     ],
+     "focus": [
+      "s1"
+     ]
+    },
+    {
+     "say": "Second, list the sources of money and what it is used for, including fees.",
+     "show": [
+      "s2"
+     ],
+     "focus": [
+      "s2"
+     ]
+    },
+    {
+     "say": "Third, restate the target's assets and record goodwill.",
+     "show": [
+      "s3"
+     ],
+     "focus": [
+      "s3"
+     ]
+    },
+    {
+     "say": "Fourth, add the two income statements and adjust them.",
+     "show": [
+      "s4"
+     ],
+     "focus": [
+      "s4"
+     ]
+    },
+    {
+     "say": "Fifth, compare the new earnings per share with what the buyer had alone.",
+     "show": [
+      "s5"
+     ],
+     "focus": [
+      "s5"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Adjust",
+   "scene": {
+    "type": "table",
+    "heading": "Adjustments to combined profit",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Interest on new debt",
+       "Lowers"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Lost interest on cash",
+       "Lowers"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Asset write-up charges",
+       "Lowers"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Synergies",
+       "Raises"
+      ]
+     }
+    ],
+    "head": [
+     "Item",
+     "Effect"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Then apply tax, and divide by new share count"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The adjustments are the heart of it. New debt brings interest.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Cash that is spent no longer earns interest.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Writing up assets adds depreciation and amortization charges.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Synergies, such as cost savings, raise profit.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Apply tax to these, then divide by the new number of shares.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Example",
+   "scene": {
+    "type": "table",
+    "heading": "A small example, $ millions",
+    "rows": [
+     {
+      "id": "ni",
+      "cells": [
+       "Net income",
+       "$400",
+       "$446"
+      ]
+     },
+     {
+      "id": "sh",
+      "cells": [
+       "Shares",
+       "100M",
+       "100M"
+      ]
+     },
+     {
+      "id": "eps",
+      "cells": [
+       "Earnings per share",
+       "$4.00",
+       "$4.46"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Alone",
+     "Combined"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "$400 + $100 − $54 = $446"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The buyer earns $400 million with 100 million shares, so $4 a share.",
+     "show": [
+      "ni",
+      "sh",
+      "eps"
+     ],
+     "focus": [
+      "ni",
+      "sh",
+      "eps"
+     ]
+    },
+    {
+     "say": "It buys a target earning $100 million for $1,200 million, all borrowed at 6%.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "After 25% tax, interest costs $54 million. Combined profit is $446 million, or $4.46 a share.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "Earnings per share go up, so the deal is accretive. If they fell, it would be dilutive.",
+     "focus": [
+      "eps"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Balance",
+   "scene": {
+    "type": "table",
+    "heading": "Sources must equal uses, $ millions",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Source: new debt",
+       "$1,000"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Source: buyer's cash",
+       "$230"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Use: buy the equity",
+       "$1,200"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Use: fees",
+       "$30"
+      ]
+     }
+    ],
+    "head": [
+     "Line",
+     "Amount"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Both sides: $1,230"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is the sources and uses table for a purchase of $1,200 million.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Add $30 million of fees, and you need $1,230 million in total.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "In this version, it comes from $1,000 million of new debt and $230 million of cash.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "The two sides must match. If they don't, something is missing.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Forgetting the lost interest or new shares",
+      "Financing is never free."
+     ],
+     [
+      "m2",
+      "Treating accretion as value",
+      "They are different things."
+     ],
+     [
+      "m3",
+      "Ignoring fees",
+      "They use cash."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, every way of paying has a cost.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, higher earnings per share does not prove the deal creates value.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, do not forget transaction and financing fees.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Setup",
+      "Price, funding, sources and uses."
+     ],
+     [
+      "a2",
+      "Combine",
+      "Write-ups, goodwill, combined earnings."
+     ],
+     [
+      "a3",
+      "Output",
+      "Accretion or dilution."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I set the price and funding mix and lay out sources and uses.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "I adjust the balance sheet, then combine income statements with financing costs, new charges and synergies.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "I compare pro forma earnings per share with the buyer's alone, and test the assumptions.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**A merger model** combines a buyer and a target to see the effect on the buyer's earnings per share and financial position. Steps: (1) purchase price and funding mix; (2) sources and uses; (3) purchase price allocation and goodwill on the balance sheet; (4) combined income statement with adjustments; (5) pro forma earnings per share compared with standalone, plus sensitivities.",
+    "**Output:** accretion or dilution, the leverage of the combined company, and how these change with price, funding and synergies."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "The model is a test of one question the buyer's board will ask: after paying for this, are our shareholders' earnings per share higher or lower? It is only one test. A sound deal also has to earn a return above its cost of capital.",
+    "The same model shows whether the combined company can carry its debt, which lenders care about."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Pro forma",
+     "Figures shown as if the deal had already happened."
+    ],
+    [
+     "Sources and uses",
+     "A table of where the money comes from and where it goes; the two sides are equal."
+    ],
+    [
+     "Purchase price allocation",
+     "Assigning the price to the target's assets and liabilities at fair value."
+    ],
+    [
+     "Goodwill",
+     "Price paid above the fair value of net identifiable assets."
+    ],
+    [
+     "Synergies",
+     "Extra profit expected from combining the businesses."
+    ],
+    [
+     "Accretive",
+     "Raises earnings per share."
+    ],
+    [
+     "Dilutive",
+     "Lowers earnings per share."
+    ],
+    [
+     "EPS",
+     "Earnings per share: net income ÷ shares."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Project both companies** for a few years.",
+    "2. **Set offer price** and the split of cash, debt and stock.",
+    "3. **Sources and uses:** include refinancing of the target's debt and fees.",
+    "4. **Balance sheet:** remove the target's equity, record write-ups, deferred tax and goodwill, add new debt and shares.",
+    "5. **Income statement:** combine, then add interest, lost interest, extra depreciation and amortization, synergies and tax.",
+    "6. **Share count:** add shares issued.",
+    "7. **Compare EPS** and vary price, mix and synergies."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Sources and uses for the $1,200M purchase, adding $30M of fees. Funding: $1,000M debt and $230M cash. All example numbers.",
+    "| Sources | | Uses | |",
+    "| New debt | $1,000M | Buy target's equity | $1,200M |",
+    "| Buyer's cash | $230M | Fees | $30M |",
+    "| Total | $1,230M | Total | $1,230M |",
+    "The simpler video case, all debt at 6%: after-tax interest $1,200 × 6% × 0.75 = $54M, pro forma net income $446M, EPS $4.46, **11.5% accretive**."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Keeping the target's equity** in the combined balance sheet. It is bought out.",
+    "- **Using pre-tax adjustments** on after-tax profit.",
+    "- **Counting all synergies from day one.** They take time and money to achieve.",
+    "- **Stopping at accretion** without asking about returns and risk."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Give the five steps in order, then the judgment.",
+    "\"I start with the price and how it's funded, build sources and uses, allocate the purchase price and record goodwill, then combine the income statements, adjusting for financing costs, new depreciation and amortization, synergies and tax. I divide by the new share count and compare with standalone EPS to see if it's accretive or dilutive.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Which adjustments lower earnings?",
+     "Interest on new debt, lost interest on cash used, extra depreciation and amortization from write-ups, and financing fee amortization. New shares lower earnings per share even without lowering profit."
+    ],
+    [
+     "Why can an accretive deal still be bad?",
+     "Cheap debt can raise EPS even when the price is far above what the business is worth. The return on the money may still be below the cost of capital once risk is counted."
+    ],
+    [
+     "Do transaction fees hit the income statement?",
+     "Under US GAAP the buyer's acquisition costs, such as advisory fees, are expensed. Debt issuance costs are spread over the life of the loan. Models often show the one-off costs separately."
+    ],
+    [
+     "What would you sensitize?",
+     "Price, mix of cash, debt and stock, interest rate, synergies and their timing."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You earn **$4 a week for each of your 100 jars** of jam.",
+  "You borrow money to buy your neighbor's jam stall. It earns **$100** a week, and the loan costs **$54**.",
+  "Now you earn $46 more, spread over the same jars.",
+  "Each jar's share went **up**. In finance words, the deal is **accretive**."
+ ],
+ "deeper": [
+  {
+   "title": "Pro forma balance sheet logic",
+   "body": [
+    "Say the target has assets of $900M and liabilities of $400M, so book equity of $500M. The buyer pays $1,200M.",
+    "If no assets are written up, goodwill is $1,200 − $500 = **$700M**.",
+    "If equipment is written up by $100M, at 25% tax a deferred tax liability of $25M appears, and goodwill is $1,200 − $500 − $100 + $25 = **$625M**."
+   ]
+  },
+  {
+   "title": "Phasing synergies",
+   "body": [
+    "Planned cost savings of $40M a year might arrive as 25%, 75% and then 100%, with a one-off cost of $30M to achieve them.",
+    "After 25% tax, year one adds $40 × 25% × 0.75 = $7.5M of profit before the one-off costs; year three adds $30M.",
+    "A deal can be dilutive in year one and accretive by year three."
+   ]
+  },
+  {
+   "title": "Paying partly in stock",
+   "body": [
+    "Fund the $1,200M with $600M of 6% debt and $600M of new shares at $60 each: 10M new shares.",
+    "After-tax interest is $600 × 6% × 0.75 = $27M. Net income is $400 + $100 − $27 = $473M over 110M shares = **$4.30**.",
+    "Still accretive, but less than with all debt. Each way of paying has its own price."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "400/100",
+   4
+  ],
+  [
+   "1200*0.06*0.75",
+   54
+  ],
+  [
+   "400+100-54",
+   446
+  ],
+  [
+   "446/100",
+   4.46
+  ],
+  [
+   "(4.46/4-1)*100",
+   11.5
+  ],
+  [
+   "1000+230",
+   1230
+  ],
+  [
+   "1200+30",
+   1230
+  ],
+  [
+   "900-400",
+   500
+  ],
+  [
+   "1200-500",
+   700
+  ],
+  [
+   "100*0.25",
+   25
+  ],
+  [
+   "1200-500-100+25",
+   625
+  ],
+  [
+   "40*0.25*0.75",
+   7.5
+  ],
+  [
+   "40*0.75",
+   30
+  ],
+  [
+   "600/60",
+   10
+  ],
+  [
+   "600*0.06*0.75",
+   27
+  ],
+  [
+   "400+100-27",
+   473
+  ],
+  [
+   "473/110",
+   4.3
+  ]
+ ]
+}

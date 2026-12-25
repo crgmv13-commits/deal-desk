@@ -1,0 +1,662 @@
+{
+ "id": "ib-dcf-002",
+ "title": "Building unlevered free cash flow",
+ "question": "How do you get from operating profit to unlevered free cash flow? A company has EBIT of $100 million, a 25% tax rate, depreciation of $20 million, capital expenditures of $30 million, and working capital that grows by $5 million. What is the free cash flow? What if working capital fell instead?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "From EBIT to cash",
+    "sub": "Build unlevered free cash flow",
+    "tags": [
+     "EBIT $100M",
+     "25% tax"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "How do you get from operating profit to unlevered free cash flow?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "EBIT is $100 million and tax is 25%. Let's build it line by line.",
+     "show": [
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "tag1",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "points",
+    "heading": "What free cash flow means",
+    "items": [
+     [
+      "r1",
+      "Cash from operations",
+      "What the business really produces."
+     ],
+     [
+      "r2",
+      "After reinvestment",
+      "Equipment and working capital."
+     ],
+     [
+      "r3",
+      "Before interest",
+      "It belongs to lenders and owners alike."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Free cash flow is the cash left that could be handed to those who funded the business."
+    },
+    {
+     "say": "Start from what the operations earn, and turn that profit into cash.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Take out what must be reinvested to keep the business going and growing.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And stop before interest, so the figure does not depend on how the company is financed. That is what unlevered means.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Build",
+   "scene": {
+    "type": "table",
+    "heading": "$ millions",
+    "rows": [
+     {
+      "id": "e",
+      "cells": [
+       "EBIT",
+       "$100"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "− Tax at 25%",
+       "−$25"
+      ]
+     },
+     {
+      "id": "n",
+      "cells": [
+       "NOPAT",
+       "$75"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "+ Depreciation",
+       "$20"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "− Capital spending",
+       "−$30"
+      ]
+     },
+     {
+      "id": "w",
+      "cells": [
+       "− Rise in working cap.",
+       "−$5"
+      ]
+     },
+     {
+      "id": "f",
+      "cells": [
+       "Free cash flow",
+       "$60"
+      ]
+     }
+    ],
+    "head": [
+     "Line",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Start with EBIT, earnings before interest and taxes: $100 million.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "Take tax at 25%, as if there were no debt. That leaves $75 million, called net operating profit after tax.",
+     "show": [
+      "t",
+      "n"
+     ],
+     "focus": [
+      "t",
+      "n"
+     ]
+    },
+    {
+     "say": "Add back $20 million of depreciation, because no cash was paid for it this year.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Subtract $30 million of capital expenditures, which is money spent on equipment.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Subtract the $5 million increase in working capital.",
+     "show": [
+      "w"
+     ],
+     "focus": [
+      "w"
+     ]
+    },
+    {
+     "say": "Unlevered free cash flow is $60 million.",
+     "show": [
+      "f"
+     ],
+     "focus": [
+      "f"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Capital",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "building",
+      "label": "More sales",
+      "sub": "The business grows"
+     },
+     {
+      "arrow": "a1",
+      "label": "needs"
+     },
+     {
+      "node": "b",
+      "icon": "server",
+      "label": "More stock and receivables",
+      "sub": "Cash tied up"
+     },
+     {
+      "arrow": "a2",
+      "label": "partly offset by"
+     },
+     {
+      "node": "c",
+      "icon": "person",
+      "label": "More payables",
+      "sub": "Suppliers lend for free"
+     }
+    ],
+    "heading": "Why working capital uses cash"
+   },
+   "steps": [
+    {
+     "say": "Working capital is the money tied up in running the business day to day.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Growth usually needs more inventory and more unpaid customer bills, and both soak up cash.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "Unpaid supplier bills help, since you hold the cash longer.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    },
+    {
+     "say": "So a rise in working capital is subtracted. If it fell by $5 million, you would add $5 million instead."
+    }
+   ]
+  },
+  {
+   "chapter": "Flip",
+   "scene": {
+    "type": "compare",
+    "heading": "Same company, two years",
+    "cards": [
+     {
+      "id": "u",
+      "title": "Working capital rises $5M",
+      "big": "$60M",
+      "sub": "Free cash flow"
+     },
+     {
+      "id": "d",
+      "title": "Working capital falls $5M",
+      "big": "$70M",
+      "sub": "Free cash flow"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "So with a rise of $5 million, free cash flow is $60 million.",
+     "show": [
+      "u"
+     ],
+     "focus": [
+      "u"
+     ]
+    },
+    {
+     "say": "With a fall of $5 million, it is $70 million. The swing is ten, not five.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Taxing net income instead of EBIT",
+      "Tax the operating profit."
+     ],
+     [
+      "m2",
+      "Subtracting interest",
+      "That makes it levered."
+     ],
+     [
+      "m3",
+      "Getting working capital's sign wrong",
+      "Up uses cash."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, start from EBIT, not from net income.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not subtract interest. Financing is handled by the discount rate.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, watch the sign: when working capital goes up, cash goes down.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Profit",
+      "EBIT × (1 − tax)."
+     ],
+     [
+      "a2",
+      "Adjust",
+      "+ D&A − capex − ΔWC."
+     ],
+     [
+      "a3",
+      "Number",
+      "$75 + $20 − $30 − $5 = $60."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I start with EBIT and tax it, which gives net operating profit after tax.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "I add back depreciation, subtract capital spending, and subtract the increase in working capital.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Here that is $60 million.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Unlevered free cash flow** = EBIT × (1 − tax rate) + depreciation and amortization − capital expenditures − increase in net working capital.",
+    "**Numbers:** $100 × 0.75 = $75; + $20 − $30 − $5 = **$60 million**.",
+    "**If working capital fell by $5 million,** it releases cash, so free cash flow is $75 + $20 − $30 + $5 = **$70 million**."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Picture the owner of a shop counting what could be taken home at year end. The profit on paper is the starting point, but the taxman must be paid, worn shelves must be replaced, and money stuck in unsold stock or unpaid customer bills cannot be spent.",
+    "Interviewers push on each line because each one can change a valuation. A forecast with generous profit but too little reinvestment will look wonderful and be wrong.",
+    "Profit is an accounting measure. A DCF needs cash, so we convert one into the other. Each line answers a plain question: what did the operations earn, what tax would be due on that, which charges didn't cost cash, and what did we have to put back into the business?",
+    "Leaving out interest keeps the figure about the business itself. Whether it was paid for with debt or with shares is reflected in the discount rate and in the bridge to equity."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "EBIT",
+     "Earnings before interest and taxes; often close to operating income."
+    ],
+    [
+     "NOPAT",
+     "Net operating profit after tax: EBIT × (1 − tax rate)."
+    ],
+    [
+     "Depreciation and amortization",
+     "Non-cash charges spreading the cost of long-lived assets."
+    ],
+    [
+     "Capital expenditures (capex)",
+     "Money spent buying or improving long-lived assets."
+    ],
+    [
+     "Net working capital",
+     "Operating current assets minus operating current liabilities, excluding cash and debt."
+    ],
+    [
+     "Unlevered",
+     "Ignoring debt and its interest."
+    ],
+    [
+     "Free cash flow",
+     "Cash available to all capital providers after reinvestment."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Forecast EBIT** from revenue and margins.",
+    "2. **Tax it** at the expected operating tax rate. Ignore the tax saving from interest; WACC handles that.",
+    "3. **Add back D&A.**",
+    "4. **Subtract capex,** both maintenance and growth spending.",
+    "5. **Subtract the increase in working capital** (add a decrease).",
+    "6. **Adjust for other real operating cash items** if material, such as deferred taxes.",
+    "7. **Check** that growth assumptions match the investment assumed."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "A three-year example, in millions.",
+    "| | Year 1 | Year 2 | Year 3 |",
+    "| EBIT | $100 | $112 | $124 |",
+    "| NOPAT at 25% | $75 | $84 | $93 |",
+    "| D&A | $20 | $22 | $24 |",
+    "| Capex | −$30 | −$33 | −$36 |",
+    "| Change in working capital | −$5 | −$6 | −$6 |",
+    "| Free cash flow | $60 | $67 | $75 |",
+    "Each column: NOPAT + D&A − capex − working capital increase."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using EBITDA and then adding D&A again.** Tax EBIT, not EBITDA.",
+    "- **Forgetting capex,** which overstates value badly.",
+    "- **Including cash or debt in working capital.**",
+    "- **Letting D&A far exceed capex forever,** which implies a shrinking asset base while still assuming growth."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Say the formula in one sentence and then the numbers.",
+    "\"Unlevered free cash flow is EBIT times one minus the tax rate, plus D&A, minus capex, minus the increase in net working capital. With $100 million of EBIT and 25% tax, that's $75 million, plus 20, less 30, less 5, so $60 million.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What tax rate would you use?",
+     "The rate the company is expected to actually pay on operating profit over time, which may differ from the headline rate. State the assumption and test it."
+    ],
+    [
+     "Can you get there from EBITDA?",
+     "Yes. EBITDA $120 minus tax on EBIT ($25), minus capex $30, minus working capital $5 gives $60. The tax is still calculated on EBIT."
+    ],
+    [
+     "Can you get there from cash flow from operations?",
+     "Start with cash from operations, add back after-tax interest, and subtract capex. With no other differences you reach the same figure."
+    ],
+    [
+     "Is a falling working capital always good?",
+     "It frees cash, but check why. Running down inventory or paying suppliers late can't go on forever and may hurt the business."
+    ],
+    [
+     "Where does stock-based compensation go?",
+     "It is a non-cash expense, so many analysts add it back. That can overstate value, because it dilutes shareholders. A careful approach treats it as a real cost."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Your **lemonade stand** earns **$100** this summer after paying for lemons.",
+  "You pay **$25** tax. You have **$75**.",
+  "You counted $20 of \"wear\" on your juicer, but no coins left, so add it back: **$95**.",
+  "You buy a new cooler for **$30** and extra cups that sit unused, **$5**. You're left with **$60** you could actually take home."
+ ],
+ "deeper": [
+  {
+   "title": "Why tax EBIT as if there were no debt",
+   "body": [
+    "Interest lowers a real company's tax bill. But if you counted that saving in the cash flow and also used an after-tax cost of debt in WACC, you would count it twice.",
+    "At $40 of interest and 25% tax the saving is $10. Unlevered cash flow leaves it out; WACC includes it through the lower after-tax cost of debt."
+   ]
+  },
+  {
+   "title": "Growth has a price",
+   "body": [
+    "A company's reinvestment is capex − D&A + increase in working capital: here $30 − $20 + $5 = **$15**, or 20% of NOPAT.",
+    "If new investment earns a 15% return, long-run growth is roughly 20% × 15% = **3%**.",
+    "A model that assumes 8% growth with no more reinvestment than this is asking for a return of 40% on new money. That deserves a challenge."
+   ]
+  },
+  {
+   "title": "Working capital in days",
+   "body": [
+    "Forecast working capital from how long things take. With sales of $730 million and customers paying in 45 days, receivables are $730 × 45 ÷ 365 = **$90 million**.",
+    "If sales rise to $803 million at the same 45 days, receivables reach $99 million, using **$9 million** of cash.",
+    "If customers slow to 50 days, receivables become $110 million and the cash used jumps to $20 million."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100*0.75",
+   75
+  ],
+  [
+   "75+20-30-5",
+   60
+  ],
+  [
+   "75+20-30+5",
+   70
+  ],
+  [
+   "112*0.75",
+   84
+  ],
+  [
+   "124*0.75",
+   93
+  ],
+  [
+   "84+22-33-6",
+   67
+  ],
+  [
+   "93+24-36-6",
+   75
+  ],
+  [
+   "120-25-30-5",
+   60
+  ],
+  [
+   "40*0.25",
+   10
+  ],
+  [
+   "30-20+5",
+   15
+  ],
+  [
+   "15/75*100",
+   20
+  ],
+  [
+   "0.2*15",
+   3
+  ],
+  [
+   "0.08/0.2*100",
+   40
+  ],
+  [
+   "730*45/365",
+   90
+  ],
+  [
+   "803*45/365",
+   99
+  ],
+  [
+   "803*50/365",
+   110
+  ]
+ ]
+}

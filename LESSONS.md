@@ -120,8 +120,8 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 
 ### DCF (key dcf)
 - [x] 1 B walking through a DCF
-- [ ] 2 B building unlevered free cash flow
-- [ ] 3 B why unlevered cash flow
+- [x] 2 B building unlevered free cash flow
+- [x] 3 B why unlevered cash flow
 - [ ] 4 B the weighted average cost of capital
 - [ ] 5 B cost of equity with CAPM
 - [ ] 6 A unlevering and relevering beta
@@ -145,8 +145,8 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [ ] 24 B from enterprise value to a value per share
 
 ### M&A (key ma)
-- [ ] 1 B walking through a merger model
-- [ ] 2 B accretion and dilution
+- [x] 1 B walking through a merger model
+- [x] 2 B accretion and dilution
 - [ ] 3 B all-stock deals and P/E ratios
 - [ ] 4 B paying with cash, debt or stock
 - [ ] 5 B why companies buy other companies
@@ -165,7 +165,7 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [ ] 18 B antitrust review
 
 ### LBO (key lbo)
-- [ ] 1 B what a leveraged buyout is (buying a rental house)
+- [x] 1 B what a leveraged buyout is (buying a rental house)
 - [ ] 2 B walking through an LBO model
 - [ ] 3 B what makes a good buyout target
 - [ ] 4 B the three ways a buyout earns returns

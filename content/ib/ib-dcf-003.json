@@ -1,0 +1,652 @@
+{
+ "id": "ib-dcf-003",
+ "title": "Why use unlevered cash flow?",
+ "question": "Why does a standard DCF use unlevered free cash flow? Two identical companies each produce $60 million of unlevered free cash flow. One has $500 million of debt at 8% and the other has none. With a 25% tax rate, how do their cash flows differ, and what does that mean for enterprise value?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Why unlevered?",
+    "sub": "Cash flow before interest",
+    "tags": [
+     "$60M each",
+     "Debt: $500M vs $0"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Why does a standard DCF use unlevered free cash flow?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Two identical businesses, but one has $500 million of debt at 8%.",
+     "show": [
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "tag1",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Twins",
+   "scene": {
+    "type": "table",
+    "heading": "$ millions, one year",
+    "rows": [
+     {
+      "id": "u",
+      "cells": [
+       "Unlevered cash flow",
+       "$60",
+       "$60"
+      ]
+     },
+     {
+      "id": "i",
+      "cells": [
+       "Interest",
+       "$0",
+       "−$40"
+      ]
+     },
+     {
+      "id": "s",
+      "cells": [
+       "Tax saved on interest",
+       "$0",
+       "$10"
+      ]
+     },
+     {
+      "id": "l",
+      "cells": [
+       "Left for shareholders",
+       "$60",
+       "$30"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "No debt",
+     "With debt"
+    ]
+   },
+   "steps": [
+    {
+     "say": "The businesses are identical, so their unlevered cash flow is identical: $60 million.",
+     "show": [
+      "u"
+     ],
+     "focus": [
+      "u"
+     ]
+    },
+    {
+     "say": "The one with debt pays $40 million of interest.",
+     "show": [
+      "i"
+     ],
+     "focus": [
+      "i"
+     ]
+    },
+    {
+     "say": "Interest is deductible, so it saves $10 million of tax.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "Shareholders of the borrower are left with $30 million. That is levered free cash flow, here with no repayment.",
+     "show": [
+      "l"
+     ],
+     "focus": [
+      "l"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Match",
+   "scene": {
+    "type": "compare",
+    "heading": "Match the cash to the rate",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Unlevered cash",
+      "big": "WACC",
+      "sub": "Gives enterprise value"
+     },
+     {
+      "id": "b",
+      "title": "Levered cash",
+      "big": "Cost of equity",
+      "sub": "Gives equity value"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Never mix the two"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Every cash flow needs a matching discount rate, set by who receives the cash.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "Unlevered cash belongs to lenders and shareholders, so discount at the weighted average cost of capital.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Levered cash belongs only to shareholders, so discount at the cost of equity.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Mix them up and you count debt twice, or not at all.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "points",
+    "heading": "Why bankers prefer unlevered",
+    "items": [
+     [
+      "r1",
+      "Compares businesses fairly",
+      "Financing is set aside."
+     ],
+     [
+      "r2",
+      "A buyer can refinance",
+      "Old debt may be repaid at closing."
+     ],
+     [
+      "r3",
+      "Simpler to forecast",
+      "No need to predict every loan."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Unlevered is the usual choice for three reasons."
+    },
+    {
+     "say": "It lets you judge the business on its own, apart from financing choices.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "In a takeover, the buyer often pays off the old debt anyway.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And you avoid forecasting every borrowing and repayment.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "Debt is still counted: in the discount rate, and when you subtract it to reach equity."
+    }
+   ]
+  },
+  {
+   "chapter": "Bridge",
+   "scene": {
+    "type": "formula",
+    "heading": "Debt still counts",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Value of each business: $650M (example)",
+      "muted": true
+     },
+     {
+      "id": "f2",
+      "text": "No debt: owners get $650M"
+     },
+     {
+      "id": "f3",
+      "text": "With $500M debt: $650M − $500M"
+     },
+     {
+      "id": "f4",
+      "text": "Owners get $150M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "So where did the debt go? Suppose each business is worth $650 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Owners of the company with no debt have the whole $650 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "For the borrower, you subtract the $500 million owed.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "Its owners have $150 million. The debt was counted, just at the end.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying debt doesn't matter",
+      "It is handled elsewhere."
+     ],
+     [
+      "m2",
+      "Subtracting interest and using WACC",
+      "That counts debt twice."
+     ],
+     [
+      "m3",
+      "Subtracting debt from a levered DCF",
+      "Already counted."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not say debt is ignored. It is handled in other places.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not take out interest and then also discount at WACC.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, in a levered analysis, do not subtract debt again.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Reason",
+      "Independent of financing."
+     ],
+     [
+      "a2",
+      "Match",
+      "Unlevered with WACC gives EV."
+     ],
+     [
+      "a3",
+      "Example",
+      "$60M for both; $30M left to owners with debt."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I use unlevered cash flow so the value of the business doesn't depend on how it is financed.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Discounting it at WACC gives enterprise value, and subtracting net debt gives equity.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Both produce $60 million; the borrower's shareholders keep $30 million after after-tax interest.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Unlevered free cash flow is used because it measures the business itself,** before any payments to lenders, so companies with different borrowing can be compared and valued consistently. Discounted at WACC it gives enterprise value.",
+    "**Numbers:** both companies produce $60M of unlevered cash flow. The borrower pays $40M interest, saves $10M of tax, so after-tax interest is $30M and $30M is left for shareholders (before any repayment).",
+    "**Enterprise value:** in a basic view it is the same for both. Their equity values differ, because one must subtract $500M of debt. In practice the debt also affects WACC through tax savings and risk."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Interviewers ask this to check that you understand which investors each number belongs to. If you can name who receives a cash flow, you can name its discount rate and the value it produces.",
+    "It also explains why two bankers can model the same company with very different debt plans and still agree on the value of the operations.",
+    "Think of a rental building. What tenants pay, less running costs, is what the building produces. Your mortgage changes what **you** keep, not what the building produces.",
+    "A DCF separates those questions: first value the building, then subtract the mortgage."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Unlevered free cash flow",
+     "Cash flow before interest and debt payments, for all capital providers."
+    ],
+    [
+     "Levered free cash flow",
+     "Cash flow after interest and required debt payments, for shareholders only."
+    ],
+    [
+     "WACC",
+     "Weighted average cost of capital."
+    ],
+    [
+     "Cost of equity",
+     "The return shareholders require."
+    ],
+    [
+     "Tax shield",
+     "Tax saved because interest is deductible."
+    ],
+    [
+     "Net debt",
+     "Debt minus cash."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Forecast operations** without reference to financing.",
+    "2. **Discount at WACC,** which blends the costs of debt and equity and includes the tax saving on interest.",
+    "3. **The result is enterprise value.**",
+    "4. **Subtract net debt and other claims** for equity value.",
+    "5. **Alternatively,** forecast levered cash flow and discount at the cost of equity to get equity value directly.",
+    "6. **Use the levered route** where debt is part of the business, as with banks, which are usually valued on dividends or equity cash flow."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "| | No debt | With $500M debt |",
+    "| EBIT | $100M | $100M |",
+    "| Interest | $0 | $40M |",
+    "| Pre-tax income | $100M | $60M |",
+    "| Tax at 25% | $25M | $15M |",
+    "| Net income | $75M | $45M |",
+    "| Add D&A, less capex and working capital | −$15M | −$15M |",
+    "| Cash to shareholders | $60M | $30M |",
+    "Taxes differ by $10M: that is the tax shield."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Mixing levered cash flow with WACC.**",
+    "- **Claiming the two companies have equal equity value.**",
+    "- **Forgetting that levered cash flow also reflects required principal payments.**",
+    "- **Saying capital structure never matters.** It affects risk, taxes and the discount rate."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Lead with comparability, then the matching rule.",
+    "\"Unlevered cash flow strips out financing, so it reflects the operating business and belongs to all investors. I discount it at WACC to get enterprise value, then subtract net debt. Using levered cash flow is possible, but you'd discount at the cost of equity, get equity value directly, and need to forecast the debt.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is the one-line rule to remember?",
+     "Cash for everyone goes with the blended rate and gives enterprise value. Cash for shareholders goes with the cost of equity and gives equity value."
+    ],
+    [
+     "Should the two methods give the same equity value?",
+     "In theory yes, if the assumptions are fully consistent. In practice they often differ, because it is hard to keep the debt schedule, cost of equity and WACC consistent."
+    ],
+    [
+     "The borrower must also repay $50M this year. What is its levered free cash flow?",
+     "$30M − $50M = −$20M. Unlevered cash flow is still $60M, which shows why the unlevered figure is steadier for comparison."
+    ],
+    [
+     "Where does the tax shield appear in an unlevered DCF?",
+     "In WACC, through the after-tax cost of debt. At 8% and 25% tax, debt costs 6% after tax."
+    ],
+    [
+     "Why are banks different?",
+     "For a bank, borrowing and lending are the operations, so separating operating cash from financing makes little sense. Dividend-based or equity methods are used instead."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Two twins each have the **same paper route** that makes **$60** a week.",
+  "One twin borrowed for the bike and pays **$30** a week to Dad. That twin keeps $30.",
+  "The **routes** are worth the same. The **twins' pockets** are not.",
+  "Unlevered cash flow looks at the route. Levered looks at the pocket."
+ ],
+ "deeper": [
+  {
+   "title": "Checking the two routes agree",
+   "body": [
+    "Take a business that produces $60M forever with no growth. It borrows $300M at 8%, 25% tax, and its shareholders require 12%.",
+    "Levered cash: $60 − $300 × 8% × 0.75 = $42M. Equity = $42 ÷ 12% = **$350M**.",
+    "So value = $350M + $300M = $650M. WACC = (350 ÷ 650) × 12% + (300 ÷ 650) × 6% = 9.23%, and $60 ÷ 9.23% = **$650M**. The two methods agree because the weights match the values."
+   ]
+  },
+  {
+   "title": "Why they often disagree",
+   "body": [
+    "In the same example, suppose you guessed WACC weights of 50-50: WACC would be 9%, giving $666.7M, and equity $366.7M.",
+    "The levered method gave $350M. The difference comes purely from inconsistent weights. Debt weights should reflect the market values the model itself produces."
+   ]
+  },
+  {
+   "title": "Changing leverage",
+   "body": [
+    "A buyout loads a company with debt and then repays it. The ratio of debt to value changes every year, so a single WACC is a poor fit.",
+    "Analysts may use **adjusted present value**: value the business as if unlevered, then add the present value of the tax savings from the planned debt.",
+    "If unlevered value is $600M and the tax savings are worth $50M today, adjusted present value is $650M, before allowing for the costs of possible distress."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "500*0.08",
+   40
+  ],
+  [
+   "40*0.25",
+   10
+  ],
+  [
+   "60-40+10",
+   30
+  ],
+  [
+   "100-40",
+   60
+  ],
+  [
+   "60*0.25",
+   15
+  ],
+  [
+   "60-15",
+   45
+  ],
+  [
+   "45-15",
+   30
+  ],
+  [
+   "75-15",
+   60
+  ],
+  [
+   "30-50",
+   -20
+  ],
+  [
+   "0.08*0.75*100",
+   6
+  ],
+  [
+   "60-300*0.08*0.75",
+   42
+  ],
+  [
+   "42/0.12",
+   350
+  ],
+  [
+   "350+300",
+   650
+  ],
+  [
+   "(350*12+300*6)/650",
+   9.2308
+  ],
+  [
+   "60/(6000/650/100)",
+   650
+  ],
+  [
+   "60/0.09",
+   666.67
+  ],
+  [
+   "666.67-300",
+   366.67
+  ],
+  [
+   "600+50",
+   650
+  ]
+ ]
+}

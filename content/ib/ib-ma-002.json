@@ -1,0 +1,656 @@
+{
+ "id": "ib-ma-002",
+ "title": "Accretion and dilution",
+ "question": "A buyer earns $400 million, has 100 million shares and a $60 share price. It will pay $1,200 million for a target earning $100 million. Does the deal add to earnings per share if it is paid all in stock? All with 6% debt? All with cash that was earning 4%? Use a 25% tax rate and assume no synergies.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Accretive or dilutive?",
+    "sub": "Three ways to pay $1,200M",
+    "tags": [
+     "Buyer EPS $4",
+     "25% tax"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "A buyer pays $1,200 million for a target that earns $100 million.",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "The buyer earns $400 million on 100 million shares. Its shares trade at $60.",
+     "show": [
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "tag1",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Stock",
+   "scene": {
+    "type": "formula",
+    "heading": "Pay in stock",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "New shares = $1,200M ÷ $60 = 20M"
+     },
+     {
+      "id": "f2",
+      "text": "Net income = $400M + $100M = $500M"
+     },
+     {
+      "id": "f3",
+      "text": "EPS = $500M ÷ 120M = $4.17",
+      "big": true
+     },
+     {
+      "id": "f4",
+      "text": "Up 4.2%: accretive"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "All stock. The buyer issues $1,200 million divided by $60, or 20 million new shares.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Combined profit is simply $500 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Divide by 120 million shares. Earnings per share are $4.17.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "That is above $4, so the deal is accretive.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Debt, cash",
+   "scene": {
+    "type": "table",
+    "heading": "Borrow or use cash, $ millions",
+    "rows": [
+     {
+      "id": "c",
+      "cells": [
+       "Pre-tax cost",
+       "$72",
+       "$48"
+      ]
+     },
+     {
+      "id": "a",
+      "cells": [
+       "After 25% tax",
+       "$54",
+       "$36"
+      ]
+     },
+     {
+      "id": "n",
+      "cells": [
+       "Net income",
+       "$446",
+       "$464"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Earnings per share",
+       "$4.46",
+       "$4.64"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Debt 6%",
+     "Cash 4%"
+    ]
+   },
+   "steps": [
+    {
+     "say": "With debt, interest is 6% of $1,200 million, or $72 million. With cash, you give up 4%, or $48 million.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "After tax, those are $54 and $36 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Profit is $446 million with debt, and $464 million with cash.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "With 100 million shares, that is $4.46 or $4.64. Both are accretive.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Shortcut",
+   "scene": {
+    "type": "bars",
+    "heading": "Cost of money vs. what you get",
+    "bars": [
+     {
+      "id": "t",
+      "label": "Target yield",
+      "value": 8.33,
+      "text": "8.3%"
+     },
+     {
+      "id": "s",
+      "label": "Stock",
+      "value": 6.67,
+      "text": "6.7%"
+     },
+     {
+      "id": "d",
+      "label": "Debt after tax",
+      "value": 4.5,
+      "text": "4.5%"
+     },
+     {
+      "id": "c",
+      "label": "Cash after tax",
+      "value": 3,
+      "text": "3.0%"
+     }
+    ],
+    "max": 9
+   },
+   "steps": [
+    {
+     "say": "Here is a shortcut. The target earns $100 million on a $1,200 million price, a yield of 8.3%.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "The cost of stock is the buyer's earnings yield: $4 over $60, or 6.7%.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "Debt costs 4.5% after tax, and cash costs 3%.",
+     "show": [
+      "d",
+      "c"
+     ],
+     "focus": [
+      "d",
+      "c"
+     ]
+    },
+    {
+     "say": "Each cost is below the target's yield, so each way of paying is accretive."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Forgetting the new shares",
+      "Stock is not free."
+     ],
+     [
+      "m2",
+      "Forgetting tax on interest",
+      "Use after-tax costs."
+     ],
+     [
+      "m3",
+      "Calling cheapest the best",
+      "Cash and debt carry risk."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, stock has a cost: more shares to split the profit.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, compare after-tax costs, not headline rates.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, cheapest for earnings is not the same as safest.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Stock",
+      "$4.17: accretive."
+     ],
+     [
+      "a2",
+      "Debt and cash",
+      "$4.46 and $4.64."
+     ],
+     [
+      "a3",
+      "Why",
+      "Costs below the 8.3% yield."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "In stock, earnings per share rise to $4.17.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "With debt they rise to $4.46, and with cash to $4.64.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Each funding cost is below the 8.3% yield we are buying.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**All stock:** 20M new shares; EPS = $500M ÷ 120M = **$4.17**, about 4.2% accretive.",
+    "**All debt at 6%:** after-tax interest $54M; EPS = $446M ÷ 100M = **$4.46**, 11.5% accretive.",
+    "**All cash earning 4%:** after-tax lost interest $36M; EPS = $464M ÷ 100M = **$4.64**, 16% accretive.",
+    "**Shortcut:** the target's earnings yield ($100 ÷ $1,200 = 8.3%) exceeds each funding cost (stock 6.7%, debt 4.5%, cash 3.0%)."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Interviewers like this question because it can be done in your head if you understand it. Compare what each dollar of price earns with what each dollar of funding costs. If you can explain that sentence, you can handle any twist: a higher price, a higher rate, a lower share price or a mix of all three.",
+    "Buying earnings is like buying an income stream. If the stream pays you a higher rate than the money costs, earnings per share go up.",
+    "The result says nothing about whether the price was wise. A deal can raise EPS and still destroy value, and a dilutive deal can create it, for example when buying a fast-growing business."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Accretion",
+     "An increase in earnings per share from a deal."
+    ],
+    [
+     "Dilution",
+     "A decrease."
+    ],
+    [
+     "Earnings yield",
+     "Earnings ÷ price; the reverse of the P/E ratio."
+    ],
+    [
+     "P/E ratio",
+     "Price per share ÷ earnings per share."
+    ],
+    [
+     "After-tax cost of debt",
+     "Interest rate × (1 − tax rate)."
+    ],
+    [
+     "Foregone interest",
+     "Interest no longer earned on cash that was spent."
+    ],
+    [
+     "Synergies",
+     "Extra profit from combining the two firms."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Standalone EPS:** $400 ÷ 100 = $4.00.",
+    "2. **Work out the cost of each funding source:** shares issued, or after-tax interest.",
+    "3. **Combine net income** and subtract the financing cost.",
+    "4. **Divide by the new share count.**",
+    "5. **Compare with $4.00.**",
+    "6. **Shortcut:** compare the target's earnings yield at the offer price with the blended after-tax cost of funding.",
+    "7. **Add real-life adjustments:** write-up charges, synergies and fees."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "A mix: $600M debt, $360M cash, $240M stock.",
+    "| Source | Cost | Profit effect |",
+    "| Debt $600M at 6% | after tax 4.5% | −$27M |",
+    "| Cash $360M at 4% | after tax 3% | −$10.8M |",
+    "| Stock $240M at $60 | 4M shares | none |",
+    "Net income = $500 − $27 − $10.8 = $462.2M. Shares = 104M. EPS = **$4.44**, accretive."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Comparing P/E ratios when the deal isn't all stock.**",
+    "- **Using the pre-tax interest rate.**",
+    "- **Adding the target's shares.** Its shares disappear; only the buyer's new ones count.",
+    "- **Ignoring write-up charges,** which can flip the answer."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Give the answer, then the shortcut.",
+    "\"Standalone EPS is $4. In stock we issue 20 million shares and EPS is about $4.17. With 6% debt, after-tax interest of $54 million gives $4.46. With cash at 4%, lost interest of $36 million gives $4.64. All are accretive, because the target's 8.3% earnings yield is above each cost.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "The buyer's share price falls to $40. What happens to the all-stock deal?",
+     "It issues 30M shares. EPS is $500 ÷ 130 = $3.85, so the same price is now dilutive. A buyer's stock is a currency whose value moves."
+    ],
+    [
+     "At what price would the all-stock deal break even?",
+     "When the target's P/E equals the buyer's 15 times: $1,500M. Then 25M shares are issued and EPS is $500 ÷ 125 = $4.00."
+    ],
+    [
+     "At what interest rate would the all-debt deal break even?",
+     "When after-tax interest equals the target's $100M of profit: $100 ÷ 0.75 = $133.3M before tax, about 11.1% on $1,200M."
+    ],
+    [
+     "Extra depreciation of $40M a year arises from write-ups. All-stock result?",
+     "After tax it costs $30M: $470M ÷ 120M = $3.92, so the deal becomes dilutive."
+    ],
+    [
+     "Why not always use cash?",
+     "The company may not have enough, or needs it to operate. Spending it or borrowing raises risk and can hurt the credit rating, which raises future costs."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You buy a **lemon tree** for **$1,200** that gives **$100** of lemons a year.",
+  "If borrowing costs you **$54** a year, you come out ahead by $46.",
+  "If it cost you $120 a year to borrow, you would be **behind**.",
+  "That's all accretion and dilution: does the thing earn **more than the money costs**?"
+ ],
+ "deeper": [
+  {
+   "title": "The P/E rule for all-stock deals",
+   "body": [
+    "In an all-stock deal with no adjustments, buying a company at a lower P/E than your own is accretive.",
+    "The buyer's P/E is $60 ÷ $4 = 15. The target's purchase P/E is $1,200 ÷ $100 = 12. 12 is below 15, so accretive.",
+    "Offer $1,800, a P/E of 18, and you issue 30M shares: $500 ÷ 130 = **$3.85**, dilutive."
+   ]
+  },
+  {
+   "title": "How much synergy fixes a dilutive deal?",
+   "body": [
+    "At $1,800 all in stock, pro forma shares are 130M. To keep EPS at $4.00 you need $520M of net income, $20M more than the $500M.",
+    "At 25% tax that is pre-tax synergies of $20 ÷ 0.75 = **$26.7M** a year.",
+    "Then ask whether that is realistic, how long it takes, and what it costs to achieve."
+   ]
+  },
+  {
+   "title": "Blended cost",
+   "body": [
+    "For the mix above, weight each cost: half debt at 4.5%, 30% cash at 3%, 20% stock at 6.67%.",
+    "Blended: 2.25% + 0.9% + 1.33% = **4.48%**. The target yields 8.33%, well above it, so accretion is expected.",
+    "The shortcut uses the buyer's own current numbers. It breaks down when the share price moves or when the deal changes the buyer's risk."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "400/100",
+   4
+  ],
+  [
+   "1200/60",
+   20
+  ],
+  [
+   "500/120",
+   4.17
+  ],
+  [
+   "(500/120/4-1)*100",
+   4.1667
+  ],
+  [
+   "1200*0.06",
+   72
+  ],
+  [
+   "1200*0.04",
+   48
+  ],
+  [
+   "72*0.75",
+   54
+  ],
+  [
+   "48*0.75",
+   36
+  ],
+  [
+   "500-54",
+   446
+  ],
+  [
+   "500-36",
+   464
+  ],
+  [
+   "(4.64/4-1)*100",
+   16
+  ],
+  [
+   "100/1200*100",
+   8.33
+  ],
+  [
+   "4/60*100",
+   6.67
+  ],
+  [
+   "600*0.045",
+   27
+  ],
+  [
+   "360*0.03",
+   10.8
+  ],
+  [
+   "240/60",
+   4
+  ],
+  [
+   "500-27-10.8",
+   462.2
+  ],
+  [
+   "462.2/104",
+   4.44
+  ],
+  [
+   "1500/60",
+   25
+  ],
+  [
+   "500/125",
+   4
+  ],
+  [
+   "100/0.75",
+   133.33
+  ],
+  [
+   "133.33/1200*100",
+   11.11
+  ],
+  [
+   "(500-40*0.75)/120",
+   3.92
+  ],
+  [
+   "60/4",
+   15
+  ],
+  [
+   "1200/100",
+   12
+  ],
+  [
+   "1800/60",
+   30
+  ],
+  [
+   "500/130",
+   3.85
+  ],
+  [
+   "4*130",
+   520
+  ],
+  [
+   "20/0.75",
+   26.67
+  ],
+  [
+   "0.5*4.5",
+   2.25
+  ],
+  [
+   "0.3*3",
+   0.9
+  ],
+  [
+   "0.2*6.6667",
+   1.33
+  ],
+  [
+   "2.25+0.9+1.33",
+   4.48
+  ]
+ ]
+}

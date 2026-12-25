@@ -1,0 +1,647 @@
+{
+ "id": "ib-lbo-001",
+ "title": "What is a leveraged buyout?",
+ "question": "What is a leveraged buyout? Explain it using a rental house. Why would a buyer want to use so much borrowed money, and what is the danger?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Leveraged buyout",
+    "sub": "Buy mostly with borrowed money",
+    "tags": [
+     "Own $100k",
+     "Borrow $400k"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "What is a leveraged buyout? Explain it with a rental house.",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Say you buy a $500,000 house with $100,000 of your own and a $400,000 loan.",
+     "show": [
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "tag1",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "f",
+      "icon": "person",
+      "label": "Buyer puts in a slice",
+      "sub": "Its own money"
+     },
+     {
+      "arrow": "a1",
+      "label": "plus"
+     },
+     {
+      "node": "l",
+      "icon": "building",
+      "label": "Lenders supply the rest",
+      "sub": "The loan"
+     },
+     {
+      "arrow": "a2",
+      "label": "then"
+     },
+     {
+      "node": "b",
+      "icon": "money",
+      "label": "The asset repays the loan",
+      "sub": "From its own cash"
+     }
+    ],
+    "heading": "The buyout in one line"
+   },
+   "steps": [
+    {
+     "say": "In a buyout, a private equity firm buys a company using a slice of its own money.",
+     "show": [
+      "f"
+     ],
+     "focus": [
+      "f"
+     ]
+    },
+    {
+     "say": "Lenders supply much of the rest. That borrowing is the leverage.",
+     "show": [
+      "a1",
+      "l"
+     ],
+     "focus": [
+      "a1",
+      "l"
+     ]
+    },
+    {
+     "say": "The company's own cash flow then pays the interest and pays the loan down.",
+     "show": [
+      "a2",
+      "b"
+     ],
+     "focus": [
+      "a2",
+      "b"
+     ]
+    },
+    {
+     "say": "Years later, the firm sells, repays what is left, and keeps the difference."
+    }
+   ]
+  },
+  {
+   "chapter": "Five years",
+   "scene": {
+    "type": "table",
+    "heading": "The rental house",
+    "rows": [
+     {
+      "id": "h",
+      "cells": [
+       "House value",
+       "$500k",
+       "$600k"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Loan",
+       "$400k",
+       "$340k"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Your equity",
+       "$100k",
+       "$260k"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Buy",
+     "Year 5"
+    ],
+    "lines": [
+     {
+      "id": "m",
+      "text": "2.6 times your money: about 21% a year"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Rent covers the interest, and pays $60,000 of the loan off over five years.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Meanwhile the house rises to $600,000.",
+     "show": [
+      "h"
+     ],
+     "focus": [
+      "h"
+     ]
+    },
+    {
+     "say": "Sell it, repay the $340,000 owed, and you walk away with $260,000.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "That is 2.6 times your money, about 21% a year.",
+     "show": [
+      "m"
+     ],
+     "focus": [
+      "m"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Leverage",
+   "scene": {
+    "type": "bars",
+    "heading": "Same house, same 20% price rise",
+    "bars": [
+     {
+      "id": "c",
+      "label": "All cash",
+      "value": 1.2,
+      "text": "1.2×"
+     },
+     {
+      "id": "l",
+      "label": "With the loan",
+      "value": 2.6,
+      "text": "2.6×"
+     }
+    ],
+    "max": 3
+   },
+   "steps": [
+    {
+     "say": "Had you paid all cash, $500,000 would become $600,000, only 1.2 times, ignoring rent.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "With the loan, you made 2.6 times.",
+     "show": [
+      "l"
+     ],
+     "focus": [
+      "l"
+     ]
+    },
+    {
+     "say": "Borrowing lets a small stake capture all of the gain."
+    }
+   ]
+  },
+  {
+   "chapter": "Danger",
+   "scene": {
+    "type": "compare",
+    "heading": "If the price falls 20%",
+    "cards": [
+     {
+      "id": "c",
+      "title": "All cash",
+      "big": "−20%",
+      "sub": "$500k becomes $400k"
+     },
+     {
+      "id": "l",
+      "title": "With the loan",
+      "big": "−100%",
+      "sub": "$400k loan, $0 left"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "If the loan isn't paid down first"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "It cuts both ways. If the price falls to $400,000 early on, an all-cash buyer loses 20%.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "The borrower owes $400,000, and is left with nothing.",
+     "show": [
+      "l",
+      "n"
+     ],
+     "focus": [
+      "l",
+      "n"
+     ]
+    },
+    {
+     "say": "And interest must be paid even in a bad year, or the lender can take the house."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying debt creates the value",
+      "It magnifies it."
+     ],
+     [
+      "m2",
+      "Forgetting who owes the debt",
+      "Usually the company bought."
+     ],
+     [
+      "m3",
+      "Ignoring risk",
+      "Losses are magnified too."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, debt does not make the business better. It magnifies results.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, the debt usually sits on the company that was bought.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, always mention what happens if things go wrong.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Define",
+      "Buy with mostly borrowed money."
+     ],
+     [
+      "a2",
+      "Why",
+      "Smaller stake, larger return."
+     ],
+     [
+      "a3",
+      "Risk",
+      "Fixed payments magnify losses."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "A buyout is buying a company with a large share of borrowed money, repaid from its own cash flow.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Using less of your own money can raise your return.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "The danger is that debt payments are fixed, so a bad year can wipe out the equity.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**A leveraged buyout (LBO)** is the purchase of a company mainly with borrowed money, usually by a private equity firm. The company's cash flow services and repays the debt, and the firm later sells.",
+    "**Rental house:** $100k of your own plus a $400k loan buys a $500k house. After five years the loan is $340k and the house sells for $600k, leaving **$260k**, 2.6 times your money.",
+    "**Why borrow:** less of your own money for the same asset means a higher return on it (and more money left for other deals). Interest is often tax-deductible.",
+    "**Danger:** debt payments don't shrink in bad times, so losses are magnified and the company can default."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "The word leverage comes from a lever: a small push moves a heavy load. In a buyout, a small amount of the buyer's own money controls a large asset. The lever works in both directions, which is why lenders and investors study downside cases so carefully.",
+    "Private equity funds usually plan to hold a company for several years, and the sale at the end is where most of the money comes back.",
+    "A buyout has three engines: the business grows or improves, debt is paid down, and the buyer may sell at a higher multiple than it paid.",
+    "Good targets produce steady cash, don't need heavy investment, and can be improved. Volatile, cash-hungry businesses carry debt badly."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Leverage",
+     "The use of borrowed money."
+    ],
+    [
+     "Private equity firm",
+     "A firm that invests pooled money in companies, often buying control."
+    ],
+    [
+     "Sponsor",
+     "Another name for the private equity firm in a buyout."
+    ],
+    [
+     "Equity",
+     "The buyer's own money and its ownership stake."
+    ],
+    [
+     "Exit",
+     "Selling the investment."
+    ],
+    [
+     "Money multiple",
+     "Money received ÷ money invested."
+    ],
+    [
+     "IRR",
+     "Internal rate of return: the yearly rate that links the money in to the money out."
+    ],
+    [
+     "Default",
+     "Failing to meet a loan's terms."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Buy:** price paid with equity plus debt.",
+    "2. **Operate:** improve sales, margins and cash flow.",
+    "3. **Service the debt:** pay interest and principal from that cash.",
+    "4. **Exit:** sell after several years.",
+    "5. **Repay what's left owed.**",
+    "6. **Measure returns:** money multiple and IRR."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "The same idea for a company, all figures made up.",
+    "| | At purchase | Five years later |",
+    "| EBITDA | $100M | $130M |",
+    "| Price at 8× EBITDA | $800M | $1,040M |",
+    "| Debt | $500M | $300M |",
+    "| Sponsor equity | $300M | $740M |",
+    "Money multiple: $740 ÷ $300 = **2.47×**, about **19.8% a year**. Fees are left out."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Saying the sponsor borrows in its own name.** The debt is normally raised by the acquired company.",
+    "- **Assuming the price will rise.** A good case works without it.",
+    "- **Forgetting fees,** which reduce returns.",
+    "- **Treating a high return as free.** It comes with higher risk."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Definition, analogy, then risk.",
+    "\"An LBO is acquiring a company with a large portion of debt, using its own cash flow to repay it. It's like buying a rental property with a mortgage: rent pays down the loan, and when you sell you keep what's left. Leverage raises the return on your own money, but it magnifies losses and adds default risk.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How is an LBO different from an ordinary acquisition by another company?",
+     "A company buying a rival often expects savings from combining and may keep it forever. A buyout firm usually buys a company on its own, funds it with much more debt, and plans to sell it later."
+    ],
+    [
+     "What happens if the company cannot pay?",
+     "Lenders can negotiate new terms, take ownership in exchange for debt, or push the company into bankruptcy. The sponsor's equity is usually the first money lost."
+    ],
+    [
+     "Who provides the debt?",
+     "Banks and investors such as loan funds, bond funds and private credit lenders."
+    ],
+    [
+     "Why does the sponsor care about cash flow more than earnings?",
+     "Debt is repaid with cash. A profitable company that ties up cash in equipment or working capital may struggle to pay."
+    ],
+    [
+     "Would more debt always raise the return?",
+     "Only while the business earns more than the debt costs and can make the payments. More debt also means higher interest rates and a greater chance of losing everything."
+    ],
+    [
+     "Where can the return come from if the price multiple doesn't change?",
+     "From higher EBITDA and from paying down debt. In the example, both contribute."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You buy a **$500 ice cream cart** with **$100** from your savings and **$400** borrowed from your aunt.",
+  "The cart earns money, and you use it to **pay your aunt back** bit by bit.",
+  "Later you **sell the cart for $600**. You pay her the $340 you still owe and **keep $260**.",
+  "Your $100 became $260. But if the cart broke, you'd still owe your aunt."
+ ],
+ "deeper": [
+  {
+   "title": "Where the $160k came from",
+   "body": [
+    "Your equity rose from $100k to $260k, a gain of $160k.",
+    "**$100k** came from the house rising in value, and **$60k** from paying down the loan with rent.",
+    "Splitting returns into their sources is exactly what private equity investors do when they judge a deal."
+   ]
+  },
+  {
+   "title": "The interest has to fit",
+   "body": [
+    "At 7% interest, a $400k loan costs $28k a year. If rent after running costs is $40k, interest is covered about **1.4 times**, and $12k is left to repay the loan.",
+    "If rent drops to $30k, only $2k is left. At $25k you can't pay the interest without adding money.",
+    "Lenders set limits on coverage for this reason."
+   ]
+  },
+  {
+   "title": "Return math",
+   "body": [
+    "The yearly return that turns $100k into $260k in five years is found by taking the fifth root of 2.6, which is about 1.211, so **21.1%**.",
+    "All cash, ignoring rent: the fifth root of 1.2 is about 1.037, or 3.7% a year. Including rent kept in your pocket would raise that figure, so a fair comparison counts all the cash each way.",
+    "The faster the same multiple arrives, the higher the yearly rate: 2.6× in three years is about 37.5%."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "500-100",
+   400
+  ],
+  [
+   "400-60",
+   340
+  ],
+  [
+   "600-340",
+   260
+  ],
+  [
+   "260/100",
+   2.6
+  ],
+  [
+   "(2.6**0.2-1)*100",
+   21.06
+  ],
+  [
+   "600/500",
+   1.2
+  ],
+  [
+   "(1.2**0.2-1)*100",
+   3.71
+  ],
+  [
+   "(2.6**(1/3)-1)*100",
+   37.5
+  ],
+  [
+   "100*8",
+   800
+  ],
+  [
+   "130*8",
+   1040
+  ],
+  [
+   "800-500",
+   300
+  ],
+  [
+   "1040-300",
+   740
+  ],
+  [
+   "740/300",
+   2.47
+  ],
+  [
+   "((740/300)**0.2-1)*100",
+   19.8
+  ],
+  [
+   "260-100",
+   160
+  ],
+  [
+   "600-500+60",
+   160
+  ],
+  [
+   "400*0.07",
+   28
+  ],
+  [
+   "40/28",
+   1.43
+  ],
+  [
+   "40-28",
+   12
+  ],
+  [
+   "30-28",
+   2
+  ]
+ ]
+}

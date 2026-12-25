@@ -15,6 +15,11 @@
     {"id": "ib-val-002", "file": "ib-val-002.json", "title": "Choosing comparable companies", "topic": "Comps & precedents", "level": "Basic", "audio": "audio/ib-val-002.json"},
     {"id": "ib-val-003", "file": "ib-val-003.json", "title": "Building a comps analysis", "topic": "Comps & precedents", "level": "Basic", "audio": "audio/ib-val-003.json"},
     {"id": "ib-val-004", "file": "ib-val-004.json", "title": "Precedent transactions", "topic": "Comps & precedents", "level": "Basic", "audio": "audio/ib-val-004.json"},
-    {"id": "ib-dcf-001", "file": "ib-dcf-001.json", "title": "Walk me through a DCF", "topic": "DCF", "level": "Basic", "audio": "audio/ib-dcf-001.json"}
+    {"id": "ib-dcf-001", "file": "ib-dcf-001.json", "title": "Walk me through a DCF", "topic": "DCF", "level": "Basic", "audio": "audio/ib-dcf-001.json"},
+    {"id": "ib-dcf-002", "file": "ib-dcf-002.json", "title": "Building unlevered free cash flow", "topic": "DCF", "level": "Basic", "audio": "audio/ib-dcf-002.json"},
+    {"id": "ib-dcf-003", "file": "ib-dcf-003.json", "title": "Why use unlevered cash flow?", "topic": "DCF", "level": "Basic", "audio": "audio/ib-dcf-003.json"},
+    {"id": "ib-ma-001", "file": "ib-ma-001.json", "title": "Walk me through a merger model", "topic": "M&A", "level": "Basic", "audio": "audio/ib-ma-001.json"},
+    {"id": "ib-ma-002", "file": "ib-ma-002.json", "title": "Accretion and dilution", "topic": "M&A", "level": "Basic", "audio": "audio/ib-ma-002.json"},
+    {"id": "ib-lbo-001", "file": "ib-lbo-001.json", "title": "What is a leveraged buyout?", "topic": "LBO", "level": "Basic", "audio": "audio/ib-lbo-001.json"}
   ]
 }
