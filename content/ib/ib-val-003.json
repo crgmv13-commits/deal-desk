@@ -1,0 +1,680 @@
+{
+ "id": "ib-val-003",
+ "title": "Building a comps analysis",
+ "question": "Walk me through a comparable companies analysis. Your three peers have enterprise values of $900, $1,600 and $550 million and EBITDA of $100, $200 and $50 million. Your company has $80 million of EBITDA, $200 million of debt, $50 million of cash and 30 million diluted shares. What is it worth per share?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Run the comps",
+    "sub": "From peer prices to a share price",
+    "tags": [
+     "3 peers",
+     "EBITDA $80M",
+     "30M shares"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Walk me through a comparable companies analysis, then value a company with it.",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "It has $80 million of EBITDA, $200 million of debt, $50 million of cash and 30 million shares.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Steps",
+   "scene": {
+    "type": "points",
+    "heading": "Five steps",
+    "items": [
+     [
+      "s1",
+      "Pick peers",
+      "Similar business, size, growth."
+     ],
+     [
+      "s2",
+      "Gather numbers",
+      "Share price, shares, debt, cash, profits."
+     ],
+     [
+      "s3",
+      "Compute multiples",
+      "Such as EV ÷ EBITDA."
+     ],
+     [
+      "s4",
+      "Summarize",
+      "Median and range."
+     ],
+     [
+      "s5",
+      "Apply",
+      "Then walk to equity and per share."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "There are five steps. Pick the peers first.",
+     "show": [
+      "s1"
+     ],
+     "focus": [
+      "s1"
+     ]
+    },
+    {
+     "say": "Then gather their share prices, share counts, debt, cash and profits.",
+     "show": [
+      "s2"
+     ],
+     "focus": [
+      "s2"
+     ]
+    },
+    {
+     "say": "Calculate each peer's enterprise value and its multiple.",
+     "show": [
+      "s3"
+     ],
+     "focus": [
+      "s3"
+     ]
+    },
+    {
+     "say": "Summarize with a median and a range.",
+     "show": [
+      "s4"
+     ],
+     "focus": [
+      "s4"
+     ]
+    },
+    {
+     "say": "Finally, apply the multiple to your company, and walk down to a price per share.",
+     "show": [
+      "s5"
+     ],
+     "focus": [
+      "s5"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Multiples",
+   "scene": {
+    "type": "table",
+    "heading": "The peers, in millions",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "A",
+       "$900",
+       "$100",
+       "9.0×"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "B",
+       "$1,600",
+       "$200",
+       "8.0×"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "C",
+       "$550",
+       "$50",
+       "11.0×"
+      ]
+     }
+    ],
+    "head": [
+     "Peer",
+     "EV",
+     "EBITDA",
+     "Multiple"
+    ],
+    "lines": [
+     {
+      "id": "m",
+      "text": "Median 9.0×, range 8.0× to 11.0×"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Peer A: $900 million divided by $100 million is 9 times.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Peer B: $1,600 million over $200 million is 8 times.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Peer C: $550 million over $50 million is 11 times.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Sort them: 8, 9 and 11. The middle one, the median, is 9 times.",
+     "show": [
+      "m"
+     ],
+     "focus": [
+      "m"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Apply",
+   "scene": {
+    "type": "formula",
+    "heading": "Down to the share price",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "EV = 9 × $80M = $720M"
+     },
+     {
+      "id": "f2",
+      "text": "Equity = $720M − $200M + $50M"
+     },
+     {
+      "id": "f3",
+      "text": "Equity = $570M"
+     },
+     {
+      "id": "f4",
+      "text": "$570M ÷ 30M = $19.00",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Multiply our EBITDA of $80 million by 9. Enterprise value is $720 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Now walk back to equity. Subtract $200 million of debt, and add $50 million of cash.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Equity value is $570 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "Divide by 30 million diluted shares, and you get $19 a share.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Range",
+   "scene": {
+    "type": "bars",
+    "heading": "Value per share across the range",
+    "bars": [
+     {
+      "id": "lo",
+      "label": "At 8×",
+      "value": 16.33,
+      "text": "$16.33"
+     },
+     {
+      "id": "md",
+      "label": "At 9×",
+      "value": 19,
+      "text": "$19.00"
+     },
+     {
+      "id": "hi",
+      "label": "At 11×",
+      "value": 24.33,
+      "text": "$24.33"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Always show a range. At 8 times, the share is worth $16.33.",
+     "show": [
+      "lo"
+     ],
+     "focus": [
+      "lo"
+     ]
+    },
+    {
+     "say": "At the median of 9 times, $19.",
+     "show": [
+      "md"
+     ],
+     "focus": [
+      "md"
+     ]
+    },
+    {
+     "say": "At 11 times, $24.33. Small changes in the multiple matter a lot, because debt is fixed.",
+     "show": [
+      "hi"
+     ],
+     "focus": [
+      "hi"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Applying the multiple to equity",
+      "EV ÷ EBITDA gives EV."
+     ],
+     [
+      "m2",
+      "Mismatched periods",
+      "Use the same twelve months."
+     ],
+     [
+      "m3",
+      "Forgetting one-off items",
+      "Adjust EBITDA the same way for all."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, this multiple gives enterprise value, not equity.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, use the same time period for every company.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, strip out one-off items from everyone's profits in the same way.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Build",
+      "Peers, data, multiples, median."
+     ],
+     [
+      "a2",
+      "Value",
+      "9× × $80M = $720M EV."
+     ],
+     [
+      "a3",
+      "Per share",
+      "$570M ÷ 30M = $19."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I pick peers, calculate each multiple, and take the median and range.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "At 9 times, enterprise value is $720 million.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Less net debt of $150 million, that is $570 million, or $19 a share.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Method:** choose peers; gather market data and financials; compute each peer's enterprise value and multiple; take the median and range; apply to the target's figure; convert to equity and per share.",
+    "**Numbers:** multiples are 9×, 8× and 11×, so the median is 9×. Enterprise value = 9 × $80M = $720M. Equity = $720M − $200M + $50M = $570M. Per share = $570M ÷ 30M = **$19.00**, with a range of about $16.33 to $24.33."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of it as pricing by the unit. A shop might price fruit per kilogram; the market prices companies per dollar of profit. Once you know the going price per dollar, you multiply by how many dollars your company earns, then sort out who is owed what.",
+    "Notice that the method has two halves: first build the multiple from the peers, then run the bridge backward to get from the whole business to one share.",
+    "Comps ask what the market currently pays for each dollar of profit in businesses like yours. It is quick, grounded in real prices and easy to explain.",
+    "Its weakness is the same as its strength: if the market is overheated or gloomy, so is your answer."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Comparable companies analysis",
+     "Valuing a company from the market multiples of similar public companies."
+    ],
+    [
+     "LTM",
+     "Last twelve months: the most recent year of actual results."
+    ],
+    [
+     "Forward multiple",
+     "A multiple based on forecast results."
+    ],
+    [
+     "Median",
+     "The middle value when sorted."
+    ],
+    [
+     "Implied value",
+     "The value your company would have at a given multiple."
+    ],
+    [
+     "Net debt",
+     "Debt minus cash."
+    ],
+    [
+     "Diluted shares",
+     "Shares including those that options and similar rights would add."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Choose peers** and record why.",
+    "2. **Market data:** share price × diluted shares = equity value.",
+    "3. **Bridge** each peer to enterprise value: add debt and other claims, subtract cash.",
+    "4. **Clean the profits:** remove one-off items consistently and line up time periods.",
+    "5. **Multiples:** EV ÷ revenue, EV ÷ EBITDA, price ÷ earnings, as suits the industry.",
+    "6. **Summarize:** median, mean, high and low. The median resists outliers.",
+    "7. **Apply and bridge back** to equity and per share.",
+    "8. **Sense check** against the company's strengths and weaknesses."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "| Multiple | EV | Equity | Per share |",
+    "| 8× | $640M | $490M | $16.33 |",
+    "| 9× | $720M | $570M | $19.00 |",
+    "| 11× | $880M | $730M | $24.33 |",
+    "Check the middle row: $19.00 × 30 = $570; $570 + $200 − $50 = $720; $720 ÷ $80 = 9×."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Averaging EVs or EBITDAs** across companies instead of averaging the multiples.",
+    "- **Mixing last-year and forecast figures.**",
+    "- **Using EV with earnings,** which belong only to shareholders.",
+    "- **Treating the median as the answer** without asking whether your company is better or worse than peers."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Process first, then the arithmetic out loud.",
+    "\"I'd pick comparable companies, compute EV to EBITDA for each and take the median. Here that's 9 times. On $80 million of EBITDA that's $720 million of enterprise value. I subtract $200 million of debt and add $50 million of cash to get $570 million of equity, or $19 a share on 30 million shares.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What if one peer has negative EBITDA?",
+     "Its EV to EBITDA multiple means nothing, so leave it out of that column and say so. You might still use its revenue multiple, with care."
+    ],
+    [
+     "Your company grows faster than all three peers. What would you do?",
+     "Argue for the upper part of the range, say near 11 times, and support it with the growth and margin figures. A premium needs evidence."
+    ],
+    [
+     "Why is the per-share range wider in percentage terms than the multiple range?",
+     "Because debt doesn't change with the multiple. From 8× to 9×, EV rises 12.5% but equity rises about 16%."
+    ],
+    [
+     "Would these comps give a takeover price?",
+     "No. Trading prices reflect small stakes without control. A buyer would normally have to add a premium."
+    ],
+    [
+     "The mean is 9.3× but the median is 9×. Which do you use?",
+     "Usually the median, because one unusual company can drag the mean. I'd show both."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Three houses like yours sold for **9, 8 and 11 times** what they earn in rent each year.",
+  "The **middle** number is 9.",
+  "Your house earns **$8** a year in rent, so it's worth about 9 × $8 = **$72**.",
+  "You still owe the bank $20 and keep $5 in a drawer, so your share is $72 − $20 + $5 = **$57**."
+ ],
+ "deeper": [
+  {
+   "title": "Building a peer's enterprise value",
+   "body": [
+    "Peer A trades at $15 with 40 million diluted shares, so equity is $600M. It has $350M of debt and $50M of cash.",
+    "EV = $600 + $350 − $50 = **$900M**. Divide by $100M of EBITDA: 9×."
+   ]
+  },
+  {
+   "title": "Cleaning up EBITDA",
+   "body": [
+    "Suppose peer C reports $40M of EBITDA, which includes a one-off $10M legal charge.",
+    "Unadjusted, its multiple is $550 ÷ $40 = **13.75×**. Adding the charge back gives $50M and **11×**.",
+    "One unadjusted number can move your whole range, so adjust every company by the same rules."
+   ]
+  },
+  {
+   "title": "Using more than one multiple",
+   "body": [
+    "Say peers trade at a median of 1.5× revenue and 9× EBITDA. Your company has $600M of revenue and $80M of EBITDA.",
+    "Revenue says $900M. EBITDA says $720M. The gap is because your margin, $80 ÷ $600 = 13.3%, is below the peers' implied margin of 1.5 ÷ 9 = 16.7%.",
+    "A revenue multiple ignores profitability, so here it flatters the company."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "900/100",
+   9
+  ],
+  [
+   "1600/200",
+   8
+  ],
+  [
+   "550/50",
+   11
+  ],
+  [
+   "9*80",
+   720
+  ],
+  [
+   "720-200+50",
+   570
+  ],
+  [
+   "570/30",
+   19
+  ],
+  [
+   "8*80",
+   640
+  ],
+  [
+   "640-150",
+   490
+  ],
+  [
+   "490/30",
+   16.33
+  ],
+  [
+   "11*80",
+   880
+  ],
+  [
+   "880-150",
+   730
+  ],
+  [
+   "730/30",
+   24.33
+  ],
+  [
+   "(9+8+11)/3",
+   9.333
+  ],
+  [
+   "15*40",
+   600
+  ],
+  [
+   "600+350-50",
+   900
+  ],
+  [
+   "550/40",
+   13.75
+  ],
+  [
+   "1.5*600",
+   900
+  ],
+  [
+   "80/600*100",
+   13.333
+  ],
+  [
+   "1.5/9*100",
+   16.667
+  ],
+  [
+   "9*8",
+   72
+  ],
+  [
+   "72-20+5",
+   57
+  ]
+ ]
+}

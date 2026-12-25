@@ -1,0 +1,614 @@
+{
+ "id": "ib-val-002",
+ "title": "Choosing comparable companies",
+ "question": "You are valuing a regional grocery chain. How would you choose comparable companies? Why would a fast-growing online food retailer, or a huge national chain, be a poor choice?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Pick the peers",
+    "sub": "Who is really comparable?",
+    "tags": [
+     "Regional grocer",
+     "$2B sales"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "You are valuing a regional grocery chain. How would you choose comparable companies?",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1"
+     ]
+    },
+    {
+     "say": "And who would you leave out?",
+     "show": [
+      "sub",
+      "tag2"
+     ],
+     "focus": [
+      "sub",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "points",
+    "heading": "A good peer is alike in four ways",
+    "items": [
+     [
+      "r1",
+      "Business",
+      "Same products, customers and way of earning."
+     ],
+     [
+      "r2",
+      "Place",
+      "Similar markets and economic conditions."
+     ],
+     [
+      "r3",
+      "Size",
+      "Similar scale."
+     ],
+     [
+      "r4",
+      "Money profile",
+      "Similar growth, margins and risk."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "A multiple is a price tag. It only transfers well between things that are alike."
+    },
+    {
+     "say": "First, the business: what is sold, to whom, and how the money is made.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Second, geography, since economies and rules differ.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Third, size. Larger firms often have cheaper supplies and cheaper borrowing.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "Fourth, the financial profile: growth, profit margins and risk.",
+     "show": [
+      "r4"
+     ],
+     "focus": [
+      "r4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Screen",
+   "scene": {
+    "type": "table",
+    "heading": "Candidates for our grocer",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Regional grocer A",
+       "$1.8B",
+       "3%",
+       "Yes"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Regional grocer B",
+       "$2.6B",
+       "4%",
+       "Yes"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "National giant",
+       "$60B",
+       "4%",
+       "No"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Online food app",
+       "$2.0B",
+       "40%",
+       "No"
+      ]
+     }
+    ],
+    "head": [
+     "Company",
+     "Sales",
+     "Growth",
+     "Keep?"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here are four made-up candidates for a grocer with $2 billion of sales."
+    },
+    {
+     "say": "Two regional grocers have similar size and slow, steady growth. Keep them.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "A national giant sells the same things, but its scale is thirty times ours. Set it aside.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "An online food app has similar sales, but it grows 40% a year. Investors price that very differently.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Check",
+   "scene": {
+    "type": "compare",
+    "heading": "Effect of a bad peer",
+    "cards": [
+     {
+      "id": "g",
+      "title": "Grocers only",
+      "big": "8.0×",
+      "sub": "Median EV to EBITDA"
+     },
+     {
+      "id": "w",
+      "title": "Add two apps",
+      "big": "9.0×",
+      "sub": "Median EV to EBITDA"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "One app at 30×: 8.5×. Two: 9.0×"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why care? Say three grocers trade at 7, 8 and 9 times EBITDA. The median is 8.",
+     "show": [
+      "g"
+     ],
+     "focus": [
+      "g"
+     ]
+    },
+    {
+     "say": "Now add the app at 30 times. The median jumps to 8.5, and the average jumps far more.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "Add a second high flyer and the median reaches 9. Your value moves for the wrong reason.",
+     "show": [
+      "w"
+     ],
+     "focus": [
+      "w"
+     ]
+    },
+    {
+     "say": "So screen first, then read what each company actually does.",
+     "focus": [
+      "g"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Where",
+   "scene": {
+    "type": "points",
+    "heading": "Where to look",
+    "items": [
+     [
+      "s1",
+      "Company filings",
+      "Annual reports often name competitors."
+     ],
+     [
+      "s2",
+      "Industry research",
+      "Analyst reports list peer groups."
+     ],
+     [
+      "s3",
+      "Databases",
+      "Screen by industry code, then check by hand."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "To find candidates, read the company's own annual report, which often names its competitors.",
+     "show": [
+      "s1"
+     ],
+     "focus": [
+      "s1"
+     ]
+    },
+    {
+     "say": "Look at industry research, and see how analysts group these companies.",
+     "show": [
+      "s2"
+     ],
+     "focus": [
+      "s2"
+     ]
+    },
+    {
+     "say": "Databases can screen by industry and size, but always check the list by hand.",
+     "show": [
+      "s3"
+     ],
+     "focus": [
+      "s3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Trusting the industry label",
+      "Read what they do."
+     ],
+     [
+      "m2",
+      "Keeping peers to get a number you like",
+      "Choose before you look at value."
+     ],
+     [
+      "m3",
+      "Wanting a perfect twin",
+      "Use a tighter and a wider set."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, an industry code is only a starting point.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not pick peers to reach a target value.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, there is rarely a perfect match. Show a core set and a wider set.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Criteria",
+      "Business, place, size, growth, margins, risk."
+     ],
+     [
+      "a2",
+      "This case",
+      "Regional grocers first."
+     ],
+     [
+      "a3",
+      "Leave out",
+      "Different scale or growth."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I screen by business model, geography and size, then check growth, margins and risk.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "For this grocer, other regional food retailers come first.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "A national giant or a fast-growing app would distort the multiple.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Start with business similarity** (products, customers, how money is made), **then geography and size, then financial profile** (growth, margins, risk, how much capital it needs). For a regional grocer, other regional supermarket chains are the core peers.",
+    "**A huge national chain** has purchasing power, cheaper borrowing and a different risk level. **A fast-growing online food retailer** may have similar sales but very different growth, profits and risk, so its multiple says little about our grocer. Either can be shown as a reference point, not as a core peer."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Choosing peers is where most of the judgment in a comps analysis sits. The arithmetic afterwards takes minutes. A client who disagrees with your valuation will usually attack the list first, so you should be able to give a one-line reason for every name on it and every name left off.",
+    "Comps rest on one idea: similar assets should sell for similar prices. The whole analysis is only as good as the word \"similar\".",
+    "Value really depends on future cash flows. Companies with similar growth, profitability and risk deserve similar multiples, even across slightly different industries. Companies in the same industry with very different profiles do not."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Peer group",
+     "The set of companies used as a yardstick."
+    ],
+    [
+     "Business model",
+     "How a company earns money."
+    ],
+    [
+     "Margin",
+     "Profit as a share of revenue."
+    ],
+    [
+     "Median",
+     "The middle value when numbers are sorted."
+    ],
+    [
+     "Outlier",
+     "A value far from the others."
+    ],
+    [
+     "EV to EBITDA",
+     "Enterprise value divided by EBITDA."
+    ],
+    [
+     "Screen",
+     "Filtering a long list using set criteria."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Describe the target** in one sentence: what it sells, where, how big, how fast it grows.",
+    "2. **Build a long list** from filings, research and databases.",
+    "3. **Filter by business and geography.**",
+    "4. **Filter by size,** for example between half and double the target's sales when enough companies exist.",
+    "5. **Compare growth, margins and leverage.**",
+    "6. **Split into core and secondary peers.**",
+    "7. **Explain every inclusion and exclusion,** because a client or interviewer will ask."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Target: $2,000M sales, 3% growth, 5% EBITDA margin, so $100M of EBITDA. All figures are made up.",
+    "| Peer | Margin | Growth | EV ÷ EBITDA |",
+    "| A | 5% | 3% | 7× |",
+    "| B | 5% | 4% | 8× |",
+    "| C | 6% | 4% | 9× |",
+    "Median 8×. Implied EV = 8 × $100M = **$800M**. With the range 7× to 9×, value runs from $700M to $900M."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Choosing by name recognition.**",
+    "- **Ignoring differences in accounting,** such as how leases are treated, or in fiscal year-ends.",
+    "- **Using too few peers** without saying so.",
+    "- **Deleting an inconvenient peer** without a reason you can defend."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Criteria first, then apply them to the case.",
+    "\"I look for companies with a similar business model, geography and size, then compare growth, margins and risk. For a regional grocer I'd start with other regional chains. I'd leave a national giant and a fast-growing app out of the core set, because their scale or growth would push the multiple away from what a buyer would pay for this business.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "The company has two very different divisions. How do you pick peers?",
+     "Pick a separate peer set for each division and value each part with its own multiple, then add them. This is called a sum-of-the-parts. One blended peer set would fit neither business well."
+    ],
+    [
+     "What if there are no close public peers?",
+     "Widen carefully to companies with similar economics, such as other steady, low-margin retailers, and rely more on precedents and a DCF. Say that confidence is lower."
+    ],
+    [
+     "How many comps are enough?",
+     "Often somewhere around five to ten, but quality matters more than count. Three close peers can beat fifteen loose ones."
+    ],
+    [
+     "Two grocers have the same size but one has double the margin. Are both peers?",
+     "Yes, but expect the more profitable one to have a somewhat different multiple, and ask which one our company resembles."
+    ],
+    [
+     "Should a peer that has received a takeover offer stay in?",
+     "Usually not in trading comps, because its price now reflects the offer rather than normal trading."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You want to know what a **used small hatchback** should cost.",
+  "You look at **other small hatchbacks** of a similar age near you.",
+  "You do **not** check the price of a sports car or a truck, even though all have four wheels.",
+  "Companies work the same way: compare like with like."
+ ],
+ "deeper": [
+  {
+   "title": "Why growth changes the multiple",
+   "body": [
+    "Two companies earn $100 today. One will grow 2% a year, the other 8%. Investors pay more for the second, because its future cash is larger, provided growing does not cost more than it earns.",
+    "In a simple formula where cash grows forever, value = next year's cash ÷ (rate − growth). At a 10% rate, $100 growing 2% is worth $1,250. Growing 4%, it is worth $1,667."
+   ]
+  },
+  {
+   "title": "Size and risk",
+   "body": [
+    "Smaller companies often rely on fewer customers and suppliers, and have a harder time borrowing. Investors demand a higher return, which means a lower multiple.",
+    "In the same simple formula, at 2% growth: a 10% rate gives 12.5 times next year's cash, while a 12% rate gives only **10 times**."
+   ]
+  },
+  {
+   "title": "Testing your peer set",
+   "body": [
+    "Plot each peer's multiple against its expected growth. If higher growth lines up with higher multiples, growth explains the spread.",
+    "Say peers are at 6 times with 2% growth, 8 times with 4% and 10 times with 6%. Each 2 points of growth adds 2 turns. A target growing 3% would fit near **7 times**, not the 8 times median.",
+    "This is a rough guide, not a law: margins, risk and market mood matter too."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "(8+9)/2",
+   8.5
+  ],
+  [
+   "60/2",
+   30
+  ],
+  [
+   "8*100",
+   800
+  ],
+  [
+   "7*100",
+   700
+  ],
+  [
+   "9*100",
+   900
+  ],
+  [
+   "2000*0.05",
+   100
+  ],
+  [
+   "100/(0.10-0.02)",
+   1250
+  ],
+  [
+   "100/(0.10-0.04)",
+   1666.67
+  ],
+  [
+   "1/(0.10-0.02)",
+   12.5
+  ],
+  [
+   "1/(0.12-0.02)",
+   10
+  ]
+ ]
+}

@@ -1,0 +1,661 @@
+{
+ "id": "ib-val-004",
+ "title": "Precedent transactions",
+ "question": "Walk me through a precedent transactions analysis. Four similar companies were bought at 9, 10, 11 and 12 times EBITDA. Your company has $80 million of EBITDA. What does this suggest it is worth, and what would make you trust some deals more than others?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "What did buyers pay?",
+    "sub": "Valuing from past takeovers",
+    "tags": [
+     "4 deals",
+     "EBITDA $80M"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "Walk me through precedent transactions analysis.",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Four similar companies were bought at 9, 10, 11 and 12 times EBITDA. Yours earns $80 million.",
+     "show": [
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "tag1",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Steps",
+   "scene": {
+    "type": "points",
+    "heading": "Five steps",
+    "items": [
+     [
+      "s1",
+      "Find deals",
+      "Similar targets, not too old."
+     ],
+     [
+      "s2",
+      "Find the price paid",
+      "Include debt taken on, subtract cash."
+     ],
+     [
+      "s3",
+      "Find the profit",
+      "Usually last twelve months at announcement."
+     ],
+     [
+      "s4",
+      "Compute and compare",
+      "Median and range."
+     ],
+     [
+      "s5",
+      "Apply",
+      "To your company's figure."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "First, find acquisitions of similar businesses, fairly recent ones.",
+     "show": [
+      "s1"
+     ],
+     "focus": [
+      "s1"
+     ]
+    },
+    {
+     "say": "Second, work out the full price: the offer for the shares, plus debt taken on, less cash.",
+     "show": [
+      "s2"
+     ],
+     "focus": [
+      "s2"
+     ]
+    },
+    {
+     "say": "Third, find the target's profit as known when the deal was announced.",
+     "show": [
+      "s3"
+     ],
+     "focus": [
+      "s3"
+     ]
+    },
+    {
+     "say": "Then calculate each multiple, take the median and range, and apply it.",
+     "show": [
+      "s4",
+      "s5"
+     ],
+     "focus": [
+      "s4",
+      "s5"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Apply",
+   "scene": {
+    "type": "table",
+    "heading": "Four deals",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "A",
+       "9×",
+       "$720M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "B",
+       "10×",
+       "$800M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "C",
+       "11×",
+       "$880M"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "D",
+       "12×",
+       "$960M"
+      ]
+     }
+    ],
+    "head": [
+     "Deal",
+     "EV ÷ EBITDA",
+     "Value for us"
+    ],
+    "lines": [
+     {
+      "id": "m",
+      "text": "Median 10.5× → $840M"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "At 9 times our $80 million, the company would be worth $720 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At 10 and 11 times, $800 million and $880 million.",
+     "show": [
+      "b",
+      "c"
+     ],
+     "focus": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "At 12 times, $960 million.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "With four deals, the median is halfway between 10 and 11: 10.5 times, or $840 million.",
+     "show": [
+      "m"
+     ],
+     "focus": [
+      "m"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Premium",
+   "scene": {
+    "type": "bars",
+    "heading": "Why the price is higher",
+    "bars": [
+     {
+      "id": "u",
+      "label": "Price before news",
+      "value": 20,
+      "text": "$20"
+     },
+     {
+      "id": "o",
+      "label": "Offer price",
+      "value": 26,
+      "text": "$26",
+      "style": "ghost"
+     }
+    ],
+    "max": 28,
+    "note": {
+     "id": "n",
+     "text": "Control premium: 30%"
+    }
+   },
+   "steps": [
+    {
+     "say": "Deal multiples include a control premium.",
+     "show": [
+      "u"
+     ],
+     "focus": [
+      "u"
+     ]
+    },
+    {
+     "say": "If shares traded at $20 before any news, and the buyer offers $26, the premium is 30%.",
+     "show": [
+      "o",
+      "n"
+     ],
+     "focus": [
+      "o",
+      "n"
+     ]
+    },
+    {
+     "say": "Use the price from before rumors spread. A price that already jumped hides the premium.",
+     "focus": [
+      "u"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Judge",
+   "scene": {
+    "type": "points",
+    "heading": "Which deals count most",
+    "items": [
+     [
+      "j1",
+      "Similar business and size",
+      "Closer is better."
+     ],
+     [
+      "j2",
+      "Similar market conditions",
+      "Cheap borrowing lifts prices."
+     ],
+     [
+      "j3",
+      "Type of buyer",
+      "Industry buyers may pay for synergies."
+     ],
+     [
+      "j4",
+      "Unusual situations",
+      "Forced sales and bidding wars distort."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Not all deals deserve equal weight. Closer businesses matter more.",
+     "show": [
+      "j1"
+     ],
+     "focus": [
+      "j1"
+     ]
+    },
+    {
+     "say": "Timing matters. Deals made when borrowing was cheap may not repeat.",
+     "show": [
+      "j2"
+     ],
+     "focus": [
+      "j2"
+     ]
+    },
+    {
+     "say": "So does the buyer. An industry buyer may pay extra for savings.",
+     "show": [
+      "j3"
+     ],
+     "focus": [
+      "j3"
+     ]
+    },
+    {
+     "say": "And a forced sale or a bidding war can push the price far off.",
+     "show": [
+      "j4"
+     ],
+     "focus": [
+      "j4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Using today's profit for an old deal",
+      "Use figures from the deal date."
+     ],
+     [
+      "m2",
+      "Using old or unlike deals",
+      "Markets change."
+     ],
+     [
+      "m3",
+      "Adding a premium again",
+      "It is already inside."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, use the profit known at the time of each deal.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, a long list of old deals is not better than a short, relevant one.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, do not add a control premium on top. The deal multiples already contain it.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Method",
+      "Deals, price, profit, multiple."
+     ],
+     [
+      "a2",
+      "Answer",
+      "10.5× × $80M = $840M."
+     ],
+     [
+      "a3",
+      "Judgment",
+      "Weight recent, similar deals."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I collect similar deals and divide each enterprise value by the target's EBITDA.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "The median is 10.5 times, implying $840 million.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "I would weight recent, similar deals and explain any outliers.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Method:** find acquisitions of similar companies; compute each deal's enterprise value and divide by the target's EBITDA (or revenue) at the time; summarize; apply to your company.",
+    "**Numbers:** median of 9, 10, 11, 12 = 10.5×. Implied enterprise value = 10.5 × $80M = **$840M**, range $720M to $960M.",
+    "**Trust more:** recent deals, similar business and size, similar borrowing conditions, a normal competitive sale. **Trust less:** old deals, forced sales, unusual bidding wars or large strategic synergies your buyer cannot copy."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "The method is like looking at what houses on your street actually sold for, rather than what sellers are asking. Sale prices are real commitments of money. But each sale happened on its own day, between particular people, for particular reasons, and you need to know those reasons.",
+    "Expect to spend most of your time on the research: announcements and filings describe what was paid, what debt came along and what the buyer expected to gain.",
+    "Precedents answer: what have people actually paid to own companies like this? That makes them the natural guide when a company is being sold.",
+    "They are also the messiest data. Private deals may disclose little, each deal has its own story, and there may be only a few."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Precedent transaction",
+     "A past acquisition used as a yardstick."
+    ],
+    [
+     "Target",
+     "The company being bought."
+    ],
+    [
+     "Acquirer",
+     "The buyer."
+    ],
+    [
+     "Transaction value",
+     "The price for the whole business: equity purchase price plus debt and other claims, less cash."
+    ],
+    [
+     "Control premium",
+     "Offer price above the unaffected share price."
+    ],
+    [
+     "Unaffected price",
+     "The share price before news or rumors of the deal."
+    ],
+    [
+     "Strategic buyer",
+     "A company buying for business reasons, often expecting synergies."
+    ],
+    [
+     "Financial buyer",
+     "An investor such as a private equity fund."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Screen deals** by industry, size, geography and date.",
+    "2. **Read the filings and announcements** for price, debt, cash and financials.",
+    "3. **Compute transaction value.**",
+    "4. **Use LTM figures at announcement,** adjusted for one-offs.",
+    "5. **Calculate multiples and premiums.**",
+    "6. **Understand each deal's story** before trusting it.",
+    "7. **Apply the range** to the target and convert to equity if needed."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Example deal: offer of $26 a share, 25 million diluted shares, $200M debt, $50M cash, target EBITDA $80M.",
+    "| Step | Result |",
+    "| Equity purchase price: $26 × 25M | $650M |",
+    "| Plus debt | $200M |",
+    "| Less cash | −$50M |",
+    "| Transaction value | $800M |",
+    "| Multiple: $800M ÷ $80M | 10.0× |",
+    "| Premium over $20 | 30% |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using equity price alone** over EBITDA.",
+    "- **Using the price after the announcement** to measure the premium.",
+    "- **Ignoring earnouts** or other contingent payments without saying how you treated them.",
+    "- **Calling the result a fair trading value.** It is a takeover value."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Give the steps, the number, then the judgment.",
+    "\"I'd find recent acquisitions of similar companies and calculate transaction value over the target's trailing EBITDA. Here the median is 10.5 times, so about $840 million for $80 million of EBITDA. I'd lean on the closest, most recent deals and check what drove any high or low ones. These multiples already include a control premium.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "The buyer agreed to pay more later if targets are met. How do you treat that?",
+     "That is an earnout. Include it at the estimated value if disclosed, or show multiples both with and without it, and say which you used."
+    ],
+    [
+     "Would you use revenue multiples for precedents?",
+     "Yes when profits are small or unclear, such as young software businesses, but check that margins are similar, since revenue multiples ignore profitability."
+    ],
+    [
+     "Why can precedents give a lower value than trading comps?",
+     "If the deals were done in a weak market or borrowing was expensive, and today's market is stronger, old deal multiples can sit below current trading multiples."
+    ],
+    [
+     "Where does the information come from?",
+     "For public targets, company filings and announcements. For private targets, press releases, news and databases, often with gaps."
+    ],
+    [
+     "How old is too old?",
+     "There's no fixed rule. Deals from a clearly different interest rate or industry climate deserve less weight, whatever their age."
+    ],
+    [
+     "Would a private equity fund pay the same as an industry buyer?",
+     "Often less, if the industry buyer can count on synergies. It depends on financing conditions and how much the fund can borrow."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Your neighbor's **lemonade stand** was bought for 10 times what it earns in a week. Another sold for 11 times.",
+  "If your stand earns **$8** a week, buyers might pay around **$80 to $90**.",
+  "Notice they paid **extra** to be the boss of the stand, not just to own a little piece."
+ ],
+ "deeper": [
+  {
+   "title": "Synergies inside the multiple",
+   "body": [
+    "A buyer expects $10M a year of savings and pays 10.5 times the target's $80M of EBITDA, or $840M.",
+    "Measured against EBITDA with savings, $90M, the buyer paid only $840 ÷ $90 = **9.3×**.",
+    "So a high headline multiple may be reasonable for one buyer and too much for another who cannot get the savings."
+   ]
+  },
+  {
+   "title": "All-stock offers",
+   "body": [
+    "If the buyer pays in its own shares, the offer's value moves with the buyer's share price. Say it offers 0.5 of its shares for each target share.",
+    "At a buyer price of $52, the offer is $26. At $44, it is only $22.",
+    "Record the value at announcement, and say which date you used."
+   ]
+  },
+  {
+   "title": "Weighting instead of averaging",
+   "body": [
+    "Deals: 9× (six years old, small target), 10× and 11× (last year, close peers), 12× (bidding war).",
+    "The close, recent pair averages **10.5×**. Including the others happens to give the same median here, but not the same confidence.",
+    "Suppose the 12× were really 18×: the average would jump to 12×, while the median would stay at 10.5×. That is why bankers lead with medians and explain outliers."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "9*80",
+   720
+  ],
+  [
+   "10*80",
+   800
+  ],
+  [
+   "11*80",
+   880
+  ],
+  [
+   "12*80",
+   960
+  ],
+  [
+   "(10+11)/2",
+   10.5
+  ],
+  [
+   "10.5*80",
+   840
+  ],
+  [
+   "(26-20)/20*100",
+   30
+  ],
+  [
+   "26*25",
+   650
+  ],
+  [
+   "650+200-50",
+   800
+  ],
+  [
+   "800/80",
+   10
+  ],
+  [
+   "840/90",
+   9.333
+  ],
+  [
+   "0.5*52",
+   26
+  ],
+  [
+   "0.5*44",
+   22
+  ],
+  [
+   "(9+10+11+18)/4",
+   12
+  ]
+ ]
+}

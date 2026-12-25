@@ -1,0 +1,614 @@
+{
+ "id": "ib-val-001",
+ "title": "The main ways to value a company",
+ "question": "How would you value a company? Name the main methods, say when you would use each, and tell me which tends to give the highest value and why that is not guaranteed.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "What is it worth?",
+    "sub": "Name the methods and when to use each",
+    "tags": [
+     "Comps",
+     "Precedents",
+     "DCF"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "How would you value a company? Name the main methods, and when you would use each.",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "And which tends to give the highest number?",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Three",
+   "scene": {
+    "type": "points",
+    "heading": "Three core methods",
+    "items": [
+     [
+      "c",
+      "Comparable companies",
+      "What do similar companies trade for today?"
+     ],
+     [
+      "p",
+      "Precedent transactions",
+      "What did buyers pay for similar companies?"
+     ],
+     [
+      "d",
+      "Discounted cash flow",
+      "What are its future cash flows worth today?"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Think about pricing a house. You can look at similar listings, at recent sales, or at the rent it can earn."
+    },
+    {
+     "say": "Comparable companies analysis looks at how the market prices similar public companies right now.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Precedent transactions look at what buyers paid to take over similar companies.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "A discounted cash flow, or DCF, estimates the cash the business will produce and discounts it to today.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Example",
+   "scene": {
+    "type": "table",
+    "heading": "One company, EBITDA $100M",
+    "rows": [
+     {
+      "id": "c",
+      "cells": [
+       "Comps at 8×",
+       "$800M"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "DCF",
+       "$900M"
+      ]
+     },
+     {
+      "id": "p",
+      "cells": [
+       "Precedents at 10×",
+       "$1,000M"
+      ]
+     }
+    ],
+    "head": [
+     "Method",
+     "Value"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Range: about $800M to $1,000M"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is an example company with $100 million of EBITDA. These numbers are made up to show the idea."
+    },
+    {
+     "say": "Similar public companies trade at 8 times EBITDA, so comps say $800 million.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Past takeovers happened at 10 times, so precedents say $1,000 million.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "A cash flow forecast lands in between, at $900 million.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Bankers show a range, not a single answer. Here it runs from about $800 million to $1,000 million.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "When",
+   "scene": {
+    "type": "table",
+    "heading": "When to lean on each",
+    "rows": [
+     {
+      "id": "c",
+      "cells": [
+       "Comps",
+       "Good peers exist",
+       "No real peers"
+      ]
+     },
+     {
+      "id": "p",
+      "cells": [
+       "Precedents",
+       "Sale of control",
+       "Old or few deals"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "DCF",
+       "Cash is predictable",
+       "Forecast is a guess"
+      ]
+     }
+    ],
+    "head": [
+     "Method",
+     "Best when",
+     "Weak when"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Use comps when there are good peers. They reflect today's market, including its moods.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Use precedents when the question is a sale of the whole company. But old deals reflect old conditions.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "Use a DCF when cash flows can be forecast. It depends heavily on your assumptions.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Other tools include a buyout analysis, which asks what a private equity fund could afford to pay."
+    }
+   ]
+  },
+  {
+   "chapter": "Highest?",
+   "scene": {
+    "type": "points",
+    "heading": "Why precedents often run high",
+    "items": [
+     [
+      "r1",
+      "Control premium",
+      "A buyer pays extra to control the company."
+     ],
+     [
+      "r2",
+      "Synergies",
+      "A buyer may expect savings or extra sales."
+     ],
+     [
+      "r3",
+      "Not a law",
+      "Markets and forecasts can flip the order."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Precedents often come out highest. The buyer pays extra for control of the company.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "A buyer may also expect savings from combining the two businesses.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "But it is not a rule. Old deals from a weak market can be low, and an optimistic DCF can be very high.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Giving one number",
+      "Show a range."
+     ],
+     [
+      "m2",
+      "Saying one method is always highest",
+      "It depends."
+     ],
+     [
+      "m3",
+      "Listing names without reasons",
+      "Say when each works."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Watch for three traps. First, don't offer a single exact value.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, never say one method is always highest.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, do not just list names. Say when each one works and fails.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Methods",
+      "Comps, precedents, DCF."
+     ],
+     [
+      "a2",
+      "Use",
+      "Market view, deal view, cash view."
+     ],
+     [
+      "a3",
+      "Ranking",
+      "Precedents often highest, not always."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I would use comparable companies, precedent transactions and a discounted cash flow.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "They give the market's view, the takeover view, and a view from the company's own cash.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Precedents are often highest because of the control premium, but it depends.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Three core methods:** comparable companies analysis (what similar public companies trade at), precedent transactions analysis (what buyers paid for similar companies) and discounted cash flow (what the company's own future cash is worth today). A leveraged buyout analysis is often added to show what a financial buyer could pay.",
+    "**When:** comps when there are good peers; precedents when a sale of control is on the table; a DCF when cash flows can be forecast with some confidence.",
+    "**Highest:** precedents often are, because of the control premium and hoped-for synergies. A DCF can be higher or lower depending on its assumptions, so no order is guaranteed."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "No one knows a company's true value. Each method looks from a different angle. When they agree, you can be more confident. When they disagree, the gap itself is informative: maybe the market is gloomy, past buyers overpaid, or your forecast is too hopeful.",
+    "Comps and precedents are **relative** valuation: they borrow a price from elsewhere. A DCF is **intrinsic** valuation: it builds the value from the company's own cash."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Valuation",
+     "Estimating what a company or a share is worth."
+    ],
+    [
+     "Comparable companies",
+     "Public companies similar in business, size and growth, used as a yardstick."
+    ],
+    [
+     "Precedent transactions",
+     "Past acquisitions of similar companies."
+    ],
+    [
+     "Multiple",
+     "A value divided by a measure of performance, such as enterprise value ÷ EBITDA."
+    ],
+    [
+     "Discounted cash flow (DCF)",
+     "A valuation that discounts forecast cash flows to today."
+    ],
+    [
+     "Control premium",
+     "The extra paid above the normal share price to gain control."
+    ],
+    [
+     "Synergies",
+     "Savings or added sales expected from combining two companies."
+    ],
+    [
+     "EBITDA",
+     "Earnings before interest, taxes, depreciation and amortization."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Understand the business:** how it makes money, how it grows, what it risks.",
+    "2. **Comps:** pick peers, compute their multiples, apply the typical one to your company.",
+    "3. **Precedents:** pick past deals, compute what was paid per dollar of EBITDA, apply it.",
+    "4. **DCF:** forecast free cash flow, discount it at the cost of capital, add a terminal value.",
+    "5. **Convert to the same basis,** usually enterprise value and then value per share.",
+    "6. **Compare the ranges** and explain the differences.",
+    "7. **Judge which deserves most weight** for this company and this purpose."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Example company, $100 million EBITDA, $150 million of net debt and 25 million shares. All made up.",
+    "| Method | Enterprise value | Equity value | Per share |",
+    "| Comps, 8× | $800M | $650M | $26.00 |",
+    "| DCF | $900M | $750M | $30.00 |",
+    "| Precedents, 10× | $1,000M | $850M | $34.00 |",
+    "Each step: equity = enterprise value − net debt; per share = equity ÷ 25 million."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Claiming a precise answer.**",
+    "- **Averaging the methods blindly** without asking which fits this company.",
+    "- **Comparing enterprise value from one method with equity value from another.**",
+    "- **Using bad peers** just because they share an industry label."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Name, explain, rank with a caveat.",
+    "\"I'd use three main methods. Trading comps show how the market values similar companies today. Precedent transactions show what acquirers have paid, including a control premium. A DCF values the company's own cash flows. Precedents often come out highest and comps lower, while a DCF swings with its assumptions, so I'd present a range and explain what drives it.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you value a company with no profits yet?",
+     "I'd use multiples of revenue or of operating measures such as customers, and a DCF only with a long, carefully stated forecast. I'd be open that the uncertainty is large."
+    ],
+    [
+     "Which method is most sensitive to your own assumptions?",
+     "The DCF. A small change in the discount rate or long-term growth rate can move the value a lot."
+    ],
+    [
+     "Which would you trust most for a mature, steady business?",
+     "A DCF is very useful because the cash flows are predictable, and I'd check it against comps."
+    ],
+    [
+     "What about the value of the assets themselves?",
+     "An asset-based or liquidation approach suits some cases, such as a company being wound down or one whose value is mainly property. For a healthy operating business it usually understates value."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You want to sell your **used bike**.",
+  "**Look at other ads** for the same kind of bike. That's comps.",
+  "**Ask what bikes like it actually sold for.** That's precedents.",
+  "**Add up what you could earn** delivering papers with it. That's the cash flow method.",
+  "Then you say, \"It's probably worth between $80 and $100.\""
+ ],
+ "deeper": [
+  {
+   "title": "Why comps and precedents differ",
+   "body": [
+    "A share price is what someone pays for a small stake with no say in how the company is run.",
+    "A takeover buys the right to decide: to change managers, cut costs and use the cash. Buyers pay for that.",
+    "If a stock trades at $20 and the winning offer is $26, the premium is ($26 − $20) ÷ $20 = **30%**."
+   ]
+  },
+  {
+   "title": "A buyout as a fourth check",
+   "body": [
+    "A private equity fund asks a different question: what is the most I can pay and still earn my target return?",
+    "Suppose the fund believes it can sell its stake for $1,000 million of equity in 5 years and wants 2.5 times its money. It can invest at most $1,000 ÷ 2.5 = $400 million of equity today. If lenders will supply $400 million, the price ceiling is about **$800 million**, before fees.",
+    "That is why buyout values are often lower than what a buyer in the same industry, with synergies, could pay."
+   ]
+  },
+  {
+   "title": "Weighing disagreement",
+   "body": [
+    "Say comps give $800 million, precedents $1,200 million and a DCF $1,500 million.",
+    "Ask why. Are peers depressed by a short-term scare? Were the deals made in a boom? Does the forecast assume margins the company has never reached?",
+    "Test the DCF: what growth would justify only $800 million? Reversing the math to find what the market is assuming is often the most useful step of all."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "8*100",
+   800
+  ],
+  [
+   "10*100",
+   1000
+  ],
+  [
+   "800-150",
+   650
+  ],
+  [
+   "900-150",
+   750
+  ],
+  [
+   "1000-150",
+   850
+  ],
+  [
+   "650/25",
+   26
+  ],
+  [
+   "750/25",
+   30
+  ],
+  [
+   "850/25",
+   34
+  ],
+  [
+   "(26-20)/20*100",
+   30
+  ],
+  [
+   "1000/2.5",
+   400
+  ],
+  [
+   "400+400",
+   800
+  ]
+ ]
+}

@@ -99,10 +99,10 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [ ] 12 B what a dividend does to both values
 
 ### Comps & precedents (key val)
-- [ ] 1 B the main valuation methods and when to use each
-- [ ] 2 B choosing comparable companies
-- [ ] 3 B building a comparable companies analysis
-- [ ] 4 B building a precedent transactions analysis
+- [x] 1 B the main valuation methods and when to use each
+- [x] 2 B choosing comparable companies
+- [x] 3 B building a comparable companies analysis
+- [x] 4 B building a precedent transactions analysis
 - [ ] 5 B why deal multiples are usually higher than trading multiples
 - [ ] 6 B trailing vs. forward multiples
 - [ ] 7 A calendarizing different fiscal years
@@ -119,7 +119,7 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [ ] 18 A when comps and DCF disagree
 
 ### DCF (key dcf)
-- [ ] 1 B walking through a DCF
+- [x] 1 B walking through a DCF
 - [ ] 2 B building unlevered free cash flow
 - [ ] 3 B why unlevered cash flow
 - [ ] 4 B the weighted average cost of capital

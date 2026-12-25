@@ -10,6 +10,11 @@
     {"id": "ib-acc-006", "file": "ib-acc-006.json", "title": "Wages earned but unpaid", "topic": "Accounting", "level": "Basic", "audio": "audio/ib-acc-006.json"},
     {"id": "ib-ev-001", "file": "ib-ev-001.json", "title": "Equity value vs. enterprise value", "topic": "Equity & enterprise value", "level": "Basic", "audio": "audio/ib-ev-001.json"},
     {"id": "ib-ev-002", "file": "ib-ev-002.json", "title": "From equity value to enterprise value", "topic": "Equity & enterprise value", "level": "Basic", "audio": "audio/ib-ev-002.json"},
-    {"id": "ib-ev-003", "file": "ib-ev-003.json", "title": "Why cash is subtracted", "topic": "Equity & enterprise value", "level": "Basic", "audio": "audio/ib-ev-003.json"}
+    {"id": "ib-ev-003", "file": "ib-ev-003.json", "title": "Why cash is subtracted", "topic": "Equity & enterprise value", "level": "Basic", "audio": "audio/ib-ev-003.json"},
+    {"id": "ib-val-001", "file": "ib-val-001.json", "title": "The main ways to value a company", "topic": "Comps & precedents", "level": "Basic", "audio": "audio/ib-val-001.json"},
+    {"id": "ib-val-002", "file": "ib-val-002.json", "title": "Choosing comparable companies", "topic": "Comps & precedents", "level": "Basic", "audio": "audio/ib-val-002.json"},
+    {"id": "ib-val-003", "file": "ib-val-003.json", "title": "Building a comps analysis", "topic": "Comps & precedents", "level": "Basic", "audio": "audio/ib-val-003.json"},
+    {"id": "ib-val-004", "file": "ib-val-004.json", "title": "Precedent transactions", "topic": "Comps & precedents", "level": "Basic", "audio": "audio/ib-val-004.json"},
+    {"id": "ib-dcf-001", "file": "ib-dcf-001.json", "title": "Walk me through a DCF", "topic": "DCF", "level": "Basic", "audio": "audio/ib-dcf-001.json"}
   ]
 }

@@ -1,0 +1,708 @@
+{
+ "id": "ib-dcf-001",
+ "title": "Walk me through a DCF",
+ "question": "Walk me through a discounted cash flow analysis. A company will produce free cash flow of $100, $110 and $120 million over three years, then grow 2% a year forever. The discount rate is 10%. It has $200 million of net debt and 50 million shares. What is a share worth?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Walk me through a DCF",
+    "sub": "Value a company from its own cash",
+    "tags": [
+     "3 years",
+     "10% rate",
+     "2% growth"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Walk me through a discounted cash flow analysis, with numbers.",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Three years of cash, a 10% discount rate, and 2% growth after that.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "points",
+    "heading": "Six steps",
+    "items": [
+     [
+      "s1",
+      "Forecast free cash flow",
+      "Cash left after running and investing."
+     ],
+     [
+      "s2",
+      "Pick a discount rate",
+      "Usually the WACC."
+     ],
+     [
+      "s3",
+      "Terminal value",
+      "Everything after the forecast."
+     ],
+     [
+      "s4",
+      "Discount to today",
+      "Both parts."
+     ],
+     [
+      "s5",
+      "Add up",
+      "That is enterprise value."
+     ],
+     [
+      "s6",
+      "Bridge",
+      "To equity and per share."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "A DCF says a company is worth the cash it will produce, measured in today's money."
+    },
+    {
+     "say": "Forecast free cash flow, and choose a discount rate that matches the risk.",
+     "show": [
+      "s1",
+      "s2"
+     ],
+     "focus": [
+      "s1",
+      "s2"
+     ]
+    },
+    {
+     "say": "Estimate a terminal value for all the years after the forecast.",
+     "show": [
+      "s3"
+     ],
+     "focus": [
+      "s3"
+     ]
+    },
+    {
+     "say": "Discount everything back to today and add it up. That is enterprise value.",
+     "show": [
+      "s4",
+      "s5"
+     ],
+     "focus": [
+      "s4",
+      "s5"
+     ]
+    },
+    {
+     "say": "Then subtract net debt to reach equity, and divide by the share count.",
+     "show": [
+      "s6"
+     ],
+     "focus": [
+      "s6"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Cash flows",
+   "scene": {
+    "type": "table",
+    "heading": "Discounting at 10%, $ millions",
+    "rows": [
+     {
+      "id": "y1",
+      "cells": [
+       "1",
+       "$100",
+       "$90.9"
+      ]
+     },
+     {
+      "id": "y2",
+      "cells": [
+       "2",
+       "$110",
+       "$90.9"
+      ]
+     },
+     {
+      "id": "y3",
+      "cells": [
+       "3",
+       "$120",
+       "$90.2"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Total",
+       "",
+       "$272.0"
+      ]
+     }
+    ],
+    "head": [
+     "Year",
+     "Cash flow",
+     "Today"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Year one: $100 million divided by 1.1 is $90.9 million today.",
+     "show": [
+      "y1"
+     ],
+     "focus": [
+      "y1"
+     ]
+    },
+    {
+     "say": "Year two: $110 million divided by 1.21 is also $90.9 million.",
+     "show": [
+      "y2"
+     ],
+     "focus": [
+      "y2"
+     ]
+    },
+    {
+     "say": "Year three: $120 million divided by 1.331 is $90.2 million.",
+     "show": [
+      "y3"
+     ],
+     "focus": [
+      "y3"
+     ]
+    },
+    {
+     "say": "Together the three years are worth $272 million.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Terminal",
+   "scene": {
+    "type": "formula",
+    "heading": "Everything after year three",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Year 4 cash = $120M × 1.02 = $122.4M"
+     },
+     {
+      "id": "f2",
+      "text": "TV = $122.4M ÷ (10% − 2%)"
+     },
+     {
+      "id": "f3",
+      "text": "TV = $1,530M at year 3",
+      "big": true
+     },
+     {
+      "id": "f4",
+      "text": "Today: $1,530M ÷ 1.331 = $1,149.5M"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now the years beyond. Year four cash is $120 million grown by 2%, or $122.4 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Divide by the discount rate minus growth, which is 8%.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "That gives a terminal value of $1,530 million, as of year three.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "It is a year-three number, so discount it too. Today it is worth about $1,149.5 million.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Answer",
+   "scene": {
+    "type": "table",
+    "heading": "To a share price",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Forecast years",
+       "$272.0"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Terminal value",
+       "$1,149.5"
+      ]
+     },
+     {
+      "id": "ev",
+      "cells": [
+       "Enterprise value",
+       "$1,421.5"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "− Net debt",
+       "−$200.0"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Equity value",
+       "$1,221.5"
+      ]
+     }
+    ],
+    "head": [
+     "Step",
+     "$ millions"
+    ],
+    "lines": [
+     {
+      "id": "p",
+      "text": "÷ 50M shares = $24.43"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Add the two parts: about $1,421.5 million of enterprise value.",
+     "show": [
+      "a",
+      "b",
+      "ev"
+     ],
+     "focus": [
+      "a",
+      "b",
+      "ev"
+     ]
+    },
+    {
+     "say": "Subtract $200 million of net debt. Equity is about $1,221.5 million.",
+     "show": [
+      "d",
+      "e"
+     ],
+     "focus": [
+      "d",
+      "e"
+     ]
+    },
+    {
+     "say": "Divide by 50 million shares. A share is worth about $24.43.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Forgetting to discount the terminal value",
+      "It is a future amount."
+     ],
+     [
+      "m2",
+      "Growth too close to the discount rate",
+      "The value explodes."
+     ],
+     [
+      "m3",
+      "Trusting one number",
+      "Show a range."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, discount the terminal value back to today.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, keep long-term growth modest and well below the discount rate.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, show how the value changes when assumptions change.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Forecast",
+      "Free cash flow, then WACC."
+     ],
+     [
+      "a2",
+      "Terminal",
+      "Growth or exit multiple."
+     ],
+     [
+      "a3",
+      "Bridge",
+      "EV − net debt ÷ shares."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I forecast unlevered free cash flow and discount it at the weighted average cost of capital.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "I add a terminal value, using long-term growth or an exit multiple.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "The sum is enterprise value. Subtract net debt and divide by diluted shares.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Steps:** forecast unlevered free cash flow for several years; find the discount rate (usually WACC); estimate terminal value; discount both to today; add them for enterprise value; subtract net debt (and other claims) for equity; divide by diluted shares.",
+    "**Numbers:** the three cash flows are worth $90.9 + $90.9 + $90.2 = $272.0M today. Terminal value = $120 × 1.02 ÷ (10% − 2%) = $1,530M, worth $1,149.5M today. Enterprise value ≈ $1,421.5M, equity ≈ $1,221.5M, **about $24.43 a share**.",
+    "Three years keeps the arithmetic short. Real models usually forecast five to ten."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "A DCF is the method built on first principles: a business is worth what it will hand to its owners and lenders, adjusted for time and risk.",
+    "It is powerful because it forces you to state your beliefs about growth, profit and risk. It is fragile because a small change in those beliefs can move the answer a lot. In this example about 81% of the value comes from the terminal value."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Free cash flow",
+     "Cash left after operating costs, taxes and the investment needed to keep and grow the business."
+    ],
+    [
+     "Unlevered",
+     "Before interest, so it belongs to lenders and shareholders together."
+    ],
+    [
+     "WACC",
+     "Weighted average cost of capital: the blended return lenders and shareholders require."
+    ],
+    [
+     "Terminal value",
+     "The value of all cash flows after the forecast period."
+    ],
+    [
+     "Present value",
+     "What a future amount is worth today."
+    ],
+    [
+     "Perpetual growth",
+     "An assumed steady growth rate forever."
+    ],
+    [
+     "Net debt",
+     "Debt minus cash."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Understand the business** and what drives sales and margins.",
+    "2. **Forecast:** revenue, operating profit, tax, then add depreciation, subtract capital spending and working capital increases.",
+    "3. **Discount rate:** blend the cost of equity and after-tax cost of debt.",
+    "4. **Terminal value:** next year's cash ÷ (rate − growth), or a multiple of final-year EBITDA.",
+    "5. **Discount** each amount by 1.10, 1.21, 1.331 and so on.",
+    "6. **Sum** to enterprise value.",
+    "7. **Bridge** to equity and per share.",
+    "8. **Run sensitivities** on rate, growth and margins."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "| | Year 1 | Year 2 | Year 3 | Terminal |",
+    "| Amount | $100M | $110M | $120M | $1,530M |",
+    "| Divide by | 1.10 | 1.21 | 1.331 | 1.331 |",
+    "| Today | $90.91M | $90.91M | $90.16M | $1,149.51M |",
+    "Sum: $1,421.49M. Less $200M net debt: $1,221.49M. Divided by 50M: $24.43."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using cash flow after interest with WACC.** That mixes two different views.",
+    "- **Discounting the terminal value by four years.** With this formula it sits at year three.",
+    "- **Using year-three cash in the terminal formula** instead of year four.",
+    "- **Stopping at enterprise value** when asked for a share price."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Give the outline in under a minute, then offer detail.",
+    "\"I project unlevered free cash flow for five to ten years, discount it at WACC, then estimate a terminal value with a perpetual growth rate or exit multiple and discount that too. The sum is enterprise value. I subtract net debt to get equity value, divide by diluted shares, and test the key assumptions.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What if the discount rate is 11% instead?",
+     "The value falls. Future cash is discounted harder and the terminal value shrinks, because the gap between rate and growth widens from 8 to 9 points. Here the value per share drops to roughly $21.23."
+    ],
+    [
+     "Which matters more, the forecast years or the terminal value?",
+     "Usually the terminal value by size: here about 81% of enterprise value. That is why I check it against an exit multiple."
+    ],
+    [
+     "What multiple does your terminal value imply?",
+     "If year-three EBITDA were $170M, $1,530 ÷ $170 is 9 times. I'd compare that with peer multiples to see if it is reasonable."
+    ],
+    [
+     "Why use unlevered cash flow?",
+     "So the value of operations doesn't depend on financing. Financing is reflected in the discount rate and in the net debt we subtract."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A **vending machine** will give you $100, then $110, then $120 over three years, and keep going.",
+  "Money later is worth less than money now, so you **shrink** each future amount.",
+  "Add the shrunken amounts, and that's what the machine is worth **today**.",
+  "If you still owe $200 on it, **your** part is that total minus $200."
+ ],
+ "deeper": [
+  {
+   "title": "Why the growth formula works",
+   "body": [
+    "A cash flow that starts at $122.4M next year and grows 2% forever, discounted at 10%, adds up to $122.4 ÷ 0.08 = $1,530M. The later terms shrink faster than they grow, so the endless sum settles on a number.",
+    "If growth reached the discount rate, the terms would never shrink and the formula would break."
+   ]
+  },
+  {
+   "title": "Sensitivity",
+   "body": [
+    "Change only long-term growth in our example, keeping the 10% rate.",
+    "| Growth | Terminal value at year 3 | Today |",
+    "| 1% | $1,346.7M | $1,011.8M |",
+    "| 2% | $1,530.0M | $1,149.5M |",
+    "| 3% | $1,765.7M | $1,326.6M |",
+    "One point of growth either way moves enterprise value by well over $100 million."
+   ]
+  },
+  {
+   "title": "Cross-checking with an exit multiple",
+   "body": [
+    "Instead of growth, say the company could be worth 9 times year-three EBITDA of $170M: terminal value $1,530M, matching our answer.",
+    "If peers trade at only 7 times, the multiple method gives $1,190M, worth $894.1M today, and enterprise value about $1,166M.",
+    "A gap like that means one of the assumptions needs a harder look: the 2% growth, the 10% rate, or the peer multiple."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100/1.1",
+   90.91
+  ],
+  [
+   "110/1.21",
+   90.91
+  ],
+  [
+   "120/1.331",
+   90.16
+  ],
+  [
+   "100/1.1+110/1.21+120/1.331",
+   271.98
+  ],
+  [
+   "120*1.02",
+   122.4
+  ],
+  [
+   "122.4/0.08",
+   1530
+  ],
+  [
+   "1530/1.331",
+   1149.51
+  ],
+  [
+   "271.98+1149.51",
+   1421.49
+  ],
+  [
+   "1421.49-200",
+   1221.49
+  ],
+  [
+   "1221.49/50",
+   24.43
+  ],
+  [
+   "1149.51/1421.49*100",
+   80.87
+  ],
+  [
+   "1530/170",
+   9
+  ],
+  [
+   "120*1.01/0.09",
+   1346.67
+  ],
+  [
+   "120*1.01/0.09/1.331",
+   1011.77
+  ],
+  [
+   "120*1.03/0.07",
+   1765.71
+  ],
+  [
+   "120*1.03/0.07/1.331",
+   1326.6
+  ],
+  [
+   "7*170",
+   1190
+  ],
+  [
+   "1190/1.331",
+   894.07
+  ],
+  [
+   "271.98+894.07",
+   1166.05
+  ],
+  [
+   "(100/1.11+110/1.11/1.11+120/1.11/1.11/1.11+120*1.02/0.09/1.11/1.11/1.11-200)/50",
+   21.23
+  ]
+ ]
+}
