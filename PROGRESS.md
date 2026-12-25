@@ -47,7 +47,7 @@ A mobile web app (iPhone) that replaces TikTok and teaches investment banking an
 - [x] **Import my guide** built and published: `js/guide.js` (on-phone reading with `vendor/pdfjs-*`, IndexedDB), `js/guide-parse.js` (layout rules only), `js/guide-ui.js` (screen). Checked on the real guide: 400 questions, 41 sections, numbered with no gaps, every paragraph matching a second PDF reader word for word, 3 table pictures kept. Test: `tests/guide.mjs` (made-up PDF only).
 - [ ] Owner to import it on the iPhone, **from the Home Screen icon**, and confirm it shows 400. **Waiting here.**
 - [ ] Study extras for the 400 guide questions (Simpler, Go deeper, extra animation): private JSON packs sent to the owner in chat, never committed. Format: `{"type":"dealdesk-extras","version":1,"items":{"<key>":{"simpler":[...],"deeper":[3 x {"title","body":[...]}],"video":[chapters]}}}`; key = first 16 hex of SHA-256 of the question text (lowercased, whitespace collapsed; the app shows it in storage as `key`).
-- [ ] IB lessons: a "Deal Desk lesson builder" session writes the original ones from `LESSONS.md`.
+- [ ] IB lessons: session "Deal Desk lesson builder" (`session_018WKdCjBGV6r6CnphoFjPhP`, started 2026-12-25) writes all 130 from `LESSONS.md` in batches of 5. Scheduled task of the same name (`trig_01Ct8yiUX1Cu7wBihPEVUsVJ`, daily 3:17 a.m. New York) resumes it if it stops; it is switched off when all are built. Uses the owner's plan: slow or stop it if they ask.
 - [ ] More Terms and Fun Facts.
 - [ ] Home Screen icon: instructions sent; not yet confirmed.
 - [ ] IB library (target below), Terms (40), Fun Facts (25).
