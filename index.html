@@ -14,12 +14,14 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icons/icon-180.png">
   <link rel="icon" type="image/png" href="icons/icon-192.png">
-  <link rel="stylesheet" href="css/app.css?v=2588eed0">
+  <link rel="stylesheet" href="css/app.css?v=27efdfef">
 </head>
 <body>
   <div id="app">
     <header class="top">
-      <div class="top-spacer" aria-hidden="true"></div>
+      <button class="guide-btn" id="guide-btn" aria-label="My guide">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h9l5 5v11H5zM14 4v5h5M12 18v-6M9.5 14.5L12 12l2.5 2.5"/></svg>
+      </button>
       <nav class="tabs" role="tablist" aria-label="Sections">
         <button role="tab" data-tab="ib">IB Q&amp;A</button>
         <button role="tab" data-tab="news">News</button>
@@ -30,12 +32,13 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
       </button>
     </header>
+    <button class="guide-banner" id="guide-banner" type="button" hidden>Import my guide <span>your PDF stays on this phone</span></button>
     <main id="feed"></main>
   </div>
   <div id="sheet-root"></div>
   <div id="overlay-root"></div>
   <div id="toast" role="status" aria-live="polite"></div>
-  <script type="importmap">{"imports":{"./js/app.js":"./js/app.js?v=2588eed0","./js/ask.js":"./js/ask.js?v=2588eed0","./js/audio.js":"./js/audio.js?v=2588eed0","./js/player.js":"./js/player.js?v=2588eed0","./js/scenes.js":"./js/scenes.js?v=2588eed0","./js/speech.js":"./js/speech.js?v=2588eed0","./js/store.js":"./js/store.js?v=2588eed0","./js/text.js":"./js/text.js?v=2588eed0"}}</script>
-  <script type="module" src="js/app.js?v=2588eed0"></script>
+  <script type="importmap">{"imports":{"./js/app.js":"./js/app.js?v=27efdfef","./js/ask.js":"./js/ask.js?v=27efdfef","./js/audio.js":"./js/audio.js?v=27efdfef","./js/guide-parse.js":"./js/guide-parse.js?v=27efdfef","./js/guide-ui.js":"./js/guide-ui.js?v=27efdfef","./js/guide.js":"./js/guide.js?v=27efdfef","./js/player.js":"./js/player.js?v=27efdfef","./js/scenes.js":"./js/scenes.js?v=27efdfef","./js/speech.js":"./js/speech.js?v=27efdfef","./js/store.js":"./js/store.js?v=27efdfef","./js/text.js":"./js/text.js?v=27efdfef"}}</script>
+  <script type="module" src="js/app.js?v=27efdfef"></script>
 </body>
 </html>

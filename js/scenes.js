@@ -218,6 +218,33 @@ const builders = {
     (spec.lines || []).forEach(l => reg(l.id, root.appendChild(el('div', 'note val', l.text))));
   },
 
+  // The three below animate an imported guide's own words.
+  ask(spec, root, reg) {
+    const size = spec.text.length > 320 ? 'long' : spec.text.length > 150 ? 'medium' : '';
+    const box = root.appendChild(el('div', `q-card ${size}`));
+    box.appendChild(el('div', 'q-mark', 'Q'));
+    box.appendChild(el('div', 'q-text', spec.text));
+    reg('text', box);
+  },
+
+  keys(spec, root, reg) {
+    const list = root.appendChild(el('div', 'keys'));
+    let n = 0;
+    spec.items.forEach(item => {
+      const row = list.appendChild(el('div', `key key-${item.kind}`));
+      if (item.kind === 'point') row.appendChild(el('span', 'num', String(++n)));
+      row.appendChild(el('span', 'key-text', item.text));
+      reg(item.id, row);
+    });
+  },
+
+  picture(spec, root, reg) {
+    const img = root.appendChild(el('img', 'scene-shot'));
+    img.src = spec.src || '';
+    img.alt = 'Table from your guide';
+    reg('picture', img);
+  },
+
   compare(spec, root, reg) {
     const row = root.appendChild(el('div', 'compare'));
     spec.cards.forEach(c => {
@@ -245,6 +272,9 @@ export function sceneIds(s) {
     case 'cells': return (s.counters || []).map(c => c.id);
     case 'table': return [...s.rows.map(r => r.id), ...lines];
     case 'compare': return [...s.cards.map(c => c.id), ...lines];
+    case 'ask': return [s.kicker && 'kicker', 'text'].filter(Boolean);
+    case 'keys': return s.items.map(i => i.id);
+    case 'picture': return [s.kicker && 'kicker', 'picture'].filter(Boolean);
     default: throw new Error(`Unknown scene type: ${s.type}`);
   }
 }
@@ -261,10 +291,10 @@ export function buildScene(spec, chapterName) {
   };
   const build = builders[spec.type];
   if (!build) throw new Error(`Unknown scene type: ${spec.type}`);
-  if (spec.kicker) reg('kicker', pill);
+  if (spec.kicker) reg('kicker', pill);   // a kicker appears when a step shows it
   const custom = build(spec, inner, reg);
 
-  return {
+  const scene = {
     el: root,
     ids: [...items.keys()],
     // Steps only move forward; the player rebuilds the scene to go back.
@@ -288,6 +318,8 @@ export function buildScene(spec, chapterName) {
       });
     }
   };
+  root.querySelectorAll('img').forEach(img => img.addEventListener('load', () => scene.fit()));
+  return scene;
 }
 
 // Works out what is visible at step `index` of a chapter.

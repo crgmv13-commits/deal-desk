@@ -41,15 +41,16 @@ A mobile web app (iPhone) that replaces TikTok and teaches investment banking an
 - [x] Both done: slower recordings; **Ask** button (`js/ask.js`) sends the question plus lesson context to the owner's own Claude (free, their plan) and copies it too; they can paste the answer back. Saved on the device only. The share menu was removed: on the owner's laptop it offered Outlook email instead of Claude. Phones open `claude://claude.ai/new?q=` (the app; prefill on phones is undocumented), computers open `https://claude.ai/new?q=` (prefill unconfirmed).
 - [x] Owner tested Ask on the iPhone: "It worked" (2026-12-24). Samples and both changes approved; **now building the rest in small batches**.
 - [x] Daily news: `NEWS.md` holds the instructions. Scheduled task "Deal Desk daily news" (id `trig_01KEY8YwBXTLBmYYGLbT9xt6`, weekdays 7:12 a.m. New York) wakes a dedicated session "Deal Desk news runner" (`session_018WKdCiVYo649XcsgdYQpvy`), which has this repository attached and can push (checked 2026-12-25). The owner has nothing to do. A first try with a new session per run could not push (no add_repo there), so that task is switched off. If the runner session gets very long (say monthly), start a new one with create_session (source_url = this repo) and point a new task at it.
-- [ ] Batches (after approval): batch 1 = 3 terms (debt vs equity, EBITDA, efficient markets) + 3 fun facts (Buttonwood, Panic of 1907, Black Monday). Totals so far: IB 1 of 120+, Terms 4 of 40, Fun Facts 3 of 25.
+- [ ] Batches (after approval): batch 1 = 3 terms (debt vs equity, EBITDA, efficient markets) + 3 fun facts (Buttonwood, Panic of 1907, Black Monday). Totals so far: IB 1 of 130+, Terms 4 of 40, Fun Facts 3 of 25.
 - [x] First news stories (Dec 21-24, four) recovered from the first test run and published.
-- [ ] Owner said "no guide", then "ignore that, I will find" (2026-12-25): **wait for the guide** before building IB lessons. Then check `LESSONS.md`'s syllabus against its topics, difficulty and style, build the import button (on-device only), and start a lesson-building session.
-- [ ] Meanwhile, more Terms and Fun Facts can be added (offered to the owner).
+- [x] Owner's PDF guide received (2026-12-25, attached in the chat). The file is only in that chat, never in this repository.
+- [x] **Import my guide** built and published: `js/guide.js` (on-phone reading with `vendor/pdfjs-*`, IndexedDB), `js/guide-parse.js` (layout rules only), `js/guide-ui.js` (screen). Checked on the real guide: 400 questions, 41 sections, numbered with no gaps, every paragraph matching a second PDF reader word for word, 3 table pictures kept. Test: `tests/guide.mjs` (made-up PDF only).
+- [ ] Owner to import it on the iPhone, **from the Home Screen icon**, and confirm it shows 400. **Waiting here.**
+- [ ] Study extras for the 400 guide questions (Simpler, Go deeper, extra animation): private JSON packs sent to the owner in chat, never committed. Format: `{"type":"dealdesk-extras","version":1,"items":{"<key>":{"simpler":[...],"deeper":[3 x {"title","body":[...]}],"video":[chapters]}}}`; key = first 16 hex of SHA-256 of the question text (lowercased, whitespace collapsed; the app shows it in storage as `key`).
+- [ ] IB lessons: a "Deal Desk lesson builder" session writes the original ones from `LESSONS.md`.
+- [ ] More Terms and Fun Facts.
 - [ ] Home Screen icon: instructions sent; not yet confirmed.
-- [ ] Owner's PDF guide: **not received yet** (needed to match its style, build the reader and confirm the count).
-- [ ] Import button (pdf.js vendored into `vendor/`, IndexedDB, on-device only).
 - [ ] IB library (target below), Terms (40), Fun Facts (25).
-- [ ] News scheduled task (7:30 a.m. New York time, weekdays).
 - [ ] Add to Home Screen + joint testing. Note: iPhone keeps the Home Screen app's storage separate from Safari, so import the PDF **from the Home Screen icon**.
 
 ## Publishing
@@ -62,8 +63,10 @@ To check a deploy (github.io is not reachable from the session): `gh api repos/{
 ## Plan told to the owner for imported questions
 For each imported question: a tailored animation, Simpler and Go deeper, delivered to the owner as a **private second file** they import on the phone. Nothing from the guide goes on the website or in this repo.
 
-## IB content target (first 120, then grow)
-Accounting 30 · Enterprise/equity value 12 · Comps and precedents 18 · DCF 24 · M&A 18 · LBO 18. Adjust to the guide's topics and difficulty once received.
+## IB content target (first 130, then grow)
+The guide also covers fit questions and 18 industry groups (retail, debt markets, restructuring, equity markets, banks, sponsors, healthcare, industrials, metals, oil and gas, utilities, private capital, private companies, project finance, property, REITs, renewables, tech). After the 130 core technicals, add original ones for those too.
+
+Finance concepts 8 · Accounting 32 · Enterprise/equity value 12 · Comps and precedents 18 · DCF 24 · M&A 18 · LBO 18. Adjust to the guide's topics and difficulty once received.
 
 ## Files
 - `index.html`, `css/app.css`, `js/` (app, player, scenes, speech, text, store).
@@ -71,6 +74,7 @@ Accounting 30 · Enterprise/equity value 12 · Comps and precedents 18 · DCF 24
 - `icons/`, `manifest.webmanifest`, `.nojekyll` (GitHub Pages serves files as is).
 - `tools/validate.mjs` (run before every commit), `tools/make-icons.mjs`, `tests/smoke.mjs` (app behavior, pinned to the three samples), `tests/lessons.mjs` (renders every lesson; `--shots folder` for screenshots), `NEWS.md` (daily news run).
 - `tools/stamp.mjs` (stamps index.html with the code version; run after code or style changes, the checker enforces it).
+- `tests/guide.mjs` (the import feature).
 - `tools/narrate.py` (records narration; `tools/sentences.mjs` feeds it). Audio and timing live in `content/<tab>/audio/`; the index entry gets `"audio"`.
 - `js/audio.js` (one shared audio element), `js/scenes.js` (drawing library), `js/ask.js` (ask a question).
 

@@ -11,7 +11,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-TOPICS = ["Accounting", "Equity & enterprise value", "Comps & precedents", "DCF", "M&A", "LBO"]
+TOPICS = ["Finance concepts", "Accounting", "Equity & enterprise value", "Comps & precedents", "DCF", "M&A", "LBO"]
 
 
 def st(say, show=None, focus=None, set=None, fill=None):

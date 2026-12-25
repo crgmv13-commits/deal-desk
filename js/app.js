@@ -4,16 +4,21 @@ import { Narrator } from './speech.js';
 import { createPlayer, svg } from './player.js';
 import { renderBlocks, inline } from './text.js';
 import { askBody } from './ask.js';
+import { loadGuide, guideEntry, guideLesson, renderGuide } from './guide.js';
+import { openGuideSheet } from './guide-ui.js';
 
 const feed = document.getElementById('feed');
 const tabButtons = [...document.querySelectorAll('.tabs button')];
 const filterBtn = document.getElementById('filter-btn');
 const sheetRoot = document.getElementById('sheet-root');
 const overlayRoot = document.getElementById('overlay-root');
+const guideBtn = document.getElementById('guide-btn');
+const guideBanner = document.getElementById('guide-banner');
 const narrator = new Narrator();
 
 let tab = store.tab;
 let lessons = [];          // index entries for this tab
+let guide = null;          // the imported guide, if any
 let active = null;         // { card, player }
 let observer = null;
 let viewTimer = null;
@@ -27,6 +32,7 @@ async function getJSON(url) {
 }
 
 function loadLesson(meta) {
+  if (meta.question) return Promise.resolve([guideLesson(guide, meta.question), null]);
   if (!lessonCache.has(meta.id)) {
     const p = Promise.all([getJSON(`content/${tab}/${meta.file}`), loadRecording(meta)]);
     p.catch(() => lessonCache.delete(meta.id));
@@ -58,11 +64,21 @@ async function openTab(t) {
     b.classList.toggle('active', on);
     b.setAttribute('aria-selected', on);
   });
+  guideBtn.style.visibility = t === 'ib' ? 'visible' : 'hidden';
+  guideBanner.hidden = true;
   feed.replaceChildren(message('Loading…'));
   try {
     const index = await getJSON(`content/${t}/index.json`);
+    const mine = t === 'ib' ? await loadGuide() : null;
     if (tab !== t) return;
     lessons = index.lessons;
+    if (t === 'ib') {
+      guide = mine;
+      guideBanner.hidden = !!guide;
+      const f = store.filters('ib');
+      if (!guide && f.source === 'guide') store.setFilters('ib', { ...f, source: '', topics: [] });
+      if (guide) lessons = lessons.concat(guide.questions.map(q => guideEntry(guide, q)));
+    }
     renderFeed();
   } catch (e) {
     console.error(e);
@@ -72,11 +88,16 @@ async function openTab(t) {
 }
 
 // ---------- feed ----------
-function filterActive(f) { return f.topics.length || f.saved || f.missed; }
+function filterActive(f) { return f.topics.length || f.saved || f.missed || f.source; }
+const sourceOf = m => m.question ? 'guide' : 'app';
 
 function ordered(list) {
   const f = store.filters(tab);
+  // New lessons alternate between Deal Desk's and the imported guide's.
+  const seen = { app: 0, guide: 0 };
+  const spot = new Map(list.map(m => [m.id, seen[sourceOf(m)]++]));
   const shown = list.filter(m =>
+    (!f.source || sourceOf(m) === f.source) &&
     (!f.topics.length || f.topics.includes(m.topic)) &&
     (!f.saved || store.isSaved(m.id)) &&
     (!f.missed || store.result(m.id) === 'missed'));
@@ -85,7 +106,7 @@ function ordered(list) {
     if (rank(a) !== rank(b)) return rank(a) - rank(b);
     if (rank(a) !== 1) return store.resultAt(a.id) - store.resultAt(b.id);
     if (tab === 'news') return b.date.localeCompare(a.date);
-    return 0; // keep the teaching order from the index
+    return spot.get(a.id) - spot.get(b.id); // keep the teaching order
   });
 }
 
@@ -174,6 +195,7 @@ function createCard(meta) {
   paintAsk(card);
   paintRound(card);
 
+  if (meta.question) q('.peek-label').textContent = 'Full answer from your guide';
   q('.peek').addEventListener('click', () => withLesson(card, openLessonSheet));
   q('.simpler').addEventListener('click', () => withLesson(card, openSimplerSheet));
   q('.deeper').addEventListener('click', () => withLesson(card, openDeeperSheet));
@@ -241,6 +263,7 @@ function withLesson(card, fn) {
 }
 
 function preview(lesson) {
+  if (lesson.guide) return lesson.lesson[0].body[0] || '';
   const first = lesson.lesson?.[0];
   return (first?.body?.[0] || '').replace(/\*\*/g, '');
 }
@@ -371,8 +394,18 @@ function lessonBody(sections) {
   return body;
 }
 
-function openLessonSheet(lesson) {
+function openLessonSheet(lesson, card) {
   const body = h('div');
+  if (lesson.guide) {
+    const q = body.appendChild(h('div', 'question-box'));
+    q.append(h('div', 'qa-label', 'Question from your guide'));
+    renderGuide(lesson.questionBlocks, q, lesson.pictures);
+    const answer = body.appendChild(h('div', 'lesson-text'));
+    answer.append(h('h3', '', 'The answer, word for word'));
+    renderGuide(lesson.answerBlocks, answer, lesson.pictures);
+    openSheet({ kicker: card.meta.topic, title: lesson.title, body });
+    return;
+  }
   if (lesson.question) {
     const q = body.appendChild(h('div', 'question-box'));
     q.append(h('div', 'qa-label', 'Interview question'), h('p', '', lesson.question));
@@ -393,13 +426,26 @@ function openLessonSheet(lesson) {
   openSheet({ kicker: tab === 'news' ? `${longDate(lesson.date)} · Full story` : 'Full lesson', title: lesson.title, body });
 }
 
-function openSimplerSheet(lesson) {
+// Guide questions get their Simpler and Go deeper from a study-extras file.
+// Until then, Claude can explain on the spot.
+function offerAsk(lesson, card, kind, wish) {
+  const body = h('div', 'lesson-text');
+  body.append(h('p', '', `${kind} for this question isn’t written yet. Claude can do it now:`));
+  const b = body.appendChild(h('button', 'btn got wide', 'Ask Claude'));
+  b.type = 'button';
+  b.addEventListener('click', () => openAskSheet(lesson, card, wish));
+  openSheet({ kicker: kind, title: lesson.title, body });
+}
+
+function openSimplerSheet(lesson, card) {
+  if (!lesson.simpler) return offerAsk(lesson, card, 'Simpler', 'Explain this in the simplest way, with an everyday example, as if I know nothing.');
   const body = h('div', 'lesson-text');
   renderBlocks(lesson.simpler, body);
   openSheet({ kicker: 'Simpler: an everyday example', title: lesson.title, body });
 }
 
-function openDeeperSheet(lesson) {
+function openDeeperSheet(lesson, card) {
+  if (!lesson.deeper) return offerAsk(lesson, card, 'Go deeper', 'Go deeper in three levels, each adding more of the why and a harder example with numbers.');
   const body = h('div');
   const seg = body.appendChild(h('div', 'segmented'));
   const content = body.appendChild(h('div', 'lesson-text'));
@@ -418,16 +464,29 @@ function openDeeperSheet(lesson) {
   show(0);
 }
 
-function openAskSheet(lesson, card) {
+function openAskSheet(lesson, card, preset) {
   const repaint = () => feed.querySelectorAll(`.card[data-id="${card.meta.id}"]`).forEach(paintAsk);
-  openSheet({ kicker: 'Ask a question', title: lesson.title, body: askBody(lesson, card.meta, repaint) });
+  openSheet({ kicker: 'Ask a question', title: lesson.title, body: askBody(lesson, card.meta, repaint, preset) });
 }
 
 function openFilterSheet() {
   const current = store.filters(tab);
-  const f = { topics: [...current.topics], saved: current.saved, missed: current.missed };
+  const f = { topics: [...current.topics], saved: current.saved, missed: current.missed, source: current.source || '' };
   const body = h('div', 'filter');
   const topics = [...new Set(lessons.map(l => l.topic))];
+  if (tab === 'ib' && guide) {
+    body.append(h('h3', '', 'Show'));
+    const sources = body.appendChild(h('div', 'filter-chips'));
+    [['', 'Everything'], ['app', 'Deal Desk lessons'], ['guide', 'My guide']].forEach(([key, label]) => {
+      const b = sources.appendChild(h('button', 'filter-chip', label));
+      b.type = 'button';
+      b.classList.toggle('active', f.source === key);
+      b.addEventListener('click', () => {
+        f.source = key;
+        [...sources.children].forEach(x => x.classList.toggle('active', x === b));
+      });
+    });
+  }
   body.append(h('h3', '', 'Topics'));
   const chips = body.appendChild(h('div', 'filter-chips'));
   if (!topics.length) chips.append(h('p', 'muted', 'No lessons in this tab yet.'));
@@ -530,6 +589,14 @@ tabButtons.forEach(b => b.addEventListener('click', () => {
   else openTab(b.dataset.tab);
 }));
 filterBtn.addEventListener('click', openFilterSheet);
+const showGuideSheet = () => openGuideSheet({
+  openSheet,
+  onChanged: () => { lessonCache.clear(); if (tab === 'ib') openTab('ib'); },
+  // "Start studying": show the guide's questions.
+  onStudy: () => { store.setFilters('ib', { topics: [], saved: false, missed: false, source: 'guide' }); openTab('ib'); }
+});
+guideBtn.addEventListener('click', showGuideSheet);
+guideBanner.addEventListener('click', showGuideSheet);
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) active?.player?.pause();
   else { store.expireRound(); paintAllRounds(); }

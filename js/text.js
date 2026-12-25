@@ -46,8 +46,28 @@ const SPOKEN = [
   [/\s[–—]\s/g, ', ']
 ];
 
+// Slashes and dashes mean different things in a ratio and in a formula.
+function sayMath(text) {
+  const formula = text.includes('=');
+  let t = (formula ? text : text.replace(/(\d[\d,.]*%?)\s?–\s?(?=\$?\d)/g, '$1 to '))   // "1 – 2 hours"
+    .replace(/([?.!”"])\s\/\s/g, '$1 or ')
+    .replace(/\s\/\s(?=(?:Why|Tell|How|What)\b)/g, ' or ')
+    .replace(/\b50 \/ 50\b/g, '50 50')
+    .replace(/(\$[\d.,]*)\s\/\s(?=(?:[kMG]Wh?|share|barrel|unit)\b)/g, '$1 per ')
+    .replace(/\b([a-z][a-z-]*) \/ (?=[a-z])/g, '$1 or ')
+    .replace(/\bIFRS \/ U\.S\./g, 'IFRS or U.S.')
+    .replace(/\b([A-Z]{1,6}) \/ ([A-Z]{1,8})\b/g, '$1 to $2')
+    .replace(/\s\/\s(?=[$(\d])/g, ' divided by ')
+    .replace(/\s\/\s/g, formula ? ' divided by ' : ' to ')
+    .replace(/(\S)\s\*\s(?=\S)/g, '$1 times ')
+    .replace(/~\s?(?=[$\d])/g, 'about ')
+    .replace(/\bTEV\b/g, 'T E V');
+  if (formula) t = t.replace(/([\d%)A-Za-z])\s[–−-]\s(?=[$(\dA-Z])/g, '$1 minus ');
+  return t;
+}
+
 export function toSpeech(text) {
-  return SPOKEN.reduce((t, [re, to]) => t.replace(re, to), text).replace(/\*\*/g, '');
+  return SPOKEN.reduce((t, [re, to]) => t.replace(re, to), sayMath(String(text))).replace(/\*\*/g, '');
 }
 
 // Spelled out for the recorded narrator (tools/narrate.py), which reads text literally.

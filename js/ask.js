@@ -7,13 +7,13 @@ const plain = s => String(s).replace(/\*\*/g, '');
 
 export function buildPrompt(lesson, meta, question) {
   const first = lesson.lesson?.[0];
-  const summary = plain((first?.body || []).join(' ')).slice(0, 900);
+  const summary = plain((first?.body || []).join(' ')).slice(0, lesson.guide ? 2500 : 900);
   return [
     'I am a beginner learning investment banking with short video lessons, and I have a question about one.',
     `Lesson: "${lesson.title}" (${meta.topic}).`,
     lesson.question ? `The interview question in the lesson: ${lesson.question}` : '',
     lesson.date ? `News story dated ${lesson.date}. Source: ${lesson.sources?.[0]?.url || ''}` : '',
-    summary ? `Lesson summary: ${summary}` : '',
+    summary ? `${lesson.guide ? 'The answer in my study guide' : 'Lesson summary'}: ${summary}` : '',
     `My question: ${question}`,
     'Please answer in plain English with a simple example, explain any finance words you use, and double-check any numbers. If you are not sure of a fact, say so.'
   ].filter(Boolean).join('\n\n');
@@ -60,12 +60,13 @@ function h(tag, cls, text) {
 const blocks = answer => String(answer).split(/\n+/).map(l => l.trim()).filter(Boolean)
   .map(l => l.replace(/^#{1,6}\s+/, '## ').replace(/^[*•]\s+/, '- '));
 
-export function askBody(lesson, meta, onChange) {
+export function askBody(lesson, meta, onChange, preset = '') {
   const body = h('div', 'ask');
   body.append(h('label', 'ask-label', 'What do you want to know about this lesson?'));
   const input = body.appendChild(h('textarea', 'ask-input'));
   input.rows = 3;
   input.placeholder = 'For example: why does cash go down when revenue goes up?';
+  input.value = preset;
   const send = body.appendChild(askLink('btn got ask-send', 'Ask Claude', () => {
     const q = input.value.trim();
     if (!q) input.focus();
@@ -78,6 +79,7 @@ export function askBody(lesson, meta, onChange) {
     return sent(question);
   }));
   const help = body.appendChild(h('p', 'ask-help', HELP()));
+  if (lesson.guide) body.appendChild(h('p', 'ask-help', 'This sends the question and its answer from your guide to your own Claude.'));
   const list = body.appendChild(h('div', 'ask-list'));
 
   function sent(question) {
