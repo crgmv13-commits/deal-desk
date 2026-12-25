@@ -1,0 +1,864 @@
+{
+ "id": "ib-dcf-004",
+ "title": "The weighted average cost of capital",
+ "question": "What is WACC and how do you calculate it? A company has $600 million of equity at a 12% cost of equity and $400 million of debt at a 7% pre-tax cost. The tax rate is 25%.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "What is WACC?",
+    "sub": "The blended cost of money",
+    "tags": [
+     "Equity $600M",
+     "Debt $400M",
+     "Tax 25%"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "What is the weighted average cost of capital, and how do you calculate it?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Equity is $600 million at 12%, and debt is $400 million at 7% before tax.",
+     "show": [
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "Tax is 25%.",
+     "show": [
+      "tag3"
+     ],
+     "focus": [
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Idea",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "person",
+      "label": "Shareholders",
+      "sub": "Want a higher return"
+     },
+     {
+      "arrow": "a1",
+      "label": "plus"
+     },
+     {
+      "node": "b",
+      "icon": "building",
+      "label": "Lenders",
+      "sub": "Want interest"
+     },
+     {
+      "arrow": "a2",
+      "label": "gives"
+     },
+     {
+      "node": "c",
+      "icon": "money",
+      "label": "One blended rate",
+      "sub": "The hurdle for the business"
+     }
+    ],
+    "heading": "Two groups fund the company"
+   },
+   "steps": [
+    {
+     "say": "A company is funded by shareholders and lenders.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "Each group wants a return for the risk it takes.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "WACC blends those returns into one number, weighted by how much each provides.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    },
+    {
+     "say": "It is the minimum return the business must earn to satisfy both."
+    }
+   ]
+  },
+  {
+   "chapter": "Weights",
+   "scene": {
+    "type": "bars",
+    "heading": "Share of the funding",
+    "bars": [
+     {
+      "id": "e",
+      "label": "Equity",
+      "value": 60,
+      "text": "60%"
+     },
+     {
+      "id": "d",
+      "label": "Debt",
+      "value": 40,
+      "text": "40%"
+     }
+    ],
+    "max": 100
+   },
+   "steps": [
+    {
+     "say": "Total capital is $1,000 million."
+    },
+    {
+     "say": "Equity is 60% of it.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "Debt is 40%.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Use market values, not the old amounts on the balance sheet."
+    }
+   ]
+  },
+  {
+   "chapter": "Tax",
+   "scene": {
+    "type": "formula",
+    "heading": "Debt is cheaper after tax",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "After-tax debt = 7% × (1 − 25%)"
+     },
+     {
+      "id": "f2",
+      "text": "= 5.25%",
+      "big": true
+     },
+     {
+      "id": "f3",
+      "text": "Interest is deductible",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Interest is usually tax-deductible, so debt costs less than it looks.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "7% times 75% is 5.25%.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Blend",
+   "scene": {
+    "type": "formula",
+    "heading": "Put it together",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "60% × 12% = 7.2%"
+     },
+     {
+      "id": "f2",
+      "text": "40% × 5.25% = 2.1%"
+     },
+     {
+      "id": "f3",
+      "text": "WACC = 9.3%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Weight each cost."
+    },
+    {
+     "say": "60% of 12% is 7.2%.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "40% of 5.25% is 2.1%.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Add them: WACC is 9.3%.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Use",
+   "scene": {
+    "type": "points",
+    "heading": "What it is used for",
+    "items": [
+     [
+      "r1",
+      "Discounting cash flow",
+      "Unlevered cash flow, average risk."
+     ],
+     [
+      "r2",
+      "Testing projects",
+      "Beat it to add value."
+     ],
+     [
+      "r3",
+      "Not for every project",
+      "Riskier ones need more."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "In a DCF, WACC discounts unlevered free cash flow.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "A project must earn more than it to create value.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "But a much riskier project should face a higher rate.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Move",
+   "scene": {
+    "type": "table",
+    "heading": "Change the mix",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "20%",
+       "10.65%"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "40%",
+       "9.30%"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "60%",
+       "7.95%"
+      ]
+     }
+    ],
+    "head": [
+     "Debt share",
+     "WACC"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Holding each cost fixed, which is not realistic"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "If you only changed the mix, more debt would lower it.",
+     "show": [
+      "a",
+      "b",
+      "c"
+     ],
+     "focus": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "But in reality, more debt raises both costs.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "So WACC falls, then rises again."
+    }
+   ]
+  },
+  {
+   "chapter": "Check",
+   "scene": {
+    "type": "table",
+    "heading": "Sanity check the answer",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "After-tax debt",
+       "5.25%"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "WACC",
+       "9.3%"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Cost of equity",
+       "12%"
+      ]
+     }
+    ],
+    "head": [
+     "Cost",
+     "Rate"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is a quick sanity check."
+    },
+    {
+     "say": "WACC should sit between the after-tax cost of debt, 5.25%,",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "and the cost of equity, 12%.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "9.3% does.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "If yours falls outside, something is wrong."
+    }
+   ]
+  },
+  {
+   "chapter": "Project",
+   "scene": {
+    "type": "compare",
+    "heading": "Would you take this project?",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Returns 11%",
+      "big": "Accept",
+      "sub": "Above 9.3%"
+     },
+     {
+      "id": "r",
+      "title": "Returns 8%",
+      "big": "Reject",
+      "sub": "Below 9.3%"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Assumes average risk"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Interviewers often ask how it is used.",
+     "show": [
+      "a",
+      "r"
+     ]
+    },
+    {
+     "say": "A project of average risk that returns 11% adds value.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "One returning 8% does not, even though it beats the cost of borrowing.",
+     "show": [
+      "r"
+     ],
+     "focus": [
+      "r"
+     ]
+    },
+    {
+     "say": "This assumes the project is about as risky as the company.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Forgetting the tax on debt",
+      "Use after-tax cost."
+     ],
+     [
+      "m2",
+      "Using book values",
+      "Use market values."
+     ],
+     [
+      "m3",
+      "One rate for everything",
+      "Match the risk."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not use the pre-tax debt cost.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, weight by market value.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, do not use one rate for very different projects.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Define",
+      "Blended required return."
+     ],
+     [
+      "a2",
+      "Formula",
+      "E share × Re + D share × Rd × (1 − T)."
+     ],
+     [
+      "a3",
+      "Answer",
+      "9.3%."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "WACC is the blended return required by shareholders and lenders.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Weight the cost of equity and after-tax cost of debt.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Here it is 9.3%.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**WACC** = (E ÷ V) × cost of equity + (D ÷ V) × cost of debt × (1 − tax rate).",
+    "**Here:** 60% × 12% + 40% × 7% × 75% = 7.2% + 2.1% = **9.3%**.",
+    "It is the return the company must earn, on average, to satisfy everyone who funds it, and the usual discount rate for unlevered free cash flow."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine funding a shop with money from a friend who wants a share of the profits and a bank that wants interest. If the shop earns less than the blend of those two demands, someone is being shortchanged. That blend is the bar the shop must clear.",
+    "Money is not free. Shareholders expect more than lenders because they are paid last and take more risk. Lenders accept less but are promised payments.",
+    "WACC combines both into one figure. It is the price tag on the company's capital, so it serves as the discount rate for the cash the business produces for all of them.",
+    "It is an estimate built from judgments, especially the cost of equity. Analysts often show a range of rates rather than one."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Cost of equity",
+     "Return shareholders require."
+    ],
+    [
+     "Cost of debt",
+     "Rate the company would pay to borrow now."
+    ],
+    [
+     "After-tax cost of debt",
+     "Cost of debt × (1 − tax rate)."
+    ],
+    [
+     "Capital structure",
+     "The mix of debt and equity."
+    ],
+    [
+     "Market value",
+     "What the debt and equity are worth today."
+    ],
+    [
+     "V",
+     "Equity plus debt, the total capital."
+    ],
+    [
+     "Hurdle rate",
+     "Minimum acceptable return."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Measure market values** of equity and debt.",
+    "2. **Compute the weights.**",
+    "3. **Estimate cost of equity,** often with CAPM.",
+    "4. **Estimate cost of debt** from current borrowing rates or bond yields.",
+    "5. **Apply tax** to debt.",
+    "6. **Weight and add.**",
+    "7. **Consider a target mix** if the current one is unusual.",
+    "8. **Run sensitivities.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "With preferred stock of $100M at 8%, plus the above.",
+    "| Source | Value | Cost | Weighted |",
+    "| Equity | $600M | 12% | 6.55% |",
+    "| Debt (after tax) | $400M | 5.25% | 1.91% |",
+    "| Preferred | $100M | 8% | 0.73% |",
+    "| Total | $1,100M | | **9.18%** |",
+    "Preferred dividends are not deductible, so no tax adjustment."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using the coupon on old debt** rather than today's borrowing rate.",
+    "- **Weighting by book equity.**",
+    "- **Applying a tax shield when the company pays no tax.**",
+    "- **Ignoring preferred stock** or other capital.",
+    "- **Discounting levered cash flow at WACC.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Define, formula, numbers, caveat.",
+    "\"WACC is the blended return required by all capital providers. With $600M of equity at 12% and $400M of debt at 7% before tax, and 25% tax, it's 60% times 12% plus 40% times 5.25%, which is 9.3%. I'd use market values and check the mix against a target.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you explain WACC to someone with no finance background?",
+     "It is the average price the company pays for the money it uses, taking into account who provides it and how much each provides."
+    ],
+    [
+     "Why is equity more expensive than debt?",
+     "Shareholders are paid after lenders and have no fixed claim, so they demand more for the extra risk."
+    ],
+    [
+     "Why do we use market values?",
+     "The rate should reflect what investors require on the money they could get back today, not what was paid long ago."
+    ],
+    [
+     "Does a company with no debt have a WACC equal to its cost of equity?",
+     "Yes. With no debt, all the weight is on equity."
+    ],
+    [
+     "What happens to WACC if tax rates rise?",
+     "The after-tax cost of debt falls, so WACC falls, all else equal; cash flows would also fall."
+    ],
+    [
+     "Which costs more, a bank loan or a bond?",
+     "It depends on the borrower, the market and the terms; use the rate the company would pay now."
+    ],
+    [
+     "How do you pick the debt weight for a startup?",
+     "Often a target or a peer average, since its current mix may not last."
+    ],
+    [
+     "If risk rises for the whole market, what happens?",
+     "Both costs tend to rise, so WACC rises and values fall."
+    ],
+    [
+     "A new project is riskier than average. What rate?",
+     "A higher one, reflecting that project's risk, not the company's average."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You buy a **lemonade stand** using **$6** of your own money and **$4** borrowed.",
+  "Your money should earn **12 cents** per dollar. The lender wants **7**.",
+  "Blend them by how much of each you used.",
+  "The stand must earn **at least** that blend to be worth it."
+ ],
+ "deeper": [
+  {
+   "title": "The U shape",
+   "body": [
+    "At low debt, adding some lowers WACC thanks to the tax saving. Past a point, lenders charge more and shareholders demand more.",
+    "Example: 20% debt: cost of equity 11%, debt 6%, WACC **9.70%**. 70% debt: equity 18%, debt 11%, WACC **11.18%**."
+   ]
+  },
+  {
+   "title": "Currency and inflation",
+   "body": [
+    "A discount rate must match the currency and whether cash flows include inflation.",
+    "Discounting dollar flows with a rate built from another currency's government bonds mixes inflation expectations."
+   ]
+  },
+  {
+   "title": "Small companies",
+   "body": [
+    "Many analysts add a size or specific-risk premium to the cost of equity.",
+    "With 12% plus 2 points, the equity part becomes 60% × 14% = 8.4%, and WACC **10.5%**."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "600+400",
+   1000
+  ],
+  [
+   "600/1000*100",
+   60
+  ],
+  [
+   "7*0.75",
+   5.25
+  ],
+  [
+   "0.6*12",
+   7.2
+  ],
+  [
+   "0.4*5.25",
+   2.1
+  ],
+  [
+   "7.2+2.1",
+   9.3
+  ],
+  [
+   "0.8*12+0.2*5.25",
+   10.65
+  ],
+  [
+   "0.4*12+0.6*5.25",
+   7.95
+  ],
+  [
+   "600*12/1100",
+   6.5455
+  ],
+  [
+   "400*5.25/1100",
+   1.909
+  ],
+  [
+   "100*8/1100",
+   0.727
+  ],
+  [
+   "(600*12+400*5.25+100*8)/1100",
+   9.18
+  ],
+  [
+   "0.8*11+0.2*6*0.75",
+   9.7
+  ],
+  [
+   "0.3*18+0.7*11*0.75",
+   11.175
+  ],
+  [
+   "0.6*14+2.1",
+   10.5
+  ]
+ ]
+}

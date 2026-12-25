@@ -1,0 +1,903 @@
+{
+ "id": "ib-dcf-006",
+ "title": "Unlevering and relevering beta",
+ "question": "What does it mean to unlever and relever beta? A peer has a levered beta of 1.5, debt to equity of 80% and a 25% tax rate. Your company has debt to equity of 30%. What beta would you use?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Strip out the debt",
+    "sub": "Unlever, then relever",
+    "tags": [
+     "Peer beta 1.5",
+     "Peer D/E 80%",
+     "Yours 30%"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "What does it mean to unlever and relever beta?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "A peer has beta 1.5 with debt at 80% of equity. Your company has 30%.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    },
+    {
+     "say": "Tax is 25%."
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "compare",
+    "heading": "Debt adds risk",
+    "cards": [
+     {
+      "id": "b",
+      "title": "Business risk",
+      "big": "From operations",
+      "sub": "Stays with the industry"
+     },
+     {
+      "id": "f",
+      "title": "Financial risk",
+      "big": "From debt",
+      "sub": "Depends on the choice"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Observed beta includes both"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A share's beta mixes two risks.",
+     "show": [
+      "b",
+      "f"
+     ]
+    },
+    {
+     "say": "Business risk comes from what the company does.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Financial risk comes from borrowing.",
+     "show": [
+      "f"
+     ],
+     "focus": [
+      "f"
+     ]
+    },
+    {
+     "say": "To compare companies, separate them.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Unlever",
+   "scene": {
+    "type": "formula",
+    "heading": "Remove the peer's debt",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Unlevered = levered ÷ (1 + (1 − T) × D/E)"
+     },
+     {
+      "id": "f2",
+      "text": "1.5 ÷ (1 + 0.75 × 0.8)"
+     },
+     {
+      "id": "f3",
+      "text": "1.5 ÷ 1.6 = 0.94",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "To unlever, divide by one plus after-tax debt to equity.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "For the peer: 1 plus 0.75 times 0.8.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "1.5 over 1.6 is about 0.94. That is business risk alone.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Relever",
+   "scene": {
+    "type": "formula",
+    "heading": "Add your own debt",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Levered = unlevered × (1 + (1 − T) × D/E)"
+     },
+     {
+      "id": "f2",
+      "text": "0.94 × (1 + 0.75 × 0.3)"
+     },
+     {
+      "id": "f3",
+      "text": "0.94 × 1.225 = 1.15",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now add back your company's debt.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Multiply by 1 plus 0.75 times 0.3.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "The answer is about 1.15.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Peers",
+   "scene": {
+    "type": "table",
+    "heading": "Use several peers",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "A",
+       "0.94"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "B",
+       "0.90"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "C",
+       "1.00"
+      ]
+     },
+     {
+      "id": "m",
+      "cells": [
+       "Median",
+       "0.94"
+      ]
+     }
+    ],
+    "head": [
+     "Peer",
+     "Unlevered beta"
+    ]
+   },
+   "steps": [
+    {
+     "say": "In practice, unlever several peers.",
+     "show": [
+      "a",
+      "b",
+      "c"
+     ],
+     "focus": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "Take the median, here 0.94.",
+     "show": [
+      "m"
+     ],
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "Then relever to your target debt level."
+    }
+   ]
+  },
+  {
+   "chapter": "Effect",
+   "scene": {
+    "type": "table",
+    "heading": "Cost of equity, safe 4%, premium 6%",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Peer 1.5",
+       "13.0%"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Relevered 1.15",
+       "10.9%"
+      ]
+     }
+    ],
+    "head": [
+     "Beta",
+     "Cost of equity"
+    ]
+   },
+   "steps": [
+    {
+     "say": "The difference matters."
+    },
+    {
+     "say": "Using the peer's beta directly gives 13%.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Relevered, you get about 10.9%.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Caveats",
+   "scene": {
+    "type": "points",
+    "heading": "Assumptions",
+    "items": [
+     [
+      "r1",
+      "Debt has little market risk",
+      "A simplification."
+     ],
+     [
+      "r2",
+      "Tax saving applies",
+      "Needs taxable profit."
+     ],
+     [
+      "r3",
+      "Peers are similar",
+      "Otherwise the business risk differs."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "This formula assumes debt itself carries little market risk.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "It assumes the company can use the tax saving.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And that the peers really share your business risk.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Zero",
+   "scene": {
+    "type": "compare",
+    "heading": "Special cases",
+    "cards": [
+     {
+      "id": "n",
+      "title": "No debt",
+      "big": "0.94",
+      "sub": "Levered equals unlevered"
+     },
+     {
+      "id": "h",
+      "title": "Debt equals equity",
+      "big": "1.65",
+      "sub": "Much more swing"
+     }
+    ],
+    "lines": [
+     {
+      "id": "x",
+      "text": "More debt, more beta"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Two quick special cases help you check yourself.",
+     "show": [
+      "n",
+      "h"
+     ]
+    },
+    {
+     "say": "With no debt, the relevered beta equals the unlevered beta, 0.94.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "With debt equal to equity, it is 0.94 times 1.75, about 1.65.",
+     "show": [
+      "h"
+     ],
+     "focus": [
+      "h"
+     ]
+    },
+    {
+     "say": "The more you borrow, the higher beta goes.",
+     "show": [
+      "x"
+     ],
+     "focus": [
+      "x"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "formula",
+    "heading": "Why it matters",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Cost of equity = 4% + beta × 6%"
+     },
+     {
+      "id": "f2",
+      "text": "Peer 1.5: 13%"
+     },
+     {
+      "id": "f3",
+      "text": "Yours 1.15: 10.9%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A difference in beta changes the value.",
+     "show": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Beta 1.5 means a 13% cost of equity.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Beta 1.15 means about 10.9%.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "A two point gap can change a valuation a lot."
+    }
+   ]
+  },
+  {
+   "chapter": "Data",
+   "scene": {
+    "type": "points",
+    "heading": "Where betas come from",
+    "items": [
+     [
+      "r1",
+      "Data services",
+      "Quote levered betas."
+     ],
+     [
+      "r2",
+      "Price history",
+      "Regress share on market."
+     ],
+     [
+      "r3",
+      "Check the window",
+      "Different windows give different answers."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Where do the numbers come from?"
+    },
+    {
+     "say": "Data services publish levered betas.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "They are measured by comparing share returns with the market's.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "The time window and frequency change the result, so note what you used.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Using the peer's beta directly",
+      "Its debt differs."
+     ],
+     [
+      "m2",
+      "Mixing book and market debt",
+      "Use market values."
+     ],
+     [
+      "m3",
+      "Unlevering then forgetting to relever",
+      "Two steps."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not copy a peer's beta without adjusting.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, use market values for debt and equity.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, remember the second step.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Why",
+      "Separate business and financial risk."
+     ],
+     [
+      "a2",
+      "Steps",
+      "Unlever peers, median, relever."
+     ],
+     [
+      "a3",
+      "Answer",
+      "About 1.15."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Beta includes the effect of debt, so I remove it to compare business risk.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "I unlever each peer, take the median, then relever at the target debt.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Here I would use about 1.15.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Unlevering** removes the effect of a company's debt from its beta; **relevering** adds yours. Unlevered = 1.5 ÷ (1 + 0.75 × 0.8) = 0.9375; relevered = 0.9375 × (1 + 0.75 × 0.3) = **1.15**."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine two identical shops, one with a big loan. When sales fall, the loan payment stays the same, so the owner of the indebted shop feels the drop more sharply. Beta measures that sharpness.",
+    "The formula lets you borrow information about a business from other companies without also borrowing their debt decisions.",
+    "Interviewers usually ask you to explain it in words before doing the arithmetic.",
+    "A company with more debt has bigger swings in its shares, even if its operations are identical. So a peer's beta reflects its borrowing as much as its business.",
+    "To borrow information from peers, you must first strip their borrowing out, keeping only business risk, and then add back the borrowing you expect for your own company.",
+    "The formula used here is a common one, sometimes called Hamada. Others exist, with different assumptions about debt."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Levered beta",
+     "Observed beta, including the effect of debt."
+    ],
+    [
+     "Unlevered (asset) beta",
+     "Beta without debt, reflecting business risk."
+    ],
+    [
+     "D/E",
+     "Debt divided by equity, using market values."
+    ],
+    [
+     "Business risk",
+     "Uncertainty from operations."
+    ],
+    [
+     "Financial risk",
+     "Extra swing caused by debt."
+    ],
+    [
+     "Target capital structure",
+     "The debt level expected over time."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "0. **Decide whether to use gross or net debt,** and apply the same choice to every company.",
+    "1. **Choose peers** with similar operations.",
+    "2. **Get each levered beta, debt, equity and tax rate.**",
+    "3. **Unlever** each.",
+    "4. **Take the median.**",
+    "5. **Choose your target D/E.**",
+    "6. **Relever.**",
+    "7. **Plug into CAPM.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Turn debt to value into debt to equity first.",
+    "| Debt ÷ value | Debt ÷ equity |",
+    "| 20% | 25% |",
+    "| 40% | 66.7% |",
+    "| 50% | 100% |",
+    "Using debt to value in the formula by mistake understates leverage."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using D/V where D/E is required.**",
+    "- **Applying different tax rates without noticing.**",
+    "- **Using very dissimilar peers.**",
+    "- **Using net debt inconsistently** between unlevering and relevering.",
+    "- **Forgetting that betas change over time.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Why, steps, result.",
+    "\"Observed betas include leverage, so I unlever each peer to isolate business risk, take the median, then relever at our target debt to equity. Here 1.5 unlevers to about 0.94 and relevers to about 1.15.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you explain this to a client?",
+     "We first remove each peer's borrowing to see the business risk they share, then add back the borrowing we expect for you."
+    ],
+    [
+     "What if peers have very different debt levels?",
+     "That is exactly why we unlever: their raw betas are not comparable until the debt effect is removed."
+    ],
+    [
+     "Does taxing matter for the formula?",
+     "Yes. A higher tax rate means debt adds less risk in this formula, because the government shares more of the interest cost."
+    ],
+    [
+     "Where could this go wrong?",
+     "With distressed companies, where debt behaves like equity and the simple formula misleads."
+    ],
+    [
+     "Why not use the company's own beta if it is listed?",
+     "You can, but a single company's beta is noisy, so peers give a steadier estimate."
+    ],
+    [
+     "What does the unlevered beta tell you?",
+     "How risky the business itself is, compared with the market, as if it had no debt."
+    ],
+    [
+     "Would two different industries have the same unlevered beta?",
+     "Not usually: demand cycles and cost structure differ."
+    ],
+    [
+     "What happens to cost of equity as debt rises?",
+     "Relevered beta rises, so cost of equity rises."
+    ],
+    [
+     "Which tax rate do you use?",
+     "The marginal rate each company would pay on an extra dollar of income; state it."
+    ],
+    [
+     "What if a peer has net cash?",
+     "Debt to equity can be negative under net debt, so decide on gross or net and be consistent."
+    ],
+    [
+     "Why the median rather than the mean?",
+     "It resists unusual values."
+    ],
+    [
+     "What if the target has no debt?",
+     "Relevered beta equals the unlevered beta."
+    ],
+    [
+     "Is unlevered beta ever above 1?",
+     "Yes, for businesses very sensitive to the economy, such as some cyclical industries."
+    ],
+    [
+     "What if debt is risky?",
+     "The simple formula overstates equity beta; more refined versions include a debt beta."
+    ],
+    [
+     "A company doubles D/E from 0.5 to 1.0 with unlevered beta 0.9. Betas?",
+     "1.24 and 1.58."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Two friends ride **the same bike**.",
+  "One carries a **heavy backpack** (debt), so wobbles more.",
+  "To compare the bikes, **take off** the backpacks.",
+  "Then put on **your** own backpack to see how you'd wobble."
+ ],
+ "deeper": [
+  {
+   "title": "Deriving the idea",
+   "body": [
+    "Without debt, all business risk sits with equity. With debt that has no market risk, the same business risk is concentrated on a smaller equity slice.",
+    "Ignoring tax, levered beta = unlevered × (1 + D/E). With tax saving, the debt counts for less: (1 − T) × D/E."
+   ]
+  },
+  {
+   "title": "A debt beta",
+   "body": [
+    "If debt has a beta of 0.2 and no tax, levered = 0.94 + (0.94 − 0.2) × 0.8 = **1.53**.",
+    "Versus 1.69 ignoring debt risk. The difference grows with leverage."
+   ]
+  },
+  {
+   "title": "Cycle sensitivity",
+   "body": [
+    "Operating leverage, meaning high fixed costs, also raises unlevered beta.",
+    "Two firms in one industry can differ if one has mostly fixed costs."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "0.75*0.8",
+   0.6
+  ],
+  [
+   "1.5/1.6",
+   0.9375
+  ],
+  [
+   "0.75*0.3",
+   0.225
+  ],
+  [
+   "0.9375*1.225",
+   1.148
+  ],
+  [
+   "4+1.5*6",
+   13
+  ],
+  [
+   "4+1.15*6",
+   10.9
+  ],
+  [
+   "20/80*100",
+   25
+  ],
+  [
+   "40/60*100",
+   66.67
+  ],
+  [
+   "0.9*(1+0.75*0.5)",
+   1.2375
+  ],
+  [
+   "0.9*(1+0.75*1)",
+   1.575
+  ],
+  [
+   "0.94+(0.94-0.2)*0.8",
+   1.532
+  ],
+  [
+   "0.94*1.8",
+   1.692
+  ]
+ ]
+}

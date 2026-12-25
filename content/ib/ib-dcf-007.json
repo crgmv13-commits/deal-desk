@@ -1,0 +1,870 @@
+{
+ "id": "ib-dcf-007",
+ "title": "The after-tax cost of debt",
+ "question": "Why do we use the after-tax cost of debt in WACC? A company pays 8% interest on its old loan, but could borrow today at 6%. Its tax rate is 25%. What rate do you use, and what if it loses money?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Cost of debt",
+    "sub": "Why after tax?",
+    "tags": [
+     "Old loan 8%",
+     "New rate 6%",
+     "Tax 25%"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Why do we use the after-tax cost of debt?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "The old loan costs 8%, a new one would cost 6%, and tax is 25%.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Shield",
+   "scene": {
+    "type": "table",
+    "heading": "Interest saves tax, on $100 of debt at 6%",
+    "rows": [
+     {
+      "id": "p",
+      "cells": [
+       "Profit before interest",
+       "$100",
+       "$100"
+      ]
+     },
+     {
+      "id": "i",
+      "cells": [
+       "Interest",
+       "$0",
+       "$6"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Tax at 25%",
+       "$25",
+       "$23.50"
+      ]
+     },
+     {
+      "id": "s",
+      "cells": [
+       "Tax saved",
+       "",
+       "$1.50"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "No debt",
+     "Debt"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Take a company with $100 of profit before interest.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "Add $100 of debt at 6%, so $6 of interest.",
+     "show": [
+      "i"
+     ],
+     "focus": [
+      "i"
+     ]
+    },
+    {
+     "say": "Tax falls from $25 to $23.50.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "That saves $1.50.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Net",
+   "scene": {
+    "type": "formula",
+    "heading": "What it really costs",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "After-tax cost = 6% × (1 − 25%)"
+     },
+     {
+      "id": "f2",
+      "text": "= 4.5%",
+      "big": true
+     },
+     {
+      "id": "f3",
+      "text": "$6 paid − $1.50 saved = $4.50",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "So the true cost is 6% times 75%.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "4.5%.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "$6 paid, less $1.50 saved.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Which",
+   "scene": {
+    "type": "compare",
+    "heading": "Old rate or new?",
+    "cards": [
+     {
+      "id": "o",
+      "title": "Old loan 8%",
+      "big": "Ignore",
+      "sub": "History"
+     },
+     {
+      "id": "n",
+      "title": "Today 6%",
+      "big": "Use",
+      "sub": "What new money costs"
+     }
+    ],
+    "lines": [
+     {
+      "id": "x",
+      "text": "WACC looks forward"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Which interest rate?",
+     "show": [
+      "o",
+      "n"
+     ]
+    },
+    {
+     "say": "The old 8% loan was agreed in the past.",
+     "show": [
+      "o"
+     ],
+     "focus": [
+      "o"
+     ]
+    },
+    {
+     "say": "WACC is about the cost of capital now, so use 6%.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "For public bonds, the yield shows today's rate.",
+     "show": [
+      "x"
+     ],
+     "focus": [
+      "x"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Losses",
+   "scene": {
+    "type": "points",
+    "heading": "If there is no tax to save",
+    "items": [
+     [
+      "r1",
+      "Losing money",
+      "No tax bill, no saving now."
+     ],
+     [
+      "r2",
+      "Use the carried loss",
+      "Saving delayed."
+     ],
+     [
+      "r3",
+      "Use a forward rate",
+      "When profits are expected."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "What if the company loses money?"
+    },
+    {
+     "say": "Then there is no tax to save today.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Losses may be used later, so the saving is delayed.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Analysts may use a lower rate now and the normal one once profits return.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Limits",
+   "scene": {
+    "type": "points",
+    "heading": "Other limits",
+    "items": [
+     [
+      "r1",
+      "Interest deduction cap",
+      "US limits large deductions."
+     ],
+     [
+      "r2",
+      "Fees",
+      "Raise the true cost."
+     ],
+     [
+      "r3",
+      "Risk",
+      "A distressed firm pays much more."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "There are other limits."
+    },
+    {
+     "say": "US tax law limits how much interest large companies can deduct.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Loan fees raise the true cost.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And a company in trouble pays far higher rates.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Rating",
+   "scene": {
+    "type": "table",
+    "heading": "Rates rise with risk (examples)",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Strong",
+       "5%"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Average",
+       "6%"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Weak",
+       "10%"
+      ]
+     }
+    ],
+    "head": [
+     "Company",
+     "Pre-tax rate"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Borrowing rates depend on credit quality."
+    },
+    {
+     "say": "A strong company might pay 5%.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "An average one, 6%.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "A weak one, 10% or more.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "formula",
+    "heading": "Effect on WACC",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "With the saving: 9.0%"
+     },
+     {
+      "id": "f2",
+      "text": "Without it: 9.6%"
+     },
+     {
+      "id": "f3",
+      "text": "A 0.6 point gap",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "How much does this matter?"
+    },
+    {
+     "say": "With 40% debt at 6%, WACC is 9.0% with the saving.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Without it, 9.6%.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Over many years, that difference moves the value noticeably.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Once",
+   "scene": {
+    "type": "points",
+    "heading": "Count the saving once",
+    "items": [
+     [
+      "r1",
+      "In the rate",
+      "Through after-tax cost of debt."
+     ],
+     [
+      "r2",
+      "Not in the cash flow",
+      "Unlevered ignores interest."
+     ],
+     [
+      "r3",
+      "Never both",
+      "That double counts."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "The saving must be counted exactly once."
+    },
+    {
+     "say": "In a standard DCF, it sits in the discount rate.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "The cash flow ignores interest.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Counting it in both places overstates value.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Using the pre-tax rate",
+      "Apply the tax."
+     ],
+     [
+      "m2",
+      "Using the old coupon",
+      "Use today's rate."
+     ],
+     [
+      "m3",
+      "Assuming savings without profit",
+      "Check tax position."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, remember the tax saving.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, use the current rate, not the old coupon.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, no profit means no tax saving now.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Why",
+      "Interest is deductible."
+     ],
+     [
+      "a2",
+      "Rate",
+      "Today's 6%."
+     ],
+     [
+      "a3",
+      "Answer",
+      "4.5% after tax."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Interest is deductible, so the government effectively pays part of it.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "I use the current borrowing rate, 6%, not the old 8%.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "After 25% tax, that is 4.5%.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Interest is usually deductible,** so borrowing saves tax. **After-tax cost** = 6% × (1 − 25%) = **4.5%**.",
+    "Use today's rate (6%), not the old coupon (8%). If the company pays no tax, the saving doesn't help now: use the pre-tax rate, or a rate that reflects when savings arrive."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Picture a shop that borrows money and pays interest. The tax office lets the shop subtract that interest before working out tax, so part of the cost comes back. The true cost is what is left.",
+    "The question also tests whether you look forward: what matters is what borrowing costs now, not what was agreed years ago.",
+    "WACC measures what new money costs, after all real effects. Because unlevered cash flow is calculated as if there were no debt, the tax benefit of borrowing enters the valuation through this lower rate.",
+    "That is why the adjustment appears in the discount rate and not in the cash flow: counting it in both places would double count.",
+    "Interviewers check that you know why and when the adjustment applies."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Cost of debt",
+     "Rate a company pays to borrow today."
+    ],
+    [
+     "Yield",
+     "The return a bond gives at its current price."
+    ],
+    [
+     "Coupon",
+     "The stated interest rate on a bond."
+    ],
+    [
+     "Tax shield",
+     "Tax saved from deductible interest."
+    ],
+    [
+     "Marginal tax rate",
+     "Rate on an extra dollar of income."
+    ],
+    [
+     "Interest limitation",
+     "A cap on how much interest can be deducted."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Find today's borrowing rate** from bond yields, recent loans or the rating.",
+    "2. **Choose the tax rate** that applies to extra income.",
+    "3. **Multiply** by one minus the rate.",
+    "4. **Check the deduction can be used.**",
+    "5. **Weight** by debt's share of capital.",
+    "6. **Include fees** if material."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Effect on WACC: 60% equity at 12%, 40% debt at 6%.",
+    "| | Debt part | WACC |",
+    "| With tax saving | 1.8% | 9.0% |",
+    "| Without | 2.4% | 9.6% |",
+    "The saving lowers WACC by 0.6 points."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using coupon rather than yield** for traded debt.",
+    "- **Applying the statutory rate when the company has large losses.**",
+    "- **Also subtracting interest in free cash flow.**",
+    "- **Using a short-term rate for long-term debt.**",
+    "- **Ignoring that rates change with leverage.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Reason, current rate, calculation, caveat.",
+    "\"Interest is deductible, so the effective cost is rate times one minus tax. I'd use the current borrowing rate of 6%, giving 4.5%. If the company had no taxable profit I wouldn't apply the shield until it did.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you say it in one line?",
+     "Interest reduces taxable profit, so the government pays part of it."
+    ],
+    [
+     "Why would an unprofitable firm still be offered debt?",
+     "Lenders may rely on assets or expected future cash, but usually charge more."
+    ],
+    [
+     "How would you estimate the rate for a company with no public debt?",
+     "Look at its bank loan terms, or use the yields of similarly rated borrowers."
+    ],
+    [
+     "What if the company has both cheap and expensive loans?",
+     "Use the rate it would pay on new borrowing, since WACC is about the present."
+    ],
+    [
+     "Why might the pre-tax rate rise with more debt?",
+     "Lenders see more risk of not being repaid and charge for it."
+    ],
+    [
+     "Why not use the after-tax cost of equity?",
+     "Dividends are not deductible, so equity gives no tax saving."
+    ],
+    [
+     "Where can you find the current cost of debt?",
+     "Yields on the company's traded bonds, recent loan terms or yields of similarly rated borrowers."
+    ],
+    [
+     "The bond has a 5% coupon but trades at $95. What is the cost?",
+     "Higher than 5%; the yield includes the gain back to $100 at maturity."
+    ],
+    [
+     "How does a rating downgrade affect WACC?",
+     "Cost of debt rises, and equity risk may too, pushing WACC up."
+    ],
+    [
+     "Does a floating rate loan change the answer?",
+     "Use the expected rate over the forecast, not just today's short rate."
+    ],
+    [
+     "What is the after-tax cost at a 21% rate?",
+     "6% × 0.79 = 4.74%."
+    ],
+    [
+     "How do convertibles fit?",
+     "Split them: part behaves like debt, part like equity."
+    ],
+    [
+     "If the deduction is capped, what rate?",
+     "Only the deductible part saves tax, so blend accordingly."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You borrow **$100** and pay **$6** a year.",
+  "Your tax helper says: \"You may subtract that $6 before we count your earnings.\"",
+  "So you save **$1.50** in tax.",
+  "Borrowing really cost you **$4.50**."
+ ],
+ "deeper": [
+  {
+   "title": "Yield to maturity",
+   "body": [
+    "A bond paying $5 a year, maturing in one year at $100, bought for $95: the yield is ($105 ÷ $95) − 1 = **10.5%**.",
+    "That is what new lenders require now, far above the 5% coupon."
+   ]
+  },
+  {
+   "title": "Interest cap",
+   "body": [
+    "US rules generally limit net business interest deductions to 30% of an adjusted taxable income measure.",
+    "If income is $10 and interest $6, only $3 might be deductible now, so the saving is $0.75 and the after-tax cost $5.25 on $100, or **5.25%**."
+   ]
+  },
+  {
+   "title": "Using book debt",
+   "body": [
+    "For healthy companies, book and market value of debt are often close.",
+    "For distressed borrowers, market values fall and yields soar; use market figures."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100*0.06",
+   6
+  ],
+  [
+   "(100-6)*0.25",
+   23.5
+  ],
+  [
+   "25-23.5",
+   1.5
+  ],
+  [
+   "6*0.75",
+   4.5
+  ],
+  [
+   "6-1.5",
+   4.5
+  ],
+  [
+   "0.6*12+0.4*4.5",
+   9
+  ],
+  [
+   "0.6*12+0.4*6",
+   9.6
+  ],
+  [
+   "6*0.79",
+   4.74
+  ],
+  [
+   "105/95*100-100",
+   10.53
+  ],
+  [
+   "10*0.3",
+   3
+  ],
+  [
+   "3*0.25",
+   0.75
+  ],
+  [
+   "6-0.75",
+   5.25
+  ]
+ ]
+}

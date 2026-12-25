@@ -122,11 +122,11 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [x] 1 B walking through a DCF
 - [x] 2 B building unlevered free cash flow
 - [x] 3 B why unlevered cash flow
-- [ ] 4 B the weighted average cost of capital
-- [ ] 5 B cost of equity with CAPM
-- [ ] 6 A unlevering and relevering beta
-- [ ] 7 B after-tax cost of debt
-- [ ] 8 B terminal value with perpetual growth
+- [x] 4 B the weighted average cost of capital
+- [x] 5 B cost of equity with CAPM
+- [x] 6 A unlevering and relevering beta
+- [x] 7 B after-tax cost of debt
+- [x] 8 B terminal value with perpetual growth
 - [ ] 9 B terminal value with an exit multiple
 - [ ] 10 B choosing a sensible long-term growth rate
 - [ ] 11 A how much of the value comes from the terminal value

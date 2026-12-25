@@ -1,0 +1,842 @@
+{
+ "id": "ib-dcf-005",
+ "title": "Cost of equity with CAPM",
+ "question": "How do you calculate the cost of equity using CAPM? The risk-free rate is 4%, the market risk premium is 6% and the company's beta is 1.3. What does a beta of 1.3 mean?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Price of equity",
+    "sub": "The capital asset pricing model",
+    "tags": [
+     "Safe 4%",
+     "Premium 6%",
+     "Beta 1.3"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "How do you work out the cost of equity?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "The safe rate is 4%, the market premium 6% and the beta is 1.3.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Parts",
+   "scene": {
+    "type": "points",
+    "heading": "Three ingredients",
+    "items": [
+     [
+      "r1",
+      "Risk-free rate",
+      "Return with no default risk."
+     ],
+     [
+      "r2",
+      "Market risk premium",
+      "Extra for shares over safe."
+     ],
+     [
+      "r3",
+      "Beta",
+      "How much this share moves with the market."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "The model has three parts."
+    },
+    {
+     "say": "First, the risk-free rate, usually a government bond yield.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Second, the market risk premium: the extra return investors expect from shares.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Third, beta, which measures how strongly this share moves with the market.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Formula",
+   "scene": {
+    "type": "formula",
+    "heading": "The equation",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Cost of equity = safe rate + beta × premium"
+     },
+     {
+      "id": "f2",
+      "text": "4% + 1.3 × 6%"
+     },
+     {
+      "id": "f3",
+      "text": "= 11.8%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Cost of equity is the safe rate plus beta times the premium.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "4% plus 1.3 times 6%.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "That is 11.8%.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Beta",
+   "scene": {
+    "type": "bars",
+    "heading": "How beta stretches market moves",
+    "bars": [
+     {
+      "id": "m",
+      "label": "Market up 10%",
+      "value": 10,
+      "text": "+10%"
+     },
+     {
+      "id": "s",
+      "label": "Share with beta 1.3",
+      "value": 13,
+      "text": "+13%"
+     }
+    ],
+    "max": 15
+   },
+   "steps": [
+    {
+     "say": "A beta of 1.3 means the share tends to move more than the market."
+    },
+    {
+     "say": "If the market rises 10%,",
+     "show": [
+      "m"
+     ],
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "this share tends to rise about 13%.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "It tends to fall harder too."
+    }
+   ]
+  },
+  {
+   "chapter": "Why only",
+   "scene": {
+    "type": "compare",
+    "heading": "Which risk counts?",
+    "cards": [
+     {
+      "id": "m",
+      "title": "Market risk",
+      "big": "Rewarded",
+      "sub": "Can't be diversified away"
+     },
+     {
+      "id": "c",
+      "title": "Company risk",
+      "big": "Not rewarded",
+      "sub": "Spread across many shares"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Beta measures only market risk"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The model rewards only risk that cannot be spread away.",
+     "show": [
+      "m",
+      "c"
+     ],
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "A fire at one factory can be diversified.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "So beta captures market risk alone.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Compare",
+   "scene": {
+    "type": "table",
+    "heading": "Different betas",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "0.5",
+       "7.0%"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "1.0",
+       "10.0%"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "1.3",
+       "11.8%"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "2.0",
+       "16.0%"
+      ]
+     }
+    ],
+    "head": [
+     "Beta",
+     "Cost of equity"
+    ]
+   },
+   "steps": [
+    {
+     "say": "A utility with beta 0.5 would need 7%.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "An average company, 10%.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Ours, 11.8%.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "A very cyclical one with beta 2, 16%.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Limits",
+   "scene": {
+    "type": "points",
+    "heading": "Honest limits",
+    "items": [
+     [
+      "r1",
+      "Past data",
+      "Beta is measured from history."
+     ],
+     [
+      "r2",
+      "Premium is debated",
+      "No single right number."
+     ],
+     [
+      "r3",
+      "Extra premiums",
+      "Some add for size or specific risk."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "The model is useful, but imperfect."
+    },
+    {
+     "say": "Beta is measured from the past.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "The right premium is debated.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And analysts sometimes add premiums for small or unusual companies.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Debt",
+   "scene": {
+    "type": "points",
+    "heading": "Beta includes debt",
+    "items": [
+     [
+      "r1",
+      "More borrowing",
+      "Shares swing more."
+     ],
+     [
+      "r2",
+      "So beta rises",
+      "And cost of equity rises."
+     ],
+     [
+      "r3",
+      "Compare fairly",
+      "Unlever and relever peer betas."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "A follow-up you may hear: does debt affect beta?"
+    },
+    {
+     "say": "Yes. More borrowing makes the shares swing more.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "So beta rises, and so does the cost of equity.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "That is why peer betas are adjusted for their debt before use.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Range",
+   "scene": {
+    "type": "table",
+    "heading": "Changing the premium",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "5%",
+       "10.5%"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "6%",
+       "11.8%"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "7%",
+       "13.1%"
+      ]
+     }
+    ],
+    "head": [
+     "Premium",
+     "Cost of equity"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Because the premium is uncertain, show a range."
+    },
+    {
+     "say": "At 5%, the cost is 10.5%.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At 6%, it is 11.8%.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "At 7%, it is 13.1%.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Multiplying beta by the whole return",
+      "Only the premium."
+     ],
+     [
+      "m2",
+      "Mismatched currencies",
+      "Match them."
+     ],
+     [
+      "m3",
+      "Trusting beta blindly",
+      "Check peers."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, multiply beta by the premium, not by the market return.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, use a safe rate in the same currency as the cash flows.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, a single company's beta can be noisy. Check peers.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Formula",
+      "Rf + β × premium."
+     ],
+     [
+      "a2",
+      "Numbers",
+      "4 + 1.3 × 6 = 11.8%."
+     ],
+     [
+      "a3",
+      "Beta",
+      "Moves 1.3 times the market."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "CAPM is the safe rate plus beta times the market risk premium.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here that is 11.8%.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "A beta of 1.3 means it tends to move 1.3 times as much as the market.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**CAPM:** cost of equity = risk-free rate + beta × market risk premium = 4% + 1.3 × 6% = **11.8%**.",
+    "**Beta of 1.3:** the share tends to move about 30% more than the market, up and down; it carries above-average market risk."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of the safe rate as the pay for waiting and the extra as pay for worrying. Beta asks how much of the general worry this particular share carries.",
+    "Interviewers often chain follow-ups from this formula into debt, diversification and private companies, so know each term well.",
+    "Shareholders have no promised return, so their required return has to be inferred. CAPM does this with a simple idea: start with what you could earn safely, then add payment for market risk in proportion to how much of it you take.",
+    "It is the standard answer in interviews and widely used in practice, though research shows real returns don't line up perfectly with it.",
+    "Good candidates know the formula, what each part means and where it is weak."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Risk-free rate",
+     "Yield on a government bond considered to have no default risk."
+    ],
+    [
+     "Market risk premium",
+     "Expected market return above the risk-free rate."
+    ],
+    [
+     "Beta",
+     "Sensitivity of a share's returns to the market's."
+    ],
+    [
+     "Systematic risk",
+     "Market-wide risk that diversification can't remove."
+    ],
+    [
+     "Specific risk",
+     "Risk particular to one company."
+    ],
+    [
+     "Raw beta",
+     "Measured directly from price history."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Pick a safe rate** matching currency and time horizon, such as a long-term government yield.",
+    "2. **Choose a market premium** and state it.",
+    "3. **Find beta** from a data provider or by regression.",
+    "4. **Consider an adjustment** toward 1, as many providers do.",
+    "5. **Or average peer betas,** unlevered and relevered.",
+    "6. **Add any extra premium** only with a reason.",
+    "7. **Sanity check** against the cost of debt: equity should cost more."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Measuring beta: in years when the market moved, how did the share move?",
+    "| Year | Market | Share |",
+    "| 1 | +10% | +13% |",
+    "| 2 | −8% | −11% |",
+    "| 3 | +4% | +6% |",
+    "Roughly 1.3 times in these made-up years. Real estimates use many more observations."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using a short-term bill when valuing long-lived cash flows.**",
+    "- **Using the historical average return of one share as its cost.**",
+    "- **Forgetting that beta includes the effect of debt.**",
+    "- **Adding risk premiums for risks already in cash flows.**",
+    "- **Accepting a negative or strange beta without checking.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Formula, numbers, meaning.",
+    "\"I'd use CAPM: the risk-free rate plus beta times the market premium. With 4%, 1.3 and 6% that's 11.8%. A beta of 1.3 means it tends to move more than the market, so shareholders require more than an average company.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you explain beta in one line?",
+     "It says how much this share tends to move when the whole market moves."
+    ],
+    [
+     "Why might two analysts get different betas?",
+     "Different time periods, how often prices are sampled and which market index is used."
+    ],
+    [
+     "Why does the model ignore company-specific risk?",
+     "Investors can remove it by owning many shares, so in theory they are not paid for bearing it."
+    ],
+    [
+     "How might a lender's view differ?",
+     "A lender cares mostly about whether it will be repaid, not about how the share moves with the market."
+    ],
+    [
+     "What does a beta of 0 mean?",
+     "Returns don't move with the market, so the model requires only the safe rate."
+    ],
+    [
+     "Can beta be negative?",
+     "Yes, rarely; such an asset tends to rise when the market falls."
+    ],
+    [
+     "Why use a government bond yield?",
+     "It is as close as practical to a return without default risk."
+    ],
+    [
+     "What would raise the cost of equity here?",
+     "A higher safe rate, a higher premium or a higher beta, for example from more debt."
+    ],
+    [
+     "Where does the premium come from?",
+     "Estimates based on historical excess returns or on forward-looking models; they differ."
+    ],
+    [
+     "How else could you estimate the cost of equity?",
+     "A dividend growth model, or adding a premium to the company's bond yield."
+    ],
+    [
+     "Why adjust beta toward 1?",
+     "Betas tend to drift toward the average over time."
+    ],
+    [
+     "A private company has no share price. What beta?",
+     "Use peers' unlevered betas and relever to its capital structure."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A **savings jar** pays **4 cents** per dollar with no risk.",
+  "Sharing in a **lemonade stand** might earn more, but it could flop.",
+  "You want **extra** for the worry. Stands that swing more get **more** extra.",
+  "That extra is what beta measures."
+ ],
+ "deeper": [
+  {
+   "title": "Sensitivity",
+   "body": [
+    "With beta 1.3, each point of market premium moves the cost by 1.3 points.",
+    "At 5% premium the cost is 10.5%; at 7%, **13.1%**."
+   ]
+  },
+  {
+   "title": "Implied premium check",
+   "body": [
+    "If a share pays a next dividend of 4% of its price and grows 6% forever, the implied return is **10%**.",
+    "If CAPM says 11.8%, ask which assumption is off."
+   ]
+  },
+  {
+   "title": "Why diversification matters",
+   "body": [
+    "Two shares each with 50% chance of +20% or −10%, independent, held together: outcomes +20 (25%), +5 (50%), −10 (25%).",
+    "The average is the same, +5%, but extremes are half as likely. Market-wide shocks don't cancel like this."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "4+1.3*6",
+   11.8
+  ],
+  [
+   "1.3*10",
+   13
+  ],
+  [
+   "4+0.5*6",
+   7
+  ],
+  [
+   "4+1*6",
+   10
+  ],
+  [
+   "4+2*6",
+   16
+  ],
+  [
+   "4+1.3*5",
+   10.5
+  ],
+  [
+   "4+1.3*7",
+   13.1
+  ],
+  [
+   "4+6",
+   10
+  ],
+  [
+   "0.5*20+0.5*-10",
+   5
+  ],
+  [
+   "0.25*20+0.5*5+0.25*-10",
+   5
+  ]
+ ]
+}

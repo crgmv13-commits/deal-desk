@@ -1,0 +1,849 @@
+{
+ "id": "ib-dcf-008",
+ "title": "Terminal value with perpetual growth",
+ "question": "How do you calculate terminal value with the perpetual growth method? Final-year free cash flow is $200 million, long-term growth is 3% and WACC is 9%. Then discount it from year five to today.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Beyond the forecast",
+    "sub": "The perpetual growth method",
+    "tags": [
+     "FCF $200M",
+     "Growth 3%",
+     "WACC 9%"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "How do you find the terminal value with perpetual growth?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Year-five cash flow is $200 million, growth is 3% and WACC is 9%.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Idea",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "money",
+      "label": "Years 1 to 5",
+      "sub": "Forecast one by one"
+     },
+     {
+      "arrow": "a1",
+      "label": "then"
+     },
+     {
+      "node": "b",
+      "icon": "building",
+      "label": "Year 6 onwards",
+      "sub": "One lump value"
+     },
+     {
+      "arrow": "a2",
+      "label": "assuming"
+     },
+     {
+      "node": "c",
+      "icon": "check",
+      "label": "Steady growth",
+      "sub": "Forever"
+     }
+    ],
+    "heading": "Everything after the forecast"
+   },
+   "steps": [
+    {
+     "say": "You can't forecast every year forever.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "So the years after year five are summed up in one value.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "It assumes cash grows at a steady rate from then on.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Formula",
+   "scene": {
+    "type": "formula",
+    "heading": "The formula",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "TV = final cash × (1 + g) ÷ (WACC − g)"
+     },
+     {
+      "id": "f2",
+      "text": "$200M × 1.03 ÷ (9% − 3%)"
+     },
+     {
+      "id": "f3",
+      "text": "$206M ÷ 6% = $3,433M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Take next year's cash, which is the final year grown by g.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "$200 million times 1.03 is $206 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Divide by 9% minus 3%. The terminal value is about $3,433 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Discount",
+   "scene": {
+    "type": "formula",
+    "heading": "Bring it to today",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "It is a value at the end of year 5"
+     },
+     {
+      "id": "f2",
+      "text": "$3,433M ÷ 1.09 five times"
+     },
+     {
+      "id": "f3",
+      "text": "≈ $2,231M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "That value sits at the end of year five.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Divide by 1.09 five times.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Today it is worth about $2,231 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Check",
+   "scene": {
+    "type": "formula",
+    "heading": "Sanity check",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Implied multiple: TV ÷ final EBITDA"
+     },
+     {
+      "id": "f2",
+      "text": "If EBITDA = $350M: 9.8 times"
+     },
+     {
+      "id": "f3",
+      "text": "Compare with peers",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Check the result with an implied multiple.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "If year-five EBITDA is $350 million, that is about 9.8 times.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Compare that with what similar companies trade at.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Sens",
+   "scene": {
+    "type": "table",
+    "heading": "Terminal value, $ millions",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "WACC 8%",
+       "$3,400",
+       "$4,120",
+       "$5,200"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "WACC 9%",
+       "$2,914",
+       "$3,433",
+       "$4,160"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "g = 2%",
+     "g = 3%",
+     "g = 4%"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Small changes move it a lot."
+    },
+    {
+     "say": "At 9%, growth from 2% to 4% lifts it from $2,914 to $4,160.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "At 8%, from $3,400 to $5,200.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Growth",
+   "scene": {
+    "type": "points",
+    "heading": "Choosing growth",
+    "items": [
+     [
+      "r1",
+      "Not above the economy",
+      "Long-run."
+     ],
+     [
+      "r2",
+      "Below WACC",
+      "Or the formula breaks."
+     ],
+     [
+      "r3",
+      "Needs investment",
+      "Growth is not free."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Keep growth sensible."
+    },
+    {
+     "say": "No company can outgrow the whole economy forever.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "And it must be below WACC, or the formula fails.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Growth also needs reinvestment in the cash flow.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Share",
+   "scene": {
+    "type": "table",
+    "heading": "Where the value sits",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Forecast years",
+       "$700M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Terminal value",
+       "$2,231M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Total",
+       "$2,931M"
+      ]
+     }
+    ],
+    "head": [
+     "Part",
+     "Today"
+    ]
+   },
+   "steps": [
+    {
+     "say": "See how much rests on the end."
+    },
+    {
+     "say": "Say the five forecast years are worth $700 million today.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "The terminal value is $2,231 million.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Together, $2,931 million, of which about three quarters is the terminal value.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Year",
+   "scene": {
+    "type": "points",
+    "heading": "Make year five typical",
+    "items": [
+     [
+      "r1",
+      "Normal margins",
+      "Not a boom year."
+     ],
+     [
+      "r2",
+      "Normal investment",
+      "Enough to grow."
+     ],
+     [
+      "r3",
+      "No one-offs",
+      "Remove them."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Because so much rests on it, the last year must be normal."
+    },
+    {
+     "say": "Use typical margins.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Include enough investment to support the growth.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And strip out one-off items.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Using this year's cash",
+      "Use next year's."
+     ],
+     [
+      "m2",
+      "Forgetting to discount",
+      "Year five value."
+     ],
+     [
+      "m3",
+      "Growth too high",
+      "Unrealistic."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, grow the final cash flow by one year.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, discount the terminal value.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, do not pick a growth rate near the discount rate.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Formula",
+      "FCF × (1+g) ÷ (WACC − g)."
+     ],
+     [
+      "a2",
+      "Numbers",
+      "$3,433M; today $2,231M."
+     ],
+     [
+      "a3",
+      "Check",
+      "Implied multiple."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I grow the last cash flow by g and divide by WACC minus g.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "That is about $3,433 million, or $2,231 million today.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "I check the implied multiple against peers.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**TV** = $200M × 1.03 ÷ (0.09 − 0.03) = **$3,433M** at the end of year five.",
+    "**Today:** $3,433M ÷ 1.09^5 = **$2,231M**.",
+    "Check the implied multiple and test the growth rate and WACC."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of buying a small apple orchard. You can count the apples for the next few years, but after that you must assume the trees keep giving, perhaps a little more each year. That assumption is the terminal value.",
+    "Interviewers push on this number because a small change in growth or rate can swing the whole answer, so show that you know how sensitive it is.",
+    "Most of a company's value usually lies beyond the forecast period, so the terminal value deserves as much care as the yearly forecasts.",
+    "The perpetual growth method is the cash flow version of an endless growing payment. It forces you to state a long-term growth rate, which must be believable.",
+    "An exit multiple is the other common method. Using both helps check each."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Terminal value",
+     "Value of all cash flows beyond the forecast, at the forecast's end."
+    ],
+    [
+     "Perpetual growth rate",
+     "Assumed constant long-term growth."
+    ],
+    [
+     "WACC",
+     "Discount rate for the business."
+    ],
+    [
+     "Implied multiple",
+     "Terminal value divided by a final-year measure."
+    ],
+    [
+     "Normalized cash flow",
+     "A typical year's cash flow, free of one-off items."
+    ],
+    [
+     "Sensitivity table",
+     "Values under different inputs."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Make the final year normal,** with sensible margins and reinvestment.",
+    "2. **Grow it** by one year.",
+    "3. **Divide** by WACC minus growth.",
+    "4. **Discount** to today using the same period as the last cash flow.",
+    "5. **Add** to the present value of the forecast years.",
+    "6. **Cross-check** with multiples.",
+    "7. **Show sensitivity.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Enterprise value when the five years of cash are worth $700M today.",
+    "| Part | Value today |",
+    "| Forecast years | $700M |",
+    "| Terminal value | $2,231M |",
+    "| Enterprise value | $2,931M |",
+    "| Terminal share | 76% |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using a high growth rate** to get a target value.",
+    "- **Using a final year that is unusually strong.**",
+    "- **Discounting by six years** instead of five.",
+    "- **Too little capital spending for the growth assumed.**",
+    "- **Mixing nominal and real rates.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Formula, discount, check.",
+    "\"I take the final-year cash flow, grow it one year and divide by WACC minus growth: $206 million over 6% is about $3.4 billion, or $2.2 billion today. I'd check the implied multiple and run a sensitivity on growth and WACC.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is a quick check on a terminal value?",
+     "Divide it by final-year EBITDA and compare the multiple with similar companies."
+    ],
+    [
+     "What would you say if the growth rate were above WACC?",
+     "The formula gives a meaningless result, because the endless stream would have no limit. Choose a lower growth rate."
+    ],
+    [
+     "Which cash flow do you use in the formula?",
+     "The one for the year after the forecast, which is the final year grown by the long-term rate."
+    ],
+    [
+     "How would you defend your growth rate?",
+     "By comparing it with long-run inflation and economic growth, and with the industry's prospects."
+    ],
+    [
+     "Why is terminal value so large?",
+     "It covers all the years after year five, which is an endless stream."
+    ],
+    [
+     "What growth rate would you use?",
+     "Often something close to long-run inflation or somewhat above, not above long-run economic growth."
+    ],
+    [
+     "What if growth is zero?",
+     "TV = $200M ÷ 9% = $2,222M."
+    ],
+    [
+     "What if growth is negative?",
+     "The formula still works with a negative g, giving a smaller value, for a shrinking business."
+    ],
+    [
+     "Should the final year be adjusted?",
+     "Yes, to reflect normal margins and investment."
+    ],
+    [
+     "How do you reconcile with an exit multiple?",
+     "Compare implied multiple and implied growth; if they are far apart, revisit assumptions."
+    ],
+    [
+     "Can terminal value exceed enterprise value?",
+     "Its present value can't exceed it if forecast cash is positive, but with negative early cash flows it can."
+    ],
+    [
+     "How would mid-year timing change it?",
+     "The cash flows arrive during the year, so values are a bit higher; the method must be consistent."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A money tree gives **$200** this year and a bit **more each year**, 3% more.",
+  "What's it worth? A growing tree is worth **more** than a still one.",
+  "But money far away is worth less today, so **shrink** it back.",
+  "That's terminal value."
+ ],
+ "deeper": [
+  {
+   "title": "Reinvestment and growth",
+   "body": [
+    "Growth = return on new capital × share of profit reinvested.",
+    "With a 15% return, 3% growth needs **20%** of after-tax profit reinvested. Forecasts that grow without reinvestment overstate value."
+   ]
+  },
+  {
+   "title": "Implied growth from a multiple",
+   "body": [
+    "A terminal value of $3,433M at 8× EBITDA... if peers trade at 8× on $350M, TV = $2,800M.",
+    "Implied growth: (2,800 × 9% − 200) ÷ (2,800 + 200) = **1.7%**."
+   ]
+  },
+  {
+   "title": "Discount periods",
+   "body": [
+    "With mid-year timing, forecast cash is discounted at 0.5, 1.5, ... 4.5 years.",
+    "For a growth-method terminal value, many analysts discount it at 4.5 years too, to stay consistent."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "200*1.03",
+   206
+  ],
+  [
+   "206/0.06",
+   3433.33
+  ],
+  [
+   "3433.33/1.09**5",
+   2231.45
+  ],
+  [
+   "3433.33/350",
+   9.81
+  ],
+  [
+   "200*1.02/0.06",
+   3400
+  ],
+  [
+   "200*1.03/0.05",
+   4120
+  ],
+  [
+   "200*1.04/0.04",
+   5200
+  ],
+  [
+   "200*1.02/0.07",
+   2914.29
+  ],
+  [
+   "200*1.04/0.05",
+   4160
+  ],
+  [
+   "200/0.09",
+   2222.22
+  ],
+  [
+   "700+2231",
+   2931
+  ],
+  [
+   "2231/2931*100",
+   76.12
+  ],
+  [
+   "3/15*100",
+   20
+  ],
+  [
+   "8*350",
+   2800
+  ],
+  [
+   "(2800*0.09-200)/3000*100",
+   1.73
+  ]
+ ]
+}
