@@ -1,0 +1,707 @@
+{
+ "id": "ib-fin-006",
+ "title": "Should you invest? IRR, rate and value",
+ "question": "A project costs $500 today and returns $600 in one year. Should you do it if your discount rate is 12%? What if it is 25%? Explain how IRR, the discount rate and present value fit together.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Invest or not?",
+    "sub": "Three tools, one decision",
+    "tags": [
+     "Cost $500",
+     "Back $600",
+     "1 year"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "A project costs $500 today and pays $600 in one year.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    },
+    {
+     "say": "Would you do it at a 12% discount rate? What about 25%?",
+     "show": [
+      "sub"
+     ],
+     "focus": [
+      "sub"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "IRR",
+   "scene": {
+    "type": "formula",
+    "heading": "What the project earns",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "$600 ÷ $500 = 1.20",
+      "muted": true
+     },
+     {
+      "id": "f2",
+      "text": "IRR = 20%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "First find the project's own return. $600 divided by $500 is 1.2.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "So it earns 20% a year. That is its internal rate of return.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Compare",
+   "scene": {
+    "type": "compare",
+    "heading": "The hurdle decides",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Discount rate 12%",
+      "big": "Do it",
+      "sub": "20% beats 12%"
+     },
+     {
+      "id": "b",
+      "title": "Discount rate 25%",
+      "big": "Skip it",
+      "sub": "20% misses 25%"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The discount rate is what you could earn elsewhere at the same risk.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "At 12%, the project's 20% clears the bar, so you invest.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At 25%, it falls short. You would do better elsewhere.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "table",
+    "heading": "The same answer in dollars",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "12%",
+       "$535.71",
+       "+$35.71"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "20%",
+       "$500",
+       "$0"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "25%",
+       "$480",
+       "−$20"
+      ]
+     }
+    ],
+    "head": [
+     "Rate",
+     "PV of $600",
+     "NPV"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now use present value. At 12%, $600 is worth $535.71 today. That is $35.71 more than the cost.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At 20%, it is worth exactly $500, so net present value is zero.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "At 25%, it is worth $480, which is $20 less than you pay.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Rule",
+   "scene": {
+    "type": "points",
+    "heading": "The three fit together",
+    "items": [
+     [
+      "r1",
+      "IRR above the rate",
+      "NPV is positive. Invest."
+     ],
+     [
+      "r2",
+      "IRR equals the rate",
+      "NPV is zero. Indifferent."
+     ],
+     [
+      "r3",
+      "IRR below the rate",
+      "NPV is negative. Pass."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "For a normal project, where you pay first and receive later, the tools agree.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "If the IRR equals the discount rate, you are indifferent.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "If the IRR is below it, pass.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "When choosing between projects, lean on net present value, because it shows the dollars added."
+    }
+   ]
+  },
+  {
+   "chapter": "Cushion",
+   "scene": {
+    "type": "formula",
+    "heading": "How wrong can you be?",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Break-even payoff = $500 × 1.12"
+     },
+     {
+      "id": "f2",
+      "text": "$560",
+      "big": true
+     },
+     {
+      "id": "f3",
+      "text": "Forecast $600: room to miss by $40",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A strong answer adds how wrong the forecast could be. At 12%, what payoff only breaks even?",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "$500 grown at 12% is $560.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "The forecast is $600, so there is $40 of room before the decision flips.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "If you doubt the project can reach $560, you should not go ahead."
+    }
+   ]
+  },
+  {
+   "chapter": "Borrowing",
+   "scene": {
+    "type": "compare",
+    "heading": "Flip the cash flows",
+    "cards": [
+     {
+      "id": "i",
+      "title": "Invest $500, get $600",
+      "big": "Good",
+      "sub": "At a 12% rate"
+     },
+     {
+      "id": "b",
+      "title": "Get $500, repay $600",
+      "big": "Bad",
+      "sub": "At a 12% rate"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "A high IRR is bad when you are borrowing"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now flip it. You receive $500 today and must pay back $600 in a year.",
+     "show": [
+      "i",
+      "b"
+     ],
+     "focus": [
+      "i",
+      "b"
+     ]
+    },
+    {
+     "say": "The IRR is still 20%, but now it is your cost. Borrowing at 20% when your rate is 12% destroys value.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "So for a loan, you want the IRR to be low.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Judging IRR without a hurdle",
+      "20% is good only compared with something."
+     ],
+     [
+      "m2",
+      "Picking the highest IRR",
+      "Size matters."
+     ],
+     [
+      "m3",
+      "Using the rule blindly",
+      "Odd cash flows can mislead."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, 20% is neither good nor bad until you have a rate to beat.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, the highest rate is not always the most valuable.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, if money is borrowed first and repaid later, the rule flips.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "IRR",
+      "The project earns 20%."
+     ],
+     [
+      "a2",
+      "Decide",
+      "Yes at 12%, no at 25%."
+     ],
+     [
+      "a3",
+      "Check",
+      "NPV +$35.71 and −$20."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "The project's IRR is 20%.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "At a 12% discount rate I would invest. At 25% I would not.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Net present value confirms it: plus $35.71 and minus $20.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**IRR** = $600 ÷ $500 − 1 = **20%**.",
+    "**At 12%:** IRR beats the rate; PV = $600 ÷ 1.12 = $535.71; NPV = **+$35.71**. Invest.",
+    "**At 25%:** IRR misses; PV = $600 ÷ 1.25 = $480; NPV = **−$20**. Don't.",
+    "**The link:** the discount rate is what you require, the IRR is what you get, and NPV is the gap expressed in today's dollars."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "In an interview this question checks that you do not treat a percentage as good or bad on its own. A 20% return is wonderful if your money would otherwise earn 5%, and poor if a similar investment offers 30%.",
+    "The same comparison runs through every deal: what does it earn, what must it earn, and how much value is left over?",
+    "Every investment decision compares what you receive with what you give up. The three tools are three views of that comparison: a rate (IRR), a bar (discount rate) and an amount (NPV).",
+    "In banking the same logic decides whether an acquisition earns more than its cost of capital, or whether a buyout meets a fund's target return."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Discount rate",
+     "The required return, given the risk."
+    ],
+    [
+     "IRR",
+     "The return built into the price and cash flows."
+    ],
+    [
+     "Present value",
+     "Today's worth of future cash."
+    ],
+    [
+     "NPV",
+     "Present value minus cost."
+    ],
+    [
+     "Hurdle rate",
+     "The minimum acceptable return."
+    ],
+    [
+     "Capital budgeting",
+     "Deciding which long-term projects to fund."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Calculate IRR** from price and cash flows.",
+    "2. **Set the discount rate** from the project's risk.",
+    "3. **Compare:** IRR above rate means yes.",
+    "4. **Compute NPV** to see how much value in dollars.",
+    "5. **When ranking,** prefer NPV.",
+    "6. **Test what has to go wrong:** how far can the payoff fall before NPV is zero? At 12%, it can fall to $560, about 7% lower."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "| Payoff in a year | IRR | NPV at 12% |",
+    "| $540 | 8% | −$17.86 |",
+    "| $560 | 12% | $0 |",
+    "| $600 | 20% | +$35.71 |",
+    "| $650 | 30% | +$80.36 |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Saying yes to any positive IRR.**",
+    "- **Using the same discount rate for a safe and a wild project.**",
+    "- **Discounting by multiplying by (1 − rate).**",
+    "- **Forgetting that a forecast payoff is uncertain.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Give IRR, then the comparison, then NPV.",
+    "\"It returns 20%. If my discount rate is 12%, it clears the hurdle and the NPV is about plus $36, so I'd do it. If the rate is 25%, it doesn't, with an NPV of minus $20. The discount rate is what I need, the IRR is what I get.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you explain this to someone with no finance background?",
+     "I would say: compare what this gives you with what your money could earn somewhere equally risky. If it gives more, do it. Net present value is just that extra, counted in today's dollars."
+    ],
+    [
+     "Someone offers you $500 today and asks for $600 in a year. Your rate is 12%. Do you accept?",
+     "No. That is borrowing at 20% when your alternative return is 12%, so it costs more than it earns. Its NPV to you is $500 − $535.71 = −$35.71. For borrowing, a high IRR is bad."
+    ],
+    [
+     "Project A: $500 to $600. Project B: $5,000 to $5,750. One only, rate 12%?",
+     "A has a higher IRR (20% vs 15%), but B's NPV is $133.93 against $35.71. Take B if you can fund it."
+    ],
+    [
+     "How would you include the risk that the $600 is not paid?",
+     "Use the expected payoff, or raise the discount rate, but not both. With a 10% chance of receiving nothing, the expected payoff is $540, which gives an NPV of −$17.86 at 12%."
+    ],
+    [
+     "What if the payoff comes in two years, not one?",
+     "The IRR falls to about 9.5% and at 12% the NPV is −$21.68, so the answer changes."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A friend says: give me **$5** today, I'll give you **$6** next year.",
+  "You'd get **20 cents extra per dollar**.",
+  "If your savings jar only gives 12 cents per dollar, **say yes**.",
+  "If something else gives 25 cents per dollar, **say no**."
+ ],
+ "deeper": [
+  {
+   "title": "Break-even analysis",
+   "body": [
+    "At 12%, what is the lowest payoff that works? $500 × 1.12 = **$560**.",
+    "So the $600 forecast has $40 of room. If you think there is a fair chance of less than $560, think again.",
+    "Interviewers like candidates who say how wrong they could be before the answer changes."
+   ]
+  },
+  {
+   "title": "Capital rationing",
+   "body": [
+    "You have $1,000 and three projects, each paid back in one year, rate 12%:",
+    "| Project | Cost | Payoff | NPV |",
+    "| A | $500 | $600 | $35.71 |",
+    "| B | $500 | $590 | $26.79 |",
+    "| C | $1,000 | $1,170 | $44.64 |",
+    "A plus B uses $1,000 and adds $62.50, more than C's $44.64. With a budget limit, choose the combination with the highest total NPV."
+   ]
+  },
+  {
+   "title": "Cost of capital for a company",
+   "body": [
+    "A company financed 60% by shares requiring 12% and 40% by debt costing 6% before tax, with a 25% tax rate, has a WACC of 0.6 × 12% + 0.4 × 6% × 0.75 = **9%**.",
+    "A project of average risk earning 20% adds value. One earning 8% does not, even though 8% exceeds the 6% cost of borrowing."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "600/500*100-100",
+   20
+  ],
+  [
+   "600/1.12",
+   535.71
+  ],
+  [
+   "535.71-500",
+   35.71
+  ],
+  [
+   "600/1.25",
+   480
+  ],
+  [
+   "500-480",
+   20
+  ],
+  [
+   "500*1.12",
+   560
+  ],
+  [
+   "540/1.12-500",
+   -17.86
+  ],
+  [
+   "650/1.12-500",
+   80.36
+  ],
+  [
+   "(560/600-1)*100",
+   -6.67
+  ],
+  [
+   "500-535.71",
+   -35.71
+  ],
+  [
+   "5750/1.12-5000",
+   133.93
+  ],
+  [
+   "0.9*600",
+   540
+  ],
+  [
+   "(1.2**0.5-1)*100",
+   9.54
+  ],
+  [
+   "600/1.12**2-500",
+   -21.68
+  ],
+  [
+   "590/1.12-500",
+   26.79
+  ],
+  [
+   "1170/1.12-1000",
+   44.64
+  ],
+  [
+   "35.71+26.79",
+   62.5
+  ],
+  [
+   "0.6*12+0.4*6*0.75",
+   9
+  ]
+ ]
+}

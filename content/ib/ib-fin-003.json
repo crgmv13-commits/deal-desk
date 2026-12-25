@@ -1,0 +1,711 @@
+{
+ "id": "ib-fin-003",
+ "title": "Present value and net present value",
+ "question": "What is the difference between present value and net present value? A machine costs $1,000 today and will bring in $500, $500 and $300 over the next three years. Your required return is 10%. Should you buy it?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "PV versus NPV",
+    "sub": "Should you buy the machine?",
+    "tags": [
+     "Cost $1,000",
+     "Rate 10%",
+     "3 years"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "What is the difference between present value and net present value?",
+     "show": [
+      "kicker",
+      "heading"
+     ],
+     "focus": [
+      "kicker",
+      "heading"
+     ]
+    },
+    {
+     "say": "A machine costs $1,000. It brings in $500, $500 and then $300. You require 10% a year.",
+     "show": [
+      "sub",
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "sub",
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "compare",
+    "heading": "Two different questions",
+    "cards": [
+     {
+      "id": "p",
+      "title": "Present value",
+      "big": "What it is worth",
+      "sub": "Future cash in today's money"
+     },
+     {
+      "id": "n",
+      "title": "Net present value",
+      "big": "What you gain",
+      "sub": "Worth minus the price"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Present value answers one question: what is this future cash worth today?",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "Net present value goes one step further. It takes away what you have to pay.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "So present value is about worth. Net present value is about profit, after the cost of your money.",
+     "focus": [
+      "p",
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Discount",
+   "scene": {
+    "type": "table",
+    "heading": "Bring each year back at 10%",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "1",
+       "$500",
+       "$454.55"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "2",
+       "$500",
+       "$413.22"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "3",
+       "$300",
+       "$225.39"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Present value",
+       "$1,300",
+       "$1,093.16"
+      ]
+     }
+    ],
+    "head": [
+     "Year",
+     "Cash",
+     "Today"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Year one: $500 divided by 1.1 is worth $454.55 today.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Year two: divide by 1.1 twice. It is worth $413.22.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Year three: divide three times. The $300 is worth $225.39.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Add them up. The present value is $1,093.16, much less than the $1,300 you will receive.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Net",
+   "scene": {
+    "type": "formula",
+    "heading": "Now subtract the price",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "NPV = present value − cost"
+     },
+     {
+      "id": "f2",
+      "text": "$1,093.16 − $1,000"
+     },
+     {
+      "id": "f3",
+      "text": "NPV = +$93.16",
+      "big": true
+     },
+     {
+      "id": "f4",
+      "text": "Positive: buy it",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Net present value is present value minus the cost today.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "$1,093.16 minus $1,000.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "The answer is positive: $93.16.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "So you buy it. It earns your 10%, and then adds $93.16 of value on top.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Rate",
+   "scene": {
+    "type": "bars",
+    "heading": "The rate changes the answer",
+    "bars": [
+     {
+      "id": "l",
+      "label": "At 8%",
+      "value": 129.79,
+      "text": "+$130"
+     },
+     {
+      "id": "m",
+      "label": "At 10%",
+      "value": 93.16,
+      "text": "+$93"
+     },
+     {
+      "id": "h",
+      "label": "At 16%",
+      "value": 5,
+      "text": "−$5",
+      "style": "ghost"
+     }
+    ],
+    "max": 140,
+    "note": {
+     "id": "n",
+     "text": "Break-even is a little under 16%"
+    }
+   },
+   "steps": [
+    {
+     "say": "Try a lower rate, 8%. The net present value rises to about $130.",
+     "show": [
+      "l"
+     ],
+     "focus": [
+      "l"
+     ]
+    },
+    {
+     "say": "At 10% it is $93.",
+     "show": [
+      "m"
+     ],
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "Raise the rate to 16%, and it turns slightly negative. Now you would pass.",
+     "show": [
+      "h",
+      "n"
+     ],
+     "focus": [
+      "h",
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Twist",
+   "scene": {
+    "type": "compare",
+    "heading": "What if the last payment fails?",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Year 3 pays $300",
+      "big": "+$93",
+      "sub": "Net present value"
+     },
+     {
+      "id": "b",
+      "title": "Year 3 pays nothing",
+      "big": "−$132",
+      "sub": "Net present value"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "One cash flow can flip the answer"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is a twist an interviewer may add. What if the third year brings in nothing?",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "The present value drops to $867.77, so the net present value becomes minus $132.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "One missing payment turns a yes into a no. So always test the weakest assumption.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "In an interview, say which number you trust least, and what would change your mind."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Adding undiscounted cash",
+      "$1,300 is not the value."
+     ],
+     [
+      "m2",
+      "Forgetting to subtract the cost",
+      "That is only present value."
+     ],
+     [
+      "m3",
+      "Confusing positive NPV with fast payback",
+      "They are different."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not compare the $1,300 total with the $1,000 price.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, a present value is not a net present value until you subtract the price.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, getting your money back quickly does not make the value positive.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Define",
+      "PV is worth; NPV is worth minus cost."
+     ],
+     [
+      "a2",
+      "Numbers",
+      "PV $1,093; NPV +$93."
+     ],
+     [
+      "a3",
+      "Decide",
+      "Positive, so buy."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Present value is what future cash is worth today. Net present value subtracts the cost.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here the present value is about $1,093, so the net present value is about $93.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "It is positive, so I would buy, assuming 10% fits the risk.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Present value (PV)** is today's worth of future cash flows. **Net present value (NPV)** is that present value minus the money you must invest.",
+    "**The machine:** PV = $500 ÷ 1.1 + $500 ÷ 1.21 + $300 ÷ 1.331 = $454.55 + $413.22 + $225.39 = **$1,093.16**. NPV = $1,093.16 − $1,000 = **+$93.16**.",
+    "**Decision:** buy it. A positive NPV means the machine returns more than the 10% you require, assuming the forecast and the rate are right."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine deciding whether to buy a delivery van. The dealer wants money now, while the van earns money slowly over years. Comparing the price with a simple total of future earnings flatters the van, because later money is worth less. Present value fixes that comparison.",
+    "NPV is the most direct test of whether a decision creates value. It puts every dollar on the same date, charges for the time and risk involved, and leaves a single figure in today's money.",
+    "Companies use it to choose factories, products and acquisitions. A DCF valuation is the same calculation applied to a whole business: its present value compared with what you would pay."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Cash flow",
+     "Money coming in or going out at a particular time."
+    ],
+    [
+     "Present value",
+     "What future cash is worth today."
+    ],
+    [
+     "Net present value",
+     "Present value of the inflows minus the present value of the outflows."
+    ],
+    [
+     "Required return",
+     "The yearly return that makes the risk worthwhile; used as the discount rate."
+    ],
+    [
+     "Discounting",
+     "Dividing a future amount by (1 + rate) for each year of waiting."
+    ],
+    [
+     "Payback period",
+     "How long it takes to get the original money back, ignoring time value."
+    ],
+    [
+     "Break-even rate",
+     "The discount rate at which NPV is zero; also called the internal rate of return."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Lay out the cash flows** by date, costs as negatives.",
+    "2. **Choose the discount rate** to match the risk.",
+    "3. **Discount each flow:** year 1 by 1.1, year 2 by 1.21, year 3 by 1.331.",
+    "4. **Add the discounted amounts** to get PV.",
+    "5. **Subtract the initial cost** to get NPV.",
+    "6. **Decide:** above zero adds value; below zero destroys it; zero just earns the required return.",
+    "7. **Test the assumptions,** especially the rate and the later cash flows."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "All figures are examples.",
+    "| Year | Cash | Divide by | Present value |",
+    "| 0 | −$1,000 | 1 | −$1,000.00 |",
+    "| 1 | $500 | 1.10 | $454.55 |",
+    "| 2 | $500 | 1.21 | $413.22 |",
+    "| 3 | $300 | 1.331 | $225.39 |",
+    "| Total | | | **+$93.16** |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using a payback rule as if it were NPV.** Payback here is two years, but that says nothing about value.",
+    "- **Discounting the upfront cost.** Money paid today is already in today's terms.",
+    "- **Choosing the rate to get the answer you want.**",
+    "- **Ignoring later costs,** such as repairs or removal."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Define both, compute, decide.",
+    "\"Present value is what the future cash flows are worth today. Net present value subtracts the investment. At 10%, the machine's cash flows are worth about $1,093, so against a $1,000 price the NPV is about $93. It's positive, so it creates value and I'd do it.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What does an NPV of zero mean?",
+     "The investment earns exactly the required return. You neither gain nor lose value, compared with your next best choice of the same risk."
+    ],
+    [
+     "Two projects have NPVs of $93 and $150 and you can pick only one. Which?",
+     "The $150 one, if they carry their own appropriate discount rates and you can fund either. NPV measures the value added in dollars. If they last very different lengths of time, you should also consider whether they can be repeated."
+    ],
+    [
+     "The $300 in year three might not happen. How do you handle that?",
+     "Use expected cash flows. If there is a half chance of $300 and a half chance of nothing, use $150, worth about $112.70 today. NPV becomes roughly −$19.53, and the answer flips."
+    ],
+    [
+     "Can NPV be positive when accounting profit is low at first?",
+     "Yes. Accounting spreads costs differently over time. NPV follows cash and its timing."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A **gumball machine** costs **$10**. It will give you **$5, $5 and $3** over three years.",
+  "Money later is worth less than money today, so you **shrink** those amounts. They're worth about **$10.93** now.",
+  "That's **present value**. Take away the $10 you pay: **93 cents** of real gain. That's **net present value**.",
+  "Above zero? Buy it."
+ ],
+ "deeper": [
+  {
+   "title": "Why NPV beats simple totals",
+   "body": [
+    "Project A returns $1,200 next year on $1,000. Project B returns $1,300 in three years on $1,000. B has the bigger total.",
+    "At 10%, A is worth $1,090.91, NPV **$90.91**. B is worth $1,300 ÷ 1.331 = $976.71, NPV **−$23.29**.",
+    "B loses value even though it pays more dollars, because of the long wait."
+   ]
+  },
+  {
+   "title": "A terminal value in an NPV",
+   "body": [
+    "Suppose the machine can be sold for $200 at the end of year three.",
+    "Its present value is $200 ÷ 1.331 = **$150.26**, lifting NPV from $93.16 to $243.43 (rounding aside).",
+    "Valuing a company works the same way, except the value at the end is often most of the total."
+   ]
+  },
+  {
+   "title": "Unequal lives",
+   "body": [
+    "Machine X costs $1,000 and earns $600 for 2 years: at 10%, NPV = $41.32. Machine Y costs $1,000 and earns $320 for 5 years: NPV = $213.05.",
+    "Y looks better, but X can be bought again after two years. Comparing a yearly equivalent helps: spread each NPV over its life as an equal yearly amount.",
+    "X's equivalent is about $23.81 a year, and Y's about $56.20. Y still wins here."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "500/1.1",
+   454.55
+  ],
+  [
+   "500/1.1+500/1.21",
+   867.77
+  ],
+  [
+   "867.77-1000",
+   -132.23
+  ],
+  [
+   "500/1.21",
+   413.22
+  ],
+  [
+   "300/1.331",
+   225.39
+  ],
+  [
+   "500/1.1+500/1.21+300/1.331",
+   1093.16
+  ],
+  [
+   "1093.16-1000",
+   93.16
+  ],
+  [
+   "500+500+300",
+   1300
+  ],
+  [
+   "500/1.08+500/1.08**2+300/1.08**3-1000",
+   129.78
+  ],
+  [
+   "500/1.16+500/1.16**2+300/1.16**3-1000",
+   -5.19
+  ],
+  [
+   "150/1.331",
+   112.7
+  ],
+  [
+   "500/1.1+500/1.21+150/1.331-1000",
+   -19.53
+  ],
+  [
+   "1200/1.1",
+   1090.91
+  ],
+  [
+   "1300/1.331",
+   976.71
+  ],
+  [
+   "1000-976.71",
+   23.29
+  ],
+  [
+   "200/1.331",
+   150.26
+  ],
+  [
+   "500/1.1+500/1.21+500/1.331-1000",
+   243.43
+  ],
+  [
+   "600/1.1+600/1.21-1000",
+   41.32
+  ],
+  [
+   "320/1.1+320/1.1**2+320/1.1**3+320/1.1**4+320/1.1**5-1000",
+   213.05
+  ],
+  [
+   "41.32*0.1/(1-1/1.21)",
+   23.81
+  ],
+  [
+   "213.05*0.1/(1-1/1.1**5)",
+   56.2
+  ]
+ ]
+}

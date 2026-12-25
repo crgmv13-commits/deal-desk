@@ -2,6 +2,11 @@
   "lessons": [
     {"id": "ib-fin-001", "file": "ib-fin-001.json", "title": "A dollar today beats a dollar later", "topic": "Finance concepts", "level": "Basic", "audio": "audio/ib-fin-001.json"},
     {"id": "ib-fin-002", "file": "ib-fin-002.json", "title": "What a discount rate really is", "topic": "Finance concepts", "level": "Basic", "audio": "audio/ib-fin-002.json"},
+    {"id": "ib-fin-003", "file": "ib-fin-003.json", "title": "Present value and net present value", "topic": "Finance concepts", "level": "Basic", "audio": "audio/ib-fin-003.json"},
+    {"id": "ib-fin-004", "file": "ib-fin-004.json", "title": "Cash that lasts forever", "topic": "Finance concepts", "level": "Basic", "audio": "audio/ib-fin-004.json"},
+    {"id": "ib-fin-005", "file": "ib-fin-005.json", "title": "Internal rate of return", "topic": "Finance concepts", "level": "Basic", "audio": "audio/ib-fin-005.json"},
+    {"id": "ib-fin-006", "file": "ib-fin-006.json", "title": "Should you invest? IRR, rate and value", "topic": "Finance concepts", "level": "Basic", "audio": "audio/ib-fin-006.json"},
+    {"id": "ib-fin-007", "file": "ib-fin-007.json", "title": "Why more risk means a higher rate", "topic": "Finance concepts", "level": "Advanced", "audio": "audio/ib-fin-007.json"},
     {"id": "ib-acc-001", "file": "ib-acc-001.json", "title": "Cash before revenue", "topic": "Accounting", "level": "Basic", "audio": "audio/ib-acc-001.json"},
     {"id": "ib-acc-002", "file": "ib-acc-002.json", "title": "Depreciation goes up", "topic": "Accounting", "level": "Basic", "audio": "audio/ib-acc-002.json"},
     {"id": "ib-acc-003", "file": "ib-acc-003.json", "title": "Equipment: cash or loan", "topic": "Accounting", "level": "Basic", "audio": "audio/ib-acc-003.json"},

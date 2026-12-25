@@ -1,0 +1,639 @@
+{
+ "id": "ib-fin-007",
+ "title": "Why more risk means a higher rate",
+ "question": "Why does a riskier investment get a higher discount rate? Two investments each have an expected payoff of $110 in one year. One always pays $110. The other pays $160 or $60 with equal chances. Are they worth the same?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "The price of risk",
+    "sub": "Same average, different worth?",
+    "tags": [
+     "Sure: $110",
+     "Coin: $160 or $60"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Why does a riskier investment get a higher discount rate?",
+     "show": [
+      "kicker",
+      "heading"
+     ],
+     "focus": [
+      "kicker",
+      "heading"
+     ]
+    },
+    {
+     "say": "One pays $110 for sure. The other pays $160 or $60 on a coin flip. Same value?",
+     "show": [
+      "sub",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "sub",
+      "tag1",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Average",
+   "scene": {
+    "type": "bars",
+    "heading": "Same average payoff",
+    "bars": [
+     {
+      "id": "s",
+      "label": "Sure thing",
+      "value": 110,
+      "text": "$110"
+     },
+     {
+      "id": "h",
+      "label": "Heads",
+      "value": 160,
+      "text": "$160"
+     },
+     {
+      "id": "t",
+      "label": "Tails",
+      "value": 60,
+      "text": "$60",
+      "style": "ghost"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The sure one pays $110.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "The coin flip pays $160 or $60. The average is also $110.",
+     "show": [
+      "h",
+      "t"
+     ],
+     "focus": [
+      "h",
+      "t"
+     ]
+    },
+    {
+     "say": "Yet most people would pay more for the sure one. Losing hurts more than an equal win pleases.",
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Price",
+   "scene": {
+    "type": "table",
+    "heading": "What investors might pay",
+    "rows": [
+     {
+      "id": "e",
+      "cells": [
+       "Expected payoff",
+       "$110",
+       "$110"
+      ]
+     },
+     {
+      "id": "r",
+      "cells": [
+       "Required return",
+       "4%",
+       "10%"
+      ]
+     },
+     {
+      "id": "p",
+      "cells": [
+       "Price today",
+       "$105.77",
+       "$100"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Sure",
+     "Coin flip"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Say safe money earns 4% and investors want 10% to take this gamble. Both rates are examples.",
+     "show": [
+      "r"
+     ],
+     "focus": [
+      "r"
+     ]
+    },
+    {
+     "say": "The sure $110 is worth $105.77 today.",
+     "show": [
+      "e",
+      "p"
+     ],
+     "focus": [
+      "e",
+      "p"
+     ]
+    },
+    {
+     "say": "The risky $110 is worth only $100.",
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "A lower price is how investors get paid for taking risk. It gives them a higher expected return."
+    }
+   ]
+  },
+  {
+   "chapter": "Parts",
+   "scene": {
+    "type": "formula",
+    "heading": "Building the rate",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Required return = safe rate + risk premium"
+     },
+     {
+      "id": "f2",
+      "text": "10% = 4% + 6%",
+      "big": true
+     },
+     {
+      "id": "f3",
+      "text": "More risk, bigger premium, lower price",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "So the required return has two parts: a safe rate, plus a premium for risk.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Here that is 4% plus 6%.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "The bigger the risk, the bigger the premium, and the lower the price today.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Which risk",
+   "scene": {
+    "type": "points",
+    "heading": "Not all risk earns a premium",
+    "items": [
+     [
+      "r1",
+      "Company-only risk",
+      "Can be spread away by owning many."
+     ],
+     [
+      "r2",
+      "Market-wide risk",
+      "Hits nearly everything at once."
+     ],
+     [
+      "r3",
+      "Beta",
+      "Measures sensitivity to the market."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "There is a twist that interviewers like."
+    },
+    {
+     "say": "Some risk belongs to one company, like a factory fire. Owning many companies spreads it away.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Other risk, such as a recession, hits almost everything. You cannot spread it away.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Theory says investors are paid for the second kind. A measure called beta captures it.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Changes",
+   "scene": {
+    "type": "compare",
+    "heading": "Investors get nervous",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Required return 10%",
+      "big": "$100",
+      "sub": "Price of the gamble"
+     },
+     {
+      "id": "b",
+      "title": "Required return 16%",
+      "big": "$94.83",
+      "sub": "Price of the gamble"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Same payoff, lower price"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is a follow-up. Suppose nothing about the payoffs changes, but investors become fearful.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "They now demand 16% instead of 10%. The price drops to $94.83.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "This is why markets can fall sharply without any change in what companies are expected to earn.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "A buyer at the lower price earns more, if the expected payoff proves right."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying risk means certain loss",
+      "It means uncertainty."
+     ],
+     [
+      "m2",
+      "Counting risk twice",
+      "Cash flows and rate."
+     ],
+     [
+      "m3",
+      "Treating all risk alike",
+      "Market risk is what counts in CAPM."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, risk means outcomes are uncertain, not that loss is certain.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not cut the cash flows for risk and also raise the rate for it.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, a risk you can spread away may earn no extra return.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Why",
+      "Investors need paying for uncertainty."
+     ],
+     [
+      "a2",
+      "Example",
+      "$105.77 versus $100."
+     ],
+     [
+      "a3",
+      "Which risk",
+      "Market risk, measured by beta."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Investors dislike uncertainty, so they pay less for it, which means a higher required return.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Two $110 expected payoffs can be worth $105.77 and $100.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "In the standard model, only risk that cannot be diversified away is rewarded.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Investors generally prefer certainty.** To hold an uncertain payoff they demand a higher expected return, which means paying less today: a higher discount rate.",
+    "**The two investments are not worth the same.** With an example safe rate of 4% and a 10% required return for the gamble, the sure $110 is worth **$105.77** and the coin flip **$100**.",
+    "**Refinement:** standard theory rewards only risk that can't be removed by diversification (market risk, measured by beta)."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of two job offers paying the same on average: a fixed salary, or commission that might be double or almost nothing. Most people would want the commission job to pay more on average before taking it. Investors feel the same way about uncertain cash.",
+    "Price and return move in opposite directions. When investors become fearful, they demand more return, so prices fall, even if expected cash flows haven't changed.",
+    "For a company, this is why a young biotech firm has a higher cost of capital than a water utility, and why more debt raises the return shareholders require."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Risk",
+     "Uncertainty about what you will actually receive."
+    ],
+    [
+     "Expected value",
+     "The average outcome, weighted by probability."
+    ],
+    [
+     "Risk aversion",
+     "Preferring certainty when the average is the same."
+    ],
+    [
+     "Risk-free rate",
+     "Return on an investment treated as having no default risk."
+    ],
+    [
+     "Risk premium",
+     "Extra return required for bearing risk."
+    ],
+    [
+     "Diversification",
+     "Owning many different investments so that individual surprises cancel out."
+    ],
+    [
+     "Beta",
+     "How strongly an investment tends to move with the market; 1 means about the same."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Find the expected payoff:** 50% × $160 + 50% × $60 = $110.",
+    "2. **Judge the spread:** $50 either side, against none for the sure thing.",
+    "3. **Set the required return:** safe rate plus premium.",
+    "4. **Discount:** $110 ÷ 1.10 = $100.",
+    "5. **Ask what can be diversified.** A risk specific to one firm matters less to an investor who owns hundreds.",
+    "6. **Use CAPM** as a common estimate: required return = safe rate + beta × market premium."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Example: safe rate 4%, market premium 6%.",
+    "| Business | Beta | Required return | Value of $110 in a year |",
+    "| Utility | 0.5 | 7% | $102.80 |",
+    "| Average firm | 1.0 | 10% | $100.00 |",
+    "| Cyclical firm | 1.5 | 13% | $97.35 |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Saying risky investments always return more.** They are expected to, or nobody would hold them; actual results can be far worse.",
+    "- **Using the optimistic outcome** as the forecast.",
+    "- **Raising the rate for every worry,** including ones better shown in the cash flows.",
+    "- **Confusing volatility of one share with its beta.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Explain price first, then the theory.",
+    "\"Investors dislike uncertainty, so they'll only hold a risky asset if it's priced to give a higher expected return. That is why we discount it at a higher rate. In CAPM, what matters is the market risk you can't diversify away, measured by beta, added as a premium on top of the risk-free rate.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "A gold-mining company's share moves opposite to the market. What might its beta imply?",
+     "A negative or very low beta would suggest a required return at or even below the safe rate, because it helps reduce a portfolio's risk. In practice many gold miners have betas that vary, so check the data."
+    ],
+    [
+     "Would you pay more for the coin flip if you could own thousands of independent ones?",
+     "Yes. The average would become very predictable, so the premium for this specific risk should be small."
+    ],
+    [
+     "Where does the extra risk of debt show up for shareholders?",
+     "Fixed interest makes what is left for shareholders swing more, raising beta and the cost of equity."
+    ],
+    [
+     "A startup has a 70% chance of being worth zero. Higher rate or lower expected cash flow?",
+     "Put the failure chance into the expected cash flows, then use a rate that reflects the remaining market risk. Investors often use very high rates on success-only forecasts instead, but then shouldn't also reduce for failure."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Would you rather have **$10 for sure**, or flip a coin for **$20 or nothing**?",
+  "Both average $10. Most people take the **sure $10**.",
+  "To make you play, someone would have to **make the game cheaper** or the prize bigger.",
+  "That extra is your reward for risk."
+ ],
+ "deeper": [
+  {
+   "title": "Implied rate from a price",
+   "body": [
+    "If the market pays $95 for the coin flip, the expected return is $110 ÷ $95 − 1 = **15.8%**.",
+    "With a 4% safe rate, the premium is 11.8 points. If nothing about the payoff changed, investors have simply become more cautious."
+   ]
+  },
+  {
+   "title": "Diversification in numbers",
+   "body": [
+    "One coin flip pays $160 or $60. Two independent half-size flips pay $160, $110 or $60 with chances of 25%, 50% and 25%.",
+    "The average is still $110, but the chance of the worst result has halved. With 100 small flips, results cluster tightly around $110.",
+    "This only works if the flips are independent. In a crisis, many risks move together."
+   ]
+  },
+  {
+   "title": "Beta and leverage",
+   "body": [
+    "A business with a beta of 1.0 and no debt borrows until debt equals half of equity. With a 25% tax rate, a common formula gives levered beta = 1.0 × (1 + 0.75 × 0.5) = **1.375**.",
+    "At a 4% safe rate and 6% market premium, the cost of equity rises from 10% to **12.25%**. The business is the same; the shareholders' ride is rougher."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "0.5*160+0.5*60",
+   110
+  ],
+  [
+   "110/1.04",
+   105.77
+  ],
+  [
+   "110/1.16",
+   94.83
+  ],
+  [
+   "110/1.10",
+   100
+  ],
+  [
+   "110/1.07",
+   102.8
+  ],
+  [
+   "110/1.13",
+   97.35
+  ],
+  [
+   "4+0.5*6",
+   7
+  ],
+  [
+   "4+1.5*6",
+   13
+  ],
+  [
+   "(110/95-1)*100",
+   15.79
+  ],
+  [
+   "15.8-4",
+   11.8
+  ],
+  [
+   "1*(1+0.75*0.5)",
+   1.375
+  ],
+  [
+   "4+1.375*6",
+   12.25
+  ]
+ ]
+}

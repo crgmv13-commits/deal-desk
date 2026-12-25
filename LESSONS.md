@@ -43,11 +43,11 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 ### Finance concepts (key fin)
 - [x] 1 B why money today is worth more than money next year
 - [x] 2 B the discount rate as the return you could get elsewhere
-- [ ] 3 B present value and net present value
-- [ ] 4 B what to pay for a cash flow that lasts forever, flat or growing
-- [ ] 5 B internal rate of return and what moves it
-- [ ] 6 B deciding whether to invest using IRR, discount rate and present value
-- [ ] 7 A why more risk means a higher discount rate
+- [x] 3 B present value and net present value
+- [x] 4 B what to pay for a cash flow that lasts forever, flat or growing
+- [x] 5 B internal rate of return and what moves it
+- [x] 6 B deciding whether to invest using IRR, discount rate and present value
+- [x] 7 A why more risk means a higher discount rate
 - [ ] 8 B doubling money: quick IRR shortcuts
 
 ### Accounting (key acc)

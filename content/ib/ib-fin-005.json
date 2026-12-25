@@ -1,0 +1,708 @@
+{
+ "id": "ib-fin-005",
+ "title": "Internal rate of return",
+ "question": "What is the internal rate of return? You invest $100 and receive $200 five years later, with nothing in between. Roughly what is the IRR? What would push it higher or lower?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "What is IRR?",
+    "sub": "Double your money in five years",
+    "tags": [
+     "In $100",
+     "Out $200",
+     "5 years"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "What is the internal rate of return?",
+     "show": [
+      "kicker",
+      "heading"
+     ],
+     "focus": [
+      "kicker",
+      "heading"
+     ]
+    },
+    {
+     "say": "You put in $100 and get back $200 five years later. Roughly what is the return?",
+     "show": [
+      "sub",
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "sub",
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "points",
+    "heading": "Two ways to say it",
+    "items": [
+     [
+      "r1",
+      "A yearly growth rate",
+      "The steady rate that turns money in into money out."
+     ],
+     [
+      "r2",
+      "A break-even rate",
+      "The discount rate where net present value is zero."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "The internal rate of return, or IRR, is the yearly return an investment actually earns."
+    },
+    {
+     "say": "It is the steady growth rate that turns the money you put in into the money you get back.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Put another way, it is the discount rate that makes the net present value exactly zero.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Solve",
+   "scene": {
+    "type": "stairs",
+    "heading": "$100 growing about 15% a year",
+    "steps": [
+     {
+      "id": "s0",
+      "label": "Start",
+      "value": "$100"
+     },
+     {
+      "id": "s1",
+      "label": "Year 1",
+      "value": "$115"
+     },
+     {
+      "id": "s2",
+      "label": "Year 3",
+      "value": "$152"
+     },
+     {
+      "id": "s3",
+      "label": "Year 5",
+      "value": "$201"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "To double in five years, what steady rate do you need? Try 15%.",
+     "show": [
+      "s0"
+     ],
+     "focus": [
+      "s0"
+     ]
+    },
+    {
+     "say": "After one year, $100 becomes $115.",
+     "show": [
+      "s1"
+     ],
+     "focus": [
+      "s1"
+     ]
+    },
+    {
+     "say": "Compounding, you reach about $152 by year three.",
+     "show": [
+      "s2"
+     ],
+     "focus": [
+      "s2"
+     ]
+    },
+    {
+     "say": "And about $201 by year five. So the IRR is just under 15%.",
+     "show": [
+      "s3"
+     ],
+     "focus": [
+      "s3"
+     ]
+    },
+    {
+     "say": "Notice that it is not 20%. Each year's gain earns a gain of its own."
+    }
+   ]
+  },
+  {
+   "chapter": "Drivers",
+   "scene": {
+    "type": "table",
+    "heading": "What moves the IRR",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Get $250, not $200",
+       "Up"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Pay $80, not $100",
+       "Up"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Wait 8 years, not 5",
+       "Down"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Cash arrives earlier",
+       "Up"
+      ]
+     }
+    ],
+    "head": [
+     "Change",
+     "IRR"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Four things move it. Getting more back raises it.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Paying less to begin with raises it.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Waiting longer for the same money lowers it.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "And receiving cash sooner raises it, even if the total is the same.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Early cash",
+   "scene": {
+    "type": "compare",
+    "heading": "Same $200 total",
+    "cards": [
+     {
+      "id": "l",
+      "title": "All at year 5",
+      "big": "14.9%",
+      "sub": "IRR"
+     },
+     {
+      "id": "e",
+      "title": "$20 a year, then $120",
+      "big": "20.0%",
+      "sub": "IRR"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "$20 × 4, then $120 in year 5"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is proof. $200 all at the end gives about 14.9%.",
+     "show": [
+      "l"
+     ],
+     "focus": [
+      "l"
+     ]
+    },
+    {
+     "say": "Now take $20 a year for four years and $120 at the end. It is still $200 in total.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "The IRR jumps to 20%, because money came back sooner.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Shortcuts",
+   "scene": {
+    "type": "table",
+    "heading": "Handy returns to remember",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "2×",
+       "26%",
+       "15%"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "2.5×",
+       "36%",
+       "20%"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "3×",
+       "44%",
+       "25%"
+      ]
+     }
+    ],
+    "head": [
+     "Money back",
+     "3 years",
+     "5 years"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Interviewers often expect you to know a few of these by heart."
+    },
+    {
+     "say": "Doubling your money is about 26% a year over three years, and 15% over five.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Two and a half times is about 36% over three years, and 20% over five.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Tripling is about 44% over three years, and 25% over five.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Notice how much the holding period matters for the very same multiple."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Dividing the gain by the years",
+      "100% ÷ 5 is not 20% IRR."
+     ],
+     [
+      "m2",
+      "Ignoring the size of the deal",
+      "A high IRR on a tiny sum."
+     ],
+     [
+      "m3",
+      "Forgetting timing",
+      "When matters as much as how much."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not divide the 100% gain by five years.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, a high rate on a tiny sum may be worth little.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, the dates of the cash matter as much as the amounts.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Define",
+      "The rate where NPV is zero."
+     ],
+     [
+      "a2",
+      "Estimate",
+      "Doubling in 5 years: about 15%."
+     ],
+     [
+      "a3",
+      "Drivers",
+      "Price, proceeds, timing."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "The IRR is the yearly rate that makes the net present value zero.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Doubling in five years is an IRR of about 15%.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "It rises with a lower price, more money back, or earlier cash.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**IRR** is the annual compound return of an investment: the discount rate at which the NPV of all its cash flows is zero.",
+    "**$100 to $200 in five years** is about **14.9%** a year, because 1.149 multiplied by itself five times is about 2.",
+    "**Higher IRR:** a lower purchase price, larger proceeds, or cash arriving sooner. **Lower IRR:** the opposite, especially a longer wait."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Interviewers ask about IRR to see whether you understand compounding. The quick wrong answer, gain divided by years, sounds reasonable and is the trap they are waiting for. Explaining why the true figure is lower shows that you know money earned early goes on to earn more.",
+    "IRR is the language of private equity and project finance because it turns messy cash flows into one percentage that can be compared with a required return.",
+    "It has limits. It says nothing about the amount of money made, it can give more than one answer when cash flows change sign several times, and ranking projects by IRR can pick a small quick one over a much more valuable large one."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "IRR",
+     "Internal rate of return: the rate that sets NPV to zero."
+    ],
+    [
+     "Money multiple",
+     "Total money returned divided by money invested; also called MOIC."
+    ],
+    [
+     "NPV",
+     "Present value of inflows minus outflows."
+    ],
+    [
+     "Hurdle rate",
+     "The minimum IRR an investor will accept."
+    ],
+    [
+     "Compounding",
+     "Earning returns on earlier returns."
+    ],
+    [
+     "Cash flow timing",
+     "When money moves; earlier inflows are worth more."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Write the cash flows** with dates: −$100 today, +$200 in year 5.",
+    "2. **Set NPV to zero:** $200 ÷ (1 + r)^5 = $100.",
+    "3. **So (1 + r)^5 = 2,** and r is the fifth root of 2 minus 1: about 14.9%.",
+    "4. **With several cash flows,** there is no simple formula. Try rates until the NPV is zero, or use a spreadsheet's IRR function.",
+    "5. **Compare with the hurdle rate.**",
+    "6. **Check the multiple and the dollar gain** as well."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Multiples and approximate IRRs, assuming one payment at the end.",
+    "| Money multiple | 3 years | 5 years |",
+    "| 1.5× | 14.5% | 8.4% |",
+    "| 2× | 26.0% | 14.9% |",
+    "| 2.5× | 35.7% | 20.1% |",
+    "| 3× | 44.2% | 24.6% |",
+    "These are worth memorizing for buyout questions."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Simple division:** 100% gain ÷ 5 years = 20% is wrong; compounding makes the real rate lower.",
+    "- **Quoting IRR without the multiple.**",
+    "- **Comparing IRRs of projects with very different sizes or lengths** without checking NPV.",
+    "- **Assuming interim cash is reinvested at the IRR.** In practice it may earn less."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Definition, estimate, drivers.",
+    "\"IRR is the discount rate that makes the NPV of an investment zero, so it's the compound annual return. Doubling money over five years is roughly a 15% IRR. To raise it you pay less, get more back, or get it back sooner. I'd look at the money multiple alongside it, because a quick small win can have a high IRR but make little money.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Which is better, a 50% IRR over one year or a 25% IRR over five years, on $100?",
+     "It depends what you do after year one. The first makes $50. The second turns $100 into about $305, a $205 gain. If you can't reinvest at anything near 50%, the second creates more wealth."
+    ],
+    [
+     "Can IRR be negative?",
+     "Yes, if you get back less than you put in. $100 returning $80 after two years is about −10.6% a year."
+    ],
+    [
+     "When does IRR give two answers?",
+     "When cash flows switch sign more than once, such as an upfront cost, then income, then a large clean-up cost. NPV is safer then."
+    ],
+    [
+     "What IRR do buyout funds aim for?",
+     "Figures of about 20% to 25% are often quoted as targets, but it varies with the fund and the market, so treat it as a rule of thumb."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You give a friend **$10** and get **$20** back **five years** later.",
+  "Your money **doubled**. How fast did it grow each year?",
+  "About **15 cents on each dollar, every year**, with each year's growth also growing.",
+  "That yearly speed is the **IRR**."
+ ],
+ "deeper": [
+  {
+   "title": "Solving a two-year IRR exactly",
+   "body": [
+    "Invest $100, receive $60 after one year and $70 after two.",
+    "We need $60 ÷ (1+r) + $70 ÷ (1+r)² = $100. At 18.9% the left side comes to about $100.0, so **IRR ≈ 18.9%**.",
+    "At 10%, the NPV would be +$12.40, so the IRR must be above 10%."
+   ]
+  },
+  {
+   "title": "IRR versus NPV on two projects",
+   "body": [
+    "At a 10% required return:",
+    "| Project | Cost | Back in 1 year | IRR | NPV |",
+    "| Small | $100 | $150 | 50% | $36.36 |",
+    "| Large | $1,000 | $1,300 | 30% | $181.82 |",
+    "The small one has the higher IRR. The large one adds five times more value. If you can do only one, NPV is the better guide."
+   ]
+  },
+  {
+   "title": "Why interim cash matters",
+   "body": [
+    "In the $20-a-year example, the IRR of 20% assumes each $20 is effectively earning 20% too.",
+    "If the early money only earns 5%, the four $20 payments grow to about $90.51 by year five. Adding the final $120 gives $210.51.",
+    "That is a true five-year return of about **16.1%**, not 20%."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "2**0.2*100-100",
+   14.87
+  ],
+  [
+   "1.15**1*100",
+   115
+  ],
+  [
+   "100*1.15**3",
+   152.09
+  ],
+  [
+   "100*1.15**5",
+   201.14
+  ],
+  [
+   "20/1.2+20/1.2**2+20/1.2**3+20/1.2**4+120/1.2**5",
+   100
+  ],
+  [
+   "(1.5**(1/3)-1)*100",
+   14.47
+  ],
+  [
+   "(1.5**0.2-1)*100",
+   8.45
+  ],
+  [
+   "(2**(1/3)-1)*100",
+   25.99
+  ],
+  [
+   "(2.5**(1/3)-1)*100",
+   35.72
+  ],
+  [
+   "(2.5**0.2-1)*100",
+   20.11
+  ],
+  [
+   "(3**(1/3)-1)*100",
+   44.22
+  ],
+  [
+   "(3**0.2-1)*100",
+   24.57
+  ],
+  [
+   "100*1.25**5",
+   305.18
+  ],
+  [
+   "(0.8**0.5-1)*100",
+   -10.56
+  ],
+  [
+   "60/1.189+70/1.189**2",
+   99.98
+  ],
+  [
+   "60/1.1+70/1.21-100",
+   12.4
+  ],
+  [
+   "150/1.1-100",
+   36.36
+  ],
+  [
+   "1300/1.1-1000",
+   181.82
+  ],
+  [
+   "20*(1.05**4+1.05**3+1.05**2+1.05)",
+   90.51
+  ],
+  [
+   "90.51+120",
+   210.51
+  ],
+  [
+   "(2.1051**0.2-1)*100",
+   16.05
+  ]
+ ]
+}

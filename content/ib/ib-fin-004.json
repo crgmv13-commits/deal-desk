@@ -1,0 +1,702 @@
+{
+ "id": "ib-fin-004",
+ "title": "Cash that lasts forever",
+ "question": "What would you pay for a payment of $100 a year that lasts forever, if you require 10%? What if the payment grows 3% a year? And what happens if the growth rate reaches the discount rate?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Forever cash",
+    "sub": "What is $100 a year, for ever, worth today?",
+    "tags": [
+     "$100 a year",
+     "Rate 10%",
+     "Growth 3%"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "What would you pay for $100 a year that never stops, if you require 10%?",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "And what if the $100 grows 3% a year?",
+     "show": [
+      "sub",
+      "tag3"
+     ],
+     "focus": [
+      "sub",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Flat",
+   "scene": {
+    "type": "formula",
+    "heading": "A level perpetuity",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Price × 10% = $100 a year",
+      "muted": true
+     },
+     {
+      "id": "f2",
+      "text": "Price = $100 ÷ 10%"
+     },
+     {
+      "id": "f3",
+      "text": "Price = $1,000",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A payment that lasts forever is called a perpetuity.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Think of a bank account at 10%. What deposit pays $100 every year without shrinking?",
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Divide the payment by the rate: $100 divided by 10%.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "The answer is $1,000. You take the $100 of interest and never touch the deposit.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "bars",
+    "heading": "Far-off payments are worth little",
+    "bars": [
+     {
+      "id": "y1",
+      "label": "Year 1",
+      "value": 90.91,
+      "text": "$91"
+     },
+     {
+      "id": "y10",
+      "label": "Year 10",
+      "value": 38.55,
+      "text": "$39"
+     },
+     {
+      "id": "y30",
+      "label": "Year 30",
+      "value": 5.73,
+      "text": "$6"
+     },
+     {
+      "id": "y50",
+      "label": "Year 50",
+      "value": 0.85,
+      "text": "$1"
+     }
+    ],
+    "max": 100
+   },
+   "steps": [
+    {
+     "say": "How can endless payments have a limited value? Look at each one in today's money.",
+     "show": [
+      "y1"
+     ],
+     "focus": [
+      "y1"
+     ]
+    },
+    {
+     "say": "The payment in year 10 is worth only about $39 today.",
+     "show": [
+      "y10"
+     ],
+     "focus": [
+      "y10"
+     ]
+    },
+    {
+     "say": "Year 30 is worth about $6, and year 50 less than $1.",
+     "show": [
+      "y30",
+      "y50"
+     ],
+     "focus": [
+      "y30",
+      "y50"
+     ]
+    },
+    {
+     "say": "The values shrink so fast that the whole endless stream adds up to $1,000."
+    }
+   ]
+  },
+  {
+   "chapter": "Growing",
+   "scene": {
+    "type": "formula",
+    "heading": "A growing perpetuity",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Price = next payment ÷ (rate − growth)"
+     },
+     {
+      "id": "f2",
+      "text": "$100 ÷ (10% − 3%)"
+     },
+     {
+      "id": "f3",
+      "text": "Price = $1,428.57",
+      "big": true
+     },
+     {
+      "id": "f4",
+      "text": "Next payment, not the last one",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "If the payment grows, the formula changes a little. Divide by the rate minus the growth.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "$100 divided by 7%.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "That is about $1,428.57. Growth adds a lot of value.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "Careful: use next year's payment. If $100 was just paid, the next one is $103.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Limit",
+   "scene": {
+    "type": "table",
+    "heading": "As growth nears the rate",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "3%",
+       "7%",
+       "$1,429"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "8%",
+       "2%",
+       "$5,000"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "9.9%",
+       "0.1%",
+       "$100,000"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "10%",
+       "0%",
+       "No answer"
+      ]
+     }
+    ],
+    "head": [
+     "Growth",
+     "Divide by",
+     "Price"
+    ]
+   },
+   "steps": [
+    {
+     "say": "As growth gets close to the rate, the price explodes.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "At 9.9% growth it reaches $100,000.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "At 10% you would divide by zero. The formula only works when growth is below the rate.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "In real life, nothing can grow faster than the whole economy forever."
+    }
+   ]
+  },
+  {
+   "chapter": "Just paid",
+   "scene": {
+    "type": "compare",
+    "heading": "Which payment do you use?",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Next is $100",
+      "big": "$1,429",
+      "sub": "Growth 3%"
+     },
+     {
+      "id": "b",
+      "title": "Just paid $100",
+      "big": "$1,471",
+      "sub": "Next is $103"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "The formula needs next year's payment"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is a favorite trick. Suppose the $100 has just been paid, rather than coming next year.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Then the next payment is $103, after one year of growth.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "$103 divided by 7% is about $1,471, instead of $1,429.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "So ask the interviewer when the first payment arrives."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Using the last payment",
+      "Use the next one."
+     ],
+     [
+      "m2",
+      "Growth at or above the rate",
+      "The formula breaks."
+     ],
+     [
+      "m3",
+      "Using it for the whole story",
+      "Fast growth is not forever."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, use the payment one year from now.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, growth must be lower than the discount rate.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, do not plug today's fast growth into a forever formula.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Flat",
+      "$100 ÷ 10% = $1,000."
+     ],
+     [
+      "a2",
+      "Growing",
+      "$100 ÷ 7% = $1,429."
+     ],
+     [
+      "a3",
+      "Limit",
+      "Growth below the rate."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "A flat $100 forever is worth $100 divided by 10%, so $1,000.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "With 3% growth, divide by 7%, giving about $1,429.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "It only works if growth is below the discount rate, and in practice well below.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**A level perpetuity** is worth payment ÷ rate: $100 ÷ 10% = **$1,000**.",
+    "**A growing perpetuity** is worth next year's payment ÷ (rate − growth): $100 ÷ (10% − 3%) = **$1,428.57**, if $100 is the next payment.",
+    "**If growth equals or exceeds the rate,** the formula has no meaningful answer: the present values of the payments stop shrinking, so the total grows without limit."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "The idea feels strange at first: how can something that pays forever have a limited price? Because money far in the future is worth almost nothing today. After a few decades each new payment adds very little, so the total settles down.",
+    "This little formula carries a lot of weight. The terminal value in most DCFs is a growing perpetuity. So are simple dividend models for shares, and the quick way to think about real estate yields.",
+    "Because it divides by a small number, small changes in either the rate or the growth assumption can swing the answer widely. That is why analysts test a range."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Perpetuity",
+     "A stream of payments with no end."
+    ],
+    [
+     "Growing perpetuity",
+     "A perpetuity whose payment rises at a constant rate."
+    ],
+    [
+     "Discount rate",
+     "The required yearly return."
+    ],
+    [
+     "Terminal value",
+     "The value of all cash flows after a forecast period."
+    ],
+    [
+     "Gordon growth model",
+     "The dividend version: share value = next dividend ÷ (required return − growth)."
+    ],
+    [
+     "Capitalization rate",
+     "In property, yearly income ÷ value; close to rate minus growth."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Identify the next payment,** one period from now.",
+    "2. **For level payments,** divide by the rate.",
+    "3. **For growing payments,** subtract the growth rate from the discount rate first.",
+    "4. **Check the timing.** The formula values the stream one period before the first payment used.",
+    "5. **If the stream starts later,** discount the result back.",
+    "6. **Sanity check** the growth against long-run inflation and economic growth."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Cash flows of $100 starting in year 4, growing 3%, at 10%. All example numbers.",
+    "| Step | Result |",
+    "| Value at end of year 3: $100 ÷ 7% | $1,428.57 |",
+    "| Divide by 1.1 three times (1.331) | |",
+    "| Value today | **$1,073.31** |",
+    "Starting three years later costs about a quarter of the value."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using this year's payment** when the formula needs next year's.",
+    "- **Forgetting to discount** a value that sits in the future.",
+    "- **Mixing nominal and real figures:** if payments include inflation, the rate must too.",
+    "- **Picking growth above the long-run economy.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "State both formulas, then the limit.",
+    "\"A flat perpetuity is the payment over the discount rate, so $100 at 10% is $1,000. With constant growth it's next year's payment over rate minus growth, so at 3% it's about $1,429. Growth has to be below the rate, and realistically no higher than long-run economic growth.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Is anything really a perpetuity?",
+     "A few government bonds with no maturity date have existed, and some preferred shares pay a fixed dividend with no end date. More often it is an approximation for a business expected to keep going."
+    ],
+    [
+     "$100 was just paid and grows 3%. What is the value now?",
+     "The next payment is $103. $103 ÷ 7% = $1,471.43."
+    ],
+    [
+     "What return are you implying if you pay $1,250 for a flat $100?",
+     "$100 ÷ $1,250 = 8% a year."
+    ],
+    [
+     "What growth does the market assume if a $100 next payment sells for $2,000 and you require 10%?",
+     "$100 ÷ $2,000 = 5% = 10% − growth, so growth is 5%. That is a high rate to sustain forever, which suggests the price is rich or the required return is lower than 10%."
+    ],
+    [
+     "How does this link to interest rates and share prices?",
+     "When required returns rise, the gap between rate and growth widens and values fall, most sharply for assets whose cash is far in the future."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A **magic apple tree** gives you **$10 of apples every year, forever**.",
+  "If your piggy bank grows 10 cents on each dollar a year, you'd need **$100** in it to get $10 a year.",
+  "So the tree is worth about **$100**.",
+  "If the tree gives a **little more every year**, it's worth more."
+ ],
+ "deeper": [
+  {
+   "title": "Where the formula comes from",
+   "body": [
+    "Call the value V. After one year you receive $100, and you still own the same perpetuity, worth V again.",
+    "So V = ($100 + V) ÷ 1.1. Multiply both sides by 1.1: 1.1 × V = $100 + V, so 0.1 × V = $100 and **V = $1,000**.",
+    "With growth g, the thing you own a year later is worth V × (1 + g), which leads to V = payment ÷ (rate − g)."
+   ]
+  },
+  {
+   "title": "A finite stream from two perpetuities",
+   "body": [
+    "A payment of $100 for 3 years equals a perpetuity today minus one that starts after year 3.",
+    "$1,000 − $1,000 ÷ 1.331 = $1,000 − $751.31 = **$248.69**, the same as discounting the three payments one by one."
+   ]
+  },
+  {
+   "title": "Sensitivity",
+   "body": [
+    "With a next payment of $100:",
+    "| Rate | Growth 2% | Growth 4% |",
+    "| 9% | $1,428.57 | $2,000.00 |",
+    "| 11% | $1,111.11 | $1,428.57 |",
+    "A two point move in either assumption changes the value by 20% to 40% or more. Always show how much of your answer rests on them."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100/0.1",
+   1000
+  ],
+  [
+   "100/1.1",
+   90.91
+  ],
+  [
+   "100/1.1**10",
+   38.55
+  ],
+  [
+   "100/1.1**30",
+   5.73
+  ],
+  [
+   "100/1.1**50",
+   0.85
+  ],
+  [
+   "100/0.07",
+   1428.57
+  ],
+  [
+   "100/0.02",
+   5000
+  ],
+  [
+   "100/0.001",
+   100000
+  ],
+  [
+   "1428.57/1.331",
+   1073.31
+  ],
+  [
+   "103/0.07",
+   1471.43
+  ],
+  [
+   "100/1250*100",
+   8
+  ],
+  [
+   "100/2000*100",
+   5
+  ],
+  [
+   "1000/1.331",
+   751.31
+  ],
+  [
+   "1000-751.31",
+   248.69
+  ],
+  [
+   "100/0.05",
+   2000
+  ],
+  [
+   "100/0.09",
+   1111.11
+  ]
+ ]
+}
