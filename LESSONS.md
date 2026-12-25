@@ -48,7 +48,7 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [x] 5 B internal rate of return and what moves it
 - [x] 6 B deciding whether to invest using IRR, discount rate and present value
 - [x] 7 A why more risk means a higher discount rate
-- [ ] 8 B doubling money: quick IRR shortcuts
+- [x] 8 B doubling money: quick IRR shortcuts
 
 ### Accounting (key acc)
 - [x] 1 B cash collected before revenue (gym membership)
@@ -57,10 +57,10 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [x] 4 B selling goods on credit, then collecting the cash
 - [x] 5 B inventory written down to a lower value
 - [x] 6 B wages earned by staff but not yet paid
-- [ ] 7 B paying a supplier bill recorded last month
-- [ ] 8 B borrowing money, then a year of interest
-- [ ] 9 B issuing new shares for cash
-- [ ] 10 B paying a cash dividend
+- [x] 7 B paying a supplier bill recorded last month
+- [x] 8 B borrowing money, then a year of interest
+- [x] 9 B issuing new shares for cash
+- [x] 10 B paying a cash dividend
 - [ ] 11 B buying back shares
 - [ ] 12 A paying employees with stock
 - [ ] 13 A selling an asset for more than its book value

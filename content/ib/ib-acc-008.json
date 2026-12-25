@@ -1,0 +1,774 @@
+{
+ "id": "ib-acc-008",
+ "title": "Borrowing money, then interest",
+ "question": "A company borrows $100 at 10% interest. Walk me through the statements on the day it borrows, and then over the first year. Use a 25% tax rate and assume interest is paid in cash at year end. What changes if it repays the loan?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Borrow $100",
+    "sub": "Day one, then one year of interest",
+    "tags": [
+     "$100 loan",
+     "10%",
+     "25% tax"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "A company borrows $100 at 10% interest. Walk me through day one.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "Then take me through the first year. Tax is 25%.",
+     "show": [
+      "sub",
+      "tag3"
+     ],
+     "focus": [
+      "sub",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "compare",
+    "heading": "Borrowed money is not income",
+    "cards": [
+     {
+      "id": "p",
+      "title": "Principal",
+      "big": "$100",
+      "sub": "Owed back: no profit effect"
+     },
+     {
+      "id": "i",
+      "title": "Interest",
+      "big": "$10",
+      "sub": "The price: an expense"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Two things to keep apart. The amount borrowed is called principal.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "Borrowing it is not income, and repaying it is not an expense.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "Interest is the price of using the money. That is an expense.",
+     "show": [
+      "i"
+     ],
+     "focus": [
+      "i"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Day one",
+   "scene": {
+    "type": "table",
+    "heading": "The day you borrow",
+    "rows": [
+     {
+      "id": "is",
+      "cells": [
+       "Net income",
+       "$0"
+      ]
+     },
+     {
+      "id": "cf",
+      "cells": [
+       "Financing cash flow",
+       "+$100"
+      ]
+     },
+     {
+      "id": "cash",
+      "cells": [
+       "Cash",
+       "+$100"
+      ]
+     },
+     {
+      "id": "debt",
+      "cells": [
+       "Debt",
+       "+$100"
+      ]
+     }
+    ],
+    "head": [
+     "Statement",
+     "Change"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Assets +$100 = Liabilities +$100 ✓"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Day one: nothing on the income statement.",
+     "show": [
+      "is"
+     ],
+     "focus": [
+      "is"
+     ]
+    },
+    {
+     "say": "On the cash flow statement, $100 comes in under financing.",
+     "show": [
+      "cf"
+     ],
+     "focus": [
+      "cf"
+     ]
+    },
+    {
+     "say": "On the balance sheet, cash goes up $100 and so does debt.",
+     "show": [
+      "cash",
+      "debt"
+     ],
+     "focus": [
+      "cash",
+      "debt"
+     ]
+    },
+    {
+     "say": "Both sides are up $100.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Year one",
+   "scene": {
+    "type": "statements",
+    "blocks": [
+     {
+      "name": "Income statement",
+      "rows": [
+       [
+        "x",
+        "Interest expense",
+        "$0"
+       ],
+       [
+        "t",
+        "Tax saved (25%)",
+        "$0"
+       ],
+       [
+        "ni",
+        "Net income",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Cash flow statement",
+      "rows": [
+       [
+        "cni",
+        "Net income (operating)",
+        "$0"
+       ],
+       [
+        "cc",
+        "Change in cash",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Balance sheet: what changed",
+      "rows": [
+       [
+        "cash",
+        "Cash",
+        "$0"
+       ],
+       [
+        "debt",
+        "Debt",
+        "$0"
+       ],
+       [
+        "re",
+        "Retained earnings",
+        "$0"
+       ]
+      ]
+     }
+    ],
+    "check": "chk"
+   },
+   "steps": [
+    {
+     "say": "Over the year, interest is 10% of $100, so $10 of expense.",
+     "show": [
+      "x"
+     ],
+     "focus": [
+      "x"
+     ],
+     "set": {
+      "x": "−$10"
+     }
+    },
+    {
+     "say": "That saves $2.50 of tax, so net income is down $7.50.",
+     "show": [
+      "t",
+      "ni"
+     ],
+     "focus": [
+      "t",
+      "ni"
+     ],
+     "set": {
+      "t": "+$2.50",
+      "ni": "−$7.50"
+     }
+    },
+    {
+     "say": "Cash flow: net income of minus $7.50. No add-back, because the interest was really paid.",
+     "show": [
+      "cni",
+      "cc"
+     ],
+     "focus": [
+      "cni",
+      "cc"
+     ],
+     "set": {
+      "cni": "−$7.50",
+      "cc": "−$7.50"
+     }
+    },
+    {
+     "say": "Balance sheet: cash down $7.50, debt still $100, retained earnings down $7.50.",
+     "show": [
+      "cash",
+      "debt",
+      "re"
+     ],
+     "focus": [
+      "cash",
+      "debt",
+      "re"
+     ],
+     "set": {
+      "cash": "−$7.50",
+      "re": "−$7.50"
+     }
+    },
+    {
+     "say": "It balances.",
+     "show": [
+      "chk"
+     ],
+     "focus": [
+      "chk"
+     ],
+     "set": {
+      "chk": "Assets −$7.50 = Equity −$7.50 ✓"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Repay",
+   "scene": {
+    "type": "table",
+    "heading": "Then repay the $100",
+    "rows": [
+     {
+      "id": "is",
+      "cells": [
+       "Net income",
+       "$0"
+      ]
+     },
+     {
+      "id": "cf",
+      "cells": [
+       "Financing cash flow",
+       "−$100"
+      ]
+     },
+     {
+      "id": "cash",
+      "cells": [
+       "Cash",
+       "−$100"
+      ]
+     },
+     {
+      "id": "debt",
+      "cells": [
+       "Debt",
+       "−$100"
+      ]
+     },
+     {
+      "id": "tot",
+      "cells": [
+       "Total cash, all steps",
+       "−$7.50"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Change"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now the company repays the $100. Nothing hits the income statement.",
+     "show": [
+      "is"
+     ],
+     "focus": [
+      "is"
+     ]
+    },
+    {
+     "say": "Financing shows $100 going out, and cash and debt both fall $100.",
+     "show": [
+      "cf",
+      "cash",
+      "debt"
+     ],
+     "focus": [
+      "cf",
+      "cash",
+      "debt"
+     ]
+    },
+    {
+     "say": "Over the whole loan, cash is down only $7.50: the interest after tax.",
+     "show": [
+      "tot"
+     ],
+     "focus": [
+      "tot"
+     ]
+    },
+    {
+     "say": "So the true cost of this loan is 7.5% after tax, not 10%."
+    }
+   ]
+  },
+  {
+   "chapter": "Twist",
+   "scene": {
+    "type": "compare",
+    "heading": "Interest not yet paid",
+    "cards": [
+     {
+      "id": "p",
+      "title": "Paid in cash",
+      "big": "−$7.50",
+      "sub": "Change in cash, year one"
+     },
+     {
+      "id": "a",
+      "title": "Still owed",
+      "big": "+$2.50",
+      "sub": "Change in cash, year one"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Interest payable of $10 on the balance sheet"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now a twist. What if the $10 of interest is not paid until next year?",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "Profit is the same, down $7.50. But no interest cash has left.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Add back the $10 owed, and cash is up $2.50, the tax saved.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "The balance sheet now shows $10 of interest payable next to the $100 loan."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Calling the loan revenue",
+      "It must be repaid."
+     ],
+     [
+      "m2",
+      "Expensing the repayment",
+      "Only interest is a cost."
+     ],
+     [
+      "m3",
+      "Putting interest in financing",
+      "US rules: operating."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, borrowed cash is not revenue.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, repaying principal never touches the income statement.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, under US accounting rules, interest paid is an operating cash flow.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Borrowing",
+      "Cash and debt +$100."
+     ],
+     [
+      "a2",
+      "Year one",
+      "NI −$7.50, cash −$7.50."
+     ],
+     [
+      "a3",
+      "Repayment",
+      "Cash and debt −$100."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "When we borrow, cash and debt both rise $100, with financing inflow of $100.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "In year one, interest lowers net income and cash by $7.50 after tax.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Repaying reverses the loan, with no income statement effect.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Day one:** no income statement effect; financing cash flow +$100; cash +$100; debt +$100.",
+    "**Year one:** interest $10, tax saving $2.50, net income −$7.50; operating cash flow −$7.50; cash −$7.50; retained earnings −$7.50; debt unchanged.",
+    "**Repayment:** financing −$100; cash −$100; debt −$100; no income statement effect.",
+    "**After-tax cost of the loan:** 10% × (1 − 25%) = **7.5%**."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Lending is one of the oldest deals there is: money now for more money later. Accounting splits that later payment into two parts that behave differently, the return of the loan and the charge for using it.",
+    "Getting this split right matters in every model. A debt schedule adds borrowings, subtracts repayments and calculates interest, and each feeds a different line of the statements.",
+    "Debt is money rented for a period. The rent is interest; the money itself has to come back.",
+    "Because interest is deductible in this example, the government effectively pays part of it. That tax saving is why the after-tax cost of debt appears in the discount rate of a DCF."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Principal",
+     "The amount borrowed."
+    ],
+    [
+     "Interest",
+     "The price of borrowing."
+    ],
+    [
+     "Debt",
+     "Money owed to lenders."
+    ],
+    [
+     "Financing activities",
+     "Cash from or to lenders and owners."
+    ],
+    [
+     "After-tax cost of debt",
+     "Interest rate × (1 − tax rate)."
+    ],
+    [
+     "Maturity",
+     "The date the loan must be repaid."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Receiving the loan:** cash and debt rise together.",
+    "2. **Accrue interest** over the year: an expense.",
+    "3. **Tax saving:** 25% × $10.",
+    "4. **Pay interest:** cash out in operating activities.",
+    "5. **Repay principal:** financing outflow, debt removed.",
+    "6. **Check** the balance sheet at each step."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "| | Borrow | Year 1 | Repay | Total |",
+    "| Net income | $0 | −$7.50 | $0 | −$7.50 |",
+    "| Operating cash | $0 | −$7.50 | $0 | −$7.50 |",
+    "| Financing cash | +$100 | $0 | −$100 | $0 |",
+    "| Cash | +$100 | −$7.50 | −$100 | −$7.50 |",
+    "| Debt | +$100 | $0 | −$100 | $0 |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Reducing debt by the interest payment.**",
+    "- **Forgetting the tax effect,** or assuming it without saying so.",
+    "- **Saying interest capitalized into an asset is the same.** In some construction cases interest is added to the asset instead; state that you're assuming it's expensed."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Three moments, three short lines.",
+    "\"Borrowing raises cash and debt by $100. Over the year, $10 of interest less $2.50 of tax lowers net income and cash by $7.50, with debt unchanged. Repaying takes cash and debt down $100. So the loan cost $7.50 after tax.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How is a loan different from issuing shares on the statements?",
+     "Both bring in financing cash. A loan adds a liability that must be repaid and carries interest expense. Shares add equity, with no repayment and no expense."
+    ],
+    [
+     "What would you check before lending to this company?",
+     "Whether its operating profit comfortably covers the interest, how the loan will be repaid at maturity, and how much other debt it already has."
+    ],
+    [
+     "Where does the loan sit on the balance sheet if it is due within a year?",
+     "In current liabilities, as short-term debt or the current portion of long-term debt."
+    ],
+    [
+     "Does interest affect EBITDA?",
+     "No. EBITDA is measured before interest, so borrowing does not change it, although it lowers net income."
+    ],
+    [
+     "The interest isn't paid until next year. What changes?",
+     "Expense and net income are the same, but interest payable rises $10, which is added back, so cash is up $2.50 from the tax saving. The balance sheet shows a $10 liability."
+    ],
+    [
+     "What if the company has no taxable profit?",
+     "No tax is saved now: net income and cash are down the full $10, unless a tax benefit can be recorded for later use."
+    ],
+    [
+     "How does borrowing change enterprise value?",
+     "In the basic view not at all: debt and cash rise together."
+    ],
+    [
+     "The loan has a $3 arrangement fee. Is it an immediate expense?",
+     "Under US GAAP debt issuance costs are generally deducted from the debt's carrying amount and spread into interest expense over the loan's life."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You borrow **$100** from your aunt. She asks for **$10** a year.",
+  "Getting the $100 doesn't make you richer: you have **more money and a matching IOU**.",
+  "The **$10** is what borrowing costs you.",
+  "Paying the $100 back just cancels the IOU."
+ ],
+ "deeper": [
+  {
+   "title": "Effective cost with fees",
+   "body": [
+    "Borrow $100 with a $3 fee: you receive $97 and repay $110 after one year.",
+    "The true rate is $110 ÷ $97 − 1 = **13.4%**, not 10%. Lenders' fees matter."
+   ]
+  },
+  {
+   "title": "Paid-in-kind interest",
+   "body": [
+    "Some loans add interest to the balance instead of paying it in cash.",
+    "Year one: expense $10, tax saving $2.50, net income −$7.50. Add back $10 of non-cash interest: cash **+$2.50**. Debt becomes $110.",
+    "Next year interest is $11, because it is charged on the larger balance."
+   ]
+  },
+  {
+   "title": "Coverage",
+   "body": [
+    "Lenders ask whether profits cover interest. If EBITDA is $50 and interest $10, coverage is **5 times**.",
+    "Borrow ten times as much, $1,000 at 10%, and coverage is 0.5: the company cannot pay from earnings.",
+    "Rates usually rise as borrowing grows, which makes it worse."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100*0.1",
+   10
+  ],
+  [
+   "10*0.25",
+   2.5
+  ],
+  [
+   "10-2.5",
+   7.5
+  ],
+  [
+   "10*0.75",
+   7.5
+  ],
+  [
+   "110/97*100-100",
+   13.4
+  ],
+  [
+   "100+10",
+   110
+  ],
+  [
+   "110*0.1",
+   11
+  ],
+  [
+   "50/10",
+   5
+  ],
+  [
+   "1000*0.1",
+   100
+  ],
+  [
+   "50/100",
+   0.5
+  ]
+ ]
+}

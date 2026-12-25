@@ -1,0 +1,799 @@
+{
+ "id": "ib-acc-007",
+ "title": "Paying last month's bill",
+ "question": "Last month a company received a $50 electricity bill and recorded it. This month it pays. Walk me through the three statements in both months, using a 25% tax rate.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Paying a bill",
+    "sub": "Recorded last month, paid now",
+    "tags": [
+     "$50 bill",
+     "25% tax"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Last month a $50 electricity bill was recorded. This month it is paid.",
+     "show": [
+      "kicker",
+      "heading",
+      "sub",
+      "tag1"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub",
+      "tag1"
+     ]
+    },
+    {
+     "say": "Walk me through the three statements for both months. Tax is 25%.",
+     "show": [
+      "tag2"
+     ],
+     "focus": [
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "building",
+      "label": "Month 1: power used",
+      "sub": "Cost recorded"
+     },
+     {
+      "arrow": "a1",
+      "label": "creates"
+     },
+     {
+      "node": "b",
+      "icon": "person",
+      "label": "Accounts payable $50",
+      "sub": "Owed to the utility"
+     },
+     {
+      "arrow": "a2",
+      "label": "month 2"
+     },
+     {
+      "node": "c",
+      "icon": "money",
+      "label": "Cash paid",
+      "sub": "Debt cleared"
+     }
+    ],
+    "heading": "Two months, one cost"
+   },
+   "steps": [
+    {
+     "say": "The company used the electricity last month, so that month carries the cost.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Since it had not paid, it owed the utility. That is accounts payable.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "This month, paying simply clears the debt. It is not a second expense.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Month one",
+   "scene": {
+    "type": "statements",
+    "blocks": [
+     {
+      "name": "Income statement",
+      "rows": [
+       [
+        "x",
+        "Electricity expense",
+        "$0"
+       ],
+       [
+        "t",
+        "Tax saved (25%)",
+        "$0"
+       ],
+       [
+        "ni",
+        "Net income",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Cash flow statement",
+      "rows": [
+       [
+        "cni",
+        "Net income",
+        "$0"
+       ],
+       [
+        "cap",
+        "Accounts payable",
+        "$0"
+       ],
+       [
+        "cc",
+        "Change in cash",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Balance sheet: what changed",
+      "rows": [
+       [
+        "cash",
+        "Cash",
+        "$0"
+       ],
+       [
+        "ap",
+        "Accounts payable",
+        "$0"
+       ],
+       [
+        "re",
+        "Retained earnings",
+        "$0"
+       ]
+      ]
+     }
+    ],
+    "check": "chk"
+   },
+   "steps": [
+    {
+     "say": "Month one. A $50 expense lowers tax by $12.50, so net income falls $37.50.",
+     "show": [
+      "x",
+      "t",
+      "ni"
+     ],
+     "focus": [
+      "x",
+      "t",
+      "ni"
+     ],
+     "set": {
+      "x": "−$50",
+      "t": "+$12.50",
+      "ni": "−$37.50"
+     }
+    },
+    {
+     "say": "Cash flow statement. Add back the $50, because it has not been paid yet.",
+     "show": [
+      "cni",
+      "cap"
+     ],
+     "focus": [
+      "cni",
+      "cap"
+     ],
+     "set": {
+      "cni": "−$37.50",
+      "cap": "+$50"
+     }
+    },
+    {
+     "say": "So cash actually goes up $12.50, the tax saved.",
+     "show": [
+      "cc"
+     ],
+     "focus": [
+      "cc"
+     ],
+     "set": {
+      "cc": "+$12.50"
+     }
+    },
+    {
+     "say": "Balance sheet. Cash up $12.50, payables up $50, retained earnings down $37.50.",
+     "show": [
+      "cash",
+      "ap",
+      "re",
+      "chk"
+     ],
+     "focus": [
+      "cash",
+      "ap",
+      "re",
+      "chk"
+     ],
+     "set": {
+      "cash": "+$12.50",
+      "ap": "+$50",
+      "re": "−$37.50",
+      "chk": "Assets +$12.50 = Liabilities +$50 + Equity −$37.50 ✓"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Month two",
+   "scene": {
+    "type": "statements",
+    "blocks": [
+     {
+      "name": "Income statement",
+      "rows": [
+       [
+        "x",
+        "Expense",
+        "$0"
+       ],
+       [
+        "ni",
+        "Net income",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Cash flow statement",
+      "rows": [
+       [
+        "cap",
+        "Accounts payable",
+        "$0"
+       ],
+       [
+        "cc",
+        "Change in cash",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Balance sheet: what changed",
+      "rows": [
+       [
+        "cash",
+        "Cash",
+        "$0"
+       ],
+       [
+        "ap",
+        "Accounts payable",
+        "$0"
+       ],
+       [
+        "re",
+        "Retained earnings",
+        "$0"
+       ]
+      ]
+     }
+    ],
+    "check": "chk"
+   },
+   "steps": [
+    {
+     "say": "Month two. Nothing on the income statement. The cost was already counted.",
+     "show": [
+      "x",
+      "ni"
+     ],
+     "focus": [
+      "x",
+      "ni"
+     ]
+    },
+    {
+     "say": "On the cash flow statement, payables fall by $50, so cash falls $50.",
+     "show": [
+      "cap",
+      "cc"
+     ],
+     "focus": [
+      "cap",
+      "cc"
+     ],
+     "set": {
+      "cap": "−$50",
+      "cc": "−$50"
+     }
+    },
+    {
+     "say": "Balance sheet: cash down $50, payables down $50. Retained earnings do not move.",
+     "show": [
+      "cash",
+      "ap",
+      "re"
+     ],
+     "focus": [
+      "cash",
+      "ap",
+      "re"
+     ],
+     "set": {
+      "cash": "−$50",
+      "ap": "−$50"
+     }
+    },
+    {
+     "say": "Both sides fall by $50, so it balances.",
+     "show": [
+      "chk"
+     ],
+     "focus": [
+      "chk"
+     ],
+     "set": {
+      "chk": "Assets −$50 = Liabilities −$50 ✓"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Net",
+   "scene": {
+    "type": "table",
+    "heading": "Both months together",
+    "rows": [
+     {
+      "id": "ni",
+      "cells": [
+       "Net income",
+       "−$37.50"
+      ]
+     },
+     {
+      "id": "cash",
+      "cells": [
+       "Cash",
+       "−$37.50"
+      ]
+     },
+     {
+      "id": "ap",
+      "cells": [
+       "Accounts payable",
+       "$0"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Total"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Add the two months. Net income is down $37.50.",
+     "show": [
+      "ni"
+     ],
+     "focus": [
+      "ni"
+     ]
+    },
+    {
+     "say": "Cash is down $37.50 too: the $50 paid, less the $12.50 of tax saved.",
+     "show": [
+      "cash"
+     ],
+     "focus": [
+      "cash"
+     ]
+    },
+    {
+     "say": "Payables are back where they started. Timing differed, but profit and cash end up equal.",
+     "show": [
+      "ap"
+     ],
+     "focus": [
+      "ap"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Twist",
+   "scene": {
+    "type": "compare",
+    "heading": "If it had been inventory",
+    "cards": [
+     {
+      "id": "e",
+      "title": "Electricity bill",
+      "big": "Expense",
+      "sub": "Cost hits month one"
+     },
+     {
+      "id": "i",
+      "title": "Inventory bought",
+      "big": "Asset",
+      "sub": "Cost waits for the sale"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Paying either one only clears the payable"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "An interviewer may change one detail. What if the $50 bought goods to sell, not electricity?",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "Then there is no expense at first. Inventory goes up $50, and so do payables, with no cash effect.",
+     "show": [
+      "i"
+     ],
+     "focus": [
+      "i"
+     ]
+    },
+    {
+     "say": "The cost reaches the income statement only when the goods are sold.",
+     "focus": [
+      "i"
+     ]
+    },
+    {
+     "say": "Either way, paying the supplier later just lowers cash and payables.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Expensing the bill twice",
+      "Payment is not a cost."
+     ],
+     [
+      "m2",
+      "Adding payables when they fall",
+      "A falling liability uses cash."
+     ],
+     [
+      "m3",
+      "Ignoring the question's timing",
+      "Say which month."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not record the expense again when you pay.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, when a liability goes down, cash goes down.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, say clearly which month you are describing.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Month one",
+      "NI −$37.50, cash +$12.50."
+     ],
+     [
+      "a2",
+      "Month two",
+      "Cash −$50, payables −$50."
+     ],
+     [
+      "a3",
+      "Total",
+      "Net income and cash −$37.50."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "In month one, net income is down $37.50, but cash is up $12.50 because nothing is paid yet.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "In month two there is no income statement effect. Cash and payables both fall $50.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Over both months, cash and net income are each down $37.50.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Month 1 (bill recorded):** expense $50, tax saving $12.50, net income −$37.50. Cash flow: −$37.50 + $50 increase in payables = +$12.50. Balance sheet: cash +$12.50, payables +$50, retained earnings −$37.50.",
+    "**Month 2 (paid):** no income statement effect. Cash flow: payables −$50, so cash −$50. Balance sheet: cash −$50, payables −$50.",
+    "**Combined:** net income −$37.50 and cash −$37.50. The assumption is that the tax saving is received in month 1."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "The question looks trivial, which is exactly why it is asked. Candidates who rush say that paying a bill lowers profit, and lose the point. The careful answer separates the month the cost was incurred from the month the money left.",
+    "It also shows how the three statements stay in step: every change to an asset or liability has to show up somewhere on the cash flow statement.",
+    "Companies often pay suppliers weeks after receiving goods or services. That gap is free short-term financing, and it is why payables are part of working capital.",
+    "Stretching payments improves cash flow for a while, but suppliers may respond with higher prices or stricter terms."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Accounts payable",
+     "Amounts owed to suppliers for goods or services received."
+    ],
+    [
+     "Expense",
+     "A cost that reduces profit in the period it relates to."
+    ],
+    [
+     "Operating activities",
+     "Cash flows from running the business; supplier payments belong here."
+    ],
+    [
+     "Working capital",
+     "Operating current assets minus operating current liabilities."
+    ],
+    [
+     "Days payable outstanding",
+     "How long, on average, a company takes to pay suppliers."
+    ],
+    [
+     "Tax shield",
+     "Tax saved because a cost is deductible."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **When the power is used,** record the expense and a payable.",
+    "2. **Reduce tax** by 25% of $50.",
+    "3. **Cash flow:** an increase in a liability is added back.",
+    "4. **When paid,** reduce both cash and the payable.",
+    "5. **No new profit effect,** because the cost already hit.",
+    "6. **Check** each month separately: assets equal liabilities plus equity."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "| | Month 1 | Month 2 | Total |",
+    "| Net income | −$37.50 | $0 | −$37.50 |",
+    "| Change in payables | +$50 | −$50 | $0 |",
+    "| Change in cash | +$12.50 | −$50 | −$37.50 |",
+    "| Change in retained earnings | −$37.50 | $0 | −$37.50 |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Showing payment as a financing outflow.** It is operating.",
+    "- **Changing retained earnings on payment.**",
+    "- **Forgetting the tax effect** in month one.",
+    "- **Treating payables like debt.** Ordinary trade payables are not counted as debt in most analysis."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Month by month, then the total.",
+    "\"When the bill is recorded, net income is down $37.50 and payables up $50, so cash is up $12.50. When paid, cash and payables each drop $50 with no income statement effect. Across both, net income and cash are each down $37.50.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you explain the month one cash increase to a skeptic?",
+     "The company has a deduction that saves tax now, but it has not yet paid the bill. It is temporarily ahead by the tax saving, until it pays the $50."
+    ],
+    [
+     "Does paying the bill change EBITDA?",
+     "No. The cost was counted in EBITDA in month one. The payment moves only cash and the payable."
+    ],
+    [
+     "What if the $50 bought inventory instead?",
+     "No expense at first: inventory +$50 and payables +$50, with no cash effect. Paying reduces cash and payables. The expense appears only when the inventory is sold."
+    ],
+    [
+     "What happens to working capital when the bill is paid?",
+     "Cash is excluded from working capital in analysis, so paying a payable raises net working capital by $50 and uses cash."
+    ],
+    [
+     "A company suddenly takes 90 days to pay instead of 45. What do you think?",
+     "Cash flow jumps once. Check whether suppliers agreed, or whether the company is short of cash, and don't assume the boost repeats."
+    ],
+    [
+     "If yearly cost of goods sold is $365 and payables are $50, how many days payable?",
+     "$50 ÷ $365 × 365 = 50 days."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "The **lights** were on all of March. The bill says **$50**.",
+  "In March you write, **\"I owe the light company $50.\"** The cost belongs to March.",
+  "In April you **pay**. Your money goes down and your IOU disappears.",
+  "You don't count the lights twice."
+ ],
+ "deeper": [
+  {
+   "title": "Why suppliers are a source of cash",
+   "body": [
+    "A shop that buys $100 of goods a day and pays after 30 days always owes about **$3,000**.",
+    "If it can stretch to 40 days, it owes $4,000: an extra $1,000 of cash, once. To get another $1,000 it must stretch again."
+   ]
+  },
+  {
+   "title": "Discounts for paying early",
+   "body": [
+    "Terms of \"2/10, net 30\" mean 2% off if paid within 10 days, otherwise full price in 30.",
+    "Skipping the discount means paying 2% to keep money 20 more days. That is about 2 ÷ 98 = 2.04% per 20 days, or roughly **37% a year** in simple terms.",
+    "Unless borrowing costs even more, take the discount."
+   ]
+  },
+  {
+   "title": "Payables in a forecast",
+   "body": [
+    "Forecasts often set payables from days: cost of goods sold × days ÷ 365.",
+    "With costs of $730 and 45 days, payables are $90. If costs grow to $876 at the same 45 days, payables reach $108, adding **$18** to cash flow.",
+    "Growth raises payables, which partly funds the extra inventory and receivables."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "50*0.25",
+   12.5
+  ],
+  [
+   "50-12.5",
+   37.5
+  ],
+  [
+   "50-37.5",
+   12.5
+  ],
+  [
+   "12.5-50",
+   -37.5
+  ],
+  [
+   "100*30",
+   3000
+  ],
+  [
+   "100*40",
+   4000
+  ],
+  [
+   "2/98*100",
+   2.04
+  ],
+  [
+   "2/98*365/20*100",
+   37.24
+  ],
+  [
+   "730*45/365",
+   90
+  ],
+  [
+   "876*45/365",
+   108
+  ],
+  [
+   "108-90",
+   18
+  ],
+  [
+   "50/365*365",
+   50
+  ]
+ ]
+}

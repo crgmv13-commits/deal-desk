@@ -1,0 +1,680 @@
+{
+ "id": "ib-acc-010",
+ "title": "Paying a cash dividend",
+ "question": "A company pays a $10 cash dividend to shareholders. Walk me through the three statements. Does it change profit? What happens to equity value and enterprise value?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "A $10 dividend",
+    "sub": "Cash handed to the owners",
+    "tags": [
+     "$10 cash"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "A company pays a $10 cash dividend. Walk me through the three statements.",
+     "show": [
+      "kicker",
+      "heading",
+      "sub",
+      "tag1"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub",
+      "tag1"
+     ]
+    },
+    {
+     "say": "Does profit change? And what happens to equity value and enterprise value?"
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "compare",
+    "heading": "A cost or a payout?",
+    "cards": [
+     {
+      "id": "e",
+      "title": "Expense",
+      "big": "Lowers profit",
+      "sub": "Paid to run the business"
+     },
+     {
+      "id": "d",
+      "title": "Dividend",
+      "big": "No profit effect",
+      "sub": "Profit shared with owners"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A dividend is not a cost of running the business.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "It is a share of past profits, handed back to the owners.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "So it never appears on the income statement.",
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Statements",
+   "scene": {
+    "type": "table",
+    "heading": "Paying the dividend",
+    "rows": [
+     {
+      "id": "is",
+      "cells": [
+       "Net income",
+       "$0"
+      ]
+     },
+     {
+      "id": "cf",
+      "cells": [
+       "Financing cash flow",
+       "−$10"
+      ]
+     },
+     {
+      "id": "cash",
+      "cells": [
+       "Cash",
+       "−$10"
+      ]
+     },
+     {
+      "id": "re",
+      "cells": [
+       "Retained earnings",
+       "−$10"
+      ]
+     }
+    ],
+    "head": [
+     "Statement",
+     "Change"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Assets −$10 = Equity −$10 ✓"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Income statement: no change.",
+     "show": [
+      "is"
+     ],
+     "focus": [
+      "is"
+     ]
+    },
+    {
+     "say": "Cash flow statement: $10 goes out under financing activities.",
+     "show": [
+      "cf"
+     ],
+     "focus": [
+      "cf"
+     ]
+    },
+    {
+     "say": "Balance sheet: cash falls $10.",
+     "show": [
+      "cash"
+     ],
+     "focus": [
+      "cash"
+     ]
+    },
+    {
+     "say": "Retained earnings fall $10, and both sides are down by the same amount.",
+     "show": [
+      "re",
+      "n"
+     ],
+     "focus": [
+      "re",
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Declare",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "person",
+      "label": "Board declares it",
+      "sub": "A liability: dividends payable"
+     },
+     {
+      "arrow": "a1",
+      "label": "weeks later"
+     },
+     {
+      "node": "b",
+      "icon": "money",
+      "label": "Cash is paid",
+      "sub": "The liability disappears"
+     }
+    ],
+    "heading": "Announced first, paid later"
+   },
+   "steps": [
+    {
+     "say": "In practice there are two dates. First the board declares the dividend.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Right then, retained earnings fall and a liability called dividends payable appears.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Later the cash is paid, and the liability goes away.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "table",
+    "heading": "Equity value and EV",
+    "rows": [
+     {
+      "id": "eq",
+      "cells": [
+       "Equity value",
+       "$500",
+       "$490"
+      ]
+     },
+     {
+      "id": "cash",
+      "cells": [
+       "Cash",
+       "$60",
+       "$50"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Debt",
+       "$100",
+       "$100"
+      ]
+     },
+     {
+      "id": "ev",
+      "cells": [
+       "Enterprise value",
+       "$540",
+       "$540"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Before",
+     "After"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now value. Say equity is worth $500, with $60 of cash and $100 of debt.",
+     "show": [
+      "eq",
+      "cash",
+      "d"
+     ],
+     "focus": [
+      "eq",
+      "cash",
+      "d"
+     ]
+    },
+    {
+     "say": "Paying $10 moves money to shareholders, so equity value falls to about $490.",
+     "show": [
+      "eq",
+      "cash"
+     ],
+     "focus": [
+      "eq",
+      "cash"
+     ]
+    },
+    {
+     "say": "Enterprise value is $490 plus $100 minus $50, which is still $540.",
+     "show": [
+      "ev"
+     ],
+     "focus": [
+      "ev"
+     ]
+    },
+    {
+     "say": "The business did not change. Only where the money sits did."
+    }
+   ]
+  },
+  {
+   "chapter": "Buyback",
+   "scene": {
+    "type": "compare",
+    "heading": "The other way to return $10",
+    "cards": [
+     {
+      "id": "d",
+      "title": "Dividend",
+      "big": "Same shares",
+      "sub": "Everyone gets cash"
+     },
+     {
+      "id": "b",
+      "title": "Buyback",
+      "big": "Fewer shares",
+      "sub": "Sellers get cash"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Both lower cash and equity by $10"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Interviewers often compare this with buying back shares.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "A dividend pays every shareholder, and the share count stays the same.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "A buyback pays only those who sell, and leaves fewer shares.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "On the statements, both lower cash and equity by $10, with no effect on profit.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Putting it on the income statement",
+      "Not an expense."
+     ],
+     [
+      "m2",
+      "Saying shareholders got richer",
+      "Price tends to drop."
+     ],
+     [
+      "m3",
+      "Calling it operating cash",
+      "It is financing."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, a dividend is not an expense.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, the share price tends to fall by about the dividend.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, under US rules, dividends paid are a financing cash flow.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Statements",
+      "No NI change; cash −$10; RE −$10."
+     ],
+     [
+      "a2",
+      "Value",
+      "Equity −$10, EV unchanged."
+     ],
+     [
+      "a3",
+      "Timing",
+      "Declaration creates a payable."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "It doesn't affect net income. Financing cash flow, cash and retained earnings are each down $10.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Equity value falls by about $10 and enterprise value is unchanged.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "If declared before payment, it sits as a liability in between.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Income statement:** no change. **Cash flow statement:** financing −$10. **Balance sheet:** cash −$10 and retained earnings −$10.",
+    "**Profit:** unchanged, since a dividend is a distribution to owners, not an expense.",
+    "**Value:** in the simple view, equity value falls by $10, while enterprise value stays the same because cash falls by $10 too."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "A useful way to think about it: the company is a wallet owned by its shareholders. Taking money out of the wallet and putting it in your own pocket does not make you richer, it only moves it. Profit is about what the business earns, not about where the money is kept.",
+    "Boards weigh a dividend against other uses of the cash, such as new projects, repaying debt or buying back shares.",
+    "Companies return money to owners in two main ways: dividends and share buybacks. Both send cash out without changing how the operations perform.",
+    "Investors still care, because a dividend signals what managers think the business can afford, and cutting one tends to be read badly."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Dividend",
+     "A distribution of cash (or sometimes shares) to shareholders."
+    ],
+    [
+     "Retained earnings",
+     "Accumulated profit not paid out."
+    ],
+    [
+     "Declaration date",
+     "When the board approves the dividend."
+    ],
+    [
+     "Ex-dividend date",
+     "From this date a buyer of the share no longer gets the upcoming dividend."
+    ],
+    [
+     "Payment date",
+     "When the cash is sent."
+    ],
+    [
+     "Payout ratio",
+     "Dividends divided by net income."
+    ],
+    [
+     "Dividend yield",
+     "Yearly dividend per share divided by share price."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Declare:** retained earnings −$10, dividends payable +$10.",
+    "2. **Pay:** cash −$10, payable −$10.",
+    "3. **Cash flow** shows the outflow in financing on the payment date.",
+    "4. **No tax deduction** for the company: dividends aren't deductible in the US.",
+    "5. **Value:** equity falls, cash falls, operations unaffected."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "| | Declare | Pay | Total |",
+    "| Cash | $0 | −$10 | −$10 |",
+    "| Dividends payable | +$10 | −$10 | $0 |",
+    "| Retained earnings | −$10 | $0 | −$10 |",
+    "| Net income | $0 | $0 | $0 |",
+    "With net income of $50, a $10 dividend is a payout ratio of 20%."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Subtracting dividends to reach net income.**",
+    "- **Forgetting the declaration liability** when the dates straddle a period end.",
+    "- **Saying a dividend lowers enterprise value.**",
+    "- **Confusing dividends with interest.** Interest is an expense; dividends aren't."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Short and clean.",
+    "\"A dividend doesn't touch the income statement. It's a $10 financing outflow, so cash and retained earnings both drop $10. Equity value should fall by about that amount, while enterprise value is unchanged.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Where would you look to see what a company paid in dividends?",
+     "In the financing section of the cash flow statement, and in the statement of shareholders' equity, which shows how retained earnings changed."
+    ],
+    [
+     "Can a profitable company be unable to pay a dividend?",
+     "Yes. Profit is not cash. If cash is tied up in receivables, inventory or new equipment, there may be nothing spare to pay out."
+    ],
+    [
+     "Why might a company choose a buyback over a dividend?",
+     "A buyback is more flexible, since investors do not expect it every quarter, and holders choose whether to sell. Tax treatment can differ too."
+    ],
+    [
+     "Does a dividend change working capital?",
+     "A declared but unpaid dividend is a current liability on the books, but analysts usually treat it as financing and leave it out of operating working capital."
+    ],
+    [
+     "The dividend is $2 a share and the price is $50. What is the yield, if paid yearly?",
+     "$2 ÷ $50 = 4%."
+    ],
+    [
+     "What if the company borrows to pay it?",
+     "Debt +$10, cash unchanged overall, retained earnings −$10. Equity value falls, debt rises, enterprise value is unchanged in the basic view."
+    ],
+    [
+     "What is a stock dividend?",
+     "Extra shares given to holders. No cash moves and total equity is unchanged; amounts shift between equity accounts and each share is worth less."
+    ],
+    [
+     "Can a company pay a dividend with negative retained earnings?",
+     "It depends on the law where it is incorporated and on lenders' rules; some allow it from other equity. I'd check rather than assume."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Your **lemonade stand** has $30 in the tin. You and your partner **take $10 home**.",
+  "The stand didn't **lose** money selling lemonade. You just **moved** some out.",
+  "The tin has $10 less, and the stand is worth $10 less.",
+  "But the stand makes lemonade just as well."
+ ],
+ "deeper": [
+  {
+   "title": "Why the price falls on the ex-date",
+   "body": [
+    "A share at $50 that is about to pay $1 includes the right to that $1.",
+    "Once a new buyer no longer gets it, the share should be worth about **$49**, all else equal. Market moves and taxes can blur this."
+   ]
+  },
+  {
+   "title": "Dividend versus buyback",
+   "body": [
+    "Company: 100 shares at $10, earning $50, with $100 spare cash.",
+    "A $1 dividend: price about $9 plus $1 cash in hand; EPS stays $0.50.",
+    "A buyback of 10 shares at $10: 90 shares, EPS **$0.56** (ignoring lost interest), price about $10. Same total wealth, different per-share figures."
+   ]
+  },
+  {
+   "title": "Dividend recapitalization",
+   "body": [
+    "A buyout owner has a company borrow $200 and pay it out.",
+    "Cash is unchanged on net, debt is up $200, equity down $200. The sponsor has money back sooner, raising IRR, while the company is riskier."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "500+100-60",
+   540
+  ],
+  [
+   "490+100-50",
+   540
+  ],
+  [
+   "10/50*100",
+   20
+  ],
+  [
+   "2/50*100",
+   4
+  ],
+  [
+   "50-1",
+   49
+  ],
+  [
+   "50/100",
+   0.5
+  ],
+  [
+   "50/90",
+   0.56
+  ],
+  [
+   "100-10",
+   90
+  ]
+ ]
+}

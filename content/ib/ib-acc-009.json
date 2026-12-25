@@ -1,0 +1,715 @@
+{
+ "id": "ib-acc-009",
+ "title": "Issuing new shares",
+ "question": "A company sells $100 of new shares for cash. Walk me through the three statements. Is this free money? What happens to earnings per share if the company earns $50 and had 50 shares, and the new shares are sold at $10 each?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Sell new shares",
+    "sub": "Cash in, ownership shared",
+    "tags": [
+     "Raise $100",
+     "$10 a share"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "A company sells $100 of new shares for cash. Walk me through the statements.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1"
+     ]
+    },
+    {
+     "say": "Is this free money? Shares sell at $10 each.",
+     "show": [
+      "sub",
+      "tag2"
+     ],
+     "focus": [
+      "sub",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Statements",
+   "scene": {
+    "type": "table",
+    "heading": "Issuing $100 of stock",
+    "rows": [
+     {
+      "id": "is",
+      "cells": [
+       "Net income",
+       "$0"
+      ]
+     },
+     {
+      "id": "cf",
+      "cells": [
+       "Financing cash flow",
+       "+$100"
+      ]
+     },
+     {
+      "id": "cash",
+      "cells": [
+       "Cash",
+       "+$100"
+      ]
+     },
+     {
+      "id": "eq",
+      "cells": [
+       "Common stock + extra paid-in",
+       "+$100"
+      ]
+     }
+    ],
+    "head": [
+     "Statement",
+     "Change"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Assets +$100 = Equity +$100 ✓"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Income statement: nothing. Selling your own shares is never revenue.",
+     "show": [
+      "is"
+     ],
+     "focus": [
+      "is"
+     ]
+    },
+    {
+     "say": "Cash flow statement: $100 comes in under financing activities.",
+     "show": [
+      "cf"
+     ],
+     "focus": [
+      "cf"
+     ]
+    },
+    {
+     "say": "Balance sheet: cash up $100.",
+     "show": [
+      "cash"
+     ],
+     "focus": [
+      "cash"
+     ]
+    },
+    {
+     "say": "And equity up $100, split between a small par value and additional paid-in capital.",
+     "show": [
+      "eq"
+     ],
+     "focus": [
+      "eq"
+     ]
+    },
+    {
+     "say": "Both sides are up $100.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Not free",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "person",
+      "label": "Before: 50 shares",
+      "sub": "Old owners have it all"
+     },
+     {
+      "arrow": "a1",
+      "label": "sell 10 more"
+     },
+     {
+      "node": "b",
+      "icon": "building",
+      "label": "After: 60 shares",
+      "sub": "Old owners hold 5 of every 6"
+     }
+    ],
+    "heading": "Owners share the pie"
+   },
+   "steps": [
+    {
+     "say": "Cash is not free, because the new buyers now own part of the company.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At $10 each, raising $100 means 10 new shares.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "The old owners go from owning everything to five sixths.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "EPS",
+   "scene": {
+    "type": "table",
+    "heading": "Earnings per share",
+    "rows": [
+     {
+      "id": "ni",
+      "cells": [
+       "Net income",
+       "$50",
+       "$50"
+      ]
+     },
+     {
+      "id": "sh",
+      "cells": [
+       "Shares",
+       "50",
+       "60"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Earnings per share",
+       "$1.00",
+       "$0.83"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Before",
+     "After"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Cash earning 5% adds $3.75 after tax: $0.90"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Earnings are $50 on 50 shares, so $1 a share.",
+     "show": [
+      "ni",
+      "sh"
+     ],
+     "focus": [
+      "ni",
+      "sh"
+     ]
+    },
+    {
+     "say": "With 60 shares and no new profit, it drops to about 83 cents. This is dilution.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "If the cash earns 5% and tax is 25%, profit rises by $3.75, to about 90 cents a share.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "To break even, the new money must earn what the old shares earn on their price."
+    }
+   ]
+  },
+  {
+   "chapter": "Why do it",
+   "scene": {
+    "type": "points",
+    "heading": "Why companies still sell shares",
+    "items": [
+     [
+      "r1",
+      "To fund growth",
+      "When returns are high enough."
+     ],
+     [
+      "r2",
+      "To cut debt",
+      "Lower risk and interest."
+     ],
+     [
+      "r3",
+      "No required payments",
+      "Unlike debt."
+     ],
+     [
+      "r4",
+      "When the price is high",
+      "Fewer shares for the same cash."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "So why do it? To fund projects that earn more than the cost of equity.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "To pay down debt and lower risk.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Because shares never force a repayment.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "And a high share price means fewer shares given away for the same cash.",
+     "show": [
+      "r4"
+     ],
+     "focus": [
+      "r4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Break-even",
+   "scene": {
+    "type": "formula",
+    "heading": "What must the new cash earn?",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Old owners' yield: $1 EPS ÷ $10 price = 10%"
+     },
+     {
+      "id": "f2",
+      "text": "$100 × 10% = $10 more profit after tax"
+     },
+     {
+      "id": "f3",
+      "text": "EPS = $60 ÷ 60 = $1.00",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A follow-up you may hear: what must the new cash earn to leave earnings per share flat?"
+    },
+    {
+     "say": "Each share sold at $10 was entitled to $1 of profit, a yield of 10%.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "So the $100 must earn $10 after tax.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Then profit is $60 on 60 shares, still $1 each.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Booking it as revenue",
+      "It is financing."
+     ],
+     [
+      "m2",
+      "Saying equity is free",
+      "Owners expect a return."
+     ],
+     [
+      "m3",
+      "Forgetting dilution",
+      "Count the new shares."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, money from selling shares is not income.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, equity is not free. It is usually the costliest money.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, remember that the share count goes up.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Statements",
+      "Cash +$100, equity +$100."
+     ],
+     [
+      "a2",
+      "Cost",
+      "Owners are diluted."
+     ],
+     [
+      "a3",
+      "EPS",
+      "$1.00 to $0.83 before reinvesting."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "No income statement change. Financing cash flow is up $100, and so are cash and equity.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "It costs ownership: new shareholders share future profits.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Earnings per share fall from $1 to 83 cents unless the cash earns enough.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Income statement:** nothing. **Cash flow statement:** +$100 in financing. **Balance sheet:** cash +$100; common stock and additional paid-in capital +$100.",
+    "**Not free:** 10 new shares at $10 give new investors a claim on future profits. With no new earnings, EPS falls from **$1.00 to $0.83**. With the cash earning 5% (3.75% after tax), EPS is about **$0.90**, still diluted."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "It can feel as though issuing shares costs nothing, since no interest is paid and nothing has to be returned. The cost is real all the same: a permanent slice of every future profit now belongs to someone new.",
+    "Interviewers use this question to see whether you connect the statements to per-share results, which is what shareholders care about.",
+    "Companies have two main outside sources of money: borrowing and selling ownership. Debt has a fixed price and must be repaid. Equity has no required payment, but the new owners share the upside forever.",
+    "Because shareholders take more risk than lenders, they expect higher returns, so equity is generally the more expensive choice."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Common stock",
+     "Ownership shares; on the balance sheet, often a small par amount."
+    ],
+    [
+     "Additional paid-in capital",
+     "What investors paid above par."
+    ],
+    [
+     "Dilution",
+     "A smaller ownership share or lower per-share figure due to more shares."
+    ],
+    [
+     "Earnings per share",
+     "Net income divided by shares outstanding."
+    ],
+    [
+     "Cost of equity",
+     "The return shareholders expect."
+    ],
+    [
+     "Follow-on offering",
+     "A share sale by a company that is already public."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Cash received** increases assets.",
+    "2. **Equity accounts increase** by the same amount, net of issuance costs.",
+    "3. **Cash flow:** financing inflow.",
+    "4. **No profit** is created by a transaction with owners.",
+    "5. **Share count rises** by proceeds ÷ price.",
+    "6. **EPS changes** depend on what the money earns."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "| | No use of cash | Cash earns 5% | Repays 8% debt |",
+    "| Extra after-tax profit | $0 | $3.75 | $6.00 |",
+    "| Net income | $50 | $53.75 | $56.00 |",
+    "| Shares | 60 | 60 | 60 |",
+    "| EPS | $0.83 | $0.90 | $0.93 |",
+    "Even repaying 8% debt leaves EPS below $1, because the shares were sold at a price of 10 times earnings, a 10% earnings yield."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Showing a gain on the income statement.**",
+    "- **Charging issuance fees to expense.** Costs of selling shares are normally deducted from equity.",
+    "- **Ignoring the share count** when asked about per-share values."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Three statements, then the catch.",
+    "\"Nothing on the income statement. Cash up $100 through financing, and equity up $100. The catch is dilution: 10 new shares mean EPS falls unless the money earns at least the earnings yield at which we sold, which here is 10% after tax.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What happens if the company uses the $100 to repay debt instead?",
+     "Debt and cash net off, equity is up $100 and future interest falls. The company is less risky, but earnings per share depend on whether the interest saved, after tax, beats the dilution."
+    ],
+    [
+     "How do stock options differ from this sale?",
+     "Options give the right to buy shares later at a set price. They add to the diluted share count before any cash arrives."
+    ],
+    [
+     "Why is equity usually more expensive than debt?",
+     "Shareholders are paid last and have no guaranteed return, so they demand more. Interest is also often tax-deductible."
+    ],
+    [
+     "What after-tax return keeps EPS flat?",
+     "The old earnings yield: $1 ÷ $10 = 10%. $100 × 10% = $10 of extra profit, and $60 ÷ 60 = $1.00."
+    ],
+    [
+     "How does issuing shares affect enterprise value?",
+     "In the basic view it doesn't: equity value and cash both rise $100."
+    ],
+    [
+     "Does a share sale usually move the price?",
+     "Often the price falls on the announcement, partly because investors wonder whether managers think the shares are expensive. It depends on the use of the money."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You and a friend own a **lemonade stand** split into **5 slices**. You sell **1 new slice** for $10.",
+  "The stand now has **$10 more cash**. But there are **6 slices**.",
+  "Each slice gets a **smaller share** of the profit, unless the $10 helps sell much more lemonade."
+ ],
+ "deeper": [
+  {
+   "title": "Pre-money and post-money",
+   "body": [
+    "With 50 shares at $10, the company was worth $500 before the sale (**pre-money**).",
+    "Add $100 of cash and it is worth $600 (**post-money**) across 60 shares: still $10 each.",
+    "Issuing at a fair price doesn't by itself hurt the value of each share. Selling below fair value does."
+   ]
+  },
+  {
+   "title": "Selling at a discount",
+   "body": [
+    "Offer the 10 shares at $8 and you raise only $80. To raise $100 you need 12.5 shares.",
+    "Value per share: ($500 + $100) ÷ 62.5 = **$9.60**. Old holders lose $0.40 a share to the new ones.",
+    "A rights offer, which lets existing holders buy at the discount, protects them."
+   ]
+  },
+  {
+   "title": "Book value per share",
+   "body": [
+    "If book equity was $200 on 50 shares, book value per share was $4.",
+    "Selling 10 shares at $10 adds $100: $300 ÷ 60 = **$5**. Book value per share rose even as EPS fell.",
+    "Different measures can move in opposite directions, so say which one you mean."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100/10",
+   10
+  ],
+  [
+   "50+10",
+   60
+  ],
+  [
+   "50/60",
+   0.83
+  ],
+  [
+   "100*0.05*0.75",
+   3.75
+  ],
+  [
+   "53.75/60",
+   0.9
+  ],
+  [
+   "100*0.08*0.75",
+   6
+  ],
+  [
+   "56/60",
+   0.93
+  ],
+  [
+   "100*0.10",
+   10
+  ],
+  [
+   "60/60",
+   1
+  ],
+  [
+   "50*10",
+   500
+  ],
+  [
+   "600/60",
+   10
+  ],
+  [
+   "8*10",
+   80
+  ],
+  [
+   "100/8",
+   12.5
+  ],
+  [
+   "600/62.5",
+   9.6
+  ],
+  [
+   "200/50",
+   4
+  ],
+  [
+   "300/60",
+   5
+  ]
+ ]
+}

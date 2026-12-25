@@ -1,0 +1,754 @@
+{
+ "id": "ib-fin-008",
+ "title": "Doubling money: quick shortcuts",
+ "question": "Without a calculator: how long does it take to double your money at 8% a year? And if a fund doubles your money in three years, roughly what is the IRR? How accurate are your shortcuts?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "No calculator",
+    "sub": "Doubling money in your head",
+    "tags": [
+     "8% a year",
+     "3 years"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "No calculator. How long does it take to double your money at 8% a year?",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1"
+     ]
+    },
+    {
+     "say": "And if money doubles in three years, roughly what is the yearly return?",
+     "show": [
+      "sub",
+      "tag2"
+     ],
+     "focus": [
+      "sub",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Rule of 72",
+   "scene": {
+    "type": "formula",
+    "heading": "The rule of 72",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Years to double ≈ 72 ÷ rate"
+     },
+     {
+      "id": "f2",
+      "text": "72 ÷ 8 = 9 years",
+      "big": true
+     },
+     {
+      "id": "f3",
+      "text": "Rate ≈ 72 ÷ years"
+     },
+     {
+      "id": "f4",
+      "text": "72 ÷ 3 = 24%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The shortcut is called the rule of 72. Divide 72 by the yearly rate to get the years to double.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "At 8%, that is 72 divided by 8, or about 9 years.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "It works backward too. Divide 72 by the years to get the rate.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "Doubling in three years means about 24% a year.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    },
+    {
+     "say": "Use the rate as a whole number. For 8%, divide by 8, not by 0.08."
+    }
+   ]
+  },
+  {
+   "chapter": "Check",
+   "scene": {
+    "type": "table",
+    "heading": "Shortcut versus exact",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "4%",
+       "18.0 years",
+       "17.7 years"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "8%",
+       "9.0 years",
+       "9.0 years"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "12%",
+       "6.0 years",
+       "6.1 years"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "24%",
+       "3.0 years",
+       "3.2 years"
+      ]
+     }
+    ],
+    "head": [
+     "Rate",
+     "Rule of 72",
+     "Exact"
+    ]
+   },
+   "steps": [
+    {
+     "say": "How good is it? At 4%, it says 18 years. The exact answer is about 17.7.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Near 8% it is almost perfect.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "At 12% it is still very close.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "At high rates it drifts. At 24%, the true time is about 3.2 years, not 3.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "So for doubling in three years, the real return is nearer 26% than 24%."
+    }
+   ]
+  },
+  {
+   "chapter": "Bigger",
+   "scene": {
+    "type": "table",
+    "heading": "Beyond doubling",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "2×",
+       "72 ÷ rate",
+       "about 7 years"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "3×",
+       "114 ÷ rate",
+       "about 11 years"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "4×",
+       "144 ÷ rate",
+       "about 14 years"
+      ]
+     }
+    ],
+    "head": [
+     "Multiple",
+     "Shortcut",
+     "At 10% a year"
+    ]
+   },
+   "steps": [
+    {
+     "say": "There are cousins of the rule. For doubling, use 72.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "For tripling, use 114.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "For four times your money, use 144, which is just two doublings.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "At 10% a year, that means about 7, 11 and 14 years."
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "stairs",
+    "heading": "Doubling stacks up at 9% a year",
+    "steps": [
+     {
+      "id": "s0",
+      "label": "Year 0",
+      "value": "$100"
+     },
+     {
+      "id": "s1",
+      "label": "Year 8",
+      "value": "$200"
+     },
+     {
+      "id": "s2",
+      "label": "Year 16",
+      "value": "$400"
+     },
+     {
+      "id": "s3",
+      "label": "Year 24",
+      "value": "$800"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The reason this matters is compounding. At 9%, money doubles about every 8 years.",
+     "show": [
+      "s0"
+     ],
+     "focus": [
+      "s0"
+     ]
+    },
+    {
+     "say": "$100 becomes $200 after 8 years.",
+     "show": [
+      "s1"
+     ],
+     "focus": [
+      "s1"
+     ]
+    },
+    {
+     "say": "$400 after 16 years.",
+     "show": [
+      "s2"
+     ],
+     "focus": [
+      "s2"
+     ]
+    },
+    {
+     "say": "And about $800 after 24 years. Each doubling is bigger than all the growth before it.",
+     "show": [
+      "s3"
+     ],
+     "focus": [
+      "s3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Fund",
+   "scene": {
+    "type": "formula",
+    "heading": "Using it in a buyout",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Fund puts in $400M"
+     },
+     {
+      "id": "f2",
+      "text": "Gets back $1,000M in 5 years = 2.5×"
+     },
+     {
+      "id": "f3",
+      "text": "IRR about 20%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is how it comes up in practice. A fund puts in $400 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Five years later it gets back $1,000 million, which is 2.5 times.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "From memory, 2.5 times in five years is about 20% a year.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "Say it in one breath, then offer to check it precisely."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Dividing by the decimal",
+      "Use 8, not 0.08."
+     ],
+     [
+      "m2",
+      "Treating it as exact",
+      "Say 'about'."
+     ],
+     [
+      "m3",
+      "Using 100% divided by years",
+      "That ignores compounding."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, divide by the rate as a whole number.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, it is an estimate. Say about, not exactly.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, doubling in three years is not 33% a year. Gains earn gains.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Rule",
+      "72 ÷ rate = years."
+     ],
+     [
+      "a2",
+      "Answer",
+      "About 9 years at 8%."
+     ],
+     [
+      "a3",
+      "IRR",
+      "Doubling in 3 years: about 26%."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I use the rule of 72: divide 72 by the rate to get the doubling time.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "At 8%, money doubles in about nine years.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Doubling in three years is about 24% by the rule, and really about 26%.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Rule of 72:** years to double ≈ 72 ÷ annual rate (in percent). At 8%: **about 9 years** (exact: 9.01).",
+    "**Doubling in three years:** the rule gives 72 ÷ 3 = 24%; the exact IRR is **about 26%**, because the rule loses accuracy at high rates.",
+    "**Accuracy:** very good between roughly 4% and 12%; weaker well outside that."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Picture a buyout discussion where someone says a fund hopes to turn $300 million into $900 million. You can reply at once that this is tripling, so the yearly return depends on how long it takes: high if it happens in four years, much more ordinary if it takes eight.",
+    "An interviewer is not testing your memory alone. They want to see that you can sanity check a number on the spot, and that you know where the shortcut starts to fail. Admitting that it is approximate sounds more expert than pretending it is exact.",
+    "The same trick helps with inflation, debt that compounds, and company growth: anything that grows at a steady percentage doubles on the same clock.",
+    "Bankers and investors estimate returns constantly: in a meeting, a buyout question or a quick screen. A shortcut lets you sense whether a number is plausible before anyone opens a spreadsheet.",
+    "The rule also teaches the shape of compounding. Growth is not a straight line: each doubling takes the same time but adds twice as much money."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Compounding",
+     "Earning returns on past returns."
+    ],
+    [
+     "IRR",
+     "Internal rate of return: the yearly compound return."
+    ],
+    [
+     "Money multiple",
+     "Money returned divided by money invested."
+    ],
+    [
+     "Rule of 72",
+     "An estimate: 72 ÷ rate = years to double."
+    ],
+    [
+     "Rule of 114",
+     "The same idea for tripling."
+    ],
+    [
+     "Estimate",
+     "A close answer, stated as approximate."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Identify what you know:** rate or time.",
+    "2. **Divide 72 by it** to get the other.",
+    "3. **Correct at high rates:** above about 12%, the real rate to double in a given time is higher than the rule says.",
+    "4. **For 3×, use 114;** for 4×, 144.",
+    "5. **Sanity check** by multiplying: at 26%, 1.26 × 1.26 × 1.26 is about 2.0.",
+    "6. **Say 'about'** and offer to compute precisely."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "| Multiple and time | Rough IRR | Exact IRR |",
+    "| 2× in 3 years | 24% | 26.0% |",
+    "| 2× in 5 years | 14.4% | 14.9% |",
+    "| 3× in 5 years | 23% | 24.6% |",
+    "| 4× in 6 years | 24% | 26.0% |",
+    "The rough figures use 72, 114 and 144 divided by the years."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Saying 100% in 3 years is 33% a year.**",
+    "- **Using the rule for a multiple it isn't for,** such as 72 for tripling.",
+    "- **Quoting decimals** from an estimate.",
+    "- **Forgetting that interim cash changes the IRR.** The shortcut assumes one payment at the end."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Name the rule, give the answer, admit the error.",
+    "\"By the rule of 72, at 8% money doubles in about 9 years. Going the other way, doubling in 3 years suggests 24%, though the rule understates at high rates; it's really about 26%.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Tripling in four years or in eight: what are the rough IRRs?",
+     "114 ÷ 4 is about 29% and 114 ÷ 8 is about 14%. The exact figures are about 32% and 15%, a reminder that the shortcut loosens at high rates."
+    ],
+    [
+     "A company grows sales 18% a year. How long to double?",
+     "72 ÷ 18 = about 4 years. The exact figure is about 4.2."
+    ],
+    [
+     "Debt at 12% that pays no cash interest: when does the balance double?",
+     "About 72 ÷ 12 = 6 years, which is why lenders and borrowers watch compounding interest closely."
+    ],
+    [
+     "Why 72?",
+     "The exact doubling time is the natural log of 2 (about 0.693) divided by the log of one plus the rate. Adjusted for typical rates, 72 is close and divides neatly by many numbers."
+    ],
+    [
+     "A fund turns $100 into $250 in five years. IRR?",
+     "Between 2× (about 15%) and 3× (about 25%) over five years: about 20%. The exact figure is 20.1%."
+    ],
+    [
+     "Inflation runs at 3%. When do prices double?",
+     "72 ÷ 3 = about 24 years."
+    ],
+    [
+     "How long to halve purchasing power at 6% inflation?",
+     "About 72 ÷ 6 = 12 years."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Put **$1** in a magic jar that grows **8 cents on each dollar** every year.",
+  "Count to **9 years**, and you'll have about **$2**.",
+  "Wait **9 more**, and you'll have about **$4**.",
+  "Easy trick: **72 divided by 8 is 9**."
+ ],
+ "deeper": [
+  {
+   "title": "Where the number comes from",
+   "body": [
+    "Doubling means (1 + r) multiplied by itself n times equals 2. So n = ln 2 ÷ ln(1 + r).",
+    "ln 2 is about 0.693. For small r, ln(1 + r) is close to r, giving n ≈ 69.3 ÷ rate%. At everyday rates ln(1 + r) is a bit smaller than r, which raises the number toward 72.",
+    "That's why 69 works for tiny rates and 72 around 8%."
+   ]
+  },
+  {
+   "title": "Working backward in a buyout",
+   "body": [
+    "A fund wants 25% a year over five years. What multiple is that?",
+    "1.25 multiplied by itself five times is about **3.05×**. So a $400M equity check needs about $1,221M back.",
+    "Quick check: 114 ÷ 25 = 4.6 years to triple, so just over 3× in five years makes sense."
+   ]
+  },
+  {
+   "title": "Doubling with cash along the way",
+   "body": [
+    "If an investment pays cash yearly, the multiple and IRR separate.",
+    "$100 that pays $26 a year for three years and returns the $100 at the end gives back $178: only 1.78×, but the IRR is exactly **26%**.",
+    "The same IRR can mean very different multiples. Quote both."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "72/8",
+   9
+  ],
+  [
+   "72/3",
+   24
+  ],
+  [
+   "2**(1/3)*100-100",
+   25.99
+  ],
+  [
+   "72/4",
+   18
+  ],
+  [
+   "72/12",
+   6
+  ],
+  [
+   "114/10",
+   11.4
+  ],
+  [
+   "144/10",
+   14.4
+  ],
+  [
+   "1.26**3",
+   2.0
+  ],
+  [
+   "72/5",
+   14.4
+  ],
+  [
+   "2**0.2*100-100",
+   14.87
+  ],
+  [
+   "114/5",
+   22.8
+  ],
+  [
+   "3**0.2*100-100",
+   24.57
+  ],
+  [
+   "144/6",
+   24
+  ],
+  [
+   "4**(1/6)*100-100",
+   25.99
+  ],
+  [
+   "2.5**0.2*100-100",
+   20.11
+  ],
+  [
+   "3**(1/4)*100-100",
+   31.61
+  ],
+  [
+   "3**(1/8)*100-100",
+   14.72
+  ],
+  [
+   "72/6",
+   12
+  ],
+  [
+   "72/3",
+   24
+  ],
+  [
+   "1.25**5",
+   3.05
+  ],
+  [
+   "400*1.25**5",
+   1220.7
+  ],
+  [
+   "114/25",
+   4.56
+  ],
+  [
+   "100+3*26",
+   178
+  ],
+  [
+   "26/1.26+26/1.26**2+126/1.26**3",
+   100
+  ]
+ ]
+}
