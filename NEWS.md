@@ -38,7 +38,7 @@ First look for words the voice may stumble on (names, currencies, abbreviations)
     node tools/validate.mjs
     node tests/lessons.mjs --shots /tmp/news-shots <new ids>
     node tests/smoke.mjs
-Look at the screenshots and fix anything unclear. Then commit only the news files (use the git identity already set up, never a personal one, and your session's usual attribution lines), `git pull --rebase`, and `git push origin main`. Never force-push.
+Look at the screenshots and fix anything unclear. Then commit only the news files (set the generic git identity from `CLAUDE.md` first, and add your session's usual attribution lines), `git pull --rebase`, and `git push origin main`. Never force-push.
 
 Confirm the site updated: `gh api "repos/{owner}/{repo}/actions/runs?head_sha=$(git rev-parse HEAD)"` should show "pages build and deployment" with conclusion success.
 

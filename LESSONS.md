@@ -28,7 +28,7 @@ Write lessons with the helpers in `tools/author.py` (it saves the JSON and updat
 2. `node tools/sentences.mjs <files>`: check the spoken form; add reading rules to `toNarration` in `js/text.js` if something will sound wrong (then `node tools/stamp.mjs`).
 3. `python3 tools/narrate.py` (first `pip install -q -r tools/requirements-tts.txt`; install ffmpeg with apt-get if missing).
 4. `node tools/validate.mjs`, `node tests/lessons.mjs --shots /tmp/ib-shots <ids>` (look at the screenshots and fix anything unclear), `node tests/smoke.mjs`.
-5. Commit (git identity already set up; your session's usual attribution lines), `git pull --rebase`, `git push origin main` (never force). Check `gh api "repos/{owner}/{repo}/actions/runs?head_sha=$(git rev-parse HEAD)"` shows success.
+5. Commit (set the generic git identity from `CLAUDE.md` first; your session's usual attribution lines), `git pull --rebase`, `git push origin main` (never force). Check `gh api "repos/{owner}/{repo}/actions/runs?head_sha=$(git rev-parse HEAD)"` shows success.
 6. Mark the built numbers below with [x] and update the counts in `PROGRESS.md`, in the same commit or the next.
 
 ## Pace
