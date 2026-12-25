@@ -1,0 +1,640 @@
+{
+ "id": "ib-ev-002",
+ "title": "From equity value to enterprise value",
+ "question": "A company's shares trade at $20 and it has 50 million diluted shares. It has $300 million of debt, $50 million of preferred stock, a $40 million noncontrolling interest and $150 million of cash. Walk me from equity value to enterprise value, and explain each step.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Build the bridge",
+    "sub": "From equity value to enterprise value",
+    "tags": [
+     "$20 a share",
+     "50M shares"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Shares trade at $20, and there are 50 million diluted shares.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "Add debt, preferred stock, a noncontrolling interest and cash. Walk me to enterprise value.",
+     "show": [
+      "sub"
+     ],
+     "focus": [
+      "sub"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Start",
+   "scene": {
+    "type": "formula",
+    "heading": "Step one: equity value",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Share price × diluted shares",
+      "muted": true
+     },
+     {
+      "id": "f2",
+      "text": "$20 × 50 million"
+     },
+     {
+      "id": "f3",
+      "text": "Equity value = $1,000M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Start with equity value: share price times diluted shares.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "$20 times 50 million shares.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "That is $1,000 million. Diluted means we count shares that options and similar rights could create.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The bridge",
+   "scene": {
+    "type": "table",
+    "heading": "The bridge, in millions",
+    "rows": [
+     {
+      "id": "e",
+      "cells": [
+       "Equity value",
+       "$1,000"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "+ Debt",
+       "$300"
+      ]
+     },
+     {
+      "id": "p",
+      "cells": [
+       "+ Preferred stock",
+       "$50"
+      ]
+     },
+     {
+      "id": "n",
+      "cells": [
+       "+ Noncontrolling int.",
+       "$40"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "− Cash",
+       "−$150"
+      ]
+     },
+     {
+      "id": "ev",
+      "cells": [
+       "Enterprise value",
+       "$1,240"
+      ]
+     }
+    ],
+    "head": [
+     "Step",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Begin with $1,000 million of equity.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "Add $300 million of debt. Lenders also have a claim on the business.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Add $50 million of preferred stock. It ranks ahead of common shares.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "Add the $40 million noncontrolling interest, the slice of subsidiaries that others own.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "Subtract $150 million of cash. It is not part of operations, and it offsets debt.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Enterprise value is $1,240 million.",
+     "show": [
+      "ev"
+     ],
+     "focus": [
+      "ev"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "points",
+    "heading": "One test for every item",
+    "items": [
+     [
+      "r1",
+      "A claim on the business?",
+      "Then add it: debt, preferred, noncontrolling interest."
+     ],
+     [
+      "r2",
+      "A non-operating asset?",
+      "Then subtract it: spare cash, investments."
+     ],
+     [
+      "r3",
+      "Match the profit measure",
+      "EV and EBITDA must cover the same business."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "There is one test behind every line."
+    },
+    {
+     "say": "If someone other than common shareholders has a claim on the business, add it.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "If the company holds something that is not part of operations, subtract it.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And keep it consistent with profit. What is inside EBITDA should be inside enterprise value.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Check it",
+   "scene": {
+    "type": "formula",
+    "heading": "Turn it into a multiple",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Example EBITDA: $155M",
+      "muted": true
+     },
+     {
+      "id": "f2",
+      "text": "EV ÷ EBITDA = $1,240M ÷ $155M"
+     },
+     {
+      "id": "f3",
+      "text": "= 8.0 times",
+      "big": true
+     },
+     {
+      "id": "f4",
+      "text": "Leave out cash: 9.0 times",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why bother? Because this number goes into valuation multiples.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Say EBITDA is $155 million. Divide enterprise value of $1,240 million by it.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "The company trades at 8 times EBITDA. You can compare that with similar companies.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "Forget to subtract cash, and you would get $1,390 million, about 9 times. That would mislead you.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Using basic shares",
+      "Use diluted shares."
+     ],
+     [
+      "m2",
+      "Subtracting debt instead of adding",
+      "Claims are added."
+     ],
+     [
+      "m3",
+      "Forgetting preferred and noncontrolling",
+      "They are claims too."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, use diluted shares, not just the shares already issued.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, going from equity to enterprise value, debt is added.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, do not leave out preferred stock or the noncontrolling interest.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Equity",
+      "$20 × 50M = $1,000M."
+     ],
+     [
+      "a2",
+      "Bridge",
+      "Plus 300, 50 and 40; minus 150."
+     ],
+     [
+      "a3",
+      "Result",
+      "EV = $1,240M."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Equity value is $20 times 50 million, or $1,000 million.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Add debt, preferred and the noncontrolling interest, and subtract cash.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "That gives an enterprise value of $1,240 million.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Equity value** = $20 × 50 million = **$1,000 million**.",
+    "**Enterprise value** = $1,000 + $300 debt + $50 preferred + $40 noncontrolling interest − $150 cash = **$1,240 million**.",
+    "Debt, preferred stock and noncontrolling interest are other parties' claims on the business, so they are added. Cash is a non-operating asset that could pay down those claims, so it is subtracted."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Share prices tell you what one slice of a company costs. To judge the whole business you must count everyone else who has money in it, and set aside anything the company holds that isn't part of the business.",
+    "The bridge turns the price of the shares into the value of the whole operating business. It is one of the most used calculations in banking, because valuation multiples such as EV/EBITDA depend on it.",
+    "Don't memorize a list. Apply the test: who has a claim, and which assets sit outside operations?"
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Diluted shares",
+     "Shares outstanding plus those that options, restricted units and convertibles could add."
+    ],
+    [
+     "Debt",
+     "Borrowings, short and long term."
+    ],
+    [
+     "Preferred stock",
+     "Shares that get paid before common shares, often with a fixed dividend."
+    ],
+    [
+     "Noncontrolling interest",
+     "The part of a consolidated subsidiary owned by others."
+    ],
+    [
+     "Consolidation",
+     "Including 100% of a controlled subsidiary's results in the parent's statements."
+    ],
+    [
+     "Cash and equivalents",
+     "Cash and very short-term, safe investments."
+    ],
+    [
+     "EBITDA",
+     "Earnings before interest, taxes, depreciation and amortization."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Price × diluted shares** gives equity value.",
+    "2. **Add debt:** a buyer must repay or take on it.",
+    "3. **Add preferred stock:** it comes before common shareholders.",
+    "4. **Add noncontrolling interest:** the parent's statements include 100% of the subsidiary's EBITDA, so EV should include 100% of its value too.",
+    "5. **Subtract cash:** it could repay debt, and it doesn't produce operating profit.",
+    "6. **Sanity check:** EV = equity + net claims. Here, $1,000 + $390 − $150 = $1,240."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "All figures are examples, in millions.",
+    "| Item | Amount | Running total |",
+    "| Equity value | $1,000 | $1,000 |",
+    "| Debt | +$300 | $1,300 |",
+    "| Preferred stock | +$50 | $1,350 |",
+    "| Noncontrolling interest | +$40 | $1,390 |",
+    "| Cash | −$150 | $1,240 |",
+    "If EBITDA is $155 million, then EV/EBITDA = $1,240 ÷ $155 = **8.0 times**."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using book equity** instead of market value for a public company.",
+    "- **Using basic shares.**",
+    "- **Netting cash into equity value first and then subtracting it again.**",
+    "- **Applying EV to net income.** EV pairs with measures before interest."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Say the formula, then the reason.",
+    "\"I start with equity value, $20 times 50 million diluted shares, or $1 billion. I add $300 million of debt, $50 million of preferred and the $40 million noncontrolling interest, because those holders also have claims, and subtract $150 million of cash. Enterprise value is $1.24 billion.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Why is the noncontrolling interest not already inside equity value?",
+     "Equity value is built from the parent's share price, so it reflects only what the parent's shareholders own, including their 80% of a subsidiary. The outside owners' 20% is not in it, yet 100% of the subsidiary's EBITDA is reported, so their slice has to be added."
+    ],
+    [
+     "Where do you find the debt figure, and which value do you use?",
+     "In the balance sheet and its notes. Book value is usually fine when the debt trades near face value. For distressed debt, use market value."
+    ],
+    [
+     "The company owns 30% of another business. What do you do?",
+     "That stake's earnings are not part of EBITDA, so subtract the value of the stake as a non-operating asset. It works the opposite way to a noncontrolling interest."
+    ],
+    [
+     "Is all cash subtracted?",
+     "Strictly, only excess cash. Some is needed to run the business, and some may be restricted or costly to bring home. In practice many analysts subtract all of it unless there is a clear reason not to."
+    ],
+    [
+     "If the share price rises to $22, what is the new enterprise value?",
+     "Equity becomes $22 × 50 = $1,100 million and EV $1,340 million, assuming the share count and other items stay the same. In reality a higher price can slightly raise the diluted share count."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You want to know what a **whole lemonade stand** is worth.",
+  "Your shares of it are worth $100. But the stand also **owes money** to Grandma, $30. Someone buying the whole thing has to deal with that, so add it: $130.",
+  "The stand also has **$15 in its cash tin**, which the buyer gets. So subtract it: **$115**.",
+  "$100 was your part. $115 is the whole working stand."
+ ],
+ "deeper": [
+  {
+   "title": "Why noncontrolling interest is added",
+   "body": [
+    "If a parent owns 80% of a subsidiary, it still reports **100%** of that subsidiary's revenue and EBITDA.",
+    "Its share price reflects only 80%. To compare EV with 100% of EBITDA, add the other 20%.",
+    "Say the subsidiary earns $50 of EBITDA and the parent's own business earns $100. Total reported EBITDA is $150. An EV that left out the outside 20% would make the company look cheaper than it is."
+   ]
+  },
+  {
+   "title": "Other debt-like items",
+   "body": [
+    "Beyond the basic list, analysts often add obligations that behave like debt, such as underfunded pensions and finance leases.",
+    "Treatment must match the profit measure. Under US GAAP, operating lease cost is already deducted before EBITDA, so operating lease liabilities are usually left out of EV when using EV/EBITDA."
+   ]
+  },
+  {
+   "title": "Running the bridge backward",
+   "body": [
+    "A DCF or a comparable-company multiple gives you enterprise value first.",
+    "Say comparable companies suggest 9 times EBITDA, and EBITDA is $155 million: EV = $1,395 million.",
+    "Equity = $1,395 − $300 − $50 − $40 + $150 = **$1,155 million**. Per share: $1,155 ÷ 50 = **$23.10**, compared with a market price of $20."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "20*50",
+   1000
+  ],
+  [
+   "1000+300+50+40-150",
+   1240
+  ],
+  [
+   "300+50+40",
+   390
+  ],
+  [
+   "1000+390-150",
+   1240
+  ],
+  [
+   "1240/155",
+   8
+  ],
+  [
+   "22*50",
+   1100
+  ],
+  [
+   "1100+390-150",
+   1340
+  ],
+  [
+   "100+30-15",
+   115
+  ],
+  [
+   "100+50",
+   150
+  ],
+  [
+   "9*155",
+   1395
+  ],
+  [
+   "1395-300-50-40+150",
+   1155
+  ],
+  [
+   "1155/50",
+   23.1
+  ]
+ ]
+}

@@ -1,0 +1,641 @@
+{
+ "id": "ib-acc-005",
+ "title": "Inventory written down",
+ "question": "Some of a company's inventory is worth $40 less than it cost, so it writes it down. Walk me through the three statements, using a 25% tax rate and assuming the write-down is deductible for tax right away. What would change if the tax deduction only came when the goods were sold?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "A $40 write-down",
+    "sub": "Inventory is worth less than it cost",
+    "tags": [
+     "$40",
+     "25% tax"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "Some inventory is now worth $40 less than it cost, so the company writes it down.",
+     "show": [
+      "kicker",
+      "heading",
+      "sub",
+      "tag1"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub",
+      "tag1"
+     ]
+    },
+    {
+     "say": "Walk me through all three statements. Use a 25% tax rate.",
+     "show": [
+      "tag2"
+     ],
+     "focus": [
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "compare",
+    "heading": "Lower of cost and value",
+    "cards": [
+     {
+      "id": "c1",
+      "title": "Recorded cost",
+      "big": "$100",
+      "sub": "What was paid"
+     },
+     {
+      "id": "c2",
+      "title": "Now worth",
+      "big": "$60",
+      "sub": "What it can bring in"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n1",
+      "text": "Write-down: $40"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Inventory sits on the balance sheet at what it cost.",
+     "show": [
+      "c1"
+     ],
+     "focus": [
+      "c1"
+     ]
+    },
+    {
+     "say": "But goods can spoil, go out of fashion, or lose their selling price.",
+     "show": [
+      "c2"
+     ],
+     "focus": [
+      "c2"
+     ]
+    },
+    {
+     "say": "Then the books must be cut to the lower value. In this example, from $100 to $60.",
+     "show": [
+      "n1"
+     ],
+     "focus": [
+      "n1"
+     ]
+    },
+    {
+     "say": "Accountants do not wait for the sale. An expected loss is recorded as soon as it is known.",
+     "focus": [
+      "n1"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Statements",
+   "scene": {
+    "type": "statements",
+    "blocks": [
+     {
+      "name": "Income statement",
+      "rows": [
+       [
+        "w",
+        "Write-down expense",
+        "$0"
+       ],
+       [
+        "t",
+        "Tax saved (25%)",
+        "$0"
+       ],
+       [
+        "ni",
+        "Net income",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Cash flow statement",
+      "rows": [
+       [
+        "cni",
+        "Net income",
+        "$0"
+       ],
+       [
+        "cw",
+        "Add back write-down",
+        "$0"
+       ],
+       [
+        "cc",
+        "Change in cash",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Balance sheet: what changed",
+      "rows": [
+       [
+        "cash",
+        "Cash",
+        "$0"
+       ],
+       [
+        "inv",
+        "Inventory",
+        "$0"
+       ],
+       [
+        "re",
+        "Retained earnings",
+        "$0"
+       ]
+      ]
+     }
+    ],
+    "check": "chk"
+   },
+   "steps": [
+    {
+     "say": "Income statement. The $40 is an expense, often inside cost of goods sold.",
+     "show": [
+      "w"
+     ],
+     "focus": [
+      "w"
+     ],
+     "set": {
+      "w": "−$40"
+     }
+    },
+    {
+     "say": "It saves $10 of tax, so net income falls $30.",
+     "show": [
+      "t",
+      "ni"
+     ],
+     "focus": [
+      "t",
+      "ni"
+     ],
+     "set": {
+      "t": "+$10",
+      "ni": "−$30"
+     }
+    },
+    {
+     "say": "Cash flow statement. Start with net income, down $30.",
+     "show": [
+      "cni"
+     ],
+     "focus": [
+      "cni"
+     ],
+     "set": {
+      "cni": "−$30"
+     }
+    },
+    {
+     "say": "Add back the $40, because writing something down does not spend any cash.",
+     "show": [
+      "cw"
+     ],
+     "focus": [
+      "cw"
+     ],
+     "set": {
+      "cw": "+$40"
+     }
+    },
+    {
+     "say": "So cash rises by $10, the tax saved.",
+     "show": [
+      "cc"
+     ],
+     "focus": [
+      "cc"
+     ],
+     "set": {
+      "cc": "+$10"
+     }
+    },
+    {
+     "say": "Balance sheet. Cash is up $10, and inventory is down $40.",
+     "show": [
+      "cash",
+      "inv"
+     ],
+     "focus": [
+      "cash",
+      "inv"
+     ],
+     "set": {
+      "cash": "+$10",
+      "inv": "−$40"
+     }
+    },
+    {
+     "say": "Assets are down $30, matching retained earnings.",
+     "show": [
+      "re",
+      "chk"
+     ],
+     "focus": [
+      "re",
+      "chk"
+     ],
+     "set": {
+      "re": "−$30",
+      "chk": "Assets −$30 = Equity −$30 ✓"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Twist",
+   "scene": {
+    "type": "compare",
+    "heading": "When is tax saved?",
+    "cards": [
+     {
+      "id": "c1",
+      "title": "Deduct now",
+      "big": "+$10",
+      "sub": "Change in cash"
+     },
+     {
+      "id": "c2",
+      "title": "Deduct at sale",
+      "big": "$0",
+      "sub": "Change in cash"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n1",
+      "text": "Waiting creates a deferred tax asset of $10"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now the twist. In practice, the tax deduction often waits until the goods are sold or thrown out.",
+     "show": [
+      "c1",
+      "c2"
+     ],
+     "focus": [
+      "c1",
+      "c2"
+     ]
+    },
+    {
+     "say": "Then net income is still down $30, but no tax is saved yet, so cash does not move.",
+     "show": [
+      "c2"
+     ],
+     "focus": [
+      "c2"
+     ]
+    },
+    {
+     "say": "Instead, the balance sheet shows a deferred tax asset of $10, a tax saving to come.",
+     "show": [
+      "n1"
+     ],
+     "focus": [
+      "n1"
+     ]
+    },
+    {
+     "say": "Inventory down $40 plus the $10 asset is $30. It still balances.",
+     "focus": [
+      "n1"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying cash falls by $40",
+      "No money is paid out."
+     ],
+     [
+      "m2",
+      "Forgetting the tax effect",
+      "Net income falls $30, not $40."
+     ],
+     [
+      "m3",
+      "Writing it back up later",
+      "US rules don't allow it."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, a write-down is not a cash payment.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, net income falls by the after-tax amount, $30.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, under US rules, inventory that was written down is not written back up later.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Income statement",
+      "Expense $40, net income −$30."
+     ],
+     [
+      "a2",
+      "Cash flow",
+      "Add back $40; cash +$10."
+     ],
+     [
+      "a3",
+      "Balance sheet",
+      "Cash +$10, inventory −$40, equity −$30."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "There is a $40 expense, so with 25% tax, net income falls $30.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Adding back the non-cash $40, cash is up $10.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Cash is up $10, inventory is down $40, and retained earnings are down $30.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Income statement:** a $40 write-down is an expense (commonly in cost of goods sold). At 25% tax, net income falls $30.",
+    "**Cash flow statement:** net income −$30, add back the non-cash write-down of $40, so cash rises $10.",
+    "**Balance sheet:** cash +$10, inventory −$40 (assets −$30), retained earnings −$30.",
+    "**If tax is deductible only at sale:** cash does not change. A $10 deferred tax asset appears, so assets are still down $30 (inventory −$40, deferred tax asset +$10)."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "The balance sheet should not carry an asset above what it can bring in. When the value of goods drops below cost, the loss is recorded now, not when the goods are eventually sold.",
+    "A big write-down also tells a story: the company may have made or bought the wrong things, or demand may be falling. Analysts often adjust it out of earnings if it is truly one-off, and look harder if it keeps happening."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Inventory",
+     "Goods held for sale, plus materials and unfinished goods."
+    ],
+    [
+     "Write-down",
+     "Reducing the recorded value of an asset."
+    ],
+    [
+     "Net realizable value",
+     "Expected selling price less the costs to finish and sell the goods."
+    ],
+    [
+     "Lower of cost and net realizable value",
+     "The US GAAP rule for many inventory methods. Companies using LIFO or the retail method use a related 'lower of cost or market' test."
+    ],
+    [
+     "Cost of goods sold",
+     "The expense for goods that left inventory."
+    ],
+    [
+     "Deferred tax asset",
+     "A future tax saving already recognized on the books."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Compare cost with what the goods can bring in.** Cost $100, value $60.",
+    "2. **Reduce inventory by $40** and record a $40 expense.",
+    "3. **Tax effect:** 25% × $40 = $10, so net income is −$30.",
+    "4. **Cash flow:** −$30 + $40 = +$10.",
+    "5. **Balance sheet:** +$10 cash, −$40 inventory, −$30 retained earnings.",
+    "6. **Later sale:** the goods now carry a $60 cost, so the profit recorded on them is higher than it would have been."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Example: the written-down goods are later sold for $70.",
+    "| | With write-down | Without |",
+    "| Loss recorded earlier | $40 | $0 |",
+    "| Revenue at sale | $70 | $70 |",
+    "| Cost at sale | $60 | $100 |",
+    "| Pre-tax result at sale | +$10 | −$30 |",
+    "| Total pre-tax over both | −$30 | −$30 |",
+    "The total loss is the same. The write-down changes **when** it shows up."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Calling it a cash outflow.**",
+    "- **Putting the change in the investing section.** It is an operating add-back.",
+    "- **Ignoring tax** or not stating your tax assumption.",
+    "- **Reversing it later** under US GAAP. A written-down amount becomes the new cost."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Give the three statements, then offer the tax twist.",
+    "\"It's a $40 expense, so after 25% tax net income is down $30. I add back the $40 non-cash charge, so cash is up $10. Cash up $10 and inventory down $40 takes assets down $30, matching retained earnings. That assumes an immediate deduction; if the deduction waits, cash is flat and I'd show a $10 deferred tax asset instead.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How is a write-down different from a write-off?",
+     "A write-down lowers an asset's value partway. A write-off removes it completely, as when spoiled goods are thrown out and have no value left."
+    ],
+    [
+     "Does a write-down affect EBITDA?",
+     "It usually does, since it often sits in cost of goods sold above EBITDA. Companies commonly present an 'adjusted EBITDA' that adds it back as one-off. An analyst should judge whether it really is one-off."
+    ],
+    [
+     "Why might gross margin look better next quarter?",
+     "The written-down goods now have a lower cost, so selling them produces a higher margin than usual. It's an accounting effect, not better business."
+    ],
+    [
+     "A $100 write-down at 25% tax, deductible now?",
+     "Net income −$75, cash +$25, inventory −$100, retained earnings −$75."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A shop bought a box of **holiday sweaters** for **$100**.",
+  "The holidays are over. The shop can now get only **$60** for them.",
+  "So in its notebook it changes \"sweaters: $100\" to \"sweaters: $60\" and writes down that it **lost $40**.",
+  "No money left the till today. The loss is just being admitted."
+ ],
+ "deeper": [
+  {
+   "title": "Why not wait for the sale?",
+   "body": [
+    "Accounting leans toward caution with assets: an expected loss is recorded when it becomes clear, while an expected gain waits until it actually happens.",
+    "Without this rule, a company could hide trouble for years by simply not selling the bad stock, and its balance sheet would overstate what it owns."
+   ]
+  },
+  {
+   "title": "Working out net realizable value",
+   "body": [
+    "Goods cost $500. They could sell for $520 after another $50 of finishing and $30 of selling costs.",
+    "Net realizable value = $520 − $50 − $30 = **$440**. That is below cost, so the write-down is $500 − $440 = **$60**.",
+    "Notice that a selling price above cost does not mean there's no loss. You have to count what it takes to get the sale."
+   ]
+  },
+  {
+   "title": "Reading it as an analyst",
+   "body": [
+    "Suppose revenue is $1,000, cost of goods sold is $700 including a $50 write-down.",
+    "Reported gross margin is $300, or 30%. Excluding the write-down it is $350, or 35%.",
+    "If the company reports a 'one-time' write-down like this every year, it isn't one-time. It's a normal cost of its business, and adjusted earnings that exclude it overstate profit."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "40*0.25",
+   10
+  ],
+  [
+   "40-10",
+   30
+  ],
+  [
+   "40-30",
+   10
+  ],
+  [
+   "100-40",
+   60
+  ],
+  [
+   "40-10",
+   30
+  ],
+  [
+   "70-60",
+   10
+  ],
+  [
+   "70-100",
+   -30
+  ],
+  [
+   "10-40",
+   -30
+  ],
+  [
+   "520-50-30",
+   440
+  ],
+  [
+   "500-440",
+   60
+  ],
+  [
+   "1000-700",
+   300
+  ],
+  [
+   "1000-700+50",
+   350
+  ],
+  [
+   "100-25",
+   75
+  ]
+ ]
+}

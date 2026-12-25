@@ -1,0 +1,547 @@
+{
+ "id": "ib-ev-001",
+ "title": "Equity value vs. enterprise value",
+ "question": "What is the difference between equity value and enterprise value? Explain it using a house with a mortgage. Then tell me what happens to each if the owner uses $50,000 of savings to pay down the mortgage.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Two kinds of value",
+    "sub": "Equity value and enterprise value",
+    "tags": [
+     "House $500k",
+     "Mortgage $400k"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "What is the difference between equity value and enterprise value?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Use a house worth $500,000 with a $400,000 mortgage.",
+     "show": [
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "tag1",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The house",
+   "scene": {
+    "type": "bars",
+    "heading": "Who owns what",
+    "bars": [
+     {
+      "id": "h",
+      "label": "Whole house",
+      "value": 500,
+      "text": "$500k"
+     },
+     {
+      "id": "m",
+      "label": "Lender's claim",
+      "value": 400,
+      "text": "$400k"
+     },
+     {
+      "id": "e",
+      "label": "Owner's share",
+      "value": 100,
+      "text": "$100k"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The house as a whole is worth $500,000. That is like enterprise value.",
+     "show": [
+      "h"
+     ],
+     "focus": [
+      "h"
+     ]
+    },
+    {
+     "say": "The lender has a claim of $400,000 on it.",
+     "show": [
+      "m"
+     ],
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "What is left for the owner is $100,000. That is like equity value.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "Same house, two different questions. What is the thing worth? And what is your share worth?",
+     "focus": [
+      "h",
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Company",
+   "scene": {
+    "type": "formula",
+    "heading": "For a company",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Enterprise value: the operating business",
+      "muted": true
+     },
+     {
+      "id": "f2",
+      "text": "Equity value: the shareholders' part",
+      "muted": true
+     },
+     {
+      "id": "f3",
+      "text": "EV = equity + debt − cash",
+      "big": true
+     },
+     {
+      "id": "f4",
+      "text": "Equity = EV − debt + cash"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "In a company, enterprise value is the value of the operating business, for all who funded it.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Equity value is the part that belongs to shareholders. For a listed company, it is share price times shares.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "In the simplest form, enterprise value is equity value, plus debt, minus cash.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "Turn it around, and equity is enterprise value, minus debt, plus cash.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Pay down",
+   "scene": {
+    "type": "table",
+    "heading": "Use $50k of savings on the loan",
+    "rows": [
+     {
+      "id": "house",
+      "cells": [
+       "House",
+       "$500k",
+       "$500k"
+      ]
+     },
+     {
+      "id": "cash",
+      "cells": [
+       "Savings",
+       "$50k",
+       "$0"
+      ]
+     },
+     {
+      "id": "debt",
+      "cells": [
+       "Mortgage",
+       "$400k",
+       "$350k"
+      ]
+     },
+     {
+      "id": "eq",
+      "cells": [
+       "Owner's equity",
+       "$150k",
+       "$150k"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Before",
+     "After"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now say the owner also has $50,000 of savings. Counting it, the owner is worth $150,000.",
+     "show": [
+      "house",
+      "cash",
+      "eq"
+     ],
+     "focus": [
+      "house",
+      "cash",
+      "eq"
+     ]
+    },
+    {
+     "say": "They use all of it to pay down the mortgage. Savings go to zero, and the loan drops to $350,000.",
+     "show": [
+      "cash",
+      "debt"
+     ],
+     "focus": [
+      "cash",
+      "debt"
+     ]
+    },
+    {
+     "say": "The house is still worth $500,000, so enterprise value has not changed.",
+     "show": [
+      "house"
+     ],
+     "focus": [
+      "house"
+     ]
+    },
+    {
+     "say": "And the owner is still worth $150,000. Money just moved from one pocket to another.",
+     "show": [
+      "eq"
+     ],
+     "focus": [
+      "eq"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying one is the 'real' value",
+      "They answer different questions."
+     ],
+     [
+      "m2",
+      "Thinking debt repayment adds value",
+      "Cash and debt fall together."
+     ],
+     [
+      "m3",
+      "Mixing them in ratios",
+      "Match the value to the measure."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. Neither value is more real. They answer different questions.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, paying off debt with cash does not, by itself, make anyone richer.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, compare each value only with measures that belong to the same people.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Define",
+      "EV: the business. Equity: the shareholders' share."
+     ],
+     [
+      "a2",
+      "House",
+      "$500k house, $400k loan, $100k equity."
+     ],
+     [
+      "a3",
+      "Paydown",
+      "Neither changes."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Enterprise value is what the operating business is worth to all its funders. Equity value is the shareholders' part.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "A $500,000 house with a $400,000 mortgage has $500,000 of enterprise value and $100,000 of equity.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Paying down the loan with savings changes neither one, since cash and debt fall by the same amount.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Enterprise value** is the value of the business's operations to everyone who funds it: shareholders, lenders and others. **Equity value** is what belongs to the common shareholders after those other claims, plus any spare cash.",
+    "**House version:** the $500,000 house is the enterprise value; the $400,000 mortgage is debt; the owner's $100,000 is equity value.",
+    "**Paying down $50,000 from savings:** the house is unchanged, so enterprise value stays $500,000. Debt and cash both fall $50,000, so equity is unchanged at $150,000, counting the savings."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Bankers need both. Enterprise value lets you compare businesses that are financed differently, like comparing houses without caring who has a bigger mortgage. Equity value tells shareholders what their stake is worth and what a buyer pays per share.",
+    "Buying a company's shares means getting its debts and its cash along with its operations. That's why the two numbers differ."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Enterprise value (EV)",
+     "Value of the operating business to all providers of capital."
+    ],
+    [
+     "Equity value",
+     "Value of the common shareholders' stake. For public companies, often called market capitalization (share price × shares; diluted shares give a fuller figure)."
+    ],
+    [
+     "Debt",
+     "Money borrowed that must be repaid, usually with interest."
+    ],
+    [
+     "Cash",
+     "Money and very liquid investments the company holds."
+    ],
+    [
+     "Capital providers",
+     "Those who fund the company: shareholders and lenders, among others."
+    ],
+    [
+     "Operating assets",
+     "What the business uses to make money, such as factories, stores and inventory."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Value the operations** (the house).",
+    "2. **Subtract the claims that come before shareholders** (the mortgage).",
+    "3. **Add assets the business doesn't need to operate** (spare cash).",
+    "4. **What remains is equity.** $500k − $400k + $50k = $150k.",
+    "5. **Change financing only,** and the operations' value stays put (in a simple view without taxes or distress risk).",
+    "6. **Change the operations** (renovate the kitchen) and enterprise value changes, with the gain flowing to equity."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "| | Start | Pay down $50k | Renovate (+$30k value, paid from a new $20k loan) |",
+    "| House | $500k | $500k | $530k |",
+    "| Debt | $400k | $350k | $420k |",
+    "| Cash | $50k | $0 | $50k |",
+    "| Equity | $150k | $150k | $160k |",
+    "In the last column, compared with the start: the owner borrows $20k, spends it on the kitchen, and the house rises $30k. Equity gains the $10k difference."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Calling market capitalization the price of the whole business.** It's only the shareholders' piece.",
+    "- **Adding cash to enterprise value.** Cash is subtracted on the way from equity to EV.",
+    "- **Assuming more debt means higher enterprise value.** Borrowing and holding the cash leaves EV unchanged."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Lead with the definition, then the house.",
+    "\"Enterprise value is the value of the core business to all capital providers; equity value is what's left for shareholders. Think of a house: the house price is enterprise value, the mortgage is debt, and the owner's share is equity. Paying off part of the mortgage with savings moves money around but doesn't change either value, if we count the savings in equity.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Can equity value be negative?",
+     "For a public company the share price cannot go below zero, so market equity value isn't negative. In the house example, though, if the house fell to $350,000 against a $400,000 mortgage, the owner would be $50,000 underwater. Accounting (book) equity can be negative."
+    ],
+    [
+     "Which changes more in percentage terms when the business value moves?",
+     "Equity. If the house rises 10% from $500k to $550k with a $400k loan, equity rises from $100k to $150k, or 50%. That is leverage."
+    ],
+    [
+     "Which would you use to compare two companies' operations?",
+     "Enterprise value, because it isn't distorted by how much each chose to borrow."
+    ],
+    [
+     "In an acquisition, what does the buyer pay shareholders?",
+     "A price for the equity, per share. The buyer also takes on or repays the debt and gets the cash, so the economic cost relates to enterprise value."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You own a **bike worth $100**, but you still owe your sister **$70** that you borrowed to buy it.",
+  "The **bike** is worth $100. **Your part** is only $30.",
+  "$100 is like enterprise value. $30 is like equity value.",
+  "If you pay your sister $20 from your piggy bank, you owe less and have less saved. You're no richer."
+ ],
+ "deeper": [
+  {
+   "title": "Why the difference matters for multiples",
+   "body": [
+    "EBITDA and operating profit are earned before interest, so they belong to lenders and shareholders together. Pair them with **enterprise value**.",
+    "Net income is what remains after interest, so it belongs to shareholders. Pair it with **equity value**.",
+    "Company A and B each earn $100 of EBITDA and have an EV of $800, so both trade at 8 times, even if A has $500 of debt and B has none."
+   ]
+  },
+  {
+   "title": "Leverage both ways",
+   "body": [
+    "Start: house $500k, loan $400k, equity $100k.",
+    "Price up 10% to $550k: equity $150k, **up 50%**. Price down 10% to $450k: equity $50k, **down 50%**.",
+    "Debt magnifies shareholders' results in both directions. The same is true of companies, which is the heart of leveraged buyouts."
+   ]
+  },
+  {
+   "title": "Where the simple rule bends",
+   "body": [
+    "In a textbook world, financing does not change enterprise value. In the real world it can, somewhat.",
+    "Interest is often tax-deductible, which can add value. Too much debt raises the risk of distress: suppliers tighten terms, staff leave, and good projects are skipped, which lowers value.",
+    "So say \"all else equal, financing choices don't change enterprise value in the basic formula\", and know why the real world is messier."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "500-400",
+   100
+  ],
+  [
+   "500-400+50",
+   150
+  ],
+  [
+   "500-350+0",
+   150
+  ],
+  [
+   "530-420+50",
+   160
+  ],
+  [
+   "550-400",
+   150
+  ],
+  [
+   "450-400",
+   50
+  ],
+  [
+   "800/100",
+   8
+  ],
+  [
+   "400-350",
+   50
+  ]
+ ]
+}

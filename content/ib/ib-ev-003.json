@@ -1,0 +1,608 @@
+{
+ "id": "ib-ev-003",
+ "title": "Why cash is subtracted",
+ "question": "Why do you subtract cash when you calculate enterprise value? Two companies have identical businesses and no debt. One is worth $1,000 million and holds no cash. The other holds $200 million of cash. What should the second one's equity be worth, and what are their enterprise values?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Why subtract cash?",
+    "sub": "Cash is good, so why does it come off?",
+    "tags": [
+     "Same business",
+     "$200M cash"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Why do you subtract cash to get enterprise value? Isn't cash a good thing?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Two identical businesses. One also holds $200 million of cash.",
+     "show": [
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "tag1",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Twins",
+   "scene": {
+    "type": "compare",
+    "heading": "Same business, different wallet",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Company A",
+      "big": "$1,000M",
+      "sub": "Equity, no cash"
+     },
+     {
+      "id": "b",
+      "title": "Company B",
+      "big": "$1,200M",
+      "sub": "Equity, $200M cash"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n1",
+      "text": "Both enterprise values: $1,000M"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Company A is worth $1,000 million, and has no cash and no debt.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Company B has the same business, plus $200 million in the bank. So its shares are worth $1,200 million.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "The extra $200 million did not make the business better. It is just money on the side.",
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Take the cash off, and both have an enterprise value of $1,000 million.",
+     "show": [
+      "n1"
+     ],
+     "focus": [
+      "n1"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Reasons",
+   "scene": {
+    "type": "points",
+    "heading": "Two reasons",
+    "items": [
+     [
+      "r1",
+      "Not part of operations",
+      "Spare cash doesn't earn the operating profit."
+     ],
+     [
+      "r2",
+      "It offsets the cost",
+      "A buyer gets the cash and can use it to repay debt."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "There are two ways to say why."
+    },
+    {
+     "say": "First, enterprise value measures the operations, and spare cash is not producing the operating profit.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Second, if you buy the whole company, the cash becomes yours, which lowers your real cost.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Ratio",
+   "scene": {
+    "type": "table",
+    "heading": "With EBITDA of $100M each",
+    "rows": [
+     {
+      "id": "eq",
+      "cells": [
+       "Equity value",
+       "$1,000M",
+       "$1,200M"
+      ]
+     },
+     {
+      "id": "cash",
+      "cells": [
+       "Cash",
+       "$0",
+       "$200M"
+      ]
+     },
+     {
+      "id": "ev",
+      "cells": [
+       "Enterprise value",
+       "$1,000M",
+       "$1,000M"
+      ]
+     },
+     {
+      "id": "m",
+      "cells": [
+       "EV ÷ EBITDA",
+       "10.0×",
+       "10.0×"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "A",
+     "B"
+    ],
+    "lines": [
+     {
+      "id": "w",
+      "text": "Forget the cash: B looks like 12×"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Say each earns $100 million of EBITDA. Interest income is not in EBITDA.",
+     "show": [
+      "eq",
+      "cash"
+     ],
+     "focus": [
+      "eq",
+      "cash"
+     ]
+    },
+    {
+     "say": "With cash taken off, both trade at 10 times. That is correct, since the businesses match.",
+     "show": [
+      "ev",
+      "m"
+     ],
+     "focus": [
+      "ev",
+      "m"
+     ]
+    },
+    {
+     "say": "Forget to subtract it, and B looks like 12 times, more expensive for no good reason.",
+     "show": [
+      "w"
+     ],
+     "focus": [
+      "w"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Moves",
+   "scene": {
+    "type": "table",
+    "heading": "What happens to each value",
+    "rows": [
+     {
+      "id": "d",
+      "cells": [
+       "Pays $200M dividend",
+       "−$200M",
+       "No change"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Borrows $100M, keeps it",
+       "No change",
+       "No change"
+      ]
+     },
+     {
+      "id": "r",
+      "cells": [
+       "Repays debt with cash",
+       "No change",
+       "No change"
+      ]
+     }
+    ],
+    "head": [
+     "Company action",
+     "Equity",
+     "EV"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Test yourself with three moves. First, the company pays out its $200 million as a dividend.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Equity value falls by about $200 million. Enterprise value stays the same, since operations did not change.",
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Second, it borrows $100 million and keeps it. Debt and cash rise together and cancel.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Third, it uses cash to repay debt. Both fall together, so again nothing changes.",
+     "show": [
+      "r"
+     ],
+     "focus": [
+      "r"
+     ]
+    },
+    {
+     "say": "This assumes a simple world with no tax effects or fees."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying cash is worthless",
+      "It is valuable, just not operations."
+     ],
+     [
+      "m2",
+      "Treating all cash as spare",
+      "Some is needed to run the business."
+     ],
+     [
+      "m3",
+      "Thinking more cash lowers the business",
+      "The operations are unchanged."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, cash is not worthless. It is fully counted in equity value.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, some cash is needed day to day, and some may be hard to access.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, raising cash does not shrink the business. Enterprise value stays put.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Reason",
+      "Non-operating, and it offsets the price."
+     ],
+     [
+      "a2",
+      "Example",
+      "B's equity is $1,200M; both EVs $1,000M."
+     ],
+     [
+      "a3",
+      "Nuance",
+      "Only excess, accessible cash."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I subtract cash because it isn't part of operations, and an owner could use it to pay down claims.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Company B's equity should be about $1,200 million, and both enterprise values are $1,000 million.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Strictly, only cash the business does not need should come off.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Cash is subtracted because enterprise value measures the operating business,** and spare cash is not part of it. Its return (interest) isn't in EBITDA, and a buyer of the whole company gets the cash, which offsets what they pay.",
+    "**Company B's equity should be about $1,200 million:** the same $1,000 million business plus $200 million of cash. **Both enterprise values are $1,000 million.**"
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think about what you are really paying for. When you buy a wallet with money in it, part of the price simply comes straight back to you. Companies work the same way.",
+    "Enterprise value exists so that businesses can be compared regardless of how they are financed or how much money they happen to have parked in the bank. Debt and cash are two sides of that: one is added, the other taken away.",
+    "Many analysts speak of **net debt**: debt minus cash. A company with more cash than debt has negative net debt, also called net cash."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Cash equivalents",
+     "Very safe, short-term investments that can be turned into cash quickly."
+    ],
+    [
+     "Excess cash",
+     "Cash beyond what the business needs to operate."
+    ],
+    [
+     "Restricted cash",
+     "Cash set aside for a particular purpose and not freely usable."
+    ],
+    [
+     "Net debt",
+     "Debt minus cash."
+    ],
+    [
+     "Non-operating asset",
+     "Something the company owns that doesn't produce its operating profit."
+    ],
+    [
+     "EBITDA",
+     "Earnings before interest, taxes, depreciation and amortization."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Value the operations:** $1,000 million for each twin.",
+    "2. **Add spare cash to get equity:** B is $1,000 + $200 = $1,200.",
+    "3. **Reverse it:** EV = equity − cash = $1,000.",
+    "4. **Match the measure:** EBITDA excludes interest income, so EV should exclude the cash that earns it.",
+    "5. **Check for exceptions:** cash needed for daily operations, restricted cash, or cash that would be taxed or blocked if moved."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "B has $200 million of cash, but $50 million is needed to run stores day to day.",
+    "| | Subtract all | Subtract excess only |",
+    "| Equity value | $1,200 | $1,200 |",
+    "| Cash subtracted | $200 | $150 |",
+    "| Enterprise value | $1,000 | $1,050 |",
+    "| EV ÷ $100 EBITDA | 10.0× | 10.5× |",
+    "Whichever you choose, apply the same rule to every company you compare."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Adding cash** when going from equity to EV.",
+    "- **Subtracting operating assets** such as inventory the same way. Those are part of the business.",
+    "- **Believing that borrowing to hold cash changes EV.** Debt and cash rise together and cancel."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Give both reasons in one breath.",
+    "\"Cash is non-operating. It isn't generating the EBITDA I'm comparing against, and whoever buys the company gets it, so it reduces the net cost. So for two identical businesses, one with $200 million more cash should have about $200 million more equity value and the same enterprise value.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is net debt for company B, and what does the sign mean?",
+     "Debt of $0 minus cash of $200 million is net debt of negative $200 million, usually described as $200 million of net cash. It is why B's enterprise value is below its equity value."
+    ],
+    [
+     "Would the market always value $200 of cash at exactly $200?",
+     "Not always. Investors may value it below face if they fear management will waste it, or if it would be taxed on the way out. The equal-value answer is the clean, simplified case."
+    ],
+    [
+     "The company pays the $200 million out as a dividend. What happens?",
+     "Equity value should fall by about $200 million and cash by $200 million, so enterprise value is unchanged."
+    ],
+    [
+     "The company borrows $100 million and keeps the cash. What happens?",
+     "Debt +$100 and cash +$100 cancel. Enterprise value and equity value are unchanged in the basic view."
+    ],
+    [
+     "Should short-term investments count as cash?",
+     "Usually yes if they are safe and can be sold quickly. Long-term or strategic holdings need separate judgment, though they are often non-operating assets too."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Two **identical piggy-bank stores** each sell the same candy.",
+  "One store has **$20 in a drawer** that it doesn't need.",
+  "If you buy that store, you pay $20 more, then open the drawer and get $20 back.",
+  "So what you really paid **for the candy business** is the same for both."
+ ],
+ "deeper": [
+  {
+   "title": "Trapped cash",
+   "body": [
+    "Some cash sits in places where using it is costly, for example subject to tax or to legal limits on moving it.",
+    "Say a company has $200 of cash, and $80 of it would lose 10% if brought home. A careful analyst might subtract $120 + $72 = **$192** instead of $200."
+   ]
+  },
+  {
+   "title": "Negative net debt",
+   "body": [
+    "A software company has a $5,000 market value, no debt and $1,500 of cash.",
+    "Its EV is $3,500. If its EBITDA is $350, it trades at **10 times**, not 14.3 times.",
+    "For cash-rich companies, forgetting this changes the whole conclusion."
+   ]
+  },
+  {
+   "title": "Seasonal cash",
+   "body": [
+    "A retailer's year-end balance sheet may show a mountain of cash just after the holidays, much of which will soon pay suppliers.",
+    "Suppose year-end cash is $600 but the average through the year is $250. Subtracting $600 understates enterprise value by $350 compared with a typical day.",
+    "Good analysts look at average or normalized cash, and apply the same method across the companies they compare."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "1000+200",
+   1200
+  ],
+  [
+   "1200-200",
+   1000
+  ],
+  [
+   "1000/100",
+   10
+  ],
+  [
+   "1200/100",
+   12
+  ],
+  [
+   "1200-150",
+   1050
+  ],
+  [
+   "1050/100",
+   10.5
+  ],
+  [
+   "120+80*0.9",
+   192
+  ],
+  [
+   "5000-1500",
+   3500
+  ],
+  [
+   "3500/350",
+   10
+  ],
+  [
+   "5000/350",
+   14.2857
+  ],
+  [
+   "600-250",
+   350
+  ]
+ ]
+}

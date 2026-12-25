@@ -5,6 +5,11 @@
     {"id": "ib-acc-001", "file": "ib-acc-001.json", "title": "Cash before revenue", "topic": "Accounting", "level": "Basic", "audio": "audio/ib-acc-001.json"},
     {"id": "ib-acc-002", "file": "ib-acc-002.json", "title": "Depreciation goes up", "topic": "Accounting", "level": "Basic", "audio": "audio/ib-acc-002.json"},
     {"id": "ib-acc-003", "file": "ib-acc-003.json", "title": "Equipment: cash or loan", "topic": "Accounting", "level": "Basic", "audio": "audio/ib-acc-003.json"},
-    {"id": "ib-acc-004", "file": "ib-acc-004.json", "title": "Selling on credit", "topic": "Accounting", "level": "Basic", "audio": "audio/ib-acc-004.json"}
+    {"id": "ib-acc-004", "file": "ib-acc-004.json", "title": "Selling on credit", "topic": "Accounting", "level": "Basic", "audio": "audio/ib-acc-004.json"},
+    {"id": "ib-acc-005", "file": "ib-acc-005.json", "title": "Inventory written down", "topic": "Accounting", "level": "Basic", "audio": "audio/ib-acc-005.json"},
+    {"id": "ib-acc-006", "file": "ib-acc-006.json", "title": "Wages earned but unpaid", "topic": "Accounting", "level": "Basic", "audio": "audio/ib-acc-006.json"},
+    {"id": "ib-ev-001", "file": "ib-ev-001.json", "title": "Equity value vs. enterprise value", "topic": "Equity & enterprise value", "level": "Basic", "audio": "audio/ib-ev-001.json"},
+    {"id": "ib-ev-002", "file": "ib-ev-002.json", "title": "From equity value to enterprise value", "topic": "Equity & enterprise value", "level": "Basic", "audio": "audio/ib-ev-002.json"},
+    {"id": "ib-ev-003", "file": "ib-ev-003.json", "title": "Why cash is subtracted", "topic": "Equity & enterprise value", "level": "Basic", "audio": "audio/ib-ev-003.json"}
   ]
 }

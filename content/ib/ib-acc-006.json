@@ -1,0 +1,705 @@
+{
+ "id": "ib-acc-006",
+ "title": "Wages earned but unpaid",
+ "question": "Staff have earned $20 of wages that the company has not paid yet. Walk me through the three statements when it records them, and then when it pays. Use a 25% tax rate and assume the expense is deductible when recorded.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Unpaid wages",
+    "sub": "Work done now, payday later",
+    "tags": [
+     "$20",
+     "25% tax"
+    ],
+    "icon": "person"
+   },
+   "steps": [
+    {
+     "say": "Staff have earned $20 in wages, but the company has not paid them yet.",
+     "show": [
+      "kicker",
+      "heading",
+      "sub",
+      "tag1"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub",
+      "tag1"
+     ]
+    },
+    {
+     "say": "Walk through the statements now, and again on payday. Tax is 25%.",
+     "show": [
+      "tag2"
+     ],
+     "focus": [
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "w",
+      "icon": "person",
+      "label": "Work is done",
+      "sub": "The company got the benefit"
+     },
+     {
+      "arrow": "a1",
+      "label": "so it is an expense now"
+     },
+     {
+      "node": "l",
+      "icon": "building",
+      "label": "It owes $20",
+      "sub": "Accrued wages: a liability"
+     },
+     {
+      "arrow": "a2",
+      "label": "on payday"
+     },
+     {
+      "node": "p",
+      "icon": "money",
+      "label": "Cash goes out",
+      "sub": "The liability disappears"
+     }
+    ],
+    "heading": "Expense first, cash later"
+   },
+   "steps": [
+    {
+     "say": "The staff have done the work, so the company has had the benefit.",
+     "show": [
+      "w"
+     ],
+     "focus": [
+      "w"
+     ]
+    },
+    {
+     "say": "Accrual accounting records the cost now, even though nothing has been paid.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "What it owes shows up as a liability called accrued wages.",
+     "show": [
+      "l"
+     ],
+     "focus": [
+      "l"
+     ]
+    },
+    {
+     "say": "On payday the cash goes out and the liability goes away.",
+     "show": [
+      "a2",
+      "p"
+     ],
+     "focus": [
+      "a2",
+      "p"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Record",
+   "scene": {
+    "type": "statements",
+    "blocks": [
+     {
+      "name": "Income statement",
+      "rows": [
+       [
+        "x",
+        "Wage expense",
+        "$0"
+       ],
+       [
+        "t",
+        "Tax saved (25%)",
+        "$0"
+       ],
+       [
+        "ni",
+        "Net income",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Cash flow statement",
+      "rows": [
+       [
+        "cni",
+        "Net income",
+        "$0"
+       ],
+       [
+        "cl",
+        "Accrued wages",
+        "$0"
+       ],
+       [
+        "cc",
+        "Change in cash",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Balance sheet: what changed",
+      "rows": [
+       [
+        "cash",
+        "Cash",
+        "$0"
+       ],
+       [
+        "acc",
+        "Accrued wages",
+        "$0"
+       ],
+       [
+        "re",
+        "Retained earnings",
+        "$0"
+       ]
+      ]
+     }
+    ],
+    "check": "chk"
+   },
+   "steps": [
+    {
+     "say": "Income statement. Expenses rise $20, tax falls $5, and net income is down $15.",
+     "show": [
+      "x",
+      "t",
+      "ni"
+     ],
+     "focus": [
+      "x",
+      "t",
+      "ni"
+     ],
+     "set": {
+      "x": "−$20",
+      "t": "+$5",
+      "ni": "−$15"
+     }
+    },
+    {
+     "say": "Cash flow statement. Start at minus $15.",
+     "show": [
+      "cni"
+     ],
+     "focus": [
+      "cni"
+     ],
+     "set": {
+      "cni": "−$15"
+     }
+    },
+    {
+     "say": "A liability went up by $20, so add it back. Nothing has been paid.",
+     "show": [
+      "cl"
+     ],
+     "focus": [
+      "cl"
+     ],
+     "set": {
+      "cl": "+$20"
+     }
+    },
+    {
+     "say": "Cash is up $5, the tax saved.",
+     "show": [
+      "cc"
+     ],
+     "focus": [
+      "cc"
+     ],
+     "set": {
+      "cc": "+$5"
+     }
+    },
+    {
+     "say": "Balance sheet. Cash is up $5 on the asset side.",
+     "show": [
+      "cash"
+     ],
+     "focus": [
+      "cash"
+     ],
+     "set": {
+      "cash": "+$5"
+     }
+    },
+    {
+     "say": "Liabilities are up $20 and retained earnings are down $15. That nets to $5.",
+     "show": [
+      "acc",
+      "re",
+      "chk"
+     ],
+     "focus": [
+      "acc",
+      "re",
+      "chk"
+     ],
+     "set": {
+      "acc": "+$20",
+      "re": "−$15",
+      "chk": "Assets +$5 = Liabilities +$20 + Equity −$15 ✓"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Payday",
+   "scene": {
+    "type": "table",
+    "heading": "Paying the $20",
+    "rows": [
+     {
+      "id": "ni",
+      "cells": [
+       "Net income",
+       "$0",
+       "−$15"
+      ]
+     },
+     {
+      "id": "cash",
+      "cells": [
+       "Cash",
+       "−$20",
+       "−$15"
+      ]
+     },
+     {
+      "id": "acc",
+      "cells": [
+       "Accrued wages",
+       "−$20",
+       "$0"
+      ]
+     },
+     {
+      "id": "re",
+      "cells": [
+       "Retained earnings",
+       "$0",
+       "−$15"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Payday",
+     "Both steps"
+    ]
+   },
+   "steps": [
+    {
+     "say": "On payday, there is no new expense. It was already recorded.",
+     "show": [
+      "ni"
+     ],
+     "focus": [
+      "ni"
+     ]
+    },
+    {
+     "say": "Cash falls $20, and accrued wages fall $20.",
+     "show": [
+      "cash",
+      "acc"
+     ],
+     "focus": [
+      "cash",
+      "acc"
+     ]
+    },
+    {
+     "say": "Add both steps. Cash is down $15: $20 of wages, less $5 of tax saved.",
+     "show": [
+      "cash",
+      "re"
+     ],
+     "focus": [
+      "cash",
+      "re"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Twist",
+   "scene": {
+    "type": "compare",
+    "heading": "Tax only when paid?",
+    "cards": [
+     {
+      "id": "c1",
+      "title": "Deductible now",
+      "big": "+$5",
+      "sub": "Cash at accrual"
+     },
+     {
+      "id": "c2",
+      "title": "Deductible when paid",
+      "big": "$0",
+      "sub": "Cash at accrual"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n1",
+      "text": "Waiting: deferred tax asset of $5"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is the follow-up an interviewer may try. What if tax is only saved when the wages are paid?",
+     "show": [
+      "c1"
+     ],
+     "focus": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Then at first, net income is still down $15, but no tax has been saved, so cash does not move.",
+     "show": [
+      "c2"
+     ],
+     "focus": [
+      "c2"
+     ]
+    },
+    {
+     "say": "The $5 of future saving sits on the balance sheet as a deferred tax asset.",
+     "show": [
+      "n1"
+     ],
+     "focus": [
+      "n1"
+     ]
+    },
+    {
+     "say": "Liabilities up $20, retained earnings down $15, and that $5 asset. Both sides are up $5.",
+     "focus": [
+      "n1"
+     ]
+    },
+    {
+     "say": "On payday, $20 goes out, $5 comes back as lower tax, and the asset disappears."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Waiting for payday to record the cost",
+      "The work is already done."
+     ],
+     [
+      "m2",
+      "Expensing it twice",
+      "Paying only clears the liability."
+     ],
+     [
+      "m3",
+      "Subtracting a rising liability",
+      "Liability up means cash is higher."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, the expense belongs to when the work happens.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not expense it again on payday.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, on the cash flow statement, a rising liability is added, not subtracted.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Recording",
+      "Net income −$15, cash +$5."
+     ],
+     [
+      "a2",
+      "Balance sheet",
+      "Cash +$5, accrued wages +$20, equity −$15."
+     ],
+     [
+      "a3",
+      "Payday",
+      "Cash −$20, accrued wages −$20."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "When recorded, net income is down $15 and cash is up $5, because nothing is paid yet.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Accrued wages are up $20 and retained earnings down $15.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "On payday, cash and accrued wages both fall $20, with no income statement effect.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**When recorded:** wage expense $20, tax $5 lower, net income −$15. Cash flow statement: −$15 plus the $20 increase in accrued wages = cash +$5. Balance sheet: cash +$5, accrued wages +$20, retained earnings −$15.",
+    "**When paid:** no income statement effect. The $20 drop in the liability is an operating cash outflow. Cash −$20, accrued wages −$20.",
+    "**Both steps together:** cash −$15 and retained earnings −$15."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Costs belong to the period that benefits from them. If December's work is paid in January, December still carries the cost.",
+    "Interviewers use unpaid wages to test a mirror image of deferred revenue. There, cash arrived before the work. Here, the work happens before the cash leaves. In both, a liability holds the gap, and the cash flow statement explains why profit and cash differ.",
+    "The same logic applies to electricity used but not yet billed, interest that has built up but isn't due, and bonuses earned during the year and paid the next spring."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Accrued expense",
+     "A cost incurred but not yet paid, shown as a liability."
+    ],
+    [
+     "Accrued wages",
+     "Pay that employees have earned but not yet received."
+    ],
+    [
+     "Liability",
+     "Something the company owes."
+    ],
+    [
+     "Accrual accounting",
+     "Recording revenue when earned and costs when incurred."
+    ],
+    [
+     "Operating activities",
+     "Cash flows from the everyday running of the business."
+    ],
+    [
+     "Accounts payable",
+     "Bills received from suppliers and not yet paid; a close cousin of accruals."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Recognize the expense** because the work is done.",
+    "2. **Record the liability** because it has not been paid.",
+    "3. **Tax:** $20 × 25% = $5 saved, on our stated assumption.",
+    "4. **Cash flow:** net income −$15, plus liability increase $20, equals +$5.",
+    "5. **Balance sheet:** +$5 assets; +$20 liabilities and −$15 equity.",
+    "6. **Payment:** remove the liability and the cash.",
+    "7. **Check the running total:** across both dates, the company has spent $20 and saved $5 of tax, so cash is down $15, the same as the fall in retained earnings."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Example: wages of $20 earned in December and paid in January.",
+    "| | December | January | Total |",
+    "| Expense | $20 | $0 | $20 |",
+    "| Cash | +$5 | −$20 | −$15 |",
+    "| Accrued wages | +$20 | −$20 | $0 |",
+    "| Retained earnings | −$15 | $0 | −$15 |",
+    "The December cash of +$5 assumes the tax saving is received right away."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Saying nothing happens until cash moves.**",
+    "- **Showing the payment on the income statement.**",
+    "- **Putting wage payments in financing.** They are operating.",
+    "- **Forgetting that the tax assumption is just that.** Timing of the tax deduction can differ from the books."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Two moments, then the net effect.",
+    "\"At accrual, net income is down $15, but since nothing is paid, I add back the $20 liability and cash is up $5 from the tax saving. Accrued wages are up $20 and equity down $15. When we pay, cash and the liability both drop $20. Net, we've spent $15 after tax.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is the quick way to get the cash effect of any accrual?",
+     "Start with the after-tax effect on net income, then add back the increase in the liability. Here that is −$15 + $20 = +$5. The same method works for accrued interest, utilities or rent."
+    ],
+    [
+     "How do accrued expenses differ from accounts payable?",
+     "Accounts payable usually means a supplier has sent an invoice. An accrual is recorded before any invoice, based on what the company knows it owes."
+    ],
+    [
+     "What happens to working capital when accruals go up?",
+     "Operating liabilities rise, so net working capital falls, and cash flow is higher than it would otherwise be."
+    ],
+    [
+     "What if the tax deduction is only allowed once paid?",
+     "At accrual, net income is still −$15, but no tax is saved yet: record a $5 deferred tax asset and cash is unchanged. On payment, cash is −$20 plus the $5 saving, and the deferred tax asset goes away."
+    ],
+    [
+     "Why might a company's cash flow look strong just before a payday?",
+     "The expense has built up but the cash hasn't left. Cash at a single date can flatter a business, which is why analysts look at average balances and trends."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Your friend mows your lawn **today**. You agree to pay **$20 on Friday**.",
+  "The lawn is done, so the **cost is real today**, even though your money is still in your pocket.",
+  "Today you write: \"I owe $20.\"",
+  "On Friday you pay, and you cross out the IOU. You don't count the lawn as a second cost."
+ ],
+ "deeper": [
+  {
+   "title": "Why matching matters",
+   "body": [
+    "Picture a company that pays two weeks in arrears. If costs were recorded only when paid, a month with three paydays would look far worse than a month with two, although the work was the same.",
+    "Accruals smooth this out so that profit reflects the work done in the period."
+   ]
+  },
+  {
+   "title": "Year-end bonuses",
+   "body": [
+    "A company expects to pay $1,200 in bonuses in March for work done last year. It accrues **$100 a month**.",
+    "By December the liability is $1,200. Over the year, expense is $1,200 and, at 25% tax, net income is $900 lower. No bonus cash has left.",
+    "In March, cash falls $1,200 in one go. Anyone modeling monthly cash needs to know this, or they will be caught short."
+   ]
+  },
+  {
+   "title": "Accruals in deal making",
+   "body": [
+    "When a company is bought, the two sides agree a normal level of **working capital** to be left in the business. Unpaid wages and bonuses reduce working capital.",
+    "If the seller hands over less than the agreed level, the price is usually reduced. For example, with a target of $500 and actual working capital of $460 at closing, the price falls by $40.",
+    "Buyers may argue that large unpaid bonuses are **debt-like** and should come off the price directly. They must not be counted in both places."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "20*0.25",
+   5
+  ],
+  [
+   "20-5",
+   15
+  ],
+  [
+   "20-15",
+   5
+  ],
+  [
+   "5-20",
+   -15
+  ],
+  [
+   "1200/12",
+   100
+  ],
+  [
+   "1200*0.75",
+   900
+  ],
+  [
+   "500-460",
+   40
+  ]
+ ]
+}

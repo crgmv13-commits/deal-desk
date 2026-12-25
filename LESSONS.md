@@ -55,8 +55,8 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [x] 2 B depreciation goes up: walk the three statements
 - [x] 3 B buying equipment with cash vs. with a loan, day one and one year later
 - [x] 4 B selling goods on credit, then collecting the cash
-- [ ] 5 B inventory written down to a lower value
-- [ ] 6 B wages earned by staff but not yet paid
+- [x] 5 B inventory written down to a lower value
+- [x] 6 B wages earned by staff but not yet paid
 - [ ] 7 B paying a supplier bill recorded last month
 - [ ] 8 B borrowing money, then a year of interest
 - [ ] 9 B issuing new shares for cash
@@ -85,9 +85,9 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [ ] 32 A buying equipment with debt, using it, then selling it
 
 ### Equity & enterprise value (key ev)
-- [ ] 1 B what each measures (house with a mortgage)
-- [ ] 2 B walking from equity value to enterprise value
-- [ ] 3 B why cash is subtracted
+- [x] 1 B what each measures (house with a mortgage)
+- [x] 2 B walking from equity value to enterprise value
+- [x] 3 B why cash is subtracted
 - [ ] 4 A why noncontrolling interest is added
 - [ ] 5 A borrowing to buy back shares: effect on both values
 - [ ] 6 A can enterprise value be negative
