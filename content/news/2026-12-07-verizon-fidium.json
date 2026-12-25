@@ -1,0 +1,608 @@
+{
+ "id": "news-2026-12-07-verizon-fidium",
+ "title": "Verizon buys Fidium fiber",
+ "date": "2026-12-07",
+ "video": [
+  {
+   "chapter": "What happened",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "seller",
+      "icon": "person",
+      "label": "Searchlight and BCI",
+      "sub": "the owners"
+     },
+     {
+      "arrow": "a1",
+      "label": "sell"
+     },
+     {
+      "node": "target",
+      "icon": "server",
+      "label": "Fidium",
+      "sub": "a fiber internet company",
+      "style": "accent"
+     },
+     {
+      "arrow": "a2",
+      "label": "for about $6.5 billion to"
+     },
+     {
+      "node": "buyer",
+      "icon": "building",
+      "label": "Verizon",
+      "sub": "the buyer"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "On December 7, 2026, Verizon agreed to buy Fidium, a fiber internet company.",
+     "show": [
+      "target",
+      "a2",
+      "buyer"
+     ],
+     "focus": [
+      "target",
+      "a2",
+      "buyer"
+     ]
+    },
+    {
+     "say": "The price is about 6.5 billion dollars.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Fidium's owners bought it in 2024. They are Searchlight Capital and a Canadian investment manager.",
+     "show": [
+      "seller",
+      "a1"
+     ],
+     "focus": [
+      "seller",
+      "a1"
+     ]
+    },
+    {
+     "say": "The same day, Verizon also agreed to buy radio airwave licenses from Array Digital Infrastructure.",
+     "focus": [
+      "buyer"
+     ]
+    },
+    {
+     "say": "That second deal is 1.5 billion dollars, and it is separate.",
+     "focus": [
+      "buyer"
+     ]
+    },
+    {
+     "say": "Verizon expects to close the Fidium deal in early 2028, so this is a long wait.",
+     "focus": [
+      "target"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Background",
+   "scene": {
+    "type": "points",
+    "heading": "Why fiber",
+    "items": [
+     [
+      "p1",
+      "Fiber",
+      "Glass cables that carry internet as light"
+     ],
+     [
+      "p2",
+      "A passing",
+      "A home or business the cable runs past"
+     ],
+     [
+      "p3",
+      "What Fidium adds",
+      "About 2 million fiber passings in 13 states"
+     ],
+     [
+      "p4",
+      "The bundle",
+      "Sell phone and home internet together"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Some background. Fiber is thin glass that carries internet as pulses of light.",
+     "show": [
+      "p1"
+     ],
+     "focus": [
+      "p1"
+     ]
+    },
+    {
+     "say": "The industry counts passings. A passing is a home or business the cable runs past.",
+     "show": [
+      "p2"
+     ],
+     "focus": [
+      "p2"
+     ]
+    },
+    {
+     "say": "It does not mean that home is a customer yet.",
+     "focus": [
+      "p2"
+     ]
+    },
+    {
+     "say": "Verizon says Fidium adds about 2 million fiber passings across 13 states.",
+     "show": [
+      "p3"
+     ],
+     "focus": [
+      "p3"
+     ]
+    },
+    {
+     "say": "That takes its fiber reach to 39 states.",
+     "focus": [
+      "p3"
+     ]
+    },
+    {
+     "say": "Owning the cable lets Verizon sell one customer both mobile service and home internet.",
+     "show": [
+      "p4"
+     ],
+     "focus": [
+      "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The price",
+   "scene": {
+    "type": "formula",
+    "heading": "Working backward from the multiple",
+    "lines": [
+     {
+      "id": "p",
+      "text": "Price ≈ $6.5 billion"
+     },
+     {
+      "id": "m",
+      "text": "Multiple ≈ 9.5 × EBITDA"
+     },
+     {
+      "id": "e",
+      "text": "",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now the price. Verizon agreed to pay about 6.5 billion dollars.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "It says that is about 9.5 times Fidium's estimated 2027 EBITDA.",
+     "show": [
+      "m"
+     ],
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "EBITDA is a rough measure of operating profit before interest, taxes and some non-cash costs.",
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "Note the fine print: the multiple is adjusted for synergies and tax benefits.",
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "Synergies are the extra savings or sales from combining two businesses.",
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "Divide the price by 9.5 and you get about 684 million dollars. That is our math.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ],
+     "set": {
+      "e": "$6.5B ÷ 9.5 ≈ **$684M**"
+     }
+    },
+    {
+     "say": "Because of those adjustments, the multiple on Fidium alone would likely look higher.",
+     "focus": [
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why it matters",
+   "scene": {
+    "type": "compare",
+    "heading": "Two purchases, one plan",
+    "cards": [
+     {
+      "id": "fib",
+      "title": "Fidium",
+      "big": "$6.5B",
+      "sub": "fiber in the ground"
+     },
+     {
+      "id": "air",
+      "title": "Array licenses",
+      "big": "$1.5B",
+      "sub": "airwaves for mobile"
+     }
+    ],
+    "lines": [
+     {
+      "id": "tot",
+      "text": ""
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why does this matter? Verizon is buying both halves of a connection."
+    },
+    {
+     "say": "Fiber reaches the home.",
+     "show": [
+      "fib"
+     ],
+     "focus": [
+      "fib"
+     ]
+    },
+    {
+     "say": "Airwaves, also called spectrum, reach the phone in your pocket.",
+     "show": [
+      "air"
+     ],
+     "focus": [
+      "air"
+     ]
+    },
+    {
+     "say": "The licenses cover nearly 32 million people across 98 markets, Verizon says.",
+     "focus": [
+      "air"
+     ]
+    },
+    {
+     "say": "Together the two deals come to about 8 billion dollars.",
+     "show": [
+      "tot"
+     ],
+     "focus": [
+      "tot"
+     ],
+     "set": {
+      "tot": "Together ≈ **$8B** (our math)"
+     }
+    },
+    {
+     "say": "Verizon expects Fidium to help growth in its service revenue and adjusted EBITDA after closing.",
+     "focus": [
+      "fib"
+     ]
+    },
+    {
+     "say": "Buying a network can be faster than digging one.",
+     "focus": [
+      "fib"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Interview angle",
+   "scene": {
+    "type": "points",
+    "heading": "Talking about this deal",
+    "items": [
+     [
+      "i1",
+      "The facts",
+      "Verizon buys Fidium for about $6.5B"
+     ],
+     [
+      "i2",
+      "The multiple",
+      "≈9.5× 2027 EBITDA, adjusted"
+     ],
+     [
+      "i3",
+      "The logic",
+      "Bundle mobile and fiber"
+     ],
+     [
+      "i4",
+      "The risk",
+      "Long wait to close, and costly upgrades"
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "For an interview, start with the facts: about 6.5 billion dollars for Fidium.",
+     "show": [
+      "i1"
+     ],
+     "focus": [
+      "i1"
+     ]
+    },
+    {
+     "say": "Then the valuation: about 9.5 times expected 2027 EBITDA, after synergies and tax benefits.",
+     "show": [
+      "i2"
+     ],
+     "focus": [
+      "i2"
+     ]
+    },
+    {
+     "say": "Saying after synergies shows you read the fine print.",
+     "focus": [
+      "i2"
+     ]
+    },
+    {
+     "say": "Then the logic: customers who take mobile and home internet together.",
+     "show": [
+      "i3"
+     ],
+     "focus": [
+      "i3"
+     ]
+    },
+    {
+     "say": "Last, the risks. Closing is more than a year away, and building fiber costs a lot of money.",
+     "show": [
+      "i4"
+     ],
+     "focus": [
+      "i4"
+     ]
+    },
+    {
+     "say": "You would also want to know how many homes actually sign up.",
+     "focus": [
+      "i4"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "What happened",
+   "body": [
+    "On **Monday, December 7, 2026**, **Verizon** announced a definitive agreement to buy **Fidium** for about **$6.5 billion**.",
+    "- Separately, Verizon agreed to buy mid-band **spectrum** licenses from **Array Digital Infrastructure** for **$1.5 billion**.",
+    "- Verizon expects the Fidium deal to close in **early 2028**."
+   ]
+  },
+  {
+   "h": "Background",
+   "body": [
+    "**Fidium**, formerly Consolidated Communications, is a fiber internet provider. Affiliates of **Searchlight Capital Partners** and **British Columbia Investment Management Corporation** acquired it in December 2024.",
+    "Verizon says the deal adds about **2 million fiber passings** across 13 states, including Maine, New Hampshire, Vermont, Texas and California, within about 2.5 million total passings. Its fiber would then be available in 39 states.",
+    "The Array licenses (255 Lower C-Band licenses) cover nearly 32 million people in 98 markets."
+   ]
+  },
+  {
+   "h": "The numbers, step by step",
+   "body": [
+    "| Item | Amount | Where it comes from |",
+    "| Fidium price | about $6.5B | Announcement |",
+    "| Multiple | about 9.5× estimated 2027 EBITDA, synergy and tax adjusted | Announcement |",
+    "| Implied adjusted EBITDA | about $684M | Our math: $6.5B ÷ 9.5 |",
+    "| Price per fiber passing | about $3,250 | Our math: $6.5B ÷ 2 million |",
+    "| Array spectrum | $1.5B | Announcement |",
+    "| Both deals together | about $8B | Our math |",
+    "The per-passing figure is rough: the price buys the whole company, not only the fiber lines."
+   ]
+  },
+  {
+   "h": "Why it matters",
+   "body": [
+    "- **Bundling.** A customer with both mobile and home internet from one company has more reason to stay.",
+    "- **Buy rather than build.** Buying an existing network saves years of construction.",
+    "- **The multiple includes adjustments.** Synergies are hoped for, not guaranteed.",
+    "- **The risk:** the long wait to closing, the cost of upgrading and extending fiber, and slower sign-ups than planned."
+   ]
+  },
+  {
+   "h": "Interview angle",
+   "body": [
+    "**A 30-second version:** \"Verizon agreed to buy Fidium for about $6.5 billion, roughly 9.5 times 2027 EBITDA after synergies and tax benefits. It adds about 2 million fiber passings so Verizon can bundle home internet with mobile. It also bought $1.5 billion of spectrum the same day. I'd watch the synergy delivery and how many passings become customers.\""
+   ]
+  },
+  {
+   "h": "Likely follow-up questions",
+   "qa": [
+    [
+     "Why quote a synergy-adjusted multiple?",
+     "It makes the price look lower by counting expected benefits in EBITDA or against the price. Ask for the multiple without them, and compare like with like."
+    ],
+    [
+     "Why fiber and not only wireless?",
+     "Fiber carries large amounts of data reliably to homes, and owning both lets a company sell a bundle and use fiber to connect its cell sites."
+    ],
+    [
+     "Why would an investment firm sell so soon?",
+     "Private investors buy to earn a return and sell when a good offer appears. A strategic buyer that expects synergies can often afford to pay more."
+    ],
+    [
+     "Why does it take until 2028?",
+     "The announcement gives the expected timing. In general, deals involving communications networks can need several government approvals, which take time."
+    ]
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Fiber",
+     "Glass cable that carries data as light."
+    ],
+    [
+     "Passing",
+     "A home or business a network can reach."
+    ],
+    [
+     "Penetration",
+     "The share of passings that actually subscribe."
+    ],
+    [
+     "Spectrum",
+     "The radio frequencies that carry wireless signals, licensed by the government."
+    ],
+    [
+     "EBITDA",
+     "Earnings before interest, taxes, depreciation and amortization."
+    ],
+    [
+     "Synergies",
+     "Extra savings or sales from combining businesses."
+    ],
+    [
+     "Multiple",
+     "A price divided by a measure such as EBITDA."
+    ],
+    [
+     "Definitive agreement",
+     "A signed, binding contract for a deal, still subject to conditions."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Imagine a phone company that reaches you in your pocket but not through a cable to your house.",
+  "Another company has already laid fast glass cables past about 2 million homes and businesses. Buying it is quicker than digging up streets.",
+  "Then the phone company can offer one package: your mobile and your home internet.",
+  "It pays about $9.50 for each $1 of yearly operating profit it expects, counting the savings it hopes to make."
+ ],
+ "deeper": [
+  {
+   "title": "Passings are not customers",
+   "body": [
+    "A passing is only a chance to sell. **Penetration** is customers divided by passings.",
+    "These numbers are **made up for practice**: 2 million passings at 30% penetration is 600,000 customers; at 40% it is 800,000.",
+    "The same cable earns much more with more sign-ups, because most of its cost is already spent."
+   ]
+  },
+  {
+   "title": "What synergies do to a multiple",
+   "body": [
+    "These numbers are **made up for practice**, apart from the $6.5B price and the 9.5×.",
+    "Suppose $134 million of the implied $684 million is synergies. Without them EBITDA is $550 million, and the multiple is $6,500M ÷ $550M = about **11.8×**.",
+    "Verizon also adjusts for tax benefits, which this simple example leaves out. It does not give the split in what we could check."
+   ]
+  },
+  {
+   "title": "Why a strategic buyer can pay more",
+   "body": [
+    "A strategic buyer can gain things a standalone owner cannot: cross-selling, fewer lost mobile customers and shared costs.",
+    "These numbers are **made up for practice**: a business is worth $5.5B alone, and combining it creates benefits worth $1.5B today. Any price below $7.0B adds value for the buyer; paying $6.5B keeps $0.5B and gives $1.0B of the benefits to the seller.",
+    "If the benefits turn out to be only $0.5B, the same price destroys $0.5B of value."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Verizon acquires Fidium and Array spectrum (company press release)",
+   "publisher": "Verizon",
+   "date": "2026-12-07",
+   "url": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum"
+  },
+  {
+   "title": "Verizon splashes $6.5B on Fidium and $1.5B on Array spectrum",
+   "publisher": "Light Reading",
+   "date": "2026-12-07",
+   "url": "https://www.lightreading.com/fttx/verizon-splashes-6-5b-on-fidium-and-1-5b-on-array-spectrum"
+  }
+ ],
+ "checks": [
+  [
+   "6500/9.5",
+   684.2
+  ],
+  [
+   "6500/2",
+   3250
+  ],
+  [
+   "6.5+1.5",
+   8
+  ],
+  [
+   "2000000*0.3",
+   600000
+  ],
+  [
+   "2000000*0.4",
+   800000
+  ],
+  [
+   "684-134",
+   550
+  ],
+  [
+   "6500/550",
+   11.82
+  ],
+  [
+   "5.5+1.5",
+   7
+  ],
+  [
+   "7-6.5",
+   0.5
+  ],
+  [
+   "6.5-5.5",
+   1
+  ],
+  [
+   "6.5-(5.5+0.5)",
+   0.5
+  ]
+ ]
+}

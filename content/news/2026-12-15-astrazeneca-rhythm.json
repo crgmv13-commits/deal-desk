@@ -1,0 +1,591 @@
+{
+ "id": "news-2026-12-15-astrazeneca-rhythm",
+ "title": "AstraZeneca buys Rhythm",
+ "date": "2026-12-15",
+ "video": [
+  {
+   "chapter": "What happened",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "buyer",
+      "icon": "building",
+      "label": "AstraZeneca",
+      "sub": "a large drugmaker",
+      "style": "accent"
+     },
+     {
+      "arrow": "a1",
+      "label": "pays $128 a share in cash, plus a CVR"
+     },
+     {
+      "node": "target",
+      "icon": "building",
+      "label": "Rhythm Pharmaceuticals",
+      "sub": "rare obesity medicines"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "On December 15, 2026, AstraZeneca agreed to buy Rhythm Pharmaceuticals.",
+     "show": [
+      "buyer",
+      "target"
+     ],
+     "focus": [
+      "buyer",
+      "target"
+     ]
+    },
+    {
+     "say": "It will pay 128 dollars a share in cash. That values Rhythm's shares at about 10.1 billion dollars.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Each share also gets an extra promise, called a contingent value right, or CVR.",
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "It can pay up to 14 dollars more, but only if certain regulatory goals are reached.",
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Both boards approved. Rhythm's shareholders and regulators still have to say yes.",
+     "focus": [
+      "target"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Background",
+   "scene": {
+    "type": "points",
+    "heading": "What Rhythm sells",
+    "items": [
+     [
+      "p1",
+      "The medicine",
+      "Imcivree (setmelanotide)"
+     ],
+     [
+      "p2",
+      "The patients",
+      "People with rare forms of obesity"
+     ],
+     [
+      "p3",
+      "Sales",
+      "$92.1 million in the third quarter of 2026"
+     ],
+     [
+      "p4",
+      "Growth",
+      "Up 29% from the quarter before"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Some background. Rhythm's key medicine is Imcivree.",
+     "show": [
+      "p1"
+     ],
+     "focus": [
+      "p1"
+     ]
+    },
+    {
+     "say": "It treats certain rare forms of obesity, caused by genes or by damage to part of the brain.",
+     "show": [
+      "p2"
+     ],
+     "focus": [
+      "p2"
+     ]
+    },
+    {
+     "say": "This is a different business from the mass-market weight-loss drugs in the news.",
+     "focus": [
+      "p2"
+     ]
+    },
+    {
+     "say": "Rhythm reported 92.1 million dollars of product sales in the third quarter of 2026.",
+     "show": [
+      "p3"
+     ],
+     "focus": [
+      "p3"
+     ]
+    },
+    {
+     "say": "That was up 29 percent from the quarter before.",
+     "show": [
+      "p4"
+     ],
+     "focus": [
+      "p4"
+     ]
+    },
+    {
+     "say": "AstraZeneca says the purchase expands its rare disease business."
+    }
+   ]
+  },
+  {
+   "chapter": "The price",
+   "scene": {
+    "type": "bars",
+    "heading": "Per share",
+    "bars": [
+     {
+      "id": "undis",
+      "label": "Before reports",
+      "value": 86.44,
+      "text": "$86.44",
+      "style": "ghost"
+     },
+     {
+      "id": "up",
+      "label": "Upfront cash",
+      "value": 128,
+      "text": "$128"
+     },
+     {
+      "id": "cvr",
+      "label": "CVR, at most",
+      "value": 14,
+      "text": "$14",
+      "style": "ghost"
+     }
+    ],
+    "max": 128,
+    "note": {
+     "id": "prem",
+     "text": ""
+    }
+   },
+   "steps": [
+    {
+     "say": "Now the price. On November 3, Rhythm closed at 86 dollars and 44 cents.",
+     "show": [
+      "undis"
+     ],
+     "focus": [
+      "undis"
+     ]
+    },
+    {
+     "say": "That was the last full trading day before the first news report of a possible deal.",
+     "focus": [
+      "undis"
+     ]
+    },
+    {
+     "say": "The upfront 128 dollars is a premium of 48 percent to that price.",
+     "show": [
+      "up",
+      "prem"
+     ],
+     "focus": [
+      "up"
+     ],
+     "set": {
+      "prem": "Upfront premium: **48%**"
+     }
+    },
+    {
+     "say": "Using the price before the rumor matters. After a leak, the stock already includes some of the deal.",
+     "focus": [
+      "undis",
+      "prem"
+     ]
+    },
+    {
+     "say": "The CVR could add up to 14 dollars per share, about 1.1 billion dollars in total.",
+     "show": [
+      "cvr"
+     ],
+     "focus": [
+      "cvr"
+     ],
+     "set": {
+      "prem": "Upfront $10.1B, plus up to **$1.1B**"
+     }
+    },
+    {
+     "say": "It might also pay nothing.",
+     "focus": [
+      "cvr"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why it matters",
+   "scene": {
+    "type": "compare",
+    "heading": "Effect on core earnings per share",
+    "cards": [
+     {
+      "id": "near",
+      "title": "Through 2029",
+      "big": "Dilutive",
+      "sub": "lower by a low to mid single-digit %"
+     },
+     {
+      "id": "later",
+      "title": "From 2030",
+      "big": "Accretive",
+      "sub": "higher, the company expects"
+     }
+    ],
+    "lines": [
+     {
+      "id": "debt",
+      "text": ""
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why does this matter? AstraZeneca is paying now for growth it expects later."
+    },
+    {
+     "say": "It says the deal will lower core earnings per share through 2029.",
+     "show": [
+      "near"
+     ],
+     "focus": [
+      "near"
+     ]
+    },
+    {
+     "say": "That is called dilutive. From 2030 it expects the deal to raise them, which is called accretive.",
+     "show": [
+      "later"
+     ],
+     "focus": [
+      "later"
+     ]
+    },
+    {
+     "say": "The money comes from new debt, backed by a committed bridge loan.",
+     "show": [
+      "debt"
+     ],
+     "focus": [
+      "debt"
+     ],
+     "set": {
+      "debt": "Paid for with **new debt**"
+     }
+    },
+    {
+     "say": "A bridge loan is short-term money that is later replaced with longer-term borrowing.",
+     "focus": [
+      "debt"
+     ]
+    },
+    {
+     "say": "So the company takes on interest costs before the full payoff arrives.",
+     "focus": [
+      "near"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Interview angle",
+   "scene": {
+    "type": "points",
+    "heading": "Talking about this deal",
+    "items": [
+     [
+      "i1",
+      "The facts",
+      "$128 cash plus a CVR of up to $14"
+     ],
+     [
+      "i2",
+      "The premium",
+      "48% to the unaffected price"
+     ],
+     [
+      "i3",
+      "The logic",
+      "A marketed rare disease drug that is growing"
+     ],
+     [
+      "i4",
+      "The risk",
+      "Sales and milestones may disappoint"
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "For an interview, start with the facts: 128 dollars in cash, plus a CVR worth up to 14.",
+     "show": [
+      "i1"
+     ],
+     "focus": [
+      "i1"
+     ]
+    },
+    {
+     "say": "Next, the premium: 48 percent to the price before news of talks.",
+     "show": [
+      "i2"
+     ],
+     "focus": [
+      "i2"
+     ]
+    },
+    {
+     "say": "Then the logic. AstraZeneca gets an approved medicine with growing sales, rather than starting from zero.",
+     "show": [
+      "i3"
+     ],
+     "focus": [
+      "i3"
+     ]
+    },
+    {
+     "say": "Then explain the CVR. It helps when buyer and seller disagree about future success.",
+     "focus": [
+      "i1"
+     ]
+    },
+    {
+     "say": "The buyer pays the extra amount only if the goal is met.",
+     "focus": [
+      "i1"
+     ]
+    },
+    {
+     "say": "And name the risk: the drug may grow more slowly than hoped.",
+     "show": [
+      "i4"
+     ],
+     "focus": [
+      "i4"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "What happened",
+   "body": [
+    "On **Tuesday, December 15, 2026**, **AstraZeneca** announced an agreement to buy **Rhythm Pharmaceuticals** for **$128.00 per share in upfront cash**, an equity value of about **$10.1 billion**.",
+    "- Each share also receives a non-tradeable **contingent value right (CVR)** worth up to **$14.00** in cash (about $1.1 billion in total) if certain regulatory milestones are reached.",
+    "- Both boards approved. Closing is expected in the **first half of 2027**, subject to a Rhythm shareholder vote and regulatory approvals."
+   ]
+  },
+  {
+   "h": "Background",
+   "body": [
+    "Rhythm sells **Imcivree (setmelanotide)**, approved in the U.S., EU, Japan and other countries for certain rare forms of obesity. It works on a brain signal called the MC4R pathway, which helps control hunger.",
+    "In the third quarter of 2026 Rhythm reported **$92.1 million** of net product revenue, up 29% from the quarter before, and $223.5 million for the first nine months.",
+    "AstraZeneca describes the deal as expanding its rare disease platform. It plans to pay with **new debt**, supported by a committed bridge facility."
+   ]
+  },
+  {
+   "h": "The numbers, step by step",
+   "body": [
+    "| Item | Amount | Where it comes from |",
+    "| Upfront cash per share | $128.00 | Announcement |",
+    "| Equity value, upfront | about $10.1B | Announcement |",
+    "| CVR, maximum | $14.00 a share, about $1.1B | Announcement |",
+    "| Upfront plus maximum CVR | $142 a share, about $11.2B | Our math |",
+    "| Price before the first media report (Nov 3) | $86.44 | Announcement |",
+    "| Upfront premium to it | 48% | Announcement |",
+    "| Premium to 30-day average price of $90.56 | 41% | Announcement |",
+    "| Third-quarter sales × 4 | about $368M a year | Our math |",
+    "| Upfront equity value ÷ that | about 27× | Our math |",
+    "The last line is rough: it compares the price of the shares with sales, ignoring Rhythm's cash and debt. A high number means the price rests on much larger future sales."
+   ]
+  },
+  {
+   "h": "Why it matters",
+   "body": [
+    "- **Big drugmakers buy growth.** An approved, growing medicine is less risky than an early experiment, and it costs accordingly.",
+    "- **The CVR splits the risk.** Part of the price depends on what actually happens.",
+    "- **Earnings come later.** AstraZeneca expects core EPS to be lower by a low-to-mid single-digit percentage through 2029 and higher from 2030.",
+    "- **The risk:** sales may not grow enough to justify the price, and the added debt stays either way."
+   ]
+  },
+  {
+   "h": "Interview angle",
+   "body": [
+    "**A 30-second version:** \"AstraZeneca agreed to buy Rhythm for $128 a share in cash, about $10.1 billion and a 48% premium to the unaffected price, plus a CVR of up to $14. It gets an approved rare obesity drug with fast-growing sales. It's debt financed and dilutive to core EPS until 2030, so the case rests on long-term growth.\""
+   ]
+  },
+  {
+   "h": "Likely follow-up questions",
+   "qa": [
+    [
+     "What is an unaffected share price?",
+     "The price before the market heard about a possible deal. Premiums are measured from it, because a leaked story pushes the price up toward the expected offer."
+    ],
+    [
+     "Why use a CVR?",
+     "When buyer and seller disagree about whether something will happen, part of the price can wait for the answer. The seller gets more if it works; the buyer does not pay if it doesn't."
+    ],
+    [
+     "How can a deal be dilutive and still make sense?",
+     "Earnings per share in the first years is only one test. If the drug's profits keep growing, the value over many years can exceed the price. The risk is that they don't."
+    ],
+    [
+     "What are core earnings?",
+     "A company's own adjusted measure that leaves out certain items, such as some acquisition-related charges. Always ask what is excluded."
+    ]
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Equity value",
+     "The price for all the company's shares."
+    ],
+    [
+     "CVR",
+     "Contingent value right: a right to more cash if a stated event happens."
+    ],
+    [
+     "Milestone",
+     "A named goal, such as a regulator's approval, that triggers a payment."
+    ],
+    [
+     "Premium",
+     "How much more the buyer pays than the market price."
+    ],
+    [
+     "VWAP",
+     "Volume-weighted average price over a period."
+    ],
+    [
+     "Accretive",
+     "Raises earnings per share."
+    ],
+    [
+     "Dilutive",
+     "Lowers earnings per share."
+    ],
+    [
+     "Bridge facility",
+     "A committed short-term loan meant to be replaced by longer-term financing."
+    ],
+    [
+     "Rare disease",
+     "A condition that affects relatively few people."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Imagine a big supermarket chain buying a small bakery whose special bread is selling faster every month.",
+  "It pays a lot now, more than the bakery seemed worth a few weeks ago. It also says: if your new recipe gets official approval, we will pay you a bit more.",
+  "That extra is the CVR. No approval, no extra money.",
+  "The chain borrows to pay, so for a few years it earns less. It hopes the bread will sell so well that later it earns much more."
+ ],
+ "deeper": [
+  {
+   "title": "Why measure from November 3",
+   "body": [
+    "Once a report says a company may be bought, traders buy the shares, expecting an offer. The price then mixes the business's own value with the chance of a deal.",
+    "So bankers look back to the last **unaffected** day. Here: $128.00 ÷ $86.44 − 1 = about **48%**."
+   ]
+  },
+  {
+   "title": "Valuing the CVR",
+   "body": [
+    "A CVR is worth less than its maximum: it may never pay, and any payment comes later.",
+    "These numbers are **made up for practice**: a 60% chance of a $14 payment in 2 years, discounted at 10% a year.",
+    "- Expected payment: $14 × 60% = $8.40",
+    "- Value today: $8.40 ÷ 1.10² = about **$6.94**",
+    "So a seller would treat the offer as worth about $134.94 under these assumptions, not $142. The real probability is not given in the announcement."
+   ]
+  },
+  {
+   "title": "Debt-funded and dilutive",
+   "body": [
+    "A deal paid with debt adds interest cost at once. It adds to EPS only when the target's after-tax profit beats the after-tax interest.",
+    "These numbers are **made up for practice**: borrow $10 billion at 5.5% with a 20% tax rate. After-tax interest is $10B × 5.5% × 0.8 = **$440 million** a year.",
+    "The acquired business would need more than $440 million of after-tax profit just to break even on EPS. A young drug business that still spends heavily on launches can fall short at first and pass it later."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "AstraZeneca to acquire Rhythm Pharmaceuticals, expanding its rare disease platform to rare obesity (company press release)",
+   "publisher": "AstraZeneca",
+   "date": "2026-12-15",
+   "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html"
+  },
+  {
+   "title": "Rhythm Pharmaceuticals reports third quarter 2026 financial results",
+   "publisher": "GlobeNewswire",
+   "date": "2026-11-03",
+   "url": "https://www.globenewswire.com/news-release/2026/11/03/3394041/0/en/rhythm-pharmaceuticals-reports-third-quarter-2026-financial-results-and-business-update.html"
+  }
+ ],
+ "checks": [
+  [
+   "128+14",
+   142
+  ],
+  [
+   "10.1+1.1",
+   11.2
+  ],
+  [
+   "128/86.44-1",
+   0.481
+  ],
+  [
+   "128/90.56-1",
+   0.413
+  ],
+  [
+   "92.1*4",
+   368.4
+  ],
+  [
+   "10100/368.4",
+   27.42
+  ],
+  [
+   "14*0.6",
+   8.4
+  ],
+  [
+   "8.4/1.1**2",
+   6.94
+  ],
+  [
+   "128+6.94",
+   134.94
+  ],
+  [
+   "10000*0.055*0.8",
+   440
+  ]
+ ]
+}

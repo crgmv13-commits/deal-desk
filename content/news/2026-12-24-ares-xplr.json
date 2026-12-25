@@ -1,0 +1,607 @@
+{
+ "id": "news-2026-12-24-ares-xplr",
+ "title": "Ares takes XPLR private",
+ "date": "2026-12-24",
+ "video": [
+  {
+   "chapter": "What happened",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "seller",
+      "icon": "person",
+      "label": "Public unitholders",
+      "sub": "they sell their units"
+     },
+     {
+      "arrow": "a1",
+      "label": "for $11.00 a unit, to"
+     },
+     {
+      "node": "buyer",
+      "icon": "building",
+      "label": "An Ares fund",
+      "sub": "the buyer",
+      "style": "accent"
+     },
+     {
+      "arrow": "a2",
+      "label": "which gets about 70% of"
+     },
+     {
+      "node": "opco",
+      "icon": "server",
+      "label": "XPLR OpCo",
+      "sub": "owns the wind, solar and battery assets"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "On December 24, 2026, XPLR Infrastructure and Ares announced a deal.",
+     "show": [
+      "seller",
+      "buyer"
+     ],
+     "focus": [
+      "seller",
+      "buyer"
+     ]
+    },
+    {
+     "say": "A fund run by Ares will buy all of XPLR's publicly traded units for 11 dollars each, in cash.",
+     "show": [
+      "a1",
+      "buyer"
+     ],
+     "focus": [
+      "a1",
+      "buyer"
+     ]
+    },
+    {
+     "say": "A unit is like a share. XPLR is a limited partnership, so its owners hold units instead of stock.",
+     "show": [
+      "seller"
+     ],
+     "focus": [
+      "seller"
+     ]
+    },
+    {
+     "say": "After closing, the fund should own about 70 percent of the company that holds the assets.",
+     "show": [
+      "a2",
+      "opco"
+     ],
+     "focus": [
+      "a2",
+      "opco"
+     ]
+    },
+    {
+     "say": "A NextEra Energy subsidiary keeps about 30 percent. Closing is expected in the second quarter of 2027.",
+     "focus": [
+      "opco"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Background",
+   "scene": {
+    "type": "points",
+    "heading": "What XPLR is",
+    "items": [
+     [
+      "p1",
+      "Clean power",
+      "Wind, solar and battery projects"
+     ],
+     [
+      "p2",
+      "Scale",
+      "About 10 gigawatts net, in 28 states"
+     ],
+     [
+      "p3",
+      "Operator",
+      "NextEra Energy Resources runs the projects"
+     ],
+     [
+      "p4",
+      "The burden",
+      "About $3.3 billion of special financings"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Some background. XPLR owns a partial interest in wind, solar and battery storage projects.",
+     "show": [
+      "p1"
+     ],
+     "focus": [
+      "p1"
+     ]
+    },
+    {
+     "say": "The company describes about 10 gigawatts, net, across nearly 100 assets in 28 states.",
+     "show": [
+      "p2"
+     ],
+     "focus": [
+      "p2"
+     ]
+    },
+    {
+     "say": "Their power is sold under contracts, which gives fairly steady cash.",
+     "focus": [
+      "p2"
+     ]
+    },
+    {
+     "say": "NextEra Energy Resources manages and operates the projects, and it will keep doing so.",
+     "show": [
+      "p3"
+     ],
+     "focus": [
+      "p3"
+     ]
+    },
+    {
+     "say": "XPLR also carries about 3.3 billion dollars of convertible equity portfolio financings.",
+     "show": [
+      "p4"
+     ],
+     "focus": [
+      "p4"
+     ]
+    },
+    {
+     "say": "Think of that as money from outside investors that XPLR still has to pay off.",
+     "focus": [
+      "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The price",
+   "scene": {
+    "type": "bars",
+    "heading": "What a unit is worth",
+    "bars": [
+     {
+      "id": "close",
+      "label": "Close, Dec 23",
+      "value": 5.51,
+      "text": "$5.51",
+      "style": "ghost"
+     },
+     {
+      "id": "offer",
+      "label": "Offer",
+      "value": 11,
+      "text": "$11.00"
+     }
+    ],
+    "max": 11,
+    "note": {
+     "id": "prem",
+     "text": ""
+    }
+   },
+   "steps": [
+    {
+     "say": "Now the price. The day before the news, a unit closed at 5 dollars and 51 cents.",
+     "show": [
+      "close"
+     ],
+     "focus": [
+      "close"
+     ]
+    },
+    {
+     "say": "The offer is 11 dollars. That is a premium of about 100 percent. In other words, double.",
+     "show": [
+      "offer",
+      "prem"
+     ],
+     "focus": [
+      "offer"
+     ],
+     "set": {
+      "prem": "Premium ≈ **100%** to the Dec 23 close"
+     }
+    },
+    {
+     "say": "A premium is how much more the buyer pays than the market price.",
+     "focus": [
+      "prem"
+     ]
+    },
+    {
+     "say": "It is also about 79 percent above the average trading price over the last 30 days, weighted by volume.",
+     "set": {
+      "prem": "≈ **79%** above the 30-day average price"
+     }
+    },
+    {
+     "say": "Besides paying unitholders, the fund will put about 1.5 billion dollars of new equity into the business.",
+     "focus": [
+      "prem"
+     ],
+     "set": {
+      "prem": "Plus about **$1.5B** of new equity"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Why it matters",
+   "scene": {
+    "type": "table",
+    "heading": "Paying off $3.3 billion",
+    "rows": [
+     {
+      "id": "r1",
+      "cells": [
+       "New equity from Ares",
+       "$1.5B"
+      ]
+     },
+     {
+      "id": "r2",
+      "cells": [
+       "New term loan",
+       "$1.9B"
+      ]
+     },
+     {
+      "id": "r3",
+      "cells": [
+       "Selling surplus assets",
+       "$0.4B"
+      ]
+     }
+    ],
+    "head": [
+     "Source of cash",
+     "About"
+    ],
+    "lines": [
+     {
+      "id": "tot",
+      "text": ""
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why does it matter? This is also a repair job on the balance sheet."
+    },
+    {
+     "say": "Money comes from three places. First, the 1.5 billion dollars of new equity.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Second, a new term loan of about 1.9 billion dollars.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Third, about 400 million dollars from selling surplus grid connection assets to NextEra Energy Resources.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "That money is to be used to retire the 3.3 billion dollars of older financings.",
+     "show": [
+      "tot"
+     ],
+     "focus": [
+      "tot"
+     ],
+     "set": {
+      "tot": "Total ≈ **$3.8B** (our math)"
+     }
+    },
+    {
+     "say": "It is a take-private: the units will leave the New York Stock Exchange.",
+     "focus": [
+      "tot"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Interview angle",
+   "scene": {
+    "type": "points",
+    "heading": "Talking about this deal",
+    "items": [
+     [
+      "i1",
+      "The facts",
+      "Ares fund buys the public units at $11.00 cash"
+     ],
+     [
+      "i2",
+      "The premium",
+      "About 100% to the last close"
+     ],
+     [
+      "i3",
+      "The process",
+      "Independent committee and a 45-day go-shop"
+     ],
+     [
+      "i4",
+      "The risk",
+      "Unitholder vote and regulators"
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "For an interview, start with the facts. A fund from Ares is taking XPLR private at 11 dollars a unit.",
+     "show": [
+      "i1"
+     ],
+     "focus": [
+      "i1"
+     ]
+    },
+    {
+     "say": "Add the premium, about 100 percent.",
+     "show": [
+      "i2"
+     ],
+     "focus": [
+      "i2"
+     ]
+    },
+    {
+     "say": "Then the process. A committee of independent directors recommended the deal.",
+     "show": [
+      "i3"
+     ],
+     "focus": [
+      "i3"
+     ]
+    },
+    {
+     "say": "There is also a go-shop: for 45 days, XPLR may actively look for a better offer.",
+     "focus": [
+      "i3"
+     ]
+    },
+    {
+     "say": "Finally, the risks. Unaffiliated unitholders must approve it, and so must regulators.",
+     "show": [
+      "i4"
+     ],
+     "focus": [
+      "i4"
+     ]
+    },
+    {
+     "say": "Until then, the deal is not complete.",
+     "focus": [
+      "i4"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "What happened",
+   "body": [
+    "On **Thursday, December 24, 2026**, **XPLR Infrastructure** (NYSE: XIFR) and **Ares Management** announced a merger agreement. An Ares infrastructure fund will buy all publicly traded XPLR common units for **$11.00 in cash** each.",
+    "- After closing, the Ares fund is expected to hold about **70%** of XPLR's operating company (XPLR OpCo); a NextEra Energy subsidiary keeps about **30%**.",
+    "- Expected to close in the **second quarter of 2027**. It needs approval by a majority of unaffiliated unitholders, plus a second unit vote, antitrust review, federal energy regulators (FERC) and the New York Public Service Commission.",
+    "- The deal is **not** subject to a financing condition. XPLR does not expect to pay distributions before closing, and it withdrew its financial guidance."
+   ]
+  },
+  {
+   "h": "Background",
+   "body": [
+    "XPLR owns a partial interest in about **10 gigawatts** (net) of contracted U.S. wind, solar and battery projects: nearly 100 assets across 28 states. **NextEra Energy Resources** manages and operates them and will continue to.",
+    "XPLR has about **$3.3 billion** of **convertible equity portfolio financings** outstanding: funding from outside investors that the company needs to retire. The announcement presents the deal as a way to simplify this structure.",
+    "Because NextEra has its own ties to XPLR, the deal was reviewed by a **conflicts committee** made up only of independent directors, with its own advisors. It received a fairness opinion from **Evercore** and recommended the deal; the full board then approved it."
+   ]
+  },
+  {
+   "h": "The numbers, step by step",
+   "body": [
+    "| Item | Amount | Where it comes from |",
+    "| Offer per unit | $11.00 cash | Announcement |",
+    "| Close on December 23 | $5.51 | Announcement |",
+    "| Premium to that close | about 100% | Announcement; $11.00 ÷ $5.51 = 2.00 |",
+    "| Premium to 30-day average price | about 79% | Announcement |",
+    "| 30-day average price implied | about $6.15 | Our math: $11.00 ÷ 1.79 |",
+    "| New equity from Ares into XPLR OpCo | about $1.5B | Announcement |",
+    "| New term loan | about $1.9B | Announcement |",
+    "| Net proceeds from selling surplus interconnection assets | about $0.4B | Announcement |",
+    "| Those three together | about $3.8B | Our math |",
+    "| Financings to be retired | about $3.3B | Announcement |",
+    "The three sources add to about $0.5 billion more than the financings. The announcement says they support a broader recapitalization and does not break down the difference."
+   ]
+  },
+  {
+   "h": "Why it matters",
+   "body": [
+    "- **A very large premium.** The buyer is paying about double the last price, which says something about how low the market had valued the units.",
+    "- **Private money buying public infrastructure.** An infrastructure fund can bring new equity and wait years, without a public unit price moving every day.",
+    "- **A balance sheet fix.** The sale is tied to retiring complicated financings, not only to changing owners.",
+    "- **The risk:** the unitholder vote or a regulator could stop it, and the unit price could then fall sharply."
+   ]
+  },
+  {
+   "h": "Interview angle",
+   "body": [
+    "**A 30-second version:** \"An Ares infrastructure fund agreed to take XPLR private at $11 a unit in cash, about a 100% premium. Ares also adds about $1.5 billion of equity, and with a new loan and an asset sale the company plans to retire about $3.3 billion of older financings. It has a 45-day go-shop, and I'd watch the unitholder vote and regulatory approvals.\""
+   ]
+  },
+  {
+   "h": "Likely follow-up questions",
+   "qa": [
+    [
+     "Why would anyone pay a 100% premium?",
+     "The buyer must believe the business is worth more than the public price, especially once the financing structure is repaired. A premium by itself does not show a price is high or low: you also compare it with what the cash flows are worth and what similar assets sell for."
+    ],
+    [
+     "What is a go-shop?",
+     "A period after signing when the seller may actively look for better offers. It is the opposite of a **no-shop**, which limits this. It helps show the board tried to get the best price, which matters when a deal involves parties with ties to each other."
+    ],
+    [
+     "Why is there a conflicts committee?",
+     "NextEra manages XPLR's projects and keeps a stake after the deal, so its interests may differ from those of public unitholders. Independent directors negotiate and recommend on the public holders' behalf."
+    ],
+    [
+     "Is Ares a strategic or a financial buyer?",
+     "A **financial buyer**: an investment fund buying assets for the return they produce, not an operating company combining them with its own business."
+    ]
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Unit",
+     "A slice of ownership in a limited partnership, like a share in a company."
+    ],
+    [
+     "Take-private",
+     "A deal that turns a publicly traded company into a privately owned one."
+    ],
+    [
+     "Premium",
+     "How much more the buyer pays than the market price, as a percentage."
+    ],
+    [
+     "VWAP",
+     "Volume-weighted average price: an average where days with more trading count more."
+    ],
+    [
+     "Infrastructure fund",
+     "A pool of investor money that buys long-lived assets such as power projects."
+    ],
+    [
+     "Term loan B",
+     "A large loan, usually sold to institutional investors, repaid mostly at the end."
+    ],
+    [
+     "Go-shop",
+     "A window after signing to seek better offers."
+    ],
+    [
+     "Fairness opinion",
+     "An advisor's written view that the price is fair from a financial point of view."
+    ],
+    [
+     "Recapitalization",
+     "Changing the mix of debt and equity a company is funded with."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Imagine you own a small slice of a group of wind farms and solar farms. Lately buyers in the market would only pay $5.51 for your slice.",
+  "An investment fund now says: we will buy every public slice for $11 in cash. That is about double.",
+  "The business also owes a big bill to some earlier investors. The fund adds new money, and the business takes a new loan and sells some spare assets, to pay that bill off.",
+  "The owners still get to vote, and officials still have to approve. If it falls through, the slices may drop back in price."
+ ],
+ "deeper": [
+  {
+   "title": "How to read a premium",
+   "body": [
+    "A premium compares the offer with a price **before** the news: $11.00 ÷ $5.51 − 1 = about **100%**.",
+    "The 30-day average is used too, because one day's price can be unusually low or high. Here it gives a smaller premium, about **79%**, which tells you the last close was below the recent average.",
+    "In an interview, say which price you are comparing with. The same offer can show very different premiums."
+   ]
+  },
+  {
+   "title": "Where the money comes from and goes",
+   "body": [
+    "Bankers list this as **sources and uses**. The announcement names three sources for the OpCo: $1.5B of equity, a $1.9B term loan and $0.4B of asset sale proceeds, about $3.8B. The named use is retiring about $3.3B of financings.",
+    "These do not include the cash paid to public unitholders, which the Ares fund pays separately.",
+    "**Why mix debt and equity:** debt is usually cheaper, but adds fixed payments. Equity costs more but gives room for bad years. Steady contracted cash flows can support more debt than uncertain ones."
+   ]
+  },
+  {
+   "title": "The merger-arbitrage view",
+   "body": [
+    "After a deal is announced, the units usually trade a little below the offer, because money later is worth less than money now and the deal might fail.",
+    "These numbers are **made up for practice**: suppose a unit trades at $10.70, the offer is $11.00, closing is 6 months away and a failed deal would send the price back to $5.51.",
+    "- Gain if it closes: $11.00 − $10.70 = $0.30, or about 2.8% in six months",
+    "- Loss if it fails: $10.70 − $5.51 = $5.19",
+    "- The market-implied chance of closing, ignoring time value: $5.19 ÷ $5.49 = about **95%**",
+    "A small gain against a large loss is why this strategy depends on judging deal risk well."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash (company press release)",
+   "publisher": "PR Newswire",
+   "date": "2026-12-24",
+   "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+  }
+ ],
+ "checks": [
+  [
+   "11/5.51-1",
+   0.996
+  ],
+  [
+   "11/1.79",
+   6.15
+  ],
+  [
+   "1.5+1.9+0.4",
+   3.8
+  ],
+  [
+   "3.8-3.3",
+   0.5
+  ],
+  [
+   "11/10.7-1",
+   0.028
+  ],
+  [
+   "10.7-5.51",
+   5.19
+  ],
+  [
+   "11-10.7",
+   0.3
+  ],
+  [
+   "11-5.51",
+   5.49
+  ],
+  [
+   "5.19/5.49",
+   0.945
+  ]
+ ]
+}

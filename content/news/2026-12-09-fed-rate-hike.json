@@ -1,0 +1,649 @@
+{
+ "id": "news-2026-12-09-fed-rate-hike",
+ "title": "The Fed raises rates again",
+ "date": "2026-12-09",
+ "video": [
+  {
+   "chapter": "What happened",
+   "scene": {
+    "type": "bars",
+    "heading": "Top of the Fed's range",
+    "bars": [
+     {
+      "id": "s1",
+      "label": "July",
+      "value": 3.75,
+      "text": "3.75%",
+      "style": "ghost"
+     },
+     {
+      "id": "s2",
+      "label": "September",
+      "value": 4,
+      "text": "4.00%",
+      "style": "ghost"
+     },
+     {
+      "id": "s3",
+      "label": "December",
+      "value": 4.25,
+      "text": "4.25%"
+     }
+    ],
+    "max": 4.5
+   },
+   "steps": [
+    {
+     "say": "On December 9, 2026, the Federal Reserve raised its main interest rate by a quarter point.",
+     "show": [
+      "s3"
+     ],
+     "focus": [
+      "s3"
+     ]
+    },
+    {
+     "say": "The new target range is 4 percent to 4 and a quarter percent. The vote was 12 to nothing.",
+     "focus": [
+      "s3"
+     ]
+    },
+    {
+     "say": "It was the second increase this year. In July the range was 3 and a half to 3 and three quarters.",
+     "show": [
+      "s1"
+     ],
+     "focus": [
+      "s1"
+     ]
+    },
+    {
+     "say": "In September the Fed raised it once.",
+     "show": [
+      "s2"
+     ],
+     "focus": [
+      "s2"
+     ]
+    },
+    {
+     "say": "Now it has raised it again.",
+     "show": [
+      "s3"
+     ],
+     "focus": [
+      "s3"
+     ]
+    },
+    {
+     "say": "This rate is what banks charge each other to lend overnight. It pushes on many other borrowing costs.",
+     "focus": [
+      "s3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Background",
+   "scene": {
+    "type": "bars",
+    "heading": "Prices, past 12 months",
+    "bars": [
+     {
+      "id": "goal",
+      "label": "Fed goal",
+      "value": 2,
+      "text": "2%",
+      "style": "ghost"
+     },
+     {
+      "id": "core",
+      "label": "Core PCE",
+      "value": 3.3,
+      "text": "3.3%"
+     },
+     {
+      "id": "head",
+      "label": "All PCE",
+      "value": 3.8,
+      "text": "3.8%"
+     }
+    ],
+    "max": 4,
+    "note": {
+     "id": "n",
+     "text": ""
+    }
+   },
+   "steps": [
+    {
+     "say": "Why raise rates? Inflation, which means prices rising, is still too high."
+    },
+    {
+     "say": "The Fed's goal is 2 percent a year.",
+     "show": [
+      "goal"
+     ],
+     "focus": [
+      "goal"
+     ]
+    },
+    {
+     "say": "Chair Kevin Warsh said the latest 12-month figure for its preferred price measure was 3.8 percent.",
+     "show": [
+      "head"
+     ],
+     "focus": [
+      "head"
+     ]
+    },
+    {
+     "say": "Without food and energy, which jump around, it was 3.3 percent.",
+     "show": [
+      "core"
+     ],
+     "focus": [
+      "core"
+     ]
+    },
+    {
+     "say": "Both are well above the goal.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "goal",
+      "core",
+      "head"
+     ],
+     "set": {
+      "n": "Goal: **2%**. Actual: well above."
+     }
+    },
+    {
+     "say": "Meanwhile the Fed said the economy is expanding at a strong pace."
+    },
+    {
+     "say": "A strong economy makes it easier to raise rates, because it can better absorb the cost."
+    }
+   ]
+  },
+  {
+   "chapter": "The numbers",
+   "scene": {
+    "type": "table",
+    "heading": "The Fed officials' middle forecasts",
+    "rows": [
+     {
+      "id": "g",
+      "cells": [
+       "Growth",
+       "2.4%",
+       "2.5%"
+      ]
+     },
+     {
+      "id": "u",
+      "cells": [
+       "Unemployment",
+       "4.1%",
+       "4.2%"
+      ]
+     },
+     {
+      "id": "i",
+      "cells": [
+       "Inflation",
+       "2.3%",
+       "2.4%"
+      ]
+     },
+     {
+      "id": "r",
+      "cells": [
+       "Rate, year end",
+       "4.1%",
+       "4.6%"
+      ]
+     }
+    ],
+    "head": [
+     "For 2027",
+     "Sept",
+     "Dec"
+    ],
+    "lines": [
+     {
+      "id": "note",
+      "text": ""
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The Fed also released its officials' forecasts. Look at the middle view for 2027."
+    },
+    {
+     "say": "Growth of 2.5 percent, and unemployment of 4.2 percent.",
+     "show": [
+      "g",
+      "u"
+     ],
+     "focus": [
+      "g",
+      "u"
+     ]
+    },
+    {
+     "say": "Inflation of 2.4 percent, a little higher than they guessed in September.",
+     "show": [
+      "i"
+     ],
+     "focus": [
+      "i"
+     ]
+    },
+    {
+     "say": "The big change is the interest rate. In September the middle view for late 2027 was 4.1 percent.",
+     "show": [
+      "r"
+     ],
+     "focus": [
+      "r"
+     ]
+    },
+    {
+     "say": "Now it is 4.6 percent.",
+     "focus": [
+      "r"
+     ]
+    },
+    {
+     "say": "That points to about two more quarter point increases. That count is our math.",
+     "show": [
+      "note"
+     ],
+     "focus": [
+      "note",
+      "r"
+     ],
+     "set": {
+      "note": "≈ **2 more** increases in 2027 (our math)"
+     }
+    },
+    {
+     "say": "A forecast is not a promise. It can change at any meeting.",
+     "focus": [
+      "note"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why it matters",
+   "scene": {
+    "type": "points",
+    "heading": "What higher rates touch",
+    "items": [
+     [
+      "w1",
+      "Borrowing",
+      "Loans cost companies and people more"
+     ],
+     [
+      "w2",
+      "Deals",
+      "Debt-funded buyouts get harder"
+     ],
+     [
+      "w3",
+      "Valuations",
+      "Future cash is worth less today"
+     ],
+     [
+      "w4",
+      "Riskier borrowers",
+      "Their extra interest has risen"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why does this matter on Wall Street? First, borrowing costs more.",
+     "show": [
+      "w1"
+     ],
+     "focus": [
+      "w1"
+     ]
+    },
+    {
+     "say": "Second, deals paid for with debt get harder, because the interest bill is bigger.",
+     "show": [
+      "w2"
+     ],
+     "focus": [
+      "w2"
+     ]
+    },
+    {
+     "say": "Third, valuations. A higher rate makes money in the future worth less today.",
+     "show": [
+      "w3"
+     ],
+     "focus": [
+      "w3"
+     ]
+    },
+    {
+     "say": "Fourth, Warsh said the extra interest paid by the lowest rated companies has risen considerably.",
+     "show": [
+      "w4"
+     ],
+     "focus": [
+      "w4"
+     ]
+    },
+    {
+     "say": "But he also said he would be hard pressed to call financial conditions tight overall.",
+     "focus": [
+      "w4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Interview angle",
+   "scene": {
+    "type": "points",
+    "heading": "If asked about rates",
+    "items": [
+     [
+      "i1",
+      "The move",
+      "+0.25 to 4.00–4.25%, a 12-0 vote"
+     ],
+     [
+      "i2",
+      "The reason",
+      "Inflation above the 2% goal"
+     ],
+     [
+      "i3",
+      "The signal",
+      "Forecasts point higher in 2027"
+     ],
+     [
+      "i4",
+      "The effect",
+      "Cost of capital up, values under pressure"
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "For an interview, start with the move: a quarter point, to 4 to 4 and a quarter percent.",
+     "show": [
+      "i1"
+     ],
+     "focus": [
+      "i1"
+     ]
+    },
+    {
+     "say": "Then the reason: inflation is still above the 2 percent goal.",
+     "show": [
+      "i2"
+     ],
+     "focus": [
+      "i2"
+     ]
+    },
+    {
+     "say": "Then the signal: the middle forecast now has rates higher by the end of 2027.",
+     "show": [
+      "i3"
+     ],
+     "focus": [
+      "i3"
+     ]
+    },
+    {
+     "say": "Then link it to your job. The cost of capital goes up.",
+     "show": [
+      "i4"
+     ],
+     "focus": [
+      "i4"
+     ]
+    },
+    {
+     "say": "In a discounted cash flow model, a higher discount rate means a lower value, if nothing else changes.",
+     "focus": [
+      "i4"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "What happened",
+   "body": [
+    "On **Wednesday, December 9, 2026**, the Federal Open Market Committee (FOMC) raised the target range for the federal funds rate by **0.25 percentage point** to **4% to 4.25%**, in a **12-0** vote.",
+    "- It was the **second increase of 2026**: the range was 3.50% to 3.75% in July and was raised in September.",
+    "- The Fed also raised the interest it pays banks on reserves to **4.15%**, effective December 10."
+   ]
+  },
+  {
+   "h": "Background",
+   "body": [
+    "The Fed has two goals, often called its **dual mandate**: stable prices and maximum employment. Its inflation goal is **2%**, measured with the PCE price index.",
+    "Chair **Kevin Warsh** said the latest 12-month PCE inflation was **3.8%**, and **3.3%** for core PCE, which leaves out food and energy.",
+    "The statement said economic activity is expanding at a strong pace, with resilient spending, strong productivity growth and robust capital investment, while uncertainty stays elevated."
+   ]
+  },
+  {
+   "h": "The numbers, step by step",
+   "body": [
+    "| Median forecast | 2026 | 2027 | September view of 2027 |",
+    "| Real GDP growth | 2.9% | 2.5% | 2.4% |",
+    "| Unemployment rate | 4.1% | 4.2% | 4.1% |",
+    "| PCE inflation | 3.7% | 2.4% | 2.3% |",
+    "| Core PCE inflation | 3.3% | 2.7% | 2.5% |",
+    "| Federal funds rate, year end | 4.1% | 4.6% | 4.1% |",
+    "The middle of the new range is 4.125%. From there to about 4.6% is roughly half a point, or two quarter-point steps. That is our math on a forecast, not a plan."
+   ]
+  },
+  {
+   "h": "Why it matters",
+   "body": [
+    "- **The cost of money went up**, which affects loans, bond yields and the price of debt-financed deals.",
+    "- **The forecasts point higher.** The median rate for the end of 2027 rose from 4.1% to 4.6%.",
+    "- **Credit is uneven.** Warsh said spreads on the lowest-rated corporate bonds had increased considerably since September, though he would not call overall conditions tight.",
+    "- **The stock market** was roughly flat that day, according to CNBC."
+   ]
+  },
+  {
+   "h": "Interview angle",
+   "body": [
+    "**A 30-second version:** \"On December 9 the Fed raised rates a quarter point to 4% to 4.25%, unanimously, because inflation is still well above 2% while the economy is strong. The median forecast now has the rate near 4.6% at the end of 2027. For deals, that means a higher cost of capital, so I'd watch leverage and valuations.\""
+   ]
+  },
+  {
+   "h": "Likely follow-up questions",
+   "qa": [
+    [
+     "How does a rate increase slow inflation?",
+     "Borrowing gets more expensive and saving pays more, so people and businesses spend and invest a bit less. Weaker demand makes it harder to raise prices. It works with a delay."
+    ],
+    [
+     "Why can stocks be flat after an increase?",
+     "Markets move on surprises. If an increase was widely expected, the price may already reflect it, and attention goes to what the Fed signals next."
+    ],
+    [
+     "What happens to bond prices when rates rise?",
+     "Existing bonds pay a fixed coupon, so when new bonds pay more, old ones must fall in price to compete."
+    ],
+    [
+     "How does this affect an LBO?",
+     "A buyout relies on borrowed money. Higher rates raise interest payments, leave less cash to repay debt and usually lower the price a buyer can pay."
+    ]
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Federal funds rate",
+     "The rate banks charge each other to lend reserves overnight."
+    ],
+    [
+     "FOMC",
+     "The Fed committee that sets that rate."
+    ],
+    [
+     "Target range",
+     "The band the Fed aims to keep the rate within."
+    ],
+    [
+     "Inflation",
+     "A general rise in prices."
+    ],
+    [
+     "PCE price index",
+     "A measure of the prices of what people consume; the Fed's preferred gauge."
+    ],
+    [
+     "Core inflation",
+     "Inflation without food and energy."
+    ],
+    [
+     "Basis point",
+     "One hundredth of a percentage point; 25 basis points is a quarter point."
+    ],
+    [
+     "Credit spread",
+     "The extra interest a riskier borrower pays over a safe one."
+    ],
+    [
+     "Discount rate",
+     "The yearly rate used to turn future money into today's value."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Think of the interest rate as the price of borrowing money.",
+  "When prices in shops are rising too fast, the Fed makes borrowing a bit more expensive. People and companies then buy a little less, and sellers find it harder to keep raising prices.",
+  "On December 9 the Fed raised that price by a quarter of one percent.",
+  "On a $1,000 loan that follows rates, a quarter point is about $2.50 more interest a year."
+ ],
+ "deeper": [
+  {
+   "title": "Why the Fed moves in small steps",
+   "body": [
+    "A rate change takes months to work through loans, spending and jobs. Small steps let officials watch the data before doing more.",
+    "Too little, and inflation stays high. Too much, and jobs suffer. That trade-off is the **dual mandate** at work."
+   ]
+  },
+  {
+   "title": "Rates and valuation",
+   "body": [
+    "These numbers are **made up for practice**: a company will produce $100 million, once, ten years from now.",
+    "- At a 9% discount rate it is worth $100M ÷ 1.09¹⁰ = about **$42.2 million** today",
+    "- At 10% it is worth about **$38.6 million**",
+    "One extra point cuts the value by about **9%**. Money further in the future is hit harder, which is why fast-growing companies can be sensitive to rates.",
+    "A quarter-point policy move does not mean the discount rate moves by the same amount."
+   ]
+  },
+  {
+   "title": "Rates and a buyout",
+   "body": [
+    "These numbers are **made up for practice**: a buyout with $600 million of floating-rate debt and a business earning $100 million before interest and tax.",
+    "- At 8%, interest is $48 million and covered about 2.1 times",
+    "- At 9%, interest is $54 million and covered about 1.9 times",
+    "That is $6 million a year less for repaying debt. Lenders watch **interest coverage**, so higher rates can limit how much a buyer can borrow, and therefore pay."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Federal Reserve issues FOMC statement",
+   "publisher": "Federal Reserve",
+   "date": "2026-12-09",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "title": "Implementation Note issued December 9, 2026",
+   "publisher": "Federal Reserve",
+   "date": "2026-12-09",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+  },
+  {
+   "title": "Summary of Economic Projections, December 9, 2026",
+   "publisher": "Federal Reserve",
+   "date": "2026-12-09",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+  },
+  {
+   "title": "Transcript of Chairman Warsh's press conference (preliminary)",
+   "publisher": "Federal Reserve",
+   "date": "2026-12-09",
+   "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf"
+  },
+  {
+   "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge",
+   "publisher": "CNBC",
+   "date": "2026-12-09",
+   "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+  }
+ ],
+ "checks": [
+  [
+   "(4+4.25)/2",
+   4.125
+  ],
+  [
+   "4.6-4.125",
+   0.475
+  ],
+  [
+   "1000*0.0025",
+   2.5
+  ],
+  [
+   "100/1.09**10",
+   42.24
+  ],
+  [
+   "100/1.1**10",
+   38.55
+  ],
+  [
+   "1-38.55/42.24",
+   0.087
+  ],
+  [
+   "600*0.08",
+   48
+  ],
+  [
+   "600*0.09",
+   54
+  ],
+  [
+   "100/48",
+   2.08
+  ],
+  [
+   "100/54",
+   1.85
+  ],
+  [
+   "54-48",
+   6
+  ]
+ ]
+}
