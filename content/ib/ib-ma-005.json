@@ -1,0 +1,858 @@
+{
+ "id": "ib-ma-005",
+ "title": "Why companies buy other companies",
+ "question": "Why do companies make acquisitions, and how do you tell whether one creates value? A target is worth $500 million on its own, the buyer expects $150 million of synergy value and pays $600 million. How much value is created, and who gets it?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Why buy?",
+    "sub": "Reasons and value creation",
+    "tags": [
+     "Standalone $500M",
+     "Synergies $150M",
+     "Price $600M"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "Why do companies buy other companies, and does it create value?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "A target is worth $500 million alone, synergies are worth $150 million and the price is $600.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Reasons",
+   "scene": {
+    "type": "points",
+    "heading": "Common reasons",
+    "items": [
+     [
+      "r1",
+      "Cost savings",
+      "Remove duplicate costs."
+     ],
+     [
+      "r2",
+      "Growth",
+      "New products, customers, markets."
+     ],
+     [
+      "r3",
+      "Capabilities",
+      "Technology or talent."
+     ],
+     [
+      "r4",
+      "Defense",
+      "Block a rival."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "There are several reasons."
+    },
+    {
+     "say": "To cut duplicated costs.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "To grow faster than it could alone.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "To gain technology or people.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "Or to stop a rival getting them.",
+     "show": [
+      "r4"
+     ],
+     "focus": [
+      "r4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Bad",
+   "scene": {
+    "type": "points",
+    "heading": "Weaker reasons",
+    "items": [
+     [
+      "w1",
+      "Empire building",
+      "Bigger for its own sake."
+     ],
+     [
+      "w2",
+      "Overconfidence",
+      "Sure they can do better."
+     ],
+     [
+      "w3",
+      "Cheap money",
+      "Because they can."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Some reasons are weak."
+    },
+    {
+     "say": "Managers may want a bigger empire.",
+     "show": [
+      "w1"
+     ],
+     "focus": [
+      "w1"
+     ]
+    },
+    {
+     "say": "They may be overconfident.",
+     "show": [
+      "w2"
+     ],
+     "focus": [
+      "w2"
+     ]
+    },
+    {
+     "say": "Or buy because money is cheap.",
+     "show": [
+      "w3"
+     ],
+     "focus": [
+      "w3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "formula",
+    "heading": "Value created",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Combined value = $500M + $150M = $650M"
+     },
+     {
+      "id": "f2",
+      "text": "Value created = synergies = $150M"
+     },
+     {
+      "id": "f3",
+      "text": "Price paid = $600M",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Total value is the target alone plus the synergies.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "The new value created is $150 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "The price is $600 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Split",
+   "scene": {
+    "type": "bars",
+    "heading": "Who gets the synergy value?",
+    "bars": [
+     {
+      "id": "s",
+      "label": "Seller gets",
+      "value": 100,
+      "text": "$100M"
+     },
+     {
+      "id": "b",
+      "label": "Buyer keeps",
+      "value": 50,
+      "text": "$50M"
+     }
+    ],
+    "max": 150
+   },
+   "steps": [
+    {
+     "say": "The seller receives $100 million over standalone value.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "The buyer keeps the other $50 million.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Buyers often give away much of the gain.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Break",
+   "scene": {
+    "type": "formula",
+    "heading": "Where the buyer loses",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Price above $650M destroys buyer value"
+     },
+     {
+      "id": "f2",
+      "text": "At $700M: buyer loses $50M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "There's a ceiling price."
+    },
+    {
+     "say": "Above $650 million the buyer loses money.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "At $700 million, it destroys $50 million, though the deal itself still creates $150 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Risk",
+   "scene": {
+    "type": "table",
+    "heading": "Synergies might not arrive",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "100%",
+       "+$50M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "67%",
+       "$0"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "33%",
+       "−$50M"
+      ]
+     }
+    ],
+    "head": [
+     "Delivered",
+     "Buyer's gain"
+    ]
+   },
+   "steps": [
+    {
+     "say": "And synergies are not guaranteed."
+    },
+    {
+     "say": "If all arrive, the buyer gains $50 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At two thirds, it breaks even.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "At one third, it loses $50 million.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Test",
+   "scene": {
+    "type": "points",
+    "heading": "How to judge a deal",
+    "items": [
+     [
+      "r1",
+      "Price vs value",
+      "Is it within the ceiling?"
+     ],
+     [
+      "r2",
+      "Return vs cost",
+      "Above cost of capital?"
+     ],
+     [
+      "r3",
+      "Plan",
+      "Can it be delivered?"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "So test three things."
+    },
+    {
+     "say": "Is the price below standalone value plus synergies?",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Does the return beat the cost of capital?",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And can management actually deliver?",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Kinds",
+   "scene": {
+    "type": "table",
+    "heading": "Kinds of deals",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Horizontal",
+       "Two bakeries merge"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Vertical",
+       "Bakery buys a flour mill"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Diversifying",
+       "Bakery buys a gym"
+      ]
+     }
+    ],
+    "head": [
+     "Type",
+     "Example"
+    ]
+   },
+   "steps": [
+    {
+     "say": "It helps to name the kind of deal."
+    },
+    {
+     "say": "Horizontal joins competitors.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Vertical joins a supplier or customer.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Diversifying joins unrelated businesses, which often add the least value.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Counting synergies as certain",
+      "Risk them."
+     ],
+     [
+      "m2",
+      "Ignoring costs to achieve",
+      "They reduce value."
+     ],
+     [
+      "m3",
+      "Judging by EPS alone",
+      "Value matters."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not treat synergies as certain.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, subtract the costs of achieving them.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, earnings per share is not the same as value.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Reasons",
+      "Savings, growth, capabilities."
+     ],
+     [
+      "a2",
+      "Value",
+      "$150M created; buyer gets $50M."
+     ],
+     [
+      "a3",
+      "Test",
+      "Price under $650M, deliverable."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Companies buy to cut costs, grow, gain capabilities or defend.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here $150 million is created, with $100 million going to the seller.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "It works if the price stays under $650 million and synergies are real.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Reasons:** cost and revenue synergies, growth, technology, talent, scale, vertical integration, defense; weaker motives include empire building and overconfidence.",
+    "**Value:** synergies of **$150M** are created. At $600M the seller gets $100M above standalone and the buyer keeps **$50M**. The buyer's ceiling is **$650M**."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Picture two neighbors who each run a stall. Sharing one stall might save money and attract more customers. But if one pays the other much more than the gain is worth, the deal hurts the payer even though the combined stall is fine.",
+    "This distinction between value created and value captured is what interviewers probe.",
+    "An acquisition is worth doing only if the combined whole is worth more than the parts, and the buyer doesn't pay away more than that difference.",
+    "Because sellers negotiate for a premium, much of the benefit can go to them. Disciplined buyers know their walk-away price.",
+    "Interviewers want reasons and a test of value, not just a list."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Synergies",
+     "Extra value from combining."
+    ],
+    [
+     "Standalone value",
+     "Value if the company stays alone."
+    ],
+    [
+     "Control premium",
+     "Extra paid over the market price."
+    ],
+    [
+     "Vertical integration",
+     "Buying a supplier or customer."
+    ],
+    [
+     "Horizontal merger",
+     "Buying a competitor."
+    ],
+    [
+     "Walk-away price",
+     "The most the buyer will pay."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Value the target alone.**",
+    "2. **Estimate synergies** and costs to achieve them.",
+    "3. **Set the ceiling** price.",
+    "4. **Compare** with the offer.",
+    "5. **Risk the synergies.**",
+    "6. **Check the return** against the cost of capital.",
+    "7. **Plan integration.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "A $40M-a-year synergy, at 25% tax and 10% rate, with $50M one-off cost.",
+    "| | |",
+    "| After-tax yearly gain | $30M |",
+    "| Value if permanent | $300M |",
+    "| Less one-off cost | −$50M |",
+    "| Net synergy value | **$250M** |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Double counting synergies** and growth already in the standalone forecast.",
+    "- **Forgetting integration costs and disruption.**",
+    "- **Assuming all synergies arrive in year one.**",
+    "- **Ignoring culture.**",
+    "- **Bidding past the ceiling in an auction.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Reasons, value test, risk.",
+    "\"Buyers acquire for cost savings, growth, capabilities or defense. It creates value if the combined value exceeds standalone values, and the buyer benefits only if the premium is less than that gain. Here $150 million is created and, at $600 million, the buyer keeps $50 million, if the synergies happen.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What would you say if asked for one test?",
+     "Is the price less than standalone value plus the synergies you can truly deliver?"
+    ],
+    [
+     "What is the difference between value created and value captured?",
+     "Created is the extra the combination produces; captured is what each side keeps through the price."
+    ],
+    [
+     "How can a buyer keep more of the gain?",
+     "By negotiating hard, avoiding auctions and offering what the seller values beyond price."
+    ],
+    [
+     "What makes synergies believable?",
+     "Specific actions, named owners, a timeline and similar past results."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Buy only if the extra value you can create is more than the extra you pay."
+    ],
+    [
+     "What is one warning sign?",
+     "Synergies that appear just large enough to justify the price."
+    ],
+    [
+     "Why do so many deals disappoint?",
+     "Overpaying, optimistic synergies, weak integration and culture clashes are common reasons."
+    ],
+    [
+     "What is a horizontal versus vertical deal?",
+     "Buying a competitor versus buying a supplier or customer."
+    ],
+    [
+     "Which synergies are easiest to believe?",
+     "Cost savings, because they are more under management's control than new sales."
+    ],
+    [
+     "How would you find the walk-away price?",
+     "Standalone value plus risked synergies, less a margin of safety."
+    ],
+    [
+     "Who usually gets most of the premium?",
+     "Often the target's shareholders."
+    ],
+    [
+     "Is growth a good reason?",
+     "Only if the price lets the buyer earn above its cost of capital."
+    ],
+    [
+     "Could a deal be good for society and bad for the buyer?",
+     "Yes. It might create value that sellers capture while the buyer overpays."
+    ],
+    [
+     "How would you measure success later?",
+     "Compare actual savings, sales and returns with the plan."
+    ],
+    [
+     "Why might a buyer pay up in an auction?",
+     "Competition and fear of losing can push beyond the ceiling."
+    ],
+    [
+     "What if the synergies are only worth $80M?",
+     "Then $600 million overpays by $20 million."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Your stand is worth **$50** and your friend's **$50**.",
+  "Together you save on cups, so both are worth **$115**.",
+  "The extra $15 is the reason to join.",
+  "Don't pay your friend **more than the extra**."
+ ],
+ "deeper": [
+  {
+   "title": "Risk weighting",
+   "body": [
+    "Synergies of $150M with a 70% chance: expected **$105M**.",
+    "Then the ceiling is $500 + $105 = $605M, barely above the price."
+   ]
+  },
+  {
+   "title": "Delay",
+   "body": [
+    "Synergy of $30M a year starting in year three is worth less: at 10%, about $248M instead of $300M.",
+    "Timing matters."
+   ]
+  },
+  {
+   "title": "Winner's curse",
+   "body": [
+    "In a competitive auction, the winner tends to be the most optimistic.",
+    "Set a limit before bidding and stick to it."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "500+150",
+   650
+  ],
+  [
+   "600-500",
+   100
+  ],
+  [
+   "650-600",
+   50
+  ],
+  [
+   "700-650",
+   50
+  ],
+  [
+   "100/150*100",
+   66.67
+  ],
+  [
+   "500+0.667*150-600",
+   0.05
+  ],
+  [
+   "500+50-600",
+   -50
+  ],
+  [
+   "40*0.75",
+   30
+  ],
+  [
+   "30/0.1",
+   300
+  ],
+  [
+   "300-50",
+   250
+  ],
+  [
+   "0.7*150",
+   105
+  ],
+  [
+   "500+105",
+   605
+  ],
+  [
+   "300/1.1**2",
+   247.93
+  ]
+ ]
+}

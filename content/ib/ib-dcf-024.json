@@ -1,0 +1,904 @@
+{
+ "id": "ib-dcf-024",
+ "title": "From enterprise value to a share price",
+ "question": "Your DCF gives an enterprise value of $1,200 million. There is $300 million of debt, $50 million of preferred stock, a $30 million noncontrolling interest, $120 million of cash and a $60 million stake. There are 50 million shares and 5 million options with a $10 strike. What is the value per share?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "The last mile",
+    "sub": "From enterprise value to one share",
+    "tags": [
+     "EV $1,200M",
+     "50M shares",
+     "5M options"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Your DCF says the business is worth $1,200 million. Now find the value per share.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1"
+     ]
+    },
+    {
+     "say": "There is debt, preferred stock, a noncontrolling interest, cash and a stake.",
+     "show": [
+      "sub"
+     ],
+     "focus": [
+      "sub"
+     ]
+    },
+    {
+     "say": "And 50 million shares, plus 5 million options struck at $10.",
+     "show": [
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Order",
+   "scene": {
+    "type": "points",
+    "heading": "Three moves",
+    "items": [
+     [
+      "r1",
+      "Subtract other claims",
+      "Debt, preferred, noncontrolling interest."
+     ],
+     [
+      "r2",
+      "Add non-operating assets",
+      "Cash and stakes."
+     ],
+     [
+      "r3",
+      "Divide by diluted shares",
+      "Including options."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "There are three moves."
+    },
+    {
+     "say": "Take away the claims that rank ahead of common shareholders.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Add assets that are outside operations.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Then divide by the diluted share count.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Bridge",
+   "scene": {
+    "type": "table",
+    "heading": "The bridge, $ millions",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Enterprise value",
+       "$1,200"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "− Debt",
+       "−$300"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "− Preferred",
+       "−$50"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "− Noncontrolling int.",
+       "−$30"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "+ Cash",
+       "$120"
+      ]
+     },
+     {
+      "id": "f",
+      "cells": [
+       "+ Stake",
+       "$60"
+      ]
+     },
+     {
+      "id": "g",
+      "cells": [
+       "Equity value",
+       "$1,000"
+      ]
+     }
+    ],
+    "head": [
+     "Step",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Start with $1,200 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Take off debt of $300 and preferred of $50.",
+     "show": [
+      "b",
+      "c"
+     ],
+     "focus": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "Take off the $30 noncontrolling interest.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Add cash of $120 and the $60 stake.",
+     "show": [
+      "e",
+      "f"
+     ],
+     "focus": [
+      "e",
+      "f"
+     ]
+    },
+    {
+     "say": "Equity value is $1,000 million.",
+     "show": [
+      "g"
+     ],
+     "focus": [
+      "g"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Loop",
+   "scene": {
+    "type": "formula",
+    "heading": "Options and price depend on each other",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Net new shares = 5M − (5M × $10 ÷ price)"
+     },
+     {
+      "id": "f2",
+      "text": "Price = $1,000M ÷ (50M + net new)"
+     },
+     {
+      "id": "f3",
+      "text": "55P − 50 = 1,000, so P = $19.09",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now the options. The number of shares depends on the price, and the price depends on the shares.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "Solving together gives $19.09 a share.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Check",
+   "scene": {
+    "type": "table",
+    "heading": "Check the answer",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Price",
+       "$19.09"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Shares bought back",
+       "2.62M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Net new shares",
+       "2.38M"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Diluted shares",
+       "52.38M"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "$1,000M ÷ 52.38M",
+       "$19.09"
+      ]
+     }
+    ],
+    "head": [
+     "Step",
+     "Value"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Check it. At $19.09, the $50 million of exercise money buys back 2.62 million shares.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "Net new shares are 2.38 million.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "52.38 million shares, and $1,000 million divided by it is $19.09.",
+     "show": [
+      "d",
+      "e"
+     ],
+     "focus": [
+      "d",
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Simple",
+   "scene": {
+    "type": "compare",
+    "heading": "Skip the options?",
+    "cards": [
+     {
+      "id": "s",
+      "title": "Basic shares",
+      "big": "$20.00",
+      "sub": "Ignores dilution"
+     },
+     {
+      "id": "d",
+      "title": "Diluted",
+      "big": "$19.09",
+      "sub": "Correct"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Small but real gap"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "With basic shares only, you would get $20.",
+     "show": [
+      "s",
+      "d"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "With options, $19.09.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "About 5% lower, which matters in a negotiation.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Compare",
+   "scene": {
+    "type": "formula",
+    "heading": "Against the market",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Market price $16, value $19.09"
+     },
+     {
+      "id": "f2",
+      "text": "Upside = $3.09 ÷ $16"
+     },
+     {
+      "id": "f3",
+      "text": "≈ 19%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now compare with the market."
+    },
+    {
+     "say": "If the shares trade at $16, your value implies about 19% upside.",
+     "show": [
+      "f1",
+      "f2",
+      "f3"
+     ],
+     "focus": [
+      "f1",
+      "f2",
+      "f3"
+     ]
+    },
+    {
+     "say": "Before you believe it, check your assumptions."
+    }
+   ]
+  },
+  {
+   "chapter": "Watch",
+   "scene": {
+    "type": "points",
+    "heading": "Watch out",
+    "items": [
+     [
+      "r1",
+      "Same date",
+      "Balance sheet and price."
+     ],
+     [
+      "r2",
+      "Cash not needed",
+      "Use excess only."
+     ],
+     [
+      "r3",
+      "Debt-like items",
+      "Pensions, leases."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Some care points."
+    },
+    {
+     "say": "Use balance sheet figures and price at a consistent date.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Ask whether all the cash is spare.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And check for other debt-like items.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Needed",
+   "scene": {
+    "type": "compare",
+    "heading": "What if some cash is needed?",
+    "cards": [
+     {
+      "id": "a",
+      "title": "All cash spare",
+      "big": "$19.09",
+      "sub": "Per share"
+     },
+     {
+      "id": "b",
+      "title": "$50M needed",
+      "big": "$18.18",
+      "sub": "Per share"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Say what you assumed"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A follow-up: what if $50 million of the cash is needed to run the business?",
+     "show": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "Then only the rest should be added."
+    },
+    {
+     "say": "The value per share falls from $19.09 to about $18.18.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "So say what you assumed about cash.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Forgetting a claim",
+      "List them all."
+     ],
+     [
+      "m2",
+      "Using basic shares",
+      "Diluted."
+     ],
+     [
+      "m3",
+      "Adding debt",
+      "Subtract it."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not miss a claim such as preferred or noncontrolling interest.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, use diluted shares.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, go from enterprise value to equity by subtracting debt.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Bridge",
+      "$1,200 → $1,000M."
+     ],
+     [
+      "a2",
+      "Shares",
+      "52.38M diluted."
+     ],
+     [
+      "a3",
+      "Price",
+      "$19.09."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Equity is enterprise value less debt, preferred and noncontrolling interest, plus cash and the stake.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "With options, diluted shares are about 52.4 million.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "That gives $19.09 a share.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Equity** = $1,200 − $300 − $50 − $30 + $120 + $60 = **$1,000M**.",
+    "**Per share** with options (treasury stock method, solved together): **$19.09** on about 52.4M diluted shares, versus $20 on basic shares."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of a house sale. The buyer pays for the house, but you must first repay the mortgage and any other loans secured on it, and you keep the cash left over in your own account. Only then can family members split what remains, and anyone holding a promise of a share gets counted too.",
+    "The question is a favorite because each step is simple and it is easy to lose one.",
+    "A valuation is not finished until it is expressed per share. Every claim ahead of common shareholders must be removed, and every non-operating asset added.",
+    "Options create a small loop: the value per share sets how many options are worth exercising and how many shares the proceeds buy back. Spreadsheets solve it by iteration.",
+    "Interviewers like it because it pulls together the bridge and dilution."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Bridge",
+     "The steps from enterprise value to equity value."
+    ],
+    [
+     "Diluted shares",
+     "Shares including potential new ones."
+    ],
+    [
+     "Treasury stock method",
+     "Exercise options, then buy back shares with the proceeds."
+    ],
+    [
+     "Noncontrolling interest",
+     "Outsiders' share of a subsidiary."
+    ],
+    [
+     "Non-operating asset",
+     "An asset not used in the business."
+    ],
+    [
+     "Circularity",
+     "Two values that depend on each other."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Start with enterprise value.**",
+    "2. **Subtract debt and other claims.**",
+    "3. **Add cash and non-operating assets.**",
+    "4. **Count in-the-money options and units.**",
+    "5. **Solve for price,** iterating if needed.",
+    "6. **Check** that shares × price = equity.",
+    "7. **Compare with the market.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Three rounds of iteration from $20.",
+    "| Round | Assumed price | Shares | Value per share |",
+    "| 1 | $20.00 | 52.50M | $19.05 |",
+    "| 2 | $19.05 | 52.38M | $19.09 |",
+    "| 3 | $19.09 | 52.38M | $19.09 |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Skipping the loop** and using the starting price.",
+    "- **Using book values for claims that trade.**",
+    "- **Counting a stake's profit in cash flows and also adding its value.**",
+    "- **Forgetting restricted units.**",
+    "- **Using old share counts.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Bridge, dilution, answer.",
+    "\"I take enterprise value, subtract debt, preferred and noncontrolling interest and add cash and non-operating stakes to get equity. Then I divide by diluted shares using the treasury stock method. Here that's about $19 a share.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Why check that price times shares equals equity value?",
+     "It catches arithmetic slips and confirms the loop was solved."
+    ],
+    [
+     "What do you say if the interviewer changes the price?",
+     "Recompute the option share count at the new price, then the equity value."
+    ],
+    [
+     "How would a change in net debt affect the price?",
+     "Each extra dollar of net debt lowers equity by a dollar, spread over the diluted shares."
+    ],
+    [
+     "What is the most common error?",
+     "Forgetting a claim or double counting an asset."
+    ],
+    [
+     "How would you explain the loop to a beginner?",
+     "Cheaper shares for option holders increase the number of shares, which lowers the value of each, so we find the value that agrees with itself."
+    ],
+    [
+     "Why is the noncontrolling interest subtracted?",
+     "The cash flows include all of the subsidiary, but part belongs to outsiders."
+    ],
+    [
+     "Why add the stake?",
+     "Its profit is not in the operating cash flows, so its value is added separately."
+    ],
+    [
+     "What if the options are out of the money?",
+     "Leave them out, or value them with an option model."
+    ],
+    [
+     "Why is this circular?",
+     "The share count depends on the price you are trying to find."
+    ],
+    [
+     "How would convertibles fit?",
+     "Treat as debt or shares depending on whether they are in the money at your value."
+    ],
+    [
+     "How do you treat unfunded pensions?",
+     "Subtract them, often after tax."
+    ],
+    [
+     "What if value per share is below the market price?",
+     "The market is assuming more than you are; check growth, margins and rate."
+    ],
+    [
+     "Why not simply use market cap?",
+     "You are testing what the business is worth, independently of the price."
+    ],
+    [
+     "Do you subtract deferred revenue?",
+     "Usually it is working capital, not debt, unless a deal treats it otherwise."
+    ],
+    [
+     "What is a quick sanity check?",
+     "Price times diluted shares should equal equity value."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A lemonade stand is worth **$120**, but it **owes $30** and has **$10** in the tin.",
+  "The owners' share is **$100**.",
+  "If there are **5 slices**, each is worth **$20**.",
+  "Coupons for extra slices would make each a bit less."
+ ],
+ "deeper": [
+  {
+   "title": "Algebra",
+   "body": [
+    "P × (55 − 50 ÷ P) = 1,000 → 55P − 50 = 1,000 → P = 1,050 ÷ 55 = **$19.09**.",
+    "For several option tranches, include each that is in the money and re-check."
+   ]
+  },
+  {
+   "title": "Cash that is needed",
+   "body": [
+    "If $50M of cash is needed for operations, equity is $950M and value per share falls.",
+    "Solve again: 55P = 1,000 gives **$18.18**."
+   ]
+  },
+  {
+   "title": "Deal price",
+   "body": [
+    "In a takeover, the offer price replaces the value estimate in the share count.",
+    "At $24 the options add 5 − 50/24 = 2.92M shares, so the equity cost is 52.92M × $24 = **$1,270M**."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "1200-300-50-30+120+60",
+   1000
+  ],
+  [
+   "1050/55",
+   19.09
+  ],
+  [
+   "50/19.09",
+   2.62
+  ],
+  [
+   "5-2.62",
+   2.38
+  ],
+  [
+   "1000/52.38",
+   19.09
+  ],
+  [
+   "1000/50",
+   20
+  ],
+  [
+   "(19.09-16)/16*100",
+   19.31
+  ],
+  [
+   "1000/52.5",
+   19.05
+  ],
+  [
+   "1000/55",
+   18.18
+  ],
+  [
+   "5-50/24",
+   2.917
+  ],
+  [
+   "52.917*24",
+   1270
+  ]
+ ]
+}

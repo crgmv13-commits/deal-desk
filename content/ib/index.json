@@ -93,8 +93,13 @@
     {"id": "ib-dcf-021", "file": "ib-dcf-021.json", "title": "The dividend discount model", "topic": "DCF", "level": "Advanced", "audio": "audio/ib-dcf-021.json"},
     {"id": "ib-dcf-022", "file": "ib-dcf-022.json", "title": "Stock-based pay in a DCF", "topic": "DCF", "level": "Advanced", "audio": "audio/ib-dcf-022.json"},
     {"id": "ib-dcf-023", "file": "ib-dcf-023.json", "title": "Valuing a company with negative cash flow", "topic": "DCF", "level": "Advanced", "audio": "audio/ib-dcf-023.json"},
+    {"id": "ib-dcf-024", "file": "ib-dcf-024.json", "title": "From enterprise value to a share price", "topic": "DCF", "level": "Basic", "audio": "audio/ib-dcf-024.json"},
     {"id": "ib-ma-001", "file": "ib-ma-001.json", "title": "Walk me through a merger model", "topic": "M&A", "level": "Basic", "audio": "audio/ib-ma-001.json"},
     {"id": "ib-ma-002", "file": "ib-ma-002.json", "title": "Accretion and dilution", "topic": "M&A", "level": "Basic", "audio": "audio/ib-ma-002.json"},
+    {"id": "ib-ma-003", "file": "ib-ma-003.json", "title": "All-stock deals and P/E ratios", "topic": "M&A", "level": "Basic", "audio": "audio/ib-ma-003.json"},
+    {"id": "ib-ma-004", "file": "ib-ma-004.json", "title": "Paying with cash, debt or stock", "topic": "M&A", "level": "Basic", "audio": "audio/ib-ma-004.json"},
+    {"id": "ib-ma-005", "file": "ib-ma-005.json", "title": "Why companies buy other companies", "topic": "M&A", "level": "Basic", "audio": "audio/ib-ma-005.json"},
+    {"id": "ib-ma-006", "file": "ib-ma-006.json", "title": "Cost synergies versus revenue synergies", "topic": "M&A", "level": "Basic", "audio": "audio/ib-ma-006.json"},
     {"id": "ib-lbo-001", "file": "ib-lbo-001.json", "title": "What is a leveraged buyout?", "topic": "LBO", "level": "Basic", "audio": "audio/ib-lbo-001.json"}
   ]
 }

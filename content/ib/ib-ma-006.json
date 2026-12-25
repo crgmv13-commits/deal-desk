@@ -1,0 +1,898 @@
+{
+ "id": "ib-ma-006",
+ "title": "Cost synergies versus revenue synergies",
+ "question": "What is the difference between cost synergies and revenue synergies, and which do you trust more? A deal promises $40 million of yearly cost savings and $100 million of extra sales at a 20% margin. Value each with a 25% tax rate and a 10% discount rate.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Two kinds of synergy",
+    "sub": "Savings versus sales",
+    "tags": [
+     "Cuts $40M",
+     "Sales $100M",
+     "Margin 20%"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "What is the difference between cost synergies and revenue synergies?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "A deal promises $40 million of savings and $100 million of extra sales.",
+     "show": [
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "The sales carry a 20% margin.",
+     "show": [
+      "tag3"
+     ],
+     "focus": [
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Kinds",
+   "scene": {
+    "type": "compare",
+    "heading": "Cost versus revenue",
+    "cards": [
+     {
+      "id": "c",
+      "title": "Cost synergies",
+      "big": "Spend less",
+      "sub": "Cut duplication, buy in bulk"
+     },
+     {
+      "id": "r",
+      "title": "Revenue synergies",
+      "big": "Sell more",
+      "sub": "Cross-sell, new markets"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Both raise profit"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Cost synergies mean spending less.",
+     "show": [
+      "c",
+      "r"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "For example, one head office instead of two.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Revenue synergies mean selling more.",
+     "show": [
+      "r"
+     ],
+     "focus": [
+      "r"
+     ]
+    },
+    {
+     "say": "For example, selling your product to their customers.",
+     "show": [
+      "r",
+      "n"
+     ],
+     "focus": [
+      "r",
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Profit",
+   "scene": {
+    "type": "formula",
+    "heading": "Only the profit counts",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Sales $100M × 20% margin = $20M"
+     },
+     {
+      "id": "f2",
+      "text": "Savings $40M drop straight to profit"
+     },
+     {
+      "id": "f3",
+      "text": "Profit: $40M vs $20M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A dollar of savings is not a dollar of sales."
+    },
+    {
+     "say": "Extra sales of $100 million earn only $20 million of profit.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Savings of $40 million go straight to profit.",
+     "show": [
+      "f2",
+      "f3"
+     ],
+     "focus": [
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "table",
+    "heading": "Value after 25% tax at 10%",
+    "rows": [
+     {
+      "id": "p",
+      "cells": [
+       "Yearly profit",
+       "$40M",
+       "$20M"
+      ]
+     },
+     {
+      "id": "a",
+      "cells": [
+       "After tax",
+       "$30M",
+       "$15M"
+      ]
+     },
+     {
+      "id": "v",
+      "cells": [
+       "Value if permanent",
+       "$300M",
+       "$150M"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Cost",
+     "Revenue"
+    ]
+   },
+   "steps": [
+    {
+     "say": "After tax, the savings are $30 million a year.",
+     "show": [
+      "p",
+      "a"
+     ],
+     "focus": [
+      "p",
+      "a"
+     ]
+    },
+    {
+     "say": "The sales profit is $15 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Valued forever at 10%, that is $300 million versus $150 million.",
+     "show": [
+      "v"
+     ],
+     "focus": [
+      "v"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Trust",
+   "scene": {
+    "type": "points",
+    "heading": "Which do you trust more?",
+    "items": [
+     [
+      "r1",
+      "Cost: in your control",
+      "You can close a site."
+     ],
+     [
+      "r2",
+      "Revenue: customers decide",
+      "They may not buy."
+     ],
+     [
+      "r3",
+      "Time",
+      "Revenue often arrives later."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Cost savings are more trusted."
+    },
+    {
+     "say": "Managers can decide to close an office.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "They cannot force customers to buy.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And sales usually take longer to show up.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Risk",
+   "scene": {
+    "type": "table",
+    "heading": "Weighted by chance (example)",
+    "rows": [
+     {
+      "id": "c",
+      "cells": [
+       "Cost",
+       "$300M",
+       "80%",
+       "$240M"
+      ]
+     },
+     {
+      "id": "r",
+      "cells": [
+       "Revenue",
+       "$150M",
+       "40%",
+       "$60M"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Value",
+     "Chance",
+     "Expected"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Suppose you give cost savings an 80% chance and sales 40%."
+    },
+    {
+     "say": "Savings are then worth $240 million on average.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Sales only $60 million.",
+     "show": [
+      "r"
+     ],
+     "focus": [
+      "r"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Costs",
+   "scene": {
+    "type": "formula",
+    "heading": "Costs to achieve",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Severance, new systems: $50M one-off"
+     },
+     {
+      "id": "f2",
+      "text": "After tax $37.5M"
+     },
+     {
+      "id": "f3",
+      "text": "Net value: $300M − $37.5M = $262.5M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Synergies are not free."
+    },
+    {
+     "say": "Severance and new systems might cost $50 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "After tax, $37.5 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Net value falls to $262.5 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Timing",
+   "scene": {
+    "type": "table",
+    "heading": "Phasing in",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "1",
+       "25%"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "2",
+       "75%"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "3",
+       "100%"
+      ]
+     }
+    ],
+    "head": [
+     "Year",
+     "Savings achieved"
+    ]
+   },
+   "steps": [
+    {
+     "say": "And they arrive gradually."
+    },
+    {
+     "say": "A quarter in year one,",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "three quarters in year two,",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "and all of it in year three.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Break",
+   "scene": {
+    "type": "formula",
+    "heading": "Has the buyer overpaid?",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Premium paid: $300M"
+     },
+     {
+      "id": "f2",
+      "text": "Savings value: $30M ÷ 10% = $300M"
+     },
+     {
+      "id": "f3",
+      "text": "Break-even only if every dollar arrives",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Put it next to the premium."
+    },
+    {
+     "say": "Say the buyer paid a $300 million premium.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "The savings are worth exactly $300 million if perfect.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "So any shortfall means the buyer paid too much.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Using sales, not profit",
+      "Margin matters."
+     ],
+     [
+      "m2",
+      "Ignoring the costs",
+      "Subtract them."
+     ],
+     [
+      "m3",
+      "Believing everything",
+      "Risk weight."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, value the profit, not the sales.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, subtract the cost of achieving them.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, do not accept revenue synergies without proof.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Define",
+      "Spend less, sell more."
+     ],
+     [
+      "a2",
+      "Trust",
+      "Cost more reliable."
+     ],
+     [
+      "a3",
+      "Value",
+      "$300M vs $150M before risk."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Cost synergies cut spending; revenue synergies add sales.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "I trust cost savings more because they're within management's control.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Before risk, $300 million against $150 million.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Cost synergies** cut expenses; **revenue synergies** add sales. Value the **profit**: $40M of savings vs $20M from $100M of sales.",
+    "**After tax and permanent:** $300M vs $150M. With example odds of 80% and 40% the expected values are $240M and $60M. Cost synergies are usually trusted more."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of two friends who share a flat. Splitting the rent is a saving you can be sure of. Hoping that living together will help you both earn more is possible but uncertain.",
+    "Interviewers are testing that you never treat a dollar of sales as a dollar of profit.",
+    "Synergies are the main justification for paying a premium, so their quality matters. Savings can be listed line by line; new sales depend on customers, competitors and salespeople.",
+    "A careful buyer values both but gives them different weights, includes the costs of getting them and phases them over time.",
+    "Interviewers want you to say cost synergies are more reliable, and why, with arithmetic."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Cost synergies",
+     "Savings from combining."
+    ],
+    [
+     "Revenue synergies",
+     "Extra sales from combining."
+    ],
+    [
+     "Cross-selling",
+     "Selling one company's products to the other's customers."
+    ],
+    [
+     "Costs to achieve",
+     "One-off spending needed."
+    ],
+    [
+     "Phase-in",
+     "The gradual arrival of benefits."
+    ],
+    [
+     "Dis-synergies",
+     "Losses caused by combining, such as departing customers."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **List savings** by category.",
+    "2. **List revenue ideas** with evidence.",
+    "3. **Convert revenue to profit** using margins.",
+    "4. **Apply tax.**",
+    "5. **Phase and risk** each.",
+    "6. **Subtract costs to achieve** and dis-synergies.",
+    "7. **Discount** to today."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Phased savings present value at 10%, using $30M after tax.",
+    "| Year | Achieved | Value |",
+    "| 1 | $7.5M | $6.82M |",
+    "| 2 | $22.5M | $18.60M |",
+    "| 3 onwards | $30M | $247.93M |",
+    "| Total | | $273.35M |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Counting revenue instead of profit.**",
+    "- **Forgetting lost customers** after a merger.",
+    "- **Counting savings the target already planned.**",
+    "- **Assuming instant delivery.**",
+    "- **Leaving out tax.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Define, compare, value.",
+    "\"Cost synergies reduce expenses and revenue synergies increase sales. I trust cost more because management controls it. Revenue should be valued on profit, after tax, risked and phased, and net of costs to achieve.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Why do announcements stress revenue synergies so little?",
+     "Investors tend to discount them, so buyers often present them as upside."
+    ],
+    [
+     "How would you present both to a board?",
+     "Show cost savings as the base case and revenue gains as upside, each with a timeline."
+    ],
+    [
+     "What is a sign the plan is weak?",
+     "A large total with no detail on how or when it will be achieved."
+    ],
+    [
+     "Should you count tax savings as synergies?",
+     "Only if they are real, permitted and likely, and separately from operating synergies."
+    ],
+    [
+     "Which would a lender trust?",
+     "Mostly cost savings, and often only part of them."
+    ],
+    [
+     "What could reduce cost synergies?",
+     "Delays, resistance, system problems and unexpected costs."
+    ],
+    [
+     "What could reduce revenue synergies?",
+     "Competitor response, customer habits and weak sales effort."
+    ],
+    [
+     "How should a model show both?",
+     "Separate lines with their own timing and probabilities."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Savings are surer and count fully; new sales count only by the profit they bring, and less surely."
+    ],
+    [
+     "What would you ask a management team that promises sales synergies?",
+     "Which customers, which products, what price, how soon and what it costs to get them."
+    ],
+    [
+     "Give examples of cost synergies.",
+     "One head office, shared warehouses, bulk buying, one IT system."
+    ],
+    [
+     "Give examples of revenue synergies.",
+     "Cross-selling, wider distribution, new product combinations."
+    ],
+    [
+     "Why might revenue synergies be negative?",
+     "Customers may leave or prefer not to rely on one supplier."
+    ],
+    [
+     "How do buyers check cost synergies?",
+     "Detailed plans by department and a comparison with similar deals."
+    ],
+    [
+     "Who should pay for them?",
+     "A buyer should not pay all of the value to the seller, since it carries the risk."
+    ],
+    [
+     "What is a dis-synergy?",
+     "Harm from combining, such as losing staff or customers."
+    ],
+    [
+     "How long to achieve?",
+     "Often one to three years, depending on the plan."
+    ],
+    [
+     "Do lenders credit synergies?",
+     "Often only in part, and with limits."
+    ],
+    [
+     "Is a layoff a cost synergy?",
+     "Yes, though it has severance costs and human consequences to weigh."
+    ],
+    [
+     "How would you treat synergies in a DCF?",
+     "As a separate, risked set of cash flows."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Two stands **share one table**: that's a **cost** saving.",
+  "If they also **sell more cookies** to each other's friends, that's **revenue**.",
+  "Sharing a table is easy. New sales are **hope**.",
+  "Trust the table more."
+ ],
+ "deeper": [
+  {
+   "title": "Margins",
+   "body": [
+    "If sales synergies carry a 40% margin, profit is $40M, the same as the savings.",
+    "Then risk, not size, separates them."
+   ]
+  },
+  {
+   "title": "Phasing value",
+   "body": [
+    "Delaying full savings to year three lowers value from $300M to about $273M.",
+    "Speed is worth money."
+   ]
+  },
+  {
+   "title": "Break-even",
+   "body": [
+    "If a buyer pays a $300M premium, savings of $40M a year (after tax $30M) are just enough if permanent and certain.",
+    "Any shortfall means the buyer overpaid."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100*0.2",
+   20
+  ],
+  [
+   "40*0.75",
+   30
+  ],
+  [
+   "20*0.75",
+   15
+  ],
+  [
+   "30/0.1",
+   300
+  ],
+  [
+   "15/0.1",
+   150
+  ],
+  [
+   "0.8*300",
+   240
+  ],
+  [
+   "0.4*150",
+   60
+  ],
+  [
+   "50*0.75",
+   37.5
+  ],
+  [
+   "300-37.5",
+   262.5
+  ],
+  [
+   "7.5/1.1",
+   6.82
+  ],
+  [
+   "22.5/1.21",
+   18.6
+  ],
+  [
+   "30/0.1/1.21",
+   247.93
+  ],
+  [
+   "6.82+18.6+247.93",
+   273.35
+  ],
+  [
+   "100*0.4",
+   40
+  ]
+ ]
+}

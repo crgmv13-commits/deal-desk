@@ -1,0 +1,874 @@
+{
+ "id": "ib-ma-004",
+ "title": "Paying with cash, debt or stock",
+ "question": "How would a buyer decide between cash, debt and stock to pay for an acquisition? Cash earns 4%, new debt costs 6% and the buyer's shares trade at a P/E of 16. The tax rate is 25%. Rank the three by cost.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "How to pay",
+    "sub": "Cash, debt or stock?",
+    "tags": [
+     "Cash earns 4%",
+     "Debt 6%",
+     "P/E 16"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "How would a buyer decide between cash, debt and stock?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Cash earns 4%, new debt costs 6% and the shares trade at 16 times earnings.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Three",
+   "scene": {
+    "type": "points",
+    "heading": "Three ways to pay",
+    "items": [
+     [
+      "r1",
+      "Cash",
+      "Spend money you already have."
+     ],
+     [
+      "r2",
+      "Debt",
+      "Borrow it."
+     ],
+     [
+      "r3",
+      "Stock",
+      "Issue your own shares."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "There are three ways."
+    },
+    {
+     "say": "Use cash on hand.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Borrow the money.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Or hand over your own shares.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Cost",
+   "scene": {
+    "type": "table",
+    "heading": "The cost after 25% tax",
+    "rows": [
+     {
+      "id": "c",
+      "cells": [
+       "Cash",
+       "4.0%",
+       "3.0%"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Debt",
+       "6.0%",
+       "4.5%"
+      ]
+     },
+     {
+      "id": "s",
+      "cells": [
+       "Stock",
+       "",
+       "6.25%"
+      ]
+     }
+    ],
+    "head": [
+     "Source",
+     "Pre-tax",
+     "After tax"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Cash costs you the interest you give up: 4%, or 3% after tax.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Debt costs 6%, or 4.5% after tax.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Stock's cost for earnings is one over the ratio: 6.25%.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "So cash is cheapest, then debt, then stock."
+    }
+   ]
+  },
+  {
+   "chapter": "Limits",
+   "scene": {
+    "type": "points",
+    "heading": "Cheapest is not the only test",
+    "items": [
+     [
+      "r1",
+      "Cash on hand",
+      "You may not have it."
+     ],
+     [
+      "r2",
+      "Debt capacity",
+      "Ratings and covenants."
+     ],
+     [
+      "r3",
+      "Share price",
+      "High price favors stock."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "But cheap isn't the only test."
+    },
+    {
+     "say": "A company may not have enough spare cash.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Too much debt hurts its credit rating.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "If its shares are highly valued, stock looks more attractive.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Risk",
+   "scene": {
+    "type": "compare",
+    "heading": "Who bears the risk?",
+    "cards": [
+     {
+      "id": "c",
+      "title": "Cash",
+      "big": "Buyer",
+      "sub": "Seller is paid, done"
+     },
+     {
+      "id": "s",
+      "title": "Stock",
+      "big": "Shared",
+      "sub": "Seller shares upside and downside"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Sellers care about certainty"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Stock also shares the risk.",
+     "show": [
+      "c",
+      "s"
+     ]
+    },
+    {
+     "say": "With cash, the seller is paid and finished.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "With stock, they share the future, good or bad.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "Sellers often prefer certainty.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Size",
+   "scene": {
+    "type": "table",
+    "heading": "Financing a $900M deal (example)",
+    "rows": [
+     {
+      "id": "c",
+      "cells": [
+       "Spare cash",
+       "$200M"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Debt (within rating)",
+       "$400M"
+      ]
+     },
+     {
+      "id": "s",
+      "cells": [
+       "Stock",
+       "$300M"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Total",
+       "$900M"
+      ]
+     }
+    ],
+    "head": [
+     "Source",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "In practice, buyers often mix."
+    },
+    {
+     "say": "First spare cash, $200 million.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Then debt, up to what the rating can bear, $400 million.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Then stock for the rest, $300 million.",
+     "show": [
+      "s",
+      "t"
+     ],
+     "focus": [
+      "s",
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Signal",
+   "scene": {
+    "type": "points",
+    "heading": "What the choice can signal",
+    "items": [
+     [
+      "r1",
+      "Stock",
+      "Maybe shares look expensive."
+     ],
+     [
+      "r2",
+      "Cash",
+      "Confidence in the value."
+     ],
+     [
+      "r3",
+      "Debt",
+      "Belief in cash flows."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "The choice can signal something too."
+    },
+    {
+     "say": "Paying in stock may suggest managers think their shares are dear.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Cash may signal confidence.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Debt shows they expect strong cash flows.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Tax",
+   "scene": {
+    "type": "compare",
+    "heading": "For the seller",
+    "cards": [
+     {
+      "id": "c",
+      "title": "Cash",
+      "big": "Taxed now",
+      "sub": "Gain realized"
+     },
+     {
+      "id": "s",
+      "title": "Stock",
+      "big": "Often deferred",
+      "sub": "If rules are met"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Tax advice needed"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Tax can matter for sellers.",
+     "show": [
+      "c",
+      "s"
+     ]
+    },
+    {
+     "say": "A cash sale usually creates a taxable gain.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Shares can sometimes defer tax, if strict rules are met.",
+     "show": [
+      "s",
+      "n"
+     ],
+     "focus": [
+      "s",
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Collar",
+   "scene": {
+    "type": "points",
+    "heading": "Protecting a stock deal",
+    "items": [
+     [
+      "r1",
+      "Fixed exchange ratio",
+      "Value moves with buyer's shares."
+     ],
+     [
+      "r2",
+      "Fixed value",
+      "Share number moves."
+     ],
+     [
+      "r3",
+      "Collar",
+      "Limits the swing."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "In a stock deal, the buyer's share price can move before closing."
+    },
+    {
+     "say": "With a fixed ratio, the value the seller gets moves with it.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "With a fixed value, the number of shares moves.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "A collar sets limits on the swing.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Cheapest wins automatically",
+      "Capacity matters."
+     ],
+     [
+      "m2",
+      "Comparing pre-tax rates",
+      "After tax."
+     ],
+     [
+      "m3",
+      "Forgetting the rating",
+      "Debt has limits."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, the cheapest source may not be available.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, compare after-tax costs.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, too much debt can raise future costs.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Rank",
+      "Cash, debt, stock."
+     ],
+     [
+      "a2",
+      "Factors",
+      "Capacity, price, risk."
+     ],
+     [
+      "a3",
+      "Mix",
+      "Usually a blend."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "By cost, cash is cheapest, then debt, then stock.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Cash availability, debt capacity, share price and risk sharing also matter.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Most buyers use a mix.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Cost for earnings per share:** cash 4% × 75% = **3.0%**, debt 6% × 75% = **4.5%**, stock 1 ÷ 16 = **6.25%**. So cash is cheapest, then debt, then stock.",
+    "**Choice** also depends on cash available, debt capacity and rating, share price, seller preference, risk sharing, tax and signaling."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of buying a car with savings, a loan, or by trading your old one. Each has a different price tag and a different risk. A company faces the same choice at a much larger scale.",
+    "Interviewers want the cost order plus the reasons real companies sometimes choose a costlier source.",
+    "Financing is a strategic choice, not just arithmetic. A buyer wants the cheapest money that keeps the company safe and the deal certain.",
+    "Too much cash leaves no cushion; too much debt brings risk; stock dilutes owners but shares risk with the seller.",
+    "Interviewers want the ranking and the reasons why companies don't always pick the cheapest."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Cash consideration",
+     "Paying money."
+    ],
+    [
+     "Stock consideration",
+     "Paying with shares."
+    ],
+    [
+     "Debt capacity",
+     "How much borrowing a company can support."
+    ],
+    [
+     "Credit rating",
+     "An agency's view of default risk."
+    ],
+    [
+     "Earnings yield",
+     "1 ÷ P/E."
+    ],
+    [
+     "Signaling",
+     "What a choice tells investors."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "0. **Start by asking how much can be spent or borrowed safely.**",
+    "1. **Compute after-tax costs** of each source.",
+    "2. **Check spare cash** and operating needs.",
+    "3. **Test debt capacity** with leverage and coverage.",
+    "4. **Consider the share price.**",
+    "5. **Ask the seller's preference.**",
+    "6. **Model the mix** and accretion.",
+    "7. **Protect flexibility.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Cost of the $900M mix above.",
+    "| Source | Amount | Cost | Yearly effect |",
+    "| Cash | $200M | 3.0% | $6M |",
+    "| Debt | $400M | 4.5% | $18M |",
+    "| Stock | $300M | 6.25% | $18.75M |",
+    "| Total | $900M | 4.75% | $42.75M |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Ignoring fees** of borrowing or issuing.",
+    "- **Using cash needed for operations.**",
+    "- **Using today's rate without checking it after more debt.**",
+    "- **Forgetting that stock changes ownership and control.**",
+    "- **Treating the P/E shortcut as cost of capital.** It is an earnings measure only."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Cost ranking, then the practical limits.",
+    "\"After tax, cash is cheapest at about 3%, then debt at 4.5%, then stock at 6.25% on a 16 times multiple. But I'd weigh spare cash, leverage and the rating, share price, the seller's preference and risk sharing, often using a mix.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is the one-line summary?",
+     "Cash, then debt, then stock by cost, limited by what the company can safely do."
+    ],
+    [
+     "What would a rating agency watch?",
+     "Debt compared with profit and how quickly the company plans to reduce it."
+    ],
+    [
+     "How does a cash deal affect the target's shareholders?",
+     "They receive money and no longer share in the combined company."
+    ],
+    [
+     "Why might a buyer prefer not to use all its cash?",
+     "It needs a cushion for operations and surprises."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Choose the cheapest money that keeps the company safe and gets the deal done."
+    ],
+    [
+     "Why is stock usually most expensive?",
+     "Shareholders require more than lenders, and new shares dilute."
+    ],
+    [
+     "When might stock be best?",
+     "When the buyer's shares are highly valued or the deal is too large for cash and debt."
+    ],
+    [
+     "What do lenders look at?",
+     "Debt to EBITDA and interest coverage."
+    ],
+    [
+     "What happens to the credit rating with a big debt deal?",
+     "It may be downgraded, raising borrowing costs."
+    ],
+    [
+     "Why does the seller care about the mix?",
+     "Certainty, tax and whether they want to stay invested."
+    ],
+    [
+     "Can the mix affect the premium?",
+     "Yes, sellers may demand more for stock than for cash."
+    ],
+    [
+     "What about using the target's cash?",
+     "It can fund part of the price, if it is spare and accessible."
+    ],
+    [
+     "How would you decide the debt amount?",
+     "The level that keeps ratios within the target rating."
+    ],
+    [
+     "Does cost of equity equal 6.25%?",
+     "Not exactly. The earnings yield is the accounting cost for EPS; the true cost of equity is what investors require, often higher."
+    ],
+    [
+     "What if interest rates jump?",
+     "Debt and cash-forgone costs rise, making stock relatively more attractive."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "To buy a **$90 bike** you can use **$20 savings**, **borrow $40** and **trade $30** of your own toys.",
+  "Savings are cheapest, borrowing costs interest, and trading means giving up toys.",
+  "Don't empty the jar.",
+  "Mix them sensibly."
+ ],
+ "deeper": [
+  {
+   "title": "Debt capacity",
+   "body": [
+    "Target and buyer together: EBITDA $300M, current debt $400M. A limit of 3 times means $900M, so **$500M** of new debt fits.",
+    "Above that, ratings could slip."
+   ]
+  },
+  {
+   "title": "Weighted cost",
+   "body": [
+    "Mix of 22% cash, 44% debt, 33% stock gives a cost near **4.75%**.",
+    "If the target earnings yield is 6%, the deal is accretive."
+   ]
+  },
+  {
+   "title": "Collar",
+   "body": [
+    "When paying in stock, a collar limits how much the value offered can swing if the buyer's share price moves.",
+    "It's a tool to make a stock deal acceptable to sellers."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "4*0.75",
+   3
+  ],
+  [
+   "6*0.75",
+   4.5
+  ],
+  [
+   "100/16",
+   6.25
+  ],
+  [
+   "200+400+300",
+   900
+  ],
+  [
+   "200*0.03",
+   6
+  ],
+  [
+   "400*0.045",
+   18
+  ],
+  [
+   "300*0.0625",
+   18.75
+  ],
+  [
+   "6+18+18.75",
+   42.75
+  ],
+  [
+   "42.75/900*100",
+   4.75
+  ],
+  [
+   "3*300-400",
+   500
+  ]
+ ]
+}

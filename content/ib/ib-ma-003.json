@@ -1,0 +1,956 @@
+{
+ "id": "ib-ma-003",
+ "title": "All-stock deals and P/E ratios",
+ "question": "In an all-stock deal, how can you tell quickly whether it will be accretive? The buyer has a share price of $40, earnings per share of $2 and 100 million shares. The target earns $50 million. Compare paying $750 million with paying $1,250 million.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Stock for stock",
+    "sub": "The P/E shortcut",
+    "tags": [
+     "Buyer P/E 20",
+     "Target earns $50M",
+     "$750M or $1,250M"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "In an all-stock deal, how can you tell quickly whether it adds to earnings per share?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "The buyer trades at $40 on $2 of earnings per share.",
+     "show": [
+      "tag1"
+     ],
+     "focus": [
+      "tag1"
+     ]
+    },
+    {
+     "say": "The target earns $50 million. Compare paying $750 million and $1,250 million.",
+     "show": [
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Rule",
+   "scene": {
+    "type": "compare",
+    "heading": "Compare the two P/E ratios",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Target P/E below buyer",
+      "big": "Accretive",
+      "sub": "Buying cheaper earnings"
+     },
+     {
+      "id": "d",
+      "title": "Target P/E above buyer",
+      "big": "Dilutive",
+      "sub": "Buying dearer earnings"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "No synergies, no adjustments"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The shortcut compares price to earnings ratios.",
+     "show": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "say": "If you pay a lower ratio than your own, the deal is accretive.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "If you pay a higher one, it is dilutive.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "This assumes no synergies and no other adjustments.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Buyer",
+   "scene": {
+    "type": "formula",
+    "heading": "The buyer first",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "P/E = $40 ÷ $2 = 20×"
+     },
+     {
+      "id": "f2",
+      "text": "Net income = $2 × 100M = $200M"
+     },
+     {
+      "id": "f3",
+      "text": "Equity value = $4,000M",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The buyer's price to earnings is 20 times.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "It earns $200 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "And its equity is worth $4,000 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Cheap",
+   "scene": {
+    "type": "table",
+    "heading": "Paying $750M",
+    "rows": [
+     {
+      "id": "p",
+      "cells": [
+       "Target P/E",
+       "15×"
+      ]
+     },
+     {
+      "id": "s",
+      "cells": [
+       "New shares",
+       "18.75M"
+      ]
+     },
+     {
+      "id": "n",
+      "cells": [
+       "Combined earnings",
+       "$250M"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "New EPS",
+       "$2.11"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Value"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Paying $750 million for $50 million of earnings is 15 times.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "The buyer issues 18.75 million shares.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "Earnings are $250 million.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "Earnings per share rise to about $2.11. Accretive.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Dear",
+   "scene": {
+    "type": "table",
+    "heading": "Paying $1,250M",
+    "rows": [
+     {
+      "id": "p",
+      "cells": [
+       "Target P/E",
+       "25×"
+      ]
+     },
+     {
+      "id": "s",
+      "cells": [
+       "New shares",
+       "31.25M"
+      ]
+     },
+     {
+      "id": "n",
+      "cells": [
+       "Combined earnings",
+       "$250M"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "New EPS",
+       "$1.90"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Value"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Paying $1,250 million is 25 times.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "Now 31.25 million shares are needed.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "Same $250 million of earnings.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "Earnings per share fall to about $1.90. Dilutive.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Even",
+   "scene": {
+    "type": "formula",
+    "heading": "The break-even price",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Target P/E = buyer P/E"
+     },
+     {
+      "id": "f2",
+      "text": "20 × $50M = $1,000M"
+     },
+     {
+      "id": "f3",
+      "text": "EPS stays $2.00",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The dividing line is paying your own ratio.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "20 times $50 million is $1,000 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "At that price, earnings per share stay at $2.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "money",
+      "label": "Your earnings yield",
+      "sub": "1 ÷ 20 = 5%"
+     },
+     {
+      "arrow": "a1",
+      "label": "against"
+     },
+     {
+      "node": "b",
+      "icon": "building",
+      "label": "Target's yield",
+      "sub": "1 ÷ 15 = 6.7%"
+     },
+     {
+      "arrow": "a2",
+      "label": "if higher"
+     },
+     {
+      "node": "c",
+      "icon": "check",
+      "label": "Earnings per share rise",
+      "sub": "Accretive"
+     }
+    ],
+    "heading": "Why the rule works"
+   },
+   "steps": [
+    {
+     "say": "Think of it as yields."
+    },
+    {
+     "say": "The buyer's shares cost 5% in earnings yield.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "The target at 15 times yields 6.7%.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "Buying a higher yield than you give up raises earnings per share.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Synergy",
+   "scene": {
+    "type": "table",
+    "heading": "Synergies can rescue it",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Shares after issue",
+       "131.25M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Needed earnings for $2",
+       "$262.5M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Pre-tax synergies needed",
+       "$16.7M"
+      ]
+     }
+    ],
+    "head": [
+     "At $1,250M",
+     "Value"
+    ]
+   },
+   "steps": [
+    {
+     "say": "At the dear price, can synergies help?"
+    },
+    {
+     "say": "To keep $2 a share with 131.25 million shares,",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "you need $262.5 million, so $12.5 million more.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "That is about $16.7 million before tax.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Limits",
+   "scene": {
+    "type": "points",
+    "heading": "Where the shortcut fails",
+    "items": [
+     [
+      "r1",
+      "Cash or debt deals",
+      "Use yields after tax."
+     ],
+     [
+      "r2",
+      "Write-ups",
+      "Extra charges change earnings."
+     ],
+     [
+      "r3",
+      "Value",
+      "Accretion is not value."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Know its limits."
+    },
+    {
+     "say": "For cash or debt, compare after-tax costs instead.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Asset write-ups add charges that change the answer.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And accretion does not prove the deal creates value.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Comparing with forward vs trailing",
+      "Match periods."
+     ],
+     [
+      "m2",
+      "Using it for cash deals",
+      "Wrong tool."
+     ],
+     [
+      "m3",
+      "Ignoring the premium",
+      "Use the offer P/E."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, compare ratios for the same period.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not use this ratio rule for cash or debt.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, use the price being paid, including the premium.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Rule",
+      "Lower P/E: accretive."
+     ],
+     [
+      "a2",
+      "Numbers",
+      "15× adds, 25× dilutes."
+     ],
+     [
+      "a3",
+      "Caveat",
+      "Before synergies."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "In an all-stock deal, buying at a lower price to earnings than yours is accretive.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "At 15 times it adds to earnings; at 25 times it dilutes.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Before synergies, adjustments and value considerations.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**In an all-stock deal, if the price paid implies a lower P/E than the buyer's own, it is accretive; higher, dilutive.** Buyer P/E 20×.",
+    "**$750M** (15×): EPS $250 ÷ 118.75 = **$2.11**. **$1,250M** (25×): $250 ÷ 131.25 = **$1.90**. **Break-even:** $1,000M."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine you own a shop earning a profit on each of your shares. If you swap some new shares for another business, everyone's slice changes. The question is only whether the profit per slice went up.",
+    "Interviewers like the shortcut because it can be done without a calculator, and they always follow up with its limits.",
+    "In a stock deal the buyer pays with its own earnings power. Each new share gives away a slice of future profit, so the question is whether the profit bought is larger than the profit given away.",
+    "The rule is a shortcut, not the model. It ignores write-ups, synergies, fees and differences in growth, which often matter more.",
+    "Interviewers use it to check quick thinking, then push on the caveats."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "P/E ratio",
+     "Price per share ÷ earnings per share."
+    ],
+    [
+     "Earnings yield",
+     "1 ÷ P/E."
+    ],
+    [
+     "Accretive",
+     "Raises earnings per share."
+    ],
+    [
+     "Dilutive",
+     "Lowers earnings per share."
+    ],
+    [
+     "Exchange ratio",
+     "Buyer shares given per target share."
+    ],
+    [
+     "Synergies",
+     "Extra profit from combining."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Compute the buyer's P/E.**",
+    "2. **Compute the offer P/E** on the target.",
+    "3. **Compare.**",
+    "4. **Confirm** with share count and combined earnings.",
+    "5. **Find break-even** price.",
+    "6. **Layer on adjustments** and synergies.",
+    "7. **Judge value separately.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Exchange ratio: target has 25M shares, offer is $30 a share.",
+    "| | Value |",
+    "| Offer value | $750M |",
+    "| Buyer share price | $40 |",
+    "| Exchange ratio | 0.75 buyer shares per target share |",
+    "| New shares | 18.75M |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using the target's current P/E instead of the offer P/E.**",
+    "- **Forgetting new shares.**",
+    "- **Applying the rule with mismatched periods.**",
+    "- **Stopping at accretion.**",
+    "- **Assuming synergies are free and certain.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Rule, numbers, limits.",
+    "\"For an all-stock deal, I compare P/Es. If we pay a lower multiple of earnings than our own, it's accretive. We're at 20 times, so paying 15 times adds to EPS and 25 times dilutes. Then I'd check adjustments and synergies and whether it actually creates value.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is the one caveat you would always add?",
+     "Accretion is an accounting result and does not show the deal creates value."
+    ],
+    [
+     "What happens if both companies have the same P/E?",
+     "The deal is neither accretive nor dilutive before adjustments."
+    ],
+    [
+     "How could a dilutive deal still be approved?",
+     "If the board believes long-term growth or strategy justifies near-term dilution."
+    ],
+    [
+     "How does a premium affect the result?",
+     "A higher premium raises the offer P/E and makes dilution more likely."
+    ],
+    [
+     "How would you say it in one line?",
+     "Buy earnings cheaper than your own stock is priced, and earnings per share rise."
+    ],
+    [
+     "Is a higher P/E target always dilutive?",
+     "In an all-stock deal without adjustments, yes, but synergies can overturn it."
+    ],
+    [
+     "Why can a company with a high P/E buy more easily?",
+     "Its shares are expensive currency, so it gives up fewer for the same earnings."
+    ],
+    [
+     "Is buying a low P/E company always good?",
+     "No. A low multiple may reflect weak prospects."
+    ],
+    [
+     "What if the buyer's share price falls before closing?",
+     "With a fixed exchange ratio the value offered falls; with a fixed dollar value more shares are issued."
+    ],
+    [
+     "Does a fast-growing target change the view?",
+     "It may be dilutive now and accretive later."
+    ],
+    [
+     "How does the rule change with debt?",
+     "Compare after-tax cost of debt with the target's earnings yield."
+    ],
+    [
+     "What if the buyer has negative earnings?",
+     "The ratio rule is meaningless; model it directly."
+    ],
+    [
+     "How do write-ups affect it?",
+     "Extra depreciation and amortization lower combined earnings, shifting break-even."
+    ],
+    [
+     "What is the accretion percentage at $750M?",
+     "About 5.3%: $2.11 against $2.00."
+    ],
+    [
+     "Would the shareholders of the target gain?",
+     "They get buyer shares; their gain depends on the premium and future share price."
+    ],
+    [
+     "What about taxes on the target shareholders?",
+     "Stock consideration can sometimes defer tax; specialists advise on that."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You swap **your lemonade slices** for a friend's **cookie stall**.",
+  "If each of your slices **earns more** after the swap, it was a good swap for earnings.",
+  "Pay too many slices, and each earns **less**.",
+  "Compare what you get with what you give."
+ ],
+ "deeper": [
+  {
+   "title": "Exchange ratio break-even",
+   "body": [
+    "Break-even value $1,000M means $40 a target share on 25M shares, an exchange ratio of **1.0**.",
+    "Above that ratio, EPS falls."
+   ]
+  },
+  {
+   "title": "Growth matters",
+   "body": [
+    "Buyer grows 3%, target 15%. In year one the deal dilutes; by year four the target's profit is bigger.",
+    "Show multiple years before judging."
+   ]
+  },
+  {
+   "title": "Contribution analysis",
+   "body": [
+    "Compare the share of ownership with the share of profit each side brings.",
+    "At $750M, target holders get 18.75 ÷ 118.75 = **15.8%** of shares while contributing 20% of profit."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "40/2",
+   20
+  ],
+  [
+   "2*100",
+   200
+  ],
+  [
+   "750/50",
+   15
+  ],
+  [
+   "750/40",
+   18.75
+  ],
+  [
+   "200+50",
+   250
+  ],
+  [
+   "250/118.75",
+   2.105
+  ],
+  [
+   "1250/50",
+   25
+  ],
+  [
+   "1250/40",
+   31.25
+  ],
+  [
+   "250/131.25",
+   1.905
+  ],
+  [
+   "20*50",
+   1000
+  ],
+  [
+   "1/20*100",
+   5
+  ],
+  [
+   "1/15*100",
+   6.67
+  ],
+  [
+   "131.25*2",
+   262.5
+  ],
+  [
+   "262.5-250",
+   12.5
+  ],
+  [
+   "12.5/0.75",
+   16.67
+  ],
+  [
+   "30*25",
+   750
+  ],
+  [
+   "30/40",
+   0.75
+  ],
+  [
+   "(2.105/2-1)*100",
+   5.25
+  ],
+  [
+   "1000/25",
+   40
+  ],
+  [
+   "18.75/118.75*100",
+   15.79
+  ],
+  [
+   "50/250*100",
+   20
+  ]
+ ]
+}

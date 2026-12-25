@@ -142,15 +142,15 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [x] 21 A dividend discount model
 - [x] 22 A stock-based pay in a DCF
 - [x] 23 A valuing a company with negative cash flow
-- [ ] 24 B from enterprise value to a value per share
+- [x] 24 B from enterprise value to a value per share
 
 ### M&A (key ma)
 - [x] 1 B walking through a merger model
 - [x] 2 B accretion and dilution
-- [ ] 3 B all-stock deals and P/E ratios
-- [ ] 4 B paying with cash, debt or stock
-- [ ] 5 B why companies buy other companies
-- [ ] 6 B cost synergies vs. revenue synergies
+- [x] 3 B all-stock deals and P/E ratios
+- [x] 4 B paying with cash, debt or stock
+- [x] 5 B why companies buy other companies
+- [x] 6 B cost synergies vs. revenue synergies
 - [ ] 7 A how goodwill is created
 - [ ] 8 A purchase price allocation and write-ups
 - [ ] 9 A deferred tax liability from write-ups
