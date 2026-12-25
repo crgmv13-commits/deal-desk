@@ -1,0 +1,888 @@
+{
+ "id": "ib-ma-017",
+ "title": "Strategic versus financial buyers",
+ "question": "What is the difference between a strategic buyer and a financial buyer? A target earns $50 million of EBITDA. A strategic buyer expects $15 million of savings and a private equity fund does not. If both use an 8 times multiple, what can each justify paying?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Two kinds of buyer",
+    "sub": "Who is bidding, and why?",
+    "tags": [
+     "EBITDA $50M",
+     "Savings $15M",
+     "8×"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "What is the difference between a strategic buyer and a financial buyer?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "A target earns $50 million of profit before interest and depreciation.",
+     "show": [
+      "tag1"
+     ],
+     "focus": [
+      "tag1"
+     ]
+    },
+    {
+     "say": "A strategic buyer can save $15 million. A fund cannot. Both use 8 times.",
+     "show": [
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Who",
+   "scene": {
+    "type": "compare",
+    "heading": "Two buyers",
+    "cards": [
+     {
+      "id": "s",
+      "title": "Strategic",
+      "big": "A company",
+      "sub": "Operates in the field or nearby"
+     },
+     {
+      "id": "f",
+      "title": "Financial",
+      "big": "An investor",
+      "sub": "Such as a private equity fund"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Different aims"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A strategic buyer is another company, often in the same field.",
+     "show": [
+      "s",
+      "f"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "A financial buyer is an investor, such as a private equity fund.",
+     "show": [
+      "f"
+     ],
+     "focus": [
+      "f"
+     ]
+    },
+    {
+     "say": "Their aims differ.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Aims",
+   "scene": {
+    "type": "table",
+    "heading": "What each wants",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Aim",
+       "Combine and grow",
+       "Sell later at a profit"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Horizon",
+       "Long term",
+       "About 3 to 7 years"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Synergies",
+       "Often yes",
+       "Usually none"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Strategic",
+     "Financial"
+    ]
+   },
+   "steps": [
+    {
+     "say": "The strategic buyer wants to combine and grow.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "The fund wants to sell later for more.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "The company holds for the long run, while funds often hold a few years.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "The strategic buyer may gain synergies.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "formula",
+    "heading": "What each can justify",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Financial: $50M × 8 = $400M"
+     },
+     {
+      "id": "f2",
+      "text": "Strategic: ($50M + $15M) × 8"
+     },
+     {
+      "id": "f3",
+      "text": "= $520M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The fund values the profit as it is: $400 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "The strategic buyer adds the savings, $65 million of profit,",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "and can justify up to $520 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Fund",
+   "scene": {
+    "type": "points",
+    "heading": "How a fund gets paid back",
+    "items": [
+     [
+      "r1",
+      "Borrowed money",
+      "Magnifies returns."
+     ],
+     [
+      "r2",
+      "Improvements",
+      "Grow profit."
+     ],
+     [
+      "r3",
+      "Exit",
+      "Sell or list."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Funds earn their return differently."
+    },
+    {
+     "say": "They use debt,",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "improve the business,",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "and then sell it.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Debt",
+   "scene": {
+    "type": "formula",
+    "heading": "What limits a fund",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Debt the business can carry"
+     },
+     {
+      "id": "f2",
+      "text": "Say 5 × $50M = $250M"
+     },
+     {
+      "id": "f3",
+      "text": "Plus fund's equity: price ceiling",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A fund's price is limited by how much the business can borrow",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "and by the return it needs on its own money.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "For example, 5 times profit of debt is $250 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Certain",
+   "scene": {
+    "type": "compare",
+    "heading": "What sellers weigh",
+    "cards": [
+     {
+      "id": "s",
+      "title": "Strategic",
+      "big": "Higher price",
+      "sub": "Slower: approvals, integration"
+     },
+     {
+      "id": "f",
+      "title": "Financial",
+      "big": "Cleaner",
+      "sub": "Faster, depends on financing"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Price is not the only factor"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Sellers look at more than price.",
+     "show": [
+      "s",
+      "f"
+     ]
+    },
+    {
+     "say": "A strategic bid may be higher but face regulatory review.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "A fund may be quicker but needs financing.",
+     "show": [
+      "f",
+      "n"
+     ],
+     "focus": [
+      "f",
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Flip",
+   "scene": {
+    "type": "points",
+    "heading": "When funds win",
+    "items": [
+     [
+      "r1",
+      "Cheap debt",
+      "Lowers cost."
+     ],
+     [
+      "r2",
+      "Buy and build",
+      "Own a similar firm already."
+     ],
+     [
+      "r3",
+      "No overlap",
+      "No strategic bidder."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Funds do sometimes win."
+    },
+    {
+     "say": "When debt is cheap,",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "when they already own a similar company and get synergies,",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "or when no company bidder is interested.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Return",
+   "scene": {
+    "type": "table",
+    "heading": "Why the fund stops at its price",
+    "rows": [
+     {
+      "id": "p",
+      "cells": [
+       "Price",
+       "$400"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Debt",
+       "$250"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Fund equity",
+       "$150"
+      ]
+     },
+     {
+      "id": "x",
+      "cells": [
+       "Equity after 5 years",
+       "$375"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "$ millions"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "2.5 times, about 20% a year"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is how the fund checks its price."
+    },
+    {
+     "say": "It pays $400 million, borrowing $250 and putting in $150.",
+     "show": [
+      "p",
+      "d",
+      "e"
+     ],
+     "focus": [
+      "p",
+      "d",
+      "e"
+     ]
+    },
+    {
+     "say": "If its stake is worth $375 in five years, that is 2.5 times, about 20% a year.",
+     "show": [
+      "x",
+      "n"
+     ],
+     "focus": [
+      "x",
+      "n"
+     ]
+    },
+    {
+     "say": "Pay more, and the return falls below its target."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying funds never have synergies",
+      "Sometimes they do."
+     ],
+     [
+      "m2",
+      "Assuming strategics always pay more",
+      "Not always."
+     ],
+     [
+      "m3",
+      "Ignoring certainty",
+      "Closing matters."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, funds with related holdings can have synergies.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, strategic buyers don't always win.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, a sure deal can beat a higher uncertain one.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Define",
+      "Company versus investor."
+     ],
+     [
+      "a2",
+      "Value",
+      "Synergies let strategics pay more."
+     ],
+     [
+      "a3",
+      "Caveat",
+      "Debt and certainty."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "A strategic is a company, a financial buyer is an investor.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Synergies often let a strategic buyer pay more: here $520 million against $400.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Debt, speed and certainty can change the outcome.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Strategic buyer:** a company that combines the target with its own business, often with synergies and a long horizon. **Financial buyer:** an investor such as a private equity fund that uses debt and aims to sell later. **Here:** $400M (fund) vs $520M (strategic at $65M of profit)."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Picture two bidders for a bakery: the café next door, which could share its ovens and staff, and an investor who plans to run it well and sell it later. The café can afford to pay more, if the savings are real; the investor must make the numbers work from the business alone.",
+    "Interviewers like the contrast because it shows whether you understand how buyers think.",
+    "The same business can be worth different amounts to different buyers, because of what each can do with it.",
+    "Banks running a sale often invite both types, since competition raises price and certainty.",
+    "Interviewers want the difference in aims, financing and price."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Strategic buyer",
+     "A company buying for business reasons."
+    ],
+    [
+     "Financial buyer",
+     "An investor buying for return."
+    ],
+    [
+     "Private equity",
+     "Funds that buy companies, often with debt."
+    ],
+    [
+     "Synergies",
+     "Extra value from combining."
+    ],
+    [
+     "Leverage",
+     "Borrowed money."
+    ],
+    [
+     "Exit",
+     "Sale of the investment."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Identify bidders.**",
+    "2. **Estimate each one's value,** including synergies.",
+    "3. **Assess financing limits.**",
+    "4. **Weigh speed and certainty.**",
+    "5. **Consider approvals** such as antitrust.",
+    "6. **Run a competitive process.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "The fund's return limit (made up).",
+    "| | |",
+    "| Price | $400M |",
+    "| Debt | $250M |",
+    "| Equity | $150M |",
+    "| Sale in 5 years (equity) | $375M |",
+    "Multiple 2.5×, about 20% a year."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Ignoring synergies' cost and risk.**",
+    "- **Assuming a fund can borrow any amount.**",
+    "- **Forgetting antitrust risk for a competitor buyer.**",
+    "- **Forgetting that funds can also roll up companies.**",
+    "- **Comparing values without the same date and terms.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Define, compare, value.",
+    "\"A strategic buyer is an operating company that can gain synergies; a financial buyer, like a private equity firm, relies on debt, improvements and an exit. Strategics can often pay more, but funds compete when debt is cheap or they hold a related business.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is a management buyout?",
+     "The managers, usually with a fund and debt, buy the company they run."
+    ],
+    [
+     "How would a fund compete against a strategic?",
+     "By offering certainty and speed, better terms for management, or by finding synergies in a company it already owns."
+    ],
+    [
+     "What happens to employees under each?",
+     "It varies; a strategic may remove overlapping roles, while a fund often keeps the business separate."
+    ],
+    [
+     "Which approach suits a company with secret technology?",
+     "A strategic rival may be risky to share information with, so sellers sometimes prefer a fund."
+    ],
+    [
+     "Would a fund ever pay more than a company?",
+     "Yes, when debt is cheap and competition is weak."
+    ],
+    [
+     "How would you explain it in one line?",
+     "A company buys to combine; an investor buys to earn a return and sell."
+    ],
+    [
+     "Which would a founder who wants to stay prefer?",
+     "Often a fund that keeps them in charge and gives them a stake."
+    ],
+    [
+     "What is the role of debt for each?",
+     "Funds use it heavily; companies use it more modestly or pay from their own balance sheet."
+    ],
+    [
+     "How do banks use the difference?",
+     "They approach both to create competition and a higher price."
+    ],
+    [
+     "Why might a strategic walk away even with synergies?",
+     "Price exceeds standalone value plus synergies, or approval risk is high."
+    ],
+    [
+     "What is a buy-and-build?",
+     "A fund buys a platform company and adds smaller ones to create synergies and scale."
+    ],
+    [
+     "Why are financial buyers sensitive to interest rates?",
+     "Higher rates raise debt cost and reduce what they can pay."
+    ],
+    [
+     "Who is more likely to keep management?",
+     "Funds often keep and reward managers; a strategic may replace overlapping roles."
+    ],
+    [
+     "Which sends more cost savings?",
+     "A strategic in the same industry."
+    ],
+    [
+     "How long do funds hold companies?",
+     "Often several years, though it varies."
+    ],
+    [
+     "What would a strategic ignore that a fund cares about?",
+     "The exit, since the strategic intends to keep the business."
+    ],
+    [
+     "How can a seller get the best price?",
+     "Invite both kinds and manage a competitive process."
+    ],
+    [
+     "How does a strategic pay?",
+     "Cash, stock or debt, often with its own balance sheet."
+    ],
+    [
+     "Is a sovereign fund a financial buyer?",
+     "Usually yes, though some act strategically."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A **neighbor with a bakery** and a **rich uncle** both want your stand.",
+  "The baker saves money by sharing his oven, so he can pay more.",
+  "Your uncle wants to sell it later for profit.",
+  "Ask which offer is surer."
+ ],
+ "deeper": [
+  {
+   "title": "Synergy split",
+   "body": [
+    "If the strategic offers $460M, it keeps $60M of the synergy value of $120M, sharing the rest with the seller.",
+    "Competition determines the split."
+   ]
+  },
+  {
+   "title": "Roll-up",
+   "body": [
+    "A fund owning a similar firm can also save $10M. Then it could justify ($50 + $10) × 8 = **$480M**.",
+    "Financial buyers aren't always without synergies."
+   ]
+  },
+  {
+   "title": "Rate effect",
+   "body": [
+    "If debt capacity falls from 5× to 4×, debt drops from $250M to $200M, and the fund must add $50M of equity, lowering returns."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "50*8",
+   400
+  ],
+  [
+   "(50+15)*8",
+   520
+  ],
+  [
+   "5*50",
+   250
+  ],
+  [
+   "400-250",
+   150
+  ],
+  [
+   "375/150",
+   2.5
+  ],
+  [
+   "(2.5**0.2-1)*100",
+   20.11
+  ],
+  [
+   "520-400",
+   120
+  ],
+  [
+   "460-400",
+   60
+  ],
+  [
+   "(50+10)*8",
+   480
+  ],
+  [
+   "4*50",
+   200
+  ]
+ ]
+}

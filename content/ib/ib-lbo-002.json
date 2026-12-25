@@ -1,0 +1,969 @@
+{
+ "id": "ib-lbo-002",
+ "title": "Walking through an LBO model",
+ "question": "Walk me through an LBO model. A fund buys a company with $100 million of EBITDA at 8 times, using $500 million of debt. Over five years EBITDA grows to $130 million, debt falls to $300 million and it sells at 8 times. What is the return?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "The buyout model",
+    "sub": "Walk me through the steps",
+    "tags": [
+     "Buy 8× $100M",
+     "Debt $500M",
+     "Sell 8× $130M"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "Walk me through a leveraged buyout model.",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "A fund buys a company with $100 million of profit at 8 times, using $500 million of debt.",
+     "show": [
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "Five years later profit is $130 million, debt is $300 million, and it sells at 8 times.",
+     "show": [
+      "tag3"
+     ],
+     "focus": [
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Steps",
+   "scene": {
+    "type": "points",
+    "heading": "Six steps",
+    "items": [
+     [
+      "s1",
+      "Assumptions",
+      "Price, debt, growth."
+     ],
+     [
+      "s2",
+      "Sources and uses",
+      "Where money comes from."
+     ],
+     [
+      "s3",
+      "Projections",
+      "Income and cash flow."
+     ],
+     [
+      "s4",
+      "Debt schedule",
+      "Interest and repayment."
+     ],
+     [
+      "s5",
+      "Exit",
+      "Sale value and debt left."
+     ],
+     [
+      "s6",
+      "Returns",
+      "Multiple and IRR."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "There are six steps."
+    },
+    {
+     "say": "Set assumptions, then sources and uses.",
+     "show": [
+      "s1",
+      "s2"
+     ],
+     "focus": [
+      "s1",
+      "s2"
+     ]
+    },
+    {
+     "say": "Project the statements and the debt schedule.",
+     "show": [
+      "s3",
+      "s4"
+     ],
+     "focus": [
+      "s3",
+      "s4"
+     ]
+    },
+    {
+     "say": "Then the exit and the returns.",
+     "show": [
+      "s5",
+      "s6"
+     ],
+     "focus": [
+      "s5",
+      "s6"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Entry",
+   "scene": {
+    "type": "table",
+    "heading": "At purchase, $ millions",
+    "rows": [
+     {
+      "id": "p",
+      "cells": [
+       "Price: 8 × $100",
+       "$800"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Debt",
+       "$500"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Fund equity",
+       "$300"
+      ]
+     }
+    ],
+    "head": [
+     "Item",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "The price is 8 times $100 million, or $800.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "$500 million comes from debt,",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "and the fund puts in $300 million. Fees are left out here.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Operate",
+   "scene": {
+    "type": "table",
+    "heading": "Five years",
+    "rows": [
+     {
+      "id": "e",
+      "cells": [
+       "EBITDA",
+       "$100",
+       "$130"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Debt",
+       "$500",
+       "$300"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Start",
+     "Year 5"
+    ]
+   },
+   "steps": [
+    {
+     "say": "The company grows profit to $130 million.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "Its cash flow pays debt down to $300 million.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Exit",
+   "scene": {
+    "type": "formula",
+    "heading": "At sale",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Sale value = $130M × 8 = $1,040M"
+     },
+     {
+      "id": "f2",
+      "text": "− Debt $300M"
+     },
+     {
+      "id": "f3",
+      "text": "Equity = $740M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The sale at 8 times gives $1,040 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Repay the $300 of debt.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "The fund's equity is $740 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Returns",
+   "scene": {
+    "type": "formula",
+    "heading": "The return",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Multiple = $740 ÷ $300 = 2.47×"
+     },
+     {
+      "id": "f2",
+      "text": "IRR ≈ 19.8% a year",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "740 over 300 is 2.47 times.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Over five years that is about 19.8% a year.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Debt",
+   "scene": {
+    "type": "table",
+    "heading": "Where the debt paydown comes from",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "EBITDA",
+       "$115"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "− Interest, tax, capex",
+       "−$75"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Cash to repay debt",
+       "$40"
+      ]
+     }
+    ],
+    "head": [
+     "Yearly",
+     "$ millions"
+    ]
+   },
+   "steps": [
+    {
+     "say": "The debt falls because the business produces cash."
+    },
+    {
+     "say": "Take a typical year: profit of $115 million,",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "less interest, tax and investment,",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "leaves about $40 million to repay debt, $200 over five years.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Sens",
+   "scene": {
+    "type": "table",
+    "heading": "What changes the answer",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "7×",
+       "15.3%"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "8×",
+       "19.8%"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "9×",
+       "23.7%"
+      ]
+     }
+    ],
+    "head": [
+     "Exit multiple",
+     "IRR"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Show the sensitivity."
+    },
+    {
+     "say": "At 7 times, about 15%.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At 8 times, 19.8%.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "At 9 times, 23.7%.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Flat",
+   "scene": {
+    "type": "formula",
+    "heading": "What if profit does not grow?",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Sale = $100M × 8 = $800M"
+     },
+     {
+      "id": "f2",
+      "text": "Equity = $800M − $300M = $500M"
+     },
+     {
+      "id": "f3",
+      "text": "1.67×, about 10.8%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now stress it: profit does not grow at all."
+    },
+    {
+     "say": "The sale at 8 times is $800 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Less $300 of debt leaves $500.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "That is only 1.67 times, about 11% a year.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Back",
+   "scene": {
+    "type": "formula",
+    "heading": "A quick check in your head",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "$300M becomes $740M"
+     },
+     {
+      "id": "f2",
+      "text": "About 2.5× in 5 years"
+     },
+     {
+      "id": "f3",
+      "text": "Roughly 20% a year",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "In an interview, check the result quickly."
+    },
+    {
+     "say": "$300 million becomes about $740, so roughly two and a half times.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "Two and a half times in five years is about 20% a year.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Forgetting to repay debt at exit",
+      "Subtract it."
+     ],
+     [
+      "m2",
+      "Using EBITDA as cash",
+      "It isn't."
+     ],
+     [
+      "m3",
+      "Ignoring fees",
+      "They lower returns."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, subtract remaining debt at exit.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, profit before depreciation is not cash.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, fees reduce returns.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Steps",
+      "Entry, operate, exit."
+     ],
+     [
+      "a2",
+      "Numbers",
+      "$300M to $740M."
+     ],
+     [
+      "a3",
+      "Return",
+      "2.47×, about 20%."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Set price and debt, project cash flow to repay, then sell.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Equity grows from $300 million to $740 million.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "That is 2.47 times, about 20% a year.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Steps:** assumptions, sources and uses, projections, debt schedule, exit, returns. **Entry:** $800M, $500M debt, $300M equity. **Exit:** $1,040M − $300M = **$740M**, **2.47×**, about **19.8%** IRR."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of buying a small rental building with a mortgage. You plan the rent, pay down the loan from it, and sell later. The model just writes this plan down year by year.",
+    "Interviewers often ask for a quick version with round numbers, so practice doing it in your head.",
+    "An LBO model asks: if we buy with this much debt, can the business repay it, and what do we get back? Cash flow is the heart.",
+    "The model is a chain: each year's cash repays debt, which lowers interest, which frees more cash.",
+    "Interviewers want the order and a quick return estimate."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Sources and uses",
+     "Money raised and spent in the deal."
+    ],
+    [
+     "Debt schedule",
+     "Balances, interest and repayment."
+    ],
+    [
+     "Exit",
+     "Sale of the business."
+    ],
+    [
+     "MOIC",
+     "Money returned ÷ money invested."
+    ],
+    [
+     "IRR",
+     "Yearly compound return."
+    ],
+    [
+     "Free cash flow",
+     "Cash available to repay debt."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Set the purchase price** and financing.",
+    "2. **Build sources and uses.**",
+    "3. **Project** revenue, EBITDA, interest, tax, capex and working capital.",
+    "4. **Sweep** free cash flow to repay debt.",
+    "5. **Estimate exit value.**",
+    "6. **Subtract net debt** for equity.",
+    "7. **Compute MOIC and IRR,** then sensitize."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "IRR at different exit multiples (same $300M equity).",
+    "| Exit | Equity | Multiple | IRR |",
+    "| 7× $910M | $610M | 2.03× | 15.3% |",
+    "| 8× $1,040M | $740M | 2.47× | 19.8% |",
+    "| 9× $1,170M | $870M | 2.90× | 23.7% |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Including the target's old debt** in addition to new debt.",
+    "- **Forgetting cash at exit.**",
+    "- **Applying interest on the ending balance without care** (circularity).",
+    "- **Assuming multiple expansion** to reach the return.",
+    "- **Using book instead of exit value.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Order, numbers, sensitivity.",
+    "\"I set price and debt, build sources and uses, project cash flow and use it to repay debt, then value the exit and compute the multiple and IRR. Here $300 million becomes $740 million, about 2.5 times and 20% a year, mostly from growth and paydown.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Why do analysts like to see a downside case?",
+     "It shows whether debt can still be paid if profit disappoints."
+    ],
+    [
+     "What is the first thing you would sensitize?",
+     "Exit multiple and EBITDA growth, since they move the sale price most."
+    ],
+    [
+     "How does capital spending affect paydown?",
+     "More spending leaves less cash to repay debt."
+    ],
+    [
+     "Why is working capital in the model?",
+     "Growth ties up cash, lowering what is available for debt."
+    ],
+    [
+     "What if interest rates rise?",
+     "Interest rises, cash for paydown falls, and returns drop."
+    ],
+    [
+     "What happens to cash left at exit?",
+     "It belongs to the equity and is added to the proceeds."
+    ],
+    [
+     "What is a minimum cash balance?",
+     "Cash the company keeps for operations and does not sweep."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Buy with debt, use cash flow to repay, sell, and see what you earn."
+    ],
+    [
+     "What should you check first?",
+     "That the debt can be repaid in a bad year."
+    ],
+    [
+     "How do you estimate the exit multiple?",
+     "Usually close to the entry multiple, to be conservative."
+    ],
+    [
+     "What is the typical holding period in a model?",
+     "Often five years."
+    ],
+    [
+     "Where does interest come from in the model?",
+     "The debt balance times the rate, which lowers as debt is repaid."
+    ],
+    [
+     "Why is there a circularity?",
+     "Interest depends on debt, which depends on cash, which depends on interest."
+    ],
+    [
+     "What if EBITDA doesn't grow?",
+     "Sale at $800M less $300M debt gives $500M, 1.67×, about 10.8%."
+    ],
+    [
+     "Why show sources and uses?",
+     "It confirms the funding equals the spending."
+    ],
+    [
+     "What return would a fund want?",
+     "Often cited targets are around 20% or more, but it varies."
+    ],
+    [
+     "How do fees affect this?",
+     "They add to the uses and raise the equity needed, lowering returns."
+    ],
+    [
+     "Can the fund take dividends?",
+     "Yes, through a dividend or recapitalization, which raises IRR by returning cash earlier."
+    ],
+    [
+     "What is the sweep?",
+     "Using excess cash to repay debt."
+    ],
+    [
+     "How do you test the plan?",
+     "Run downside cases and check covenants."
+    ],
+    [
+     "Which matters most?",
+     "Entry price, cash flow and exit multiple."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You buy a **$800** stand using **$300** of your own and **$500** borrowed.",
+  "Profits repay the loan down to **$300**.",
+  "You sell for **$1,040**, pay off the loan, keep **$740**.",
+  "That's 2.47 times your money."
+ ],
+ "deeper": [
+  {
+   "title": "Cash generation",
+   "body": [
+    "EBITDA grows from $100 to $130M, about $115M a year on average. After interest, taxes and reinvestment, about $40M a year repays debt, $200M over five years.",
+    "If cash is only $20M a year, debt at exit would be $400M and equity $640M, 2.13×."
+   ]
+  },
+  {
+   "title": "Entry price effect",
+   "body": [
+    "Paying 9× ($900M) with the same debt means $400M equity; exit equity still $740M, 1.85×, about **13.1%**.",
+    "Entry price matters a lot."
+   ]
+  },
+  {
+   "title": "Years",
+   "body": [
+    "The same 2.47× in three years is about **35%** IRR; in seven years about **14%**."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100*8",
+   800
+  ],
+  [
+   "800-500",
+   300
+  ],
+  [
+   "130*8",
+   1040
+  ],
+  [
+   "1040-300",
+   740
+  ],
+  [
+   "740/300",
+   2.47
+  ],
+  [
+   "((740/300)**0.2-1)*100",
+   19.8
+  ],
+  [
+   "1040-910",
+   130
+  ],
+  [
+   "(610/300)**0.2*100-100",
+   15.25
+  ],
+  [
+   "(870/300)**0.2*100-100",
+   23.73
+  ],
+  [
+   "500-300",
+   200
+  ],
+  [
+   "40*5",
+   200
+  ],
+  [
+   "800-300",
+   500
+  ],
+  [
+   "500/300",
+   1.67
+  ],
+  [
+   "(500/300)**0.2*100-100",
+   10.76
+  ],
+  [
+   "740/400",
+   1.85
+  ],
+  [
+   "(740/400)**0.2*100-100",
+   13.09
+  ],
+  [
+   "500-20*5",
+   400
+  ],
+  [
+   "1040-400",
+   640
+  ],
+  [
+   "640/300",
+   2.13
+  ],
+  [
+   "(740/300)**(1/3)*100-100",
+   35.1
+  ],
+  [
+   "(740/300)**(1/7)*100-100",
+   13.77
+  ]
+ ]
+}

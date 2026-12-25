@@ -1,0 +1,900 @@
+{
+ "id": "ib-ma-018",
+ "title": "Antitrust review",
+ "question": "What is antitrust review and how can it affect a deal? Five firms hold 30, 25, 20, 15 and 10 percent of a market. If the 15 and 10 merge, what happens to the concentration index, and what could regulators do?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Will regulators allow it?",
+    "sub": "Antitrust review",
+    "tags": [
+     "30, 25, 20, 15, 10",
+     "Merge 15 + 10"
+    ],
+    "icon": "tower"
+   },
+   "steps": [
+    {
+     "say": "What is antitrust review, and how can it affect a deal?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Five firms hold 30, 25, 20, 15 and 10% of a market.",
+     "show": [
+      "tag1"
+     ],
+     "focus": [
+      "tag1"
+     ]
+    },
+    {
+     "say": "What happens if the last two merge?",
+     "show": [
+      "tag2"
+     ],
+     "focus": [
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "building",
+      "label": "Fewer competitors",
+      "sub": "After a merger"
+     },
+     {
+      "arrow": "a1",
+      "label": "can lead to"
+     },
+     {
+      "node": "b",
+      "icon": "money",
+      "label": "Higher prices",
+      "sub": "Or less innovation"
+     },
+     {
+      "arrow": "a2",
+      "label": "so"
+     },
+     {
+      "node": "c",
+      "icon": "check",
+      "label": "Regulators review",
+      "sub": "US: FTC and DOJ"
+     }
+    ],
+    "heading": "Protecting competition"
+   },
+   "steps": [
+    {
+     "say": "Fewer competitors can mean higher prices and less innovation.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "So regulators check large deals.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "In the US, the Federal Trade Commission and the Department of Justice.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Index",
+   "scene": {
+    "type": "formula",
+    "heading": "Herfindahl-Hirschman index",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Add the squares of market shares"
+     },
+     {
+      "id": "f2",
+      "text": "900 + 625 + 400 + 225 + 100"
+     },
+     {
+      "id": "f3",
+      "text": "= 2,250",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A common measure is the Herfindahl index."
+    },
+    {
+     "say": "Square each share and add them.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "900 plus 625 plus 400 plus 225 plus 100",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "equals 2,250.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "After",
+   "scene": {
+    "type": "formula",
+    "heading": "After the merger",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Shares: 30, 25, 25, 20"
+     },
+     {
+      "id": "f2",
+      "text": "900 + 625 + 625 + 400 = 2,550"
+     },
+     {
+      "id": "f3",
+      "text": "Change = +300",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The merged firm has 25%.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "The index rises to 2,550.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "That is an increase of 300, which is also 2 times 15 times 10.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Rule",
+   "scene": {
+    "type": "table",
+    "heading": "US 2023 guidelines",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Post-merger HHI",
+       "above 1,800"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Increase",
+       "more than 100"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Result",
+       "Presumed anticompetitive"
+      ]
+     }
+    ],
+    "head": [
+     "Test",
+     "Threshold"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Under the 2023 US Merger Guidelines,"
+    },
+    {
+     "say": "an index above 1,800",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "with a rise of more than 100 points",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "is presumed to harm competition. This deal would qualify.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Process",
+   "scene": {
+    "type": "points",
+    "heading": "How a review goes",
+    "items": [
+     [
+      "r1",
+      "Notify",
+      "Large deals file under HSR."
+     ],
+     [
+      "r2",
+      "Wait",
+      "30 days, 15 for cash tenders."
+     ],
+     [
+      "r3",
+      "Second request",
+      "A deeper investigation."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Large deals must be notified before closing.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "There is usually a 30 day waiting period, 15 for cash tender offers.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "If concerned, the agency can ask for much more information.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Outcomes",
+   "scene": {
+    "type": "table",
+    "heading": "What can happen",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Clear",
+       "Proceed"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Remedy",
+       "Sell a business"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Block",
+       "Sue to stop"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Abandon",
+       "Parties give up"
+      ]
+     }
+    ],
+    "head": [
+     "Outcome",
+     "Meaning"
+    ]
+   },
+   "steps": [
+    {
+     "say": "It may be cleared,",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "approved with a remedy, such as selling part,",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "challenged in court,",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "or abandoned.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Deal",
+   "scene": {
+    "type": "points",
+    "heading": "How it shapes the deal",
+    "items": [
+     [
+      "r1",
+      "Reverse breakup fee",
+      "If blocked."
+     ],
+     [
+      "r2",
+      "Effort clauses",
+      "What the buyer must do."
+     ],
+     [
+      "r3",
+      "Timing",
+      "Long-stop date."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Contracts handle this risk."
+    },
+    {
+     "say": "A fee if regulators block the deal,",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "how hard the buyer must fight and what it must sell,",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "and a date by which it must close.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Wider",
+   "scene": {
+    "type": "compare",
+    "heading": "Market definition matters",
+    "cards": [
+     {
+      "id": "n",
+      "title": "Narrow market",
+      "big": "2,550",
+      "sub": "HHI after merger"
+     },
+     {
+      "id": "w",
+      "title": "Wider market",
+      "big": "1,200",
+      "sub": "Ten firms of 10% each"
+     }
+    ],
+    "lines": [
+     {
+      "id": "x",
+      "text": "The fight is often over the market"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "One more point. Which market do you measure?",
+     "show": [
+      "n",
+      "w"
+     ]
+    },
+    {
+     "say": "In the narrow market, the index is 2,550.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "In a wider one with ten equal firms, merging two gives only 1,200.",
+     "show": [
+      "w"
+     ],
+     "focus": [
+      "w"
+     ]
+    },
+    {
+     "say": "So the definition of the market is often the main fight.",
+     "show": [
+      "x"
+     ],
+     "focus": [
+      "x"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying only big firms matter",
+      "Local markets too."
+     ],
+     [
+      "m2",
+      "Treating the index as final",
+      "It is a screen."
+     ],
+     [
+      "m3",
+      "Ignoring other countries",
+      "Many review."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, markets can be local, so small deals can matter.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, the index is a screen, not the whole analysis.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, deals may need approval in several countries.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "What",
+      "Protects competition."
+     ],
+     [
+      "a2",
+      "Math",
+      "2,250 → 2,550, +300."
+     ],
+     [
+      "a3",
+      "Result",
+      "Presumed harmful under 2023 guidelines."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Antitrust review checks whether a deal reduces competition.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here the index goes from 2,250 to 2,550.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "That meets the presumption under the 2023 guidelines.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Antitrust review** tests whether a merger reduces competition. **HHI:** before 2,250, after 2,550 (**+300**). Under the 2023 US Merger Guidelines, above 1,800 with a rise over 100 is presumed to lessen competition; possible outcomes include clearance, remedies, lawsuit or abandonment."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine a town with five bakeries. If two of them join, customers have fewer choices and the joined shop might raise prices. A referee checks whether that is likely.",
+    "The interviewer wants you to know the screen, the process and how deals are protected.",
+    "A buyer may be willing to pay, but a regulator may not allow it. That risk affects price, timing and contract terms.",
+    "Market definition is often the key fight: the narrower the market, the larger the shares.",
+    "Rules and enforcement change, so check current guidance."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Antitrust",
+     "Laws protecting competition."
+    ],
+    [
+     "HHI",
+     "Herfindahl-Hirschman index: sum of squared market shares."
+    ],
+    [
+     "Horizontal merger",
+     "Between competitors."
+    ],
+    [
+     "HSR Act",
+     "US law requiring notice of large deals before closing."
+    ],
+    [
+     "Second request",
+     "A request for more information and documents."
+    ],
+    [
+     "Remedy",
+     "A change such as a divestiture to fix harm."
+    ],
+    [
+     "Divestiture",
+     "Selling part of the business."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Define the market,** product and geography.",
+    "2. **Measure shares.**",
+    "3. **Compute HHI before and after.**",
+    "4. **Compare with thresholds.**",
+    "5. **Consider entry, efficiencies and buyers' power.**",
+    "6. **Plan filings, remedies and timing.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "The HSR size test for 2026 requires notice for transactions above about $133.9 million, subject to other conditions.",
+    "| | |",
+    "| HHI before | 2,250 |",
+    "| HHI after | 2,550 |",
+    "| Change | 300 |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using one market definition without testing it.**",
+    "- **Believing closing is certain after signing.**",
+    "- **Forgetting foreign regulators.**",
+    "- **Ignoring vertical concerns,** where a buyer controls a supplier.",
+    "- **Relying on old thresholds.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Purpose, measure, consequences.",
+    "\"Antitrust review checks whether the deal would reduce competition. One screen is HHI; here it rises 300 points to 2,550, which meets the 2023 presumption. The agencies could seek remedies or sue, so contracts allocate the risk with fees, effort clauses and timing.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is the one-line answer on this deal?",
+     "The index rises from 2,250 to 2,550, so the 2023 guidelines would presume harm and the agencies may act."
+    ],
+    [
+     "What happens if the parties close without clearance?",
+     "They can face penalties and be ordered to unwind the combination."
+    ],
+    [
+     "How long can a second request take?",
+     "Often many months, depending on the case."
+    ],
+    [
+     "How would a buyer prepare?",
+     "Analyze markets early, gather documents and plan possible remedies."
+    ],
+    [
+     "Why do some deals get dropped?",
+     "The cost, delay or remedies required can destroy the value."
+    ],
+    [
+     "Is the HSR filing fee paid by whom?",
+     "Usually the buyer, unless agreed otherwise."
+    ],
+    [
+     "What is a consent order?",
+     "A settlement in which the companies agree to remedies."
+    ],
+    [
+     "How would you explain it in one line?",
+     "A check that a merger will not harm competition."
+    ],
+    [
+     "What if one market share is huge already?",
+     "Adding even a small rival can raise concerns, especially under the share test."
+    ],
+    [
+     "Can efficiencies save a deal?",
+     "Sometimes, if they are real, specific to the merger and benefit customers."
+    ],
+    [
+     "What is gun jumping?",
+     "Combining or coordinating before clearance, which is not allowed."
+    ],
+    [
+     "How is HHI change computed quickly?",
+     "Twice the product of the two merging shares: 2 × 15 × 10 = 300."
+    ],
+    [
+     "Why does market definition matter?",
+     "A narrow market gives higher shares and a higher HHI."
+    ],
+    [
+     "What can the parties argue?",
+     "That new firms can enter, that efficiencies benefit customers, or that the market is wider."
+    ],
+    [
+     "What is a remedy?",
+     "Selling a business or agreeing to conditions to preserve competition."
+    ],
+    [
+     "Does a cash tender offer have a shorter wait?",
+     "Yes, 15 days rather than 30 under HSR."
+    ],
+    [
+     "Are thresholds fixed?",
+     "No. They are adjusted yearly."
+    ],
+    [
+     "Who else may review?",
+     "Foreign regulators and some sector agencies."
+    ],
+    [
+     "What about vertical deals?",
+     "They can raise concerns about cutting off rivals' access to supplies or customers."
+    ],
+    [
+     "How does the risk affect price?",
+     "Sellers may ask for protections or a higher fee if risk is high."
+    ],
+    [
+     "Is a presumption final?",
+     "No. It can be rebutted with evidence, and courts decide contested cases."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "If **five stands** sell lemonade and **two join**, there's less choice.",
+  "A grown-up checks whether that lets them **raise prices**.",
+  "They add up how big each stand is to check.",
+  "Sometimes they say: sell one corner first."
+ ],
+ "deeper": [
+  {
+   "title": "Index math",
+   "body": [
+    "Shares of 50, 30, 20 give 2,500 + 900 + 400 = **3,800**. Merging the two smaller gives 50, 50: 5,000, a change of 1,200.",
+    "Such a deal would be heavily scrutinized."
+   ]
+  },
+  {
+   "title": "Share test",
+   "body": [
+    "The guidelines also flag a merged share above 30% with a rise over 100.",
+    "Here the merged share is 25%, so that separate test doesn't apply, but the HHI test does."
+   ]
+  },
+  {
+   "title": "Market definition",
+   "body": [
+    "If the market is wider, say ten firms of 10% each, merging two gives 1,000 to 1,200, well below 1,800.",
+    "The fight is often over what counts as the market."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "900+625+400+225+100",
+   2250
+  ],
+  [
+   "900+625+625+400",
+   2550
+  ],
+  [
+   "2550-2250",
+   300
+  ],
+  [
+   "2*15*10",
+   300
+  ],
+  [
+   "2500+900+400",
+   3800
+  ],
+  [
+   "2500+2500",
+   5000
+  ],
+  [
+   "5000-3800",
+   1200
+  ],
+  [
+   "10*100",
+   1000
+  ],
+  [
+   "8*100+400",
+   1200
+  ]
+ ]
+}

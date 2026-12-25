@@ -161,14 +161,14 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [x] 14 A fixed exchange ratios, fixed values and collars
 - [x] 15 A hostile bids and poison pills
 - [x] 16 A break-even cost of debt in a cash deal
-- [ ] 17 B strategic vs. financial buyers
-- [ ] 18 B antitrust review
+- [x] 17 B strategic vs. financial buyers
+- [x] 18 B antitrust review
 
 ### LBO (key lbo)
 - [x] 1 B what a leveraged buyout is (buying a rental house)
-- [ ] 2 B walking through an LBO model
-- [ ] 3 B what makes a good buyout target
-- [ ] 4 B the three ways a buyout earns returns
+- [x] 2 B walking through an LBO model
+- [x] 3 B what makes a good buyout target
+- [x] 4 B the three ways a buyout earns returns
 - [ ] 5 B IRR vs. money multiple
 - [ ] 6 A a quick paper LBO
 - [ ] 7 B sources and uses of funds

@@ -110,6 +110,11 @@
     {"id": "ib-ma-014", "file": "ib-ma-014.json", "title": "Fixed ratios, fixed values and collars", "topic": "M&A", "level": "Advanced", "audio": "audio/ib-ma-014.json"},
     {"id": "ib-ma-015", "file": "ib-ma-015.json", "title": "Hostile bids and poison pills", "topic": "M&A", "level": "Advanced", "audio": "audio/ib-ma-015.json"},
     {"id": "ib-ma-016", "file": "ib-ma-016.json", "title": "Break-even cost of debt in a cash deal", "topic": "M&A", "level": "Advanced", "audio": "audio/ib-ma-016.json"},
-    {"id": "ib-lbo-001", "file": "ib-lbo-001.json", "title": "What is a leveraged buyout?", "topic": "LBO", "level": "Basic", "audio": "audio/ib-lbo-001.json"}
+    {"id": "ib-ma-017", "file": "ib-ma-017.json", "title": "Strategic versus financial buyers", "topic": "M&A", "level": "Basic", "audio": "audio/ib-ma-017.json"},
+    {"id": "ib-ma-018", "file": "ib-ma-018.json", "title": "Antitrust review", "topic": "M&A", "level": "Basic", "audio": "audio/ib-ma-018.json"},
+    {"id": "ib-lbo-001", "file": "ib-lbo-001.json", "title": "What is a leveraged buyout?", "topic": "LBO", "level": "Basic", "audio": "audio/ib-lbo-001.json"},
+    {"id": "ib-lbo-002", "file": "ib-lbo-002.json", "title": "Walking through an LBO model", "topic": "LBO", "level": "Basic", "audio": "audio/ib-lbo-002.json"},
+    {"id": "ib-lbo-003", "file": "ib-lbo-003.json", "title": "What makes a good buyout target", "topic": "LBO", "level": "Basic", "audio": "audio/ib-lbo-003.json"},
+    {"id": "ib-lbo-004", "file": "ib-lbo-004.json", "title": "The three ways a buyout earns returns", "topic": "LBO", "level": "Basic", "audio": "audio/ib-lbo-004.json"}
   ]
 }

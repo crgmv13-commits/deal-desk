@@ -1,0 +1,1115 @@
+{
+ "id": "ib-lbo-004",
+ "title": "The three ways a buyout earns returns",
+ "question": "What are the three main ways an LBO creates returns? A fund buys at 8 times $100 million of EBITDA with $500 million of debt, and sells at 9 times $130 million with $300 million of debt. Break down the gain.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Where returns come from",
+    "sub": "Three engines of an LBO",
+    "tags": [
+     "Buy 8×",
+     "Sell 9×",
+     "Debt $500→$300"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "What are the three main ways an LBO creates returns?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "A fund buys at 8 times $100 million, with $500 million of debt.",
+     "show": [
+      "tag1",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag3"
+     ]
+    },
+    {
+     "say": "It sells at 9 times $130 million, with $300 million of debt.",
+     "show": [
+      "tag2"
+     ],
+     "focus": [
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Three",
+   "scene": {
+    "type": "points",
+    "heading": "The three engines",
+    "items": [
+     [
+      "r1",
+      "Profit growth",
+      "More EBITDA."
+     ],
+     [
+      "r2",
+      "Multiple expansion",
+      "Sell at a higher multiple."
+     ],
+     [
+      "r3",
+      "Debt paydown",
+      "Cash repays debt."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "There are three engines."
+    },
+    {
+     "say": "Grow profit.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Sell at a higher multiple.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And use cash to repay debt.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Start",
+   "scene": {
+    "type": "table",
+    "heading": "Entry and exit, $ millions",
+    "rows": [
+     {
+      "id": "v",
+      "cells": [
+       "Enterprise value",
+       "$800",
+       "$1,170"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Debt",
+       "$500",
+       "$300"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Equity",
+       "$300",
+       "$870"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Entry",
+     "Exit"
+    ]
+   },
+   "steps": [
+    {
+     "say": "At entry, enterprise value is $800 and equity $300.",
+     "show": [
+      "v",
+      "d",
+      "e"
+     ],
+     "focus": [
+      "v",
+      "d",
+      "e"
+     ]
+    },
+    {
+     "say": "At exit, value is $1,170 and debt $300.",
+     "show": [
+      "v",
+      "d"
+     ],
+     "focus": [
+      "v",
+      "d"
+     ]
+    },
+    {
+     "say": "Equity is $870, a gain of $570.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Split",
+   "scene": {
+    "type": "table",
+    "heading": "Splitting the $570 gain",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Profit growth",
+       "$30 × 8",
+       "$240"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Multiple expansion",
+       "$130 × 1",
+       "$130"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Debt paydown",
+       "$500 − $300",
+       "$200"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Total",
+       "",
+       "$570"
+      ]
+     }
+    ],
+    "head": [
+     "Source",
+     "Calculation",
+     "Gain"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Profit growth: $30 million more at the entry multiple of 8 is $240.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Multiple expansion: one extra turn on $130 is $130.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Debt paydown: $200.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "They add to $570.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Chart",
+   "scene": {
+    "type": "bars",
+    "heading": "Share of the gain",
+    "bars": [
+     {
+      "id": "a",
+      "label": "Growth",
+      "value": 240,
+      "text": "$240"
+     },
+     {
+      "id": "b",
+      "label": "Multiple",
+      "value": 130,
+      "text": "$130"
+     },
+     {
+      "id": "c",
+      "label": "Debt",
+      "value": 200,
+      "text": "$200"
+     }
+    ],
+    "max": 260
+   },
+   "steps": [
+    {
+     "say": "Growth is the largest part here.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Multiple expansion, $130.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Debt paydown, $200.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Return",
+   "scene": {
+    "type": "formula",
+    "heading": "The result",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Multiple = $870 ÷ $300 = 2.9×"
+     },
+     {
+      "id": "f2",
+      "text": "IRR ≈ 23.7% a year",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "$870 over $300 is 2.9 times.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Over five years, about 23.7% a year.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "No",
+   "scene": {
+    "type": "table",
+    "heading": "Without multiple expansion",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Exit at 8×",
+       "$1,040"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Equity",
+       "$740"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Multiple",
+       "2.47×"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Value"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Bankers stress-test this by removing multiple expansion."
+    },
+    {
+     "say": "At 8 times, exit is $1,040.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Equity is $740,",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "still 2.47 times.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Control",
+   "scene": {
+    "type": "points",
+    "heading": "Which can you control?",
+    "items": [
+     [
+      "r1",
+      "Growth: partly",
+      "Pricing, sales, costs."
+     ],
+     [
+      "r2",
+      "Debt paydown: fairly",
+      "Cash management."
+     ],
+     [
+      "r3",
+      "Multiple: little",
+      "Market decides."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Ask what the owner controls."
+    },
+    {
+     "say": "Profit growth, partly.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Debt paydown, fairly well.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "The exit multiple, hardly at all.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Down",
+   "scene": {
+    "type": "table",
+    "heading": "A bad case: exit 7×, EBITDA $110",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Profit growth",
+       "+$80"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Multiple",
+       "−$110"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Debt paydown",
+       "+$150"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Total gain",
+       "$120"
+      ]
+     }
+    ],
+    "head": [
+     "Source",
+     "Effect"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now a bad case. Profit only reaches $110 million, and the multiple falls to 7."
+    },
+    {
+     "say": "Growth adds $80,",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "the lower multiple takes $110 away,",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "and debt paydown adds $150, with debt at $350.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "The total gain is just $120 million.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Time",
+   "scene": {
+    "type": "table",
+    "heading": "Same 2.9×, different years",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "3",
+       "42.6%"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "5",
+       "23.7%"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "7",
+       "16.4%"
+      ]
+     }
+    ],
+    "head": [
+     "Years",
+     "IRR"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Timing matters too."
+    },
+    {
+     "say": "The same 2.9 times in three years is about 43% a year.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "In five, about 24%.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "In seven, about 16%.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Ask",
+   "scene": {
+    "type": "points",
+    "heading": "What a fund asks first",
+    "items": [
+     [
+      "q1",
+      "Does it work flat?",
+      "No multiple expansion."
+     ],
+     [
+      "q2",
+      "Can it repay?",
+      "Even in a bad year."
+     ],
+     [
+      "q3",
+      "What could go wrong?",
+      "Price, growth, rates."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "So a fund asks three questions before bidding."
+    },
+    {
+     "say": "Does it work without a higher multiple?",
+     "show": [
+      "q1"
+     ],
+     "focus": [
+      "q1"
+     ]
+    },
+    {
+     "say": "Can the company repay its debt in a bad year?",
+     "show": [
+      "q2"
+     ],
+     "focus": [
+      "q2"
+     ]
+    },
+    {
+     "say": "And what could go wrong with price, growth or interest rates?",
+     "show": [
+      "q3"
+     ],
+     "focus": [
+      "q3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Counting on multiple expansion",
+      "Unpredictable."
+     ],
+     [
+      "m2",
+      "Double counting",
+      "Check totals."
+     ],
+     [
+      "m3",
+      "Forgetting dividends",
+      "Count them."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not rely on a higher exit multiple.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, the parts should add up to the gain.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, any dividends add to returns.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Three",
+      "Growth, multiple, deleveraging."
+     ],
+     [
+      "a2",
+      "Numbers",
+      "240, 130, 200."
+     ],
+     [
+      "a3",
+      "Judgment",
+      "Don't rely on the multiple."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Returns come from profit growth, multiple expansion and debt paydown.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here they are $240, $130 and $200 million.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "A good deal works without multiple expansion.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Three engines:** EBITDA growth, multiple expansion and debt paydown. **Here:** $240M + $130M + $200M = **$570M** gain, equity $300M → $870M (**2.9×**, about **23.7%** IRR)."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of fixing up a rental house. You can raise the rent, pay down the mortgage, and hope the whole neighborhood gets more popular. The first two you can work on; the third is luck.",
+    "Interviewers like the split because it separates skill from market timing.",
+    "A buyout owner can influence some of these more than others. Growth and cash are in its hands; the price the market pays at exit is not.",
+    "Splitting the gain shows what the investment thesis depends on.",
+    "Interviewers ask for the three, and for an example."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Multiple expansion",
+     "Selling at a higher multiple than paid."
+    ],
+    [
+     "Deleveraging",
+     "Repaying debt."
+    ],
+    [
+     "Value creation",
+     "Increase in equity value."
+    ],
+    [
+     "MOIC",
+     "Money multiple."
+    ],
+    [
+     "IRR",
+     "Yearly compound return."
+    ],
+    [
+     "Attribution",
+     "Splitting a gain into causes."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Compute entry equity.**",
+    "2. **Compute exit equity.**",
+    "3. **Growth part:** change in EBITDA × entry multiple.",
+    "4. **Multiple part:** change in multiple × exit EBITDA.",
+    "5. **Debt part:** reduction in net debt.",
+    "6. **Check the sum.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Downside: exit at 7× and EBITDA $110M.",
+    "| | |",
+    "| Value | $770M |",
+    "| Debt | $350M |",
+    "| Equity | $420M |",
+    "Gain only $120M, 1.4×."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Calculating the multiple part on entry EBITDA** (use exit EBITDA if growth used entry multiple).",
+    "- **Ignoring fees.**",
+    "- **Assuming every dollar of EBITDA is cash.**",
+    "- **Calling leverage itself a source of value;** it magnifies.",
+    "- **Forgetting cash at exit.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Name them and show the split.",
+    "\"Growth in EBITDA, multiple expansion and paying down debt. In this case growth adds $240 million, the higher multiple $130 and deleveraging $200, taking equity from $300 to $870 million, 2.9 times.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is the one-line answer?",
+     "Grow profit, pay down debt, and, if lucky, sell at a higher multiple."
+    ],
+    [
+     "Why show the split to lenders?",
+     "It shows the plan does not depend on market mood to repay them."
+    ],
+    [
+     "Why is multiple expansion risky to assume?",
+     "It depends on the market and buyers in the future, which nobody controls."
+    ],
+    [
+     "How can a fund control the multiple a little?",
+     "By improving quality, size and growth, or selling to a buyer who values the business more."
+    ],
+    [
+     "How does paydown show up in equity?",
+     "Every dollar of debt repaid increases equity value by a dollar."
+    ],
+    [
+     "Which engine matters most in a slow business?",
+     "Debt paydown, since growth is limited."
+    ],
+    [
+     "How do you present attribution to an investor?",
+     "A bridge chart from entry equity to exit equity showing each source."
+    ],
+    [
+     "What if cash is retained instead of repaying debt?",
+     "Net debt still falls, with the same effect on equity."
+    ],
+    [
+     "What is a dividend recapitalization?",
+     "Borrowing to pay the owner a dividend before the sale."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Grow profit, pay down debt, and hope to sell at a better multiple."
+    ],
+    [
+     "Which would you present to investors?",
+     "A case that works on growth and paydown alone."
+    ],
+    [
+     "How do fees affect the split?",
+     "They reduce the gain and should be shown separately."
+    ],
+    [
+     "Which is most reliable?",
+     "Debt paydown and operating growth; multiple expansion is least reliable."
+    ],
+    [
+     "How could the multiple expand?",
+     "Better markets, a bigger or higher quality business or a more attractive buyer."
+    ],
+    [
+     "What if the multiple falls?",
+     "It subtracts from returns, which can wipe out other gains."
+    ],
+    [
+     "Why does leverage amplify returns?",
+     "A small equity base receives the whole gain."
+    ],
+    [
+     "How would you split if EBITDA and multiple both change?",
+     "The order matters slightly; a common method uses entry multiple for growth and exit EBITDA for multiple."
+    ],
+    [
+     "What are the limits on debt paydown?",
+     "Cash after interest, tax and investment."
+    ],
+    [
+     "Can add-on acquisitions help?",
+     "Yes, buying smaller firms at lower multiples adds profit and may lift the multiple."
+    ],
+    [
+     "How does a dividend help returns?",
+     "It returns cash sooner, raising IRR."
+    ],
+    [
+     "What should a fund avoid?",
+     "Paying a price that needs multiple expansion to work."
+    ],
+    [
+     "If IRR falls, what would you check first?",
+     "Entry price and whether growth happened."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You buy a stand with **borrowed money**.",
+  "You make more **money** (growth).",
+  "You pay **back** the loan (debt).",
+  "And someone pays **more per dollar** of profit (multiple). Keep the first two in your hands."
+ ],
+ "deeper": [
+  {
+   "title": "Alternative split",
+   "body": [
+    "Using exit multiple for growth gives $30 × 9 = $270 and multiple part $100 × 1 = $100, still with $200 of paydown: total $570.",
+    "The labels move but the total doesn't."
+   ]
+  },
+  {
+   "title": "Downside attribution",
+   "body": [
+    "EBITDA $110 at 7× and debt $350: growth +$80, multiple −$110, paydown +$150; total **$120**.",
+    "The multiple cost wiped much of the gain."
+   ]
+  },
+  {
+   "title": "Time",
+   "body": [
+    "Same 2.9× over three years is about **42.6%** IRR; over seven about **16.4%**."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100*8",
+   800
+  ],
+  [
+   "130*9",
+   1170
+  ],
+  [
+   "800-500",
+   300
+  ],
+  [
+   "1170-300",
+   870
+  ],
+  [
+   "870-300",
+   570
+  ],
+  [
+   "30*8",
+   240
+  ],
+  [
+   "130*1",
+   130
+  ],
+  [
+   "500-300",
+   200
+  ],
+  [
+   "240+130+200",
+   570
+  ],
+  [
+   "870/300",
+   2.9
+  ],
+  [
+   "(2.9**0.2-1)*100",
+   23.73
+  ],
+  [
+   "130*8",
+   1040
+  ],
+  [
+   "1040-300",
+   740
+  ],
+  [
+   "740/300",
+   2.47
+  ],
+  [
+   "110*7",
+   770
+  ],
+  [
+   "770-350",
+   420
+  ],
+  [
+   "420-300",
+   120
+  ],
+  [
+   "420/300",
+   1.4
+  ],
+  [
+   "30*9",
+   270
+  ],
+  [
+   "100*1",
+   100
+  ],
+  [
+   "270+100+200",
+   570
+  ],
+  [
+   "10*8",
+   80
+  ],
+  [
+   "110*1",
+   110
+  ],
+  [
+   "80-110+150",
+   120
+  ],
+  [
+   "(2.9**(1/3)-1)*100",
+   42.6
+  ],
+  [
+   "(2.9**(1/7)-1)*100",
+   16.43
+  ]
+ ]
+}

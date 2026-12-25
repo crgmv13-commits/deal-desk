@@ -1,0 +1,1019 @@
+{
+ "id": "ib-lbo-003",
+ "title": "What makes a good buyout target",
+ "question": "What makes a good leveraged buyout candidate? Compare a steady software firm earning $40 million of free cash flow on $100 million of EBITDA with a cyclical builder that earns $10 million on the same EBITDA.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Which would you buy?",
+    "sub": "The ideal buyout candidate",
+    "tags": [
+     "Same EBITDA $100M",
+     "Cash $40M vs $10M"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "What makes a good buyout candidate?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Two firms earn $100 million before interest and depreciation.",
+     "show": [
+      "tag1"
+     ],
+     "focus": [
+      "tag1"
+     ]
+    },
+    {
+     "say": "One turns it into $40 million of free cash, the other only $10.",
+     "show": [
+      "tag2"
+     ],
+     "focus": [
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "money",
+      "label": "Free cash flow",
+      "sub": "What the business keeps"
+     },
+     {
+      "arrow": "a1",
+      "label": "repays"
+     },
+     {
+      "node": "b",
+      "icon": "building",
+      "label": "Debt",
+      "sub": "Borrowed to buy it"
+     },
+     {
+      "arrow": "a2",
+      "label": "which raises"
+     },
+     {
+      "node": "c",
+      "icon": "check",
+      "label": "Equity value",
+      "sub": "For the fund"
+     }
+    ],
+    "heading": "Why cash matters"
+   },
+   "steps": [
+    {
+     "say": "In a buyout, the company's cash repays the debt.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "Each dollar repaid adds to the owners' share.",
+     "show": [
+      "a1",
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a1",
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "List",
+   "scene": {
+    "type": "points",
+    "heading": "What to look for",
+    "items": [
+     [
+      "r1",
+      "Steady cash flow",
+      "Predictable profit."
+     ],
+     [
+      "r2",
+      "Low reinvestment",
+      "Little capex."
+     ],
+     [
+      "r3",
+      "Strong position",
+      "Hard to copy."
+     ],
+     [
+      "r4",
+      "Room to improve",
+      "Costs, pricing, growth."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "The checklist has four main items."
+    },
+    {
+     "say": "Steady, predictable cash.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Low spending needs.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "A strong market position.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "And things the owner can improve.",
+     "show": [
+      "r4"
+     ],
+     "focus": [
+      "r4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "More",
+   "scene": {
+    "type": "points",
+    "heading": "And more",
+    "items": [
+     [
+      "m1",
+      "Fair price",
+      "Not overpaying."
+     ],
+     [
+      "m2",
+      "Exit route",
+      "Who will buy it later?"
+     ],
+     [
+      "m3",
+      "Good managers",
+      "To run the plan."
+     ],
+     [
+      "m4",
+      "Low existing debt",
+      "Room to borrow."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Also a fair price,",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "a clear way out later,",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "strong managers,",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    },
+    {
+     "say": "and room to add debt.",
+     "show": [
+      "m4"
+     ],
+     "focus": [
+      "m4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Compare",
+   "scene": {
+    "type": "table",
+    "heading": "The two firms",
+    "rows": [
+     {
+      "id": "e",
+      "cells": [
+       "EBITDA",
+       "$100",
+       "$100"
+      ]
+     },
+     {
+      "id": "f",
+      "cells": [
+       "Free cash flow",
+       "$40",
+       "$10"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Cycles",
+       "Steady",
+       "Swings"
+      ]
+     },
+     {
+      "id": "y",
+      "cells": [
+       "Years to repay $400",
+       "10",
+       "40"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Software",
+     "Builder"
+    ]
+   },
+   "steps": [
+    {
+     "say": "The software firm turns $40 million into debt paydown each year.",
+     "show": [
+      "e",
+      "f"
+     ],
+     "focus": [
+      "f"
+     ]
+    },
+    {
+     "say": "The builder, only $10.",
+     "show": [
+      "f"
+     ],
+     "focus": [
+      "f"
+     ]
+    },
+    {
+     "say": "And it swings with the economy.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Repaying $400 million takes 10 years against 40.",
+     "show": [
+      "y"
+     ],
+     "focus": [
+      "y"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Debt",
+   "scene": {
+    "type": "formula",
+    "heading": "How much debt",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Steady: 6 × $100M = $600M"
+     },
+     {
+      "id": "f2",
+      "text": "Cyclical: 3 × $100M = $300M",
+      "big": true
+     },
+     {
+      "id": "f3",
+      "text": "Lenders lend less to risky firms",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Lenders lend more against steady profit.",
+     "show": [
+      "f3"
+     ]
+    },
+    {
+     "say": "Perhaps 6 times for the software firm,",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "and 3 times for the builder, as examples.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Stress",
+   "scene": {
+    "type": "table",
+    "heading": "A bad year: EBITDA down 30%",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "EBITDA after",
+       "$70",
+       "$70"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Debt ÷ EBITDA",
+       "8.6×",
+       "4.3×"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Software",
+     "Builder"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Cushion and cash matter"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now test a bad year, profit down 30%."
+    },
+    {
+     "say": "Both fall to $70 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Debt ratios rise, to 8.6 and 4.3 times.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "So the cash and the cushion matter as much as the multiple.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Red",
+   "scene": {
+    "type": "points",
+    "heading": "Warning signs",
+    "items": [
+     [
+      "w1",
+      "Heavy capex",
+      "Cash goes back in."
+     ],
+     [
+      "w2",
+      "Customer concentration",
+      "One loss hurts."
+     ],
+     [
+      "w3",
+      "Fading product",
+      "Sales shrinking."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Be wary of heavy capital spending,",
+     "show": [
+      "w1"
+     ],
+     "focus": [
+      "w1"
+     ]
+    },
+    {
+     "say": "reliance on a few customers,",
+     "show": [
+      "w2"
+     ],
+     "focus": [
+      "w2"
+     ]
+    },
+    {
+     "say": "and shrinking products.",
+     "show": [
+      "w3"
+     ],
+     "focus": [
+      "w3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Cash",
+   "scene": {
+    "type": "table",
+    "heading": "Five years of debt paydown",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Cash a year",
+       "$40M",
+       "$10M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Over five years",
+       "$200M",
+       "$50M"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Software",
+     "Builder"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Look at five years of repayment."
+    },
+    {
+     "say": "$40 million a year against $10,",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "adds up to $200 million against $50.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "That difference flows straight into the owners' equity."
+    }
+   ]
+  },
+  {
+   "chapter": "Price",
+   "scene": {
+    "type": "compare",
+    "heading": "Even a great firm",
+    "cards": [
+     {
+      "id": "f",
+      "title": "Fair price",
+      "big": "Good deal",
+      "sub": "Returns work"
+     },
+     {
+      "id": "h",
+      "title": "Sky-high price",
+      "big": "Bad deal",
+      "sub": "Cash can't fix it"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Price matters as much as quality"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "One warning.",
+     "show": [
+      "f",
+      "h"
+     ]
+    },
+    {
+     "say": "A great company at a fair price can be a good deal.",
+     "show": [
+      "f"
+     ],
+     "focus": [
+      "f"
+     ]
+    },
+    {
+     "say": "At a sky-high price it can still lose money.",
+     "show": [
+      "h"
+     ],
+     "focus": [
+      "h"
+     ]
+    },
+    {
+     "say": "Price matters as much as quality.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Only looking at growth",
+      "Cash first."
+     ],
+     [
+      "m2",
+      "Ignoring the price",
+      "Returns depend on it."
+     ],
+     [
+      "m3",
+      "Forgetting the exit",
+      "Plan it."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, growth alone does not make a good target.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, a great company at a huge price can be a bad deal.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, think about who will buy it later.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Core",
+      "Stable cash flow."
+     ],
+     [
+      "a2",
+      "More",
+      "Improvement, price, exit."
+     ],
+     [
+      "a3",
+      "Example",
+      "Software beats the builder."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I look for stable cash flow, low reinvestment and a strong position.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Plus room to improve, a fair price and a clear exit.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "The software firm is far better suited to carry debt.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Good targets:** stable and predictable cash flow, low capital and working capital needs, strong market position, room to improve, capable managers, fair price, clear exit and room for debt. **Example:** the software firm ($40M of cash) suits debt far better than the cyclical builder ($10M)."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "If you must pay a loan every month, you want a business whose customers return steadily. A café with regulars is safer than a fireworks stall that only sells once a year.",
+    "The interviewer wants you to link every trait back to repaying debt and earning a return.",
+    "A buyout adds debt, so the ability to pay it in bad times decides whether it survives.",
+    "A company that is stable but slow can be a great target; one that is exciting but hungry for cash may not.",
+    "Interviewers want a list with reasons, and a sense of priority."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Free cash flow",
+     "Cash after operating needs and investment."
+    ],
+    [
+     "Leverage multiple",
+     "Debt ÷ EBITDA."
+    ],
+    [
+     "Cyclical",
+     "Rises and falls with the economy."
+    ],
+    [
+     "Capital expenditure",
+     "Spending on long-lived assets."
+    ],
+    [
+     "Exit",
+     "The later sale."
+    ],
+    [
+     "Moat",
+     "A lasting advantage."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Check cash stability** over a cycle.",
+    "2. **Measure reinvestment needs.**",
+    "3. **Judge competitive strength.**",
+    "4. **Find improvements.**",
+    "5. **Test debt capacity** in a downturn.",
+    "6. **Consider price and exit.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Coverage for the software firm with $600M of debt at 8%.",
+    "| | |",
+    "| Interest | $48M |",
+    "| EBITDA ÷ interest | 2.1× |",
+    "| In a 30% downturn | 1.5× |",
+    "Still covered, with less room."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Assuming stable means no risk.**",
+    "- **Forgetting working capital swings.**",
+    "- **Relying only on multiple expansion.**",
+    "- **Ignoring management quality.**",
+    "- **Ignoring customer concentration.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Core traits, then the example.",
+    "\"I want steady cash flow, low capex, a strong position, ways to improve, a fair price and an exit. Cash is key because it repays the debt. The software firm converting 40% of EBITDA to cash is far better than the cyclical builder.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is the one-line answer?",
+     "Steady cash that can repay debt, bought at a fair price, with room to improve and a way out."
+    ],
+    [
+     "How would you check the cash is really steady?",
+     "Look at several years, including a downturn, and at customer and product concentration."
+    ],
+    [
+     "Would you prefer high growth or steady cash?",
+     "For debt service, steady cash; growth helps the exit."
+    ],
+    [
+     "How do you treat a company with seasonal cash?",
+     "Check the low point of the year can still meet payments."
+    ],
+    [
+     "What does a lender's covenant test?",
+     "Often the ratio of debt to EBITDA and interest coverage."
+    ],
+    [
+     "How does pricing power help?",
+     "The company can pass on cost increases and protect cash flow."
+    ],
+    [
+     "Can a buyout target have some existing debt?",
+     "Yes, but it is usually refinanced."
+    ],
+    [
+     "Why are recurring revenues prized?",
+     "They make future cash easier to predict."
+    ],
+    [
+     "What is the danger of a single large customer?",
+     "Losing it could make debt impossible to service."
+    ],
+    [
+     "How would you explain it in one line?",
+     "A steady, cash-rich business that can carry debt and be improved."
+    ],
+    [
+     "What would a lender reject first?",
+     "Unstable or loss-making profit."
+    ],
+    [
+     "Does industry growth matter?",
+     "It helps returns, but cash stability matters more for debt."
+    ],
+    [
+     "Can a family business be a target?",
+     "Yes, if it has steady cash and room to professionalize."
+    ],
+    [
+     "Why is low capex important?",
+     "More of the profit is free to repay debt."
+    ],
+    [
+     "Can a cyclical company be a good target?",
+     "Yes, at a low price with little debt, but the risk is higher."
+    ],
+    [
+     "What kind of company is a poor target?",
+     "Loss-making, capital hungry or with an uncertain future."
+    ],
+    [
+     "Why does existing debt matter?",
+     "It must be repaid, limiting room for new debt."
+    ],
+    [
+     "How does management matter?",
+     "They execute the plan; funds often give them a stake."
+    ],
+    [
+     "How would you find improvement ideas?",
+     "Compare costs, pricing and working capital with peers."
+    ],
+    [
+     "What is a clear exit?",
+     "A realistic set of buyers or a public listing."
+    ],
+    [
+     "Why might a mature company be attractive?",
+     "Steady cash, though growth is limited."
+    ],
+    [
+     "Which matters more: price or quality?",
+     "Both; a fair price for a good business beats a cheap weak one."
+    ],
+    [
+     "How do lenders judge it?",
+     "Debt to EBITDA and interest coverage in bad cases."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "To borrow to buy a stand, pick one that **earns steadily** and needs **little** new stuff.",
+  "A stand that only sells on sunny days is **risky**.",
+  "Money left over pays the loan.",
+  "Think about who buys it later."
+ ],
+ "deeper": [
+  {
+   "title": "Coverage test",
+   "body": [
+    "With $300M of debt at 8%, the builder's interest is $24M; EBITDA $100M covers it 4.2×.",
+    "In a downturn to $50M EBITDA it falls to 2.1×."
+   ]
+  },
+  {
+   "title": "Conversion",
+   "body": [
+    "Cash conversion: $40 ÷ $100 = 40% versus 10%.",
+    "Over five years, $200M versus $50M of debt paydown."
+   ]
+  },
+  {
+   "title": "Priority",
+   "body": [
+    "If only one thing: predictable cash flow.",
+    "Everything else improves it or the exit."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "40/100*100",
+   40
+  ],
+  [
+   "10/100*100",
+   10
+  ],
+  [
+   "400/40",
+   10
+  ],
+  [
+   "400/10",
+   40
+  ],
+  [
+   "6*100",
+   600
+  ],
+  [
+   "3*100",
+   300
+  ],
+  [
+   "100*0.7",
+   70
+  ],
+  [
+   "600/70",
+   8.57
+  ],
+  [
+   "300/70",
+   4.29
+  ],
+  [
+   "600*0.08",
+   48
+  ],
+  [
+   "100/48",
+   2.08
+  ],
+  [
+   "70/48",
+   1.46
+  ],
+  [
+   "300*0.08",
+   24
+  ],
+  [
+   "100/24",
+   4.17
+  ],
+  [
+   "50/24",
+   2.08
+  ],
+  [
+   "5*40",
+   200
+  ],
+  [
+   "5*10",
+   50
+  ]
+ ]
+}
