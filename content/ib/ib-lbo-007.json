@@ -1,0 +1,961 @@
+{
+ "id": "ib-lbo-007",
+ "title": "Sources and uses of funds",
+ "question": "What are sources and uses of funds? A buyer pays $800 million for the equity, repays $200 million of old debt, pays $40 million of fees and keeps $10 million of cash in the company. It borrows a $500 million term loan and $200 million of notes, and managers roll over $50 million. How much must the fund put in?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Where the money goes",
+    "sub": "Sources and uses",
+    "tags": [
+     "Equity $800M",
+     "Refinance $200M",
+     "Fees $40M"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "What are sources and uses of funds?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "A buyer pays $800 million for the shares, repays $200 million of debt and pays $40 million of fees.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    },
+    {
+     "say": "$10 million of cash stays in the business. How much must the fund provide?"
+    }
+   ]
+  },
+  {
+   "chapter": "Idea",
+   "scene": {
+    "type": "compare",
+    "heading": "Two sides that match",
+    "cards": [
+     {
+      "id": "u",
+      "title": "Uses",
+      "big": "What is paid for",
+      "sub": "Price, debt, fees, cash"
+     },
+     {
+      "id": "s",
+      "title": "Sources",
+      "big": "Who pays",
+      "sub": "Lenders, fund, managers"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Sources always equal uses"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Uses are everything the money pays for.",
+     "show": [
+      "u",
+      "s"
+     ],
+     "focus": [
+      "u"
+     ]
+    },
+    {
+     "say": "Sources are where the money comes from.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "The two totals must be equal.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Uses",
+   "scene": {
+    "type": "table",
+    "heading": "Uses, $ millions",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Buy equity",
+       "$800"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Repay old debt",
+       "$200"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Fees",
+       "$40"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Cash to company",
+       "$10"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Total uses",
+       "$1,050"
+      ]
+     }
+    ],
+    "head": [
+     "Item",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "The uses: $800 for equity,",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "$200 to repay old debt,",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "$40 in fees and $10 of cash.",
+     "show": [
+      "c",
+      "d"
+     ],
+     "focus": [
+      "c",
+      "d"
+     ]
+    },
+    {
+     "say": "Total: $1,050 million.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Sources",
+   "scene": {
+    "type": "table",
+    "heading": "Sources, $ millions",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Term loan",
+       "$500"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Notes",
+       "$200"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Management rollover",
+       "$50"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Fund equity",
+       "$300"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Total sources",
+       "$1,050"
+      ]
+     }
+    ],
+    "head": [
+     "Item",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "The sources: a $500 million loan and $200 of notes.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "Managers roll over $50 of their existing stake.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "The fund must supply the rest.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "That is $300 million, making $1,050.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Math",
+   "scene": {
+    "type": "formula",
+    "heading": "The plug",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Fund = uses − debt − rollover"
+     },
+     {
+      "id": "f2",
+      "text": "$1,050 − $500 − $200 − $50"
+     },
+     {
+      "id": "f3",
+      "text": "= $300M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The fund's equity is the plug.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "$1,050 minus $700 of debt minus $50 of rollover",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "is $300 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Ratios",
+   "scene": {
+    "type": "table",
+    "heading": "Sanity ratios, EBITDA $125M",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Total debt ÷ EBITDA",
+       "5.6×"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Equity share of price",
+       "about 35%"
+      ]
+     }
+    ],
+    "head": [
+     "Measure",
+     "Value"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Use the table to check the structure."
+    },
+    {
+     "say": "With $125 million of profit, $700 of debt is 5.6 times.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Equity of $350 out of the $1,000 purchase is about 35%.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Bal",
+   "scene": {
+    "type": "points",
+    "heading": "What it does to the balance sheet",
+    "items": [
+     [
+      "r1",
+      "Old debt gone",
+      "New debt in."
+     ],
+     [
+      "r2",
+      "Old equity gone",
+      "New equity in."
+     ],
+     [
+      "r3",
+      "Goodwill",
+      "Price above asset values."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Sources and uses feed the new balance sheet."
+    },
+    {
+     "say": "Old debt is removed and new debt added.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "The old equity is replaced.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And goodwill appears.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Fees",
+   "scene": {
+    "type": "table",
+    "heading": "Kinds of fees",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Advisory",
+       "Expensed"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Financing",
+       "Spread over the loan"
+      ]
+     }
+    ],
+    "head": [
+     "Fee",
+     "Treatment"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Fees are not all treated alike."
+    },
+    {
+     "say": "Advisory fees are expensed.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Loan fees are spread over the life of the debt.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Change",
+   "scene": {
+    "type": "table",
+    "heading": "If lenders offer less",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "$700M",
+       "$300M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "$600M",
+       "$400M"
+      ]
+     }
+    ],
+    "head": [
+     "Debt",
+     "Fund equity"
+    ]
+   },
+   "steps": [
+    {
+     "say": "See how the plug moves."
+    },
+    {
+     "say": "With $700 of debt, the fund needs $300.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "If lenders only offer $600, the fund needs $400,",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "and its return will fall for the same exit."
+    }
+   ]
+  },
+  {
+   "chapter": "Order",
+   "scene": {
+    "type": "points",
+    "heading": "How to build it",
+    "items": [
+     [
+      "s1",
+      "Uses first",
+      "Know what you pay."
+     ],
+     [
+      "s2",
+      "Debt next",
+      "What lenders give."
+     ],
+     [
+      "s3",
+      "Equity last",
+      "The plug."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Build it in this order."
+    },
+    {
+     "say": "List the uses first.",
+     "show": [
+      "s1"
+     ],
+     "focus": [
+      "s1"
+     ]
+    },
+    {
+     "say": "Then the debt lenders will give.",
+     "show": [
+      "s2"
+     ],
+     "focus": [
+      "s2"
+     ]
+    },
+    {
+     "say": "Equity fills the gap.",
+     "show": [
+      "s3"
+     ],
+     "focus": [
+      "s3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Forgetting refinancing",
+      "It is a use."
+     ],
+     [
+      "m2",
+      "Forgetting fees",
+      "They need funding."
+     ],
+     [
+      "m3",
+      "Unbalanced table",
+      "Must match."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, repaying old debt is a use of funds.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, fees must be funded too.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, if the two totals differ, something is missing.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Define",
+      "Money in equals money out."
+     ],
+     [
+      "a2",
+      "Uses",
+      "$1,050M."
+     ],
+     [
+      "a3",
+      "Answer",
+      "Fund $300M."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Sources are where funds come from, uses where they go.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Uses total $1,050 million.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "The fund puts in $300 million.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Uses** $800 + $200 + $40 + $10 = **$1,050M**. **Sources** $500 loan + $200 notes + $50 rollover + **$300M fund equity** = $1,050M."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of planning a big purchase with a list of everything you must pay and a list of where the money comes from. If the two lists don't match, you have forgotten something.",
+    "Interviewers use it because it is quick and shows care.",
+    "Sources and uses is the first page of a buyout model. It shows how much the buyer must put in and how much debt the business takes on.",
+    "Because it balances, it is a quick check that nothing is missing.",
+    "Interviewers ask you to build one and find the equity."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Uses",
+     "Payments the deal requires."
+    ],
+    [
+     "Sources",
+     "Money raised to pay them."
+    ],
+    [
+     "Term loan",
+     "A loan repaid over time."
+    ],
+    [
+     "Notes",
+     "Bonds issued to investors."
+    ],
+    [
+     "Rollover",
+     "Existing owners keeping some of their money in."
+    ],
+    [
+     "Plug",
+     "The figure that makes the two sides equal."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **List uses.**",
+    "2. **List debt sources.**",
+    "3. **Add rollover.**",
+    "4. **Fund equity is the remainder.**",
+    "5. **Check totals.**",
+    "6. **Feed the balance sheet and returns.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "A cash-free variation: the seller keeps cash and repays debt; uses then are price ($1,000M) plus fees ($40M). With debt $700M and rollover $50M, the fund provides $290M."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Listing the price twice** as equity and debt.",
+    "- **Using enterprise value and also refinancing without care.**",
+    "- **Counting target cash as a source without the deal saying so.**",
+    "- **Ignoring fees.**",
+    "- **Leaving out rollover.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Explain, list, solve.",
+    "\"Sources and uses shows where the money comes from and goes; they balance. Uses are the equity purchase, refinancing, fees and cash, $1,050. Debt provides $700, rollover $50, so the fund's equity is $300.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Why is cash to the balance sheet a use?",
+     "Money must be raised to leave it in the business."
+    ],
+    [
+     "What would you check before presenting it?",
+     "That totals match, fees are included and leverage is realistic."
+    ],
+    [
+     "How does the table change in an asset deal?",
+     "The uses become the price of assets, with liabilities assumed listed as needed."
+    ],
+    [
+     "What if sellers take notes instead of cash?",
+     "A seller note appears as a source."
+    ],
+    [
+     "Why is the equity the last number you find?",
+     "Debt is limited by what lenders will give, so equity fills the gap."
+    ],
+    [
+     "What happens if fees are higher than planned?",
+     "Either the fund puts in more or borrowing rises within limits."
+    ],
+    [
+     "What is a transaction with no debt?",
+     "The fund funds all uses with equity."
+    ],
+    [
+     "Why do buyers like more debt?",
+     "It lowers the equity needed and can raise returns."
+    ],
+    [
+     "Do sources include the target's future cash?",
+     "No, only money available at closing."
+    ],
+    [
+     "How does working capital adjust the price?",
+     "A shortfall at closing reduces the equity price paid."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Where the money comes from and where it goes, and the two must be equal."
+    ],
+    [
+     "Why is rollover counted as a source?",
+     "The sellers leave money in instead of taking cash, so it funds part of the price."
+    ],
+    [
+     "What if fees are paid by the seller?",
+     "They are not part of the buyer's uses."
+    ],
+    [
+     "How would a minimum cash balance appear?",
+     "As a use, so the business keeps cash."
+    ],
+    [
+     "Why does the fund equity matter?",
+     "It drives the returns: exit proceeds are compared with it."
+    ],
+    [
+     "What if debt markets fall to $600 of loans?",
+     "The fund puts in $400 instead."
+    ],
+    [
+     "What is a rollover?",
+     "Sellers or managers reinvest part of their proceeds in the new company."
+    ],
+    [
+     "Are fees capitalized?",
+     "Financing fees are spread over the debt's life; advisory costs are usually expensed."
+    ],
+    [
+     "Why leave cash in the company?",
+     "To fund daily operations."
+    ],
+    [
+     "Could the target's cash be a source?",
+     "Yes, if the buyer gets it and uses it at closing."
+    ],
+    [
+     "What is equity purchase price vs enterprise value?",
+     "Enterprise value includes debt and less cash; equity is what shareholders receive."
+    ],
+    [
+     "Where is a revolver?",
+     "Usually undrawn at closing, shown as available."
+    ],
+    [
+     "What is the leverage here?",
+     "$700 ÷ $125 = 5.6×."
+    ],
+    [
+     "How much equity is that as a share of price?",
+     "$350 of $1,000 is 35%, counting rollover."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "To buy a **$100** bike with **$10** fee you need **$110**.",
+  "You **borrow $70**, use a friend's **$10** and add **$30** yourself.",
+  "Money in equals money out.",
+  "Your part fills the gap."
+ ],
+ "deeper": [
+  {
+   "title": "Balance sheet link",
+   "body": [
+    "If book equity was $300 and price $800, the old equity is removed and new equity of $350 recorded, with goodwill absorbing the difference after write-ups.",
+    "It links to purchase price allocation."
+   ]
+  },
+  {
+   "title": "More leverage",
+   "body": [
+    "Borrow $800 and the fund needs $200.",
+    "Returns rise but 6.4× leverage may breach lender limits."
+   ]
+  },
+  {
+   "title": "Original issue discount",
+   "body": [
+    "If loans are issued at 98, a $500M loan brings $490M, adding $10M to uses."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "800+200+40+10",
+   1050
+  ],
+  [
+   "500+200+50+300",
+   1050
+  ],
+  [
+   "1050-700-50",
+   300
+  ],
+  [
+   "700/125",
+   5.6
+  ],
+  [
+   "(300+50)/1000*100",
+   35
+  ],
+  [
+   "1000+40-700-50",
+   290
+  ],
+  [
+   "1050-600-50",
+   400
+  ],
+  [
+   "800/125",
+   6.4
+  ],
+  [
+   "0.98*500",
+   490
+  ]
+ ]
+}

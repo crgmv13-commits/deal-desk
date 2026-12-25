@@ -1,0 +1,950 @@
+{
+ "id": "ib-lbo-008",
+ "title": "Kinds of buyout debt",
+ "question": "What kinds of debt finance a buyout, and how do they differ? Rank a revolving credit line, a term loan, senior notes and subordinated debt by priority and cost, using a $100 million business failure example.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "The debt stack",
+    "sub": "Who gets paid first?",
+    "tags": [
+     "Revolver",
+     "Term loan",
+     "Notes",
+     "Junior"
+    ],
+    "icon": "tower"
+   },
+   "steps": [
+    {
+     "say": "What kinds of debt finance a buyout?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Rank them by who gets paid first and what they cost.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3",
+      "tag4"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3",
+      "tag4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Stack",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "tower",
+      "label": "Senior secured",
+      "sub": "Revolver and term loans"
+     },
+     {
+      "arrow": "a1",
+      "label": "then"
+     },
+     {
+      "node": "b",
+      "icon": "building",
+      "label": "Senior notes",
+      "sub": "Often unsecured"
+     },
+     {
+      "arrow": "a2",
+      "label": "then"
+     },
+     {
+      "node": "c",
+      "icon": "money",
+      "label": "Subordinated",
+      "sub": "Paid after senior"
+     }
+    ],
+    "heading": "From safest to riskiest"
+   },
+   "steps": [
+    {
+     "say": "Debt is layered like a stack."
+    },
+    {
+     "say": "At the top, secured bank loans.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Then senior notes.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "Then junior, subordinated debt. Equity comes last.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Each",
+   "scene": {
+    "type": "table",
+    "heading": "What each does",
+    "rows": [
+     {
+      "id": "r",
+      "cells": [
+       "Revolver",
+       "Draw and repay as needed"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Term loan",
+       "Secured, repaid over time"
+      ]
+     },
+     {
+      "id": "n",
+      "cells": [
+       "Senior notes",
+       "Fixed rate, bullet at end"
+      ]
+     },
+     {
+      "id": "s",
+      "cells": [
+       "Subordinated",
+       "Higher rate, paid last"
+      ]
+     }
+    ],
+    "head": [
+     "Debt",
+     "Feature"
+    ]
+   },
+   "steps": [
+    {
+     "say": "A revolver is a credit line you draw and repay.",
+     "show": [
+      "r"
+     ],
+     "focus": [
+      "r"
+     ]
+    },
+    {
+     "say": "A term loan is secured and repaid over years.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "Notes usually pay a fixed rate and are repaid at the end.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "Subordinated debt charges more, for more risk.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Cost",
+   "scene": {
+    "type": "table",
+    "heading": "Example rates",
+    "rows": [
+     {
+      "id": "r",
+      "cells": [
+       "Revolver",
+       "7%"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Term loan",
+       "8%"
+      ]
+     },
+     {
+      "id": "n",
+      "cells": [
+       "Senior notes",
+       "9%"
+      ]
+     },
+     {
+      "id": "s",
+      "cells": [
+       "Subordinated",
+       "12%"
+      ]
+     }
+    ],
+    "head": [
+     "Debt",
+     "Rate"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Riskier debt costs more. These are example rates only."
+    },
+    {
+     "say": "Revolver 7, term loan 8, notes 9, subordinated 12%.",
+     "show": [
+      "r",
+      "t",
+      "n",
+      "s"
+     ],
+     "focus": [
+      "r",
+      "t",
+      "n",
+      "s"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Fail",
+   "scene": {
+    "type": "table",
+    "heading": "Business fails: $100M recovered",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Term loan",
+       "$70M",
+       "$70M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Senior notes",
+       "$50M",
+       "$30M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Subordinated",
+       "$40M",
+       "$0"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Equity",
+       "",
+       "$0"
+      ]
+     }
+    ],
+    "head": [
+     "Claim",
+     "Owed",
+     "Gets"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Suppose it fails and only $100 million is recovered."
+    },
+    {
+     "say": "The term loan gets its full $70.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Notes get the remaining $30 of their $50.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Junior lenders and owners get nothing.",
+     "show": [
+      "c",
+      "d"
+     ],
+     "focus": [
+      "c",
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Covenant",
+   "scene": {
+    "type": "compare",
+    "heading": "Rules attached",
+    "cards": [
+     {
+      "id": "m",
+      "title": "Maintenance",
+      "big": "Tested regularly",
+      "sub": "Often on bank loans"
+     },
+     {
+      "id": "i",
+      "title": "Incurrence",
+      "big": "Tested on actions",
+      "sub": "Often on bonds"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Loans without maintenance tests are common too"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Loan contracts also contain rules.",
+     "show": [
+      "m",
+      "i"
+     ]
+    },
+    {
+     "say": "Maintenance covenants are tested regularly.",
+     "show": [
+      "m"
+     ],
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "Incurrence covenants apply when the company takes an action, such as borrowing more.",
+     "show": [
+      "i",
+      "n"
+     ],
+     "focus": [
+      "i",
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Flex",
+   "scene": {
+    "type": "table",
+    "heading": "Repayment and flexibility",
+    "rows": [
+     {
+      "id": "t",
+      "cells": [
+       "Term loan",
+       "Usually cheap"
+      ]
+     },
+     {
+      "id": "n",
+      "cells": [
+       "Notes",
+       "Costly for a few years"
+      ]
+     }
+    ],
+    "head": [
+     "Debt",
+     "Early repayment"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Prepayment matters for a buyout."
+    },
+    {
+     "say": "Term loans can usually be repaid early at little cost.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "Notes often carry call protection, so early repayment is costly.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mix",
+   "scene": {
+    "type": "points",
+    "heading": "How a sponsor chooses",
+    "items": [
+     [
+      "r1",
+      "Cheap and flexible",
+      "Senior loans first."
+     ],
+     [
+      "r2",
+      "More leverage",
+      "Add junior debt."
+     ],
+     [
+      "r3",
+      "Market mood",
+      "Terms move."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Sponsors blend them."
+    },
+    {
+     "say": "Start with cheaper senior loans.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Add junior debt to borrow more.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And accept terms set by the market at the time.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Blend",
+   "scene": {
+    "type": "formula",
+    "heading": "Blended cost",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "$300 × 8% + $150 × 9% + $50 × 12%"
+     },
+     {
+      "id": "f2",
+      "text": "= $43.5M on $500M"
+     },
+     {
+      "id": "f3",
+      "text": "≈ 8.7%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is what a stack costs together."
+    },
+    {
+     "say": "$300 million at 8, $150 at 9 and $50 at 12%",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "cost $43.5 million a year, about 8.7%.",
+     "show": [
+      "f2",
+      "f3"
+     ],
+     "focus": [
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Float",
+   "scene": {
+    "type": "compare",
+    "heading": "Fixed or floating",
+    "cards": [
+     {
+      "id": "l",
+      "title": "Loans",
+      "big": "Floating",
+      "sub": "Rate moves"
+     },
+     {
+      "id": "n",
+      "title": "Notes",
+      "big": "Fixed",
+      "sub": "Rate set"
+     }
+    ],
+    "lines": [
+     {
+      "id": "x",
+      "text": "Floating debt exposes you to rate rises"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Loans often float; notes are often fixed.",
+     "show": [
+      "l",
+      "n"
+     ],
+     "focus": [
+      "l",
+      "n"
+     ]
+    },
+    {
+     "say": "So rising rates raise the cost of the floating part.",
+     "show": [
+      "x"
+     ],
+     "focus": [
+      "x"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Ranking by cost only",
+      "Priority too."
+     ],
+     [
+      "m2",
+      "Saying junior gets paid first",
+      "It is last."
+     ],
+     [
+      "m3",
+      "Ignoring covenants",
+      "They restrict."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, rank by priority as well as cost.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, junior debt is paid after senior.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, covenants limit what the company can do.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Stack",
+      "Senior to junior."
+     ],
+     [
+      "a2",
+      "Cost",
+      "Lower risk, lower rate."
+     ],
+     [
+      "a3",
+      "Failure",
+      "Waterfall."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Secured loans come first, then notes, then subordinated debt.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Riskier layers cost more.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "In a failure, money flows down the stack in order.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Priority (highest first):** revolver and term loans (secured), senior notes, subordinated debt, then equity. **Cost** rises down the stack. In the $100M recovery: term loan $70, notes $30 (of $50), subordinated $0."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Picture people lending you money in a line: whoever stands first is repaid first and asks the least; whoever stands last takes the most risk and asks the most.",
+    "Interviewers want the ladder, then the features, then what happens in trouble.",
+    "Different lenders want different risk and return. Layering debt lets a buyer borrow more than one type would allow.",
+    "Priority decides who loses first if things go wrong, which is why junior lenders demand more.",
+    "Interviewers want the ladder, the features and the logic."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Revolver",
+     "A credit line that can be drawn and repaid."
+    ],
+    [
+     "Term loan",
+     "A loan with a set repayment schedule."
+    ],
+    [
+     "Senior notes",
+     "Bonds with senior claim, often unsecured."
+    ],
+    [
+     "Subordinated debt",
+     "Debt paid after senior debt."
+    ],
+    [
+     "Secured",
+     "Backed by specific assets."
+    ],
+    [
+     "Covenant",
+     "A promise in a debt agreement."
+    ],
+    [
+     "Call protection",
+     "Limits on repaying early."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Size senior secured debt** against cash flow and assets.",
+    "2. **Add notes.**",
+    "3. **Add junior debt** if needed.",
+    "4. **Set a revolver** for cash needs.",
+    "5. **Check total leverage and coverage.**",
+    "6. **Plan repayment** and refinancing."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Interest on a stack: $300 term at 8%, $150 notes at 9%, $50 junior at 12% = $24 + $13.5 + $6 = **$43.5M**."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Forgetting the revolver is often undrawn.**",
+    "- **Treating all debt as one rate.**",
+    "- **Assuming junior debt is always repaid.**",
+    "- **Ignoring fees and discounts.**",
+    "- **Using example rates as market rates.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Ladder, features, failure.",
+    "\"Senior secured revolver and term loans come first and cost least; then senior notes, then subordinated debt, which costs more. In a default, money flows down that order, so junior lenders may recover nothing.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is the order of repayment in a sale?",
+     "Senior secured first, then other senior, then subordinated, then equity."
+    ],
+    [
+     "Why is it called a stack?",
+     "Each layer sits above or below another in claim priority."
+    ],
+    [
+     "What is a unitranche loan?",
+     "A single loan blending senior and junior parts at one rate."
+    ],
+    [
+     "How would you choose between a loan and notes?",
+     "Compare cost, flexibility to repay and covenants."
+    ],
+    [
+     "What is amortization on a loan?",
+     "The required yearly repayment of principal."
+    ],
+    [
+     "Why would a company pay a commitment fee on a revolver?",
+     "For the right to draw money when needed, even if unused."
+    ],
+    [
+     "What is a bullet repayment?",
+     "Repaying all the principal at the end."
+    ],
+    [
+     "Which layer would a pension fund often buy?",
+     "Investors seeking income may hold bonds or notes, depending on their rules."
+    ],
+    [
+     "How does a restructuring use the priority order?",
+     "It determines who gets cash or new shares and how much."
+    ],
+    [
+     "Why can junior debt still be attractive to lenders?",
+     "It pays a high rate, which compensates for risk in most cases."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Debt is layered by who is paid first; the lower the layer, the higher the price."
+    ],
+    [
+     "Why do lenders care about collateral?",
+     "It gives them specific assets to claim if the borrower fails."
+    ],
+    [
+     "Can a company have only one type?",
+     "Yes, especially smaller deals with a single private lender."
+    ],
+    [
+     "What is the difference between a term loan A and B?",
+     "A is usually amortizing and held by banks; B is often interest mostly with a small yearly repayment, held by funds."
+    ],
+    [
+     "Why are notes repaid at the end?",
+     "They usually have a bullet maturity, preserving cash earlier."
+    ],
+    [
+     "What is mezzanine debt?",
+     "Junior debt, sometimes with equity features, between senior debt and equity."
+    ],
+    [
+     "What is private credit?",
+     "Lending by non-bank funds directly to companies."
+    ],
+    [
+     "How do lenders decide how much?",
+     "Debt to EBITDA, interest coverage and the value of assets."
+    ],
+    [
+     "Why keep an undrawn revolver?",
+     "Liquidity for surprises."
+    ],
+    [
+     "What is a second-lien loan?",
+     "Secured debt ranking behind first-lien loans."
+    ],
+    [
+     "Which would you repay first?",
+     "Usually the most expensive that can be repaid cheaply."
+    ],
+    [
+     "Does priority affect rates?",
+     "Yes, lower priority means higher rates."
+    ],
+    [
+     "What happens to equity in a default?",
+     "It is paid last and often receives nothing."
+    ],
+    [
+     "Are these rates real?",
+     "They are examples; market rates vary."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Friends **lend** you money for your stand in order.",
+  "The first friend is paid **first**, and charges **least**.",
+  "The last friend charges **most** because they may get **nothing**.",
+  "You get what's left."
+ ],
+ "deeper": [
+  {
+   "title": "Recovery rate",
+   "body": [
+    "In the example, notes recover $30 ÷ $50 = **60%**.",
+    "Lenders price debt by expected recovery and default chance."
+   ]
+  },
+  {
+   "title": "Blended cost",
+   "body": [
+    "$500 stack costs $43.5M, about **8.7%**.",
+    "More junior debt raises the blend."
+   ]
+  },
+  {
+   "title": "Floating rates",
+   "body": [
+    "Loans often float; notes often fix.",
+    "A 1-point rise on $300 of loans adds $3M of interest a year."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "300*0.08+150*0.09+50*0.12",
+   43.5
+  ],
+  [
+   "100-70",
+   30
+  ],
+  [
+   "30/50*100",
+   60
+  ],
+  [
+   "43.5/500*100",
+   8.7
+  ],
+  [
+   "300*0.01",
+   3
+  ]
+ ]
+}

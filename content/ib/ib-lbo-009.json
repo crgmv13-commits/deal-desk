@@ -1,0 +1,985 @@
+{
+ "id": "ib-lbo-009",
+ "title": "Why debt raises returns",
+ "question": "Why does debt increase a buyout's return? A company is bought for $1,000 million and sold five years later for $1,300 million. Compare all equity with $600 million of debt, assuming cash flow just covers interest. Then suppose it sells for only $800 million.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "The power of leverage",
+    "sub": "Why borrow at all?",
+    "tags": [
+     "Buy $1,000M",
+     "Sell $1,300M",
+     "Debt $600M"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Why does borrowing increase the return?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Buy for $1,000 million, sell for $1,300 million in five years.",
+     "show": [
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "Compare all equity with $600 million of debt. Cash flow just pays the interest.",
+     "show": [
+      "tag3"
+     ],
+     "focus": [
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "All",
+   "scene": {
+    "type": "table",
+    "heading": "All equity",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Equity in",
+       "$1,000"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Equity out",
+       "$1,300"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Multiple",
+       "1.30×"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "IRR",
+       "5.4%"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "$ millions"
+    ]
+   },
+   "steps": [
+    {
+     "say": "With no debt, you put in $1,000.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "You get back $1,300.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "That is 1.3 times, about 5.4% a year.",
+     "show": [
+      "c",
+      "d"
+     ],
+     "focus": [
+      "c",
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Levered",
+   "scene": {
+    "type": "table",
+    "heading": "With $600M of debt",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Equity in",
+       "$400"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Sale less debt",
+       "$700"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Multiple",
+       "1.75×"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "IRR",
+       "11.8%"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "$ millions"
+    ]
+   },
+   "steps": [
+    {
+     "say": "With $600 of debt, you put in only $400.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At sale, $1,300 less the $600 leaves $700.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "That is 1.75 times, about 12% a year.",
+     "show": [
+      "c",
+      "d"
+     ],
+     "focus": [
+      "c",
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "formula",
+    "heading": "The gain goes to a smaller base",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Value gain = $300M"
+     },
+     {
+      "id": "f2",
+      "text": "On $1,000: 30%"
+     },
+     {
+      "id": "f3",
+      "text": "On $400: 75%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The company gained $300 million either way.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "On $1,000 that is 30%.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "On $400, it is 75%, because lenders take only their fixed share.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Down",
+   "scene": {
+    "type": "table",
+    "heading": "If it sells for $800M",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Money in",
+       "$1,000",
+       "$400"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Money out",
+       "$800",
+       "$200"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Result",
+       "−20%",
+       "−50%"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "All equity",
+     "With debt"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now the bad case: it sells for $800.",
+     "show": [
+      "a"
+     ]
+    },
+    {
+     "say": "All equity loses 20%.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "With debt, only $200 is left of $400: a 50% loss.",
+     "show": [
+      "b",
+      "c"
+     ],
+     "focus": [
+      "b",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Wipe",
+   "scene": {
+    "type": "compare",
+    "heading": "How far can it fall?",
+    "cards": [
+     {
+      "id": "a",
+      "title": "All equity",
+      "big": "$0 value",
+      "sub": "Before total loss"
+     },
+     {
+      "id": "b",
+      "title": "With debt",
+      "big": "$600",
+      "sub": "Before equity is gone"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Debt brings a wipeout point closer"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "And the breaking point changes.",
+     "show": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "All equity is wiped out only if the company is worth nothing.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "With debt, at $600 million the owners have nothing left.",
+     "show": [
+      "b",
+      "n"
+     ],
+     "focus": [
+      "b",
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Extra",
+   "scene": {
+    "type": "points",
+    "heading": "Other benefits",
+    "items": [
+     [
+      "r1",
+      "Tax saving",
+      "Interest is deductible."
+     ],
+     [
+      "r2",
+      "Discipline",
+      "Payments focus management."
+     ],
+     [
+      "r3",
+      "Spread bets",
+      "Less money per deal."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Debt helps in other ways."
+    },
+    {
+     "say": "Interest saves tax.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Fixed payments discipline managers.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And each deal uses less of the fund's money, so it can do more.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Limit",
+   "scene": {
+    "type": "formula",
+    "heading": "The catch",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "If cash can't cover interest"
+     },
+     {
+      "id": "f2",
+      "text": "Default risk"
+     },
+     {
+      "id": "f3",
+      "text": "Lenders cap how much",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The catch: debt must be serviced.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "So lenders cap how much a company can borrow.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mid",
+   "scene": {
+    "type": "table",
+    "heading": "If the price holds at $1,000M",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Money in",
+       "$1,000",
+       "$400"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Money out",
+       "$1,000",
+       "$400"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Result",
+       "0%",
+       "0%"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "All equity",
+     "With debt"
+    ]
+   },
+   "steps": [
+    {
+     "say": "If the value stays flat, both get their money back.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "Neither gains, in this case where cash only covers interest.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Pay",
+   "scene": {
+    "type": "formula",
+    "heading": "Paying down debt helps too",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Repay $200M of debt"
+     },
+     {
+      "id": "f2",
+      "text": "Sale $1,300M − $400M = $900M"
+     },
+     {
+      "id": "f3",
+      "text": "2.25×",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "And if the company also repays $200 of debt,",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "you receive $900 on your $400,",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "which is 2.25 times.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying debt creates value",
+      "It magnifies."
+     ],
+     [
+      "m2",
+      "Ignoring downside",
+      "Losses grow too."
+     ],
+     [
+      "m3",
+      "Ignoring interest",
+      "It costs cash."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, debt does not make the business worth more on its own.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, always show the downside.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, interest eats cash flow.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Why",
+      "Smaller equity, same gain."
+     ],
+     [
+      "a2",
+      "Numbers",
+      "1.3× vs 1.75×."
+     ],
+     [
+      "a3",
+      "Risk",
+      "Losses magnify."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Debt lets the same gain fall on a smaller equity base.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here it lifts the multiple from 1.3 to 1.75 times.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "But a fall in value hits harder.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Debt raises returns** because lenders receive a fixed amount, so any gain goes to a smaller equity base. **All equity:** 1.3×, 5.4%. **With debt:** 1.75×, 11.8%. **Downside ($800M):** −20% vs **−50%**."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Buying a house with a mortgage makes the point. If the house rises in value, the gain is all yours, on a small down payment. If it falls, your down payment can vanish first.",
+    "Interviewers want the reason and the warning together.",
+    "Leverage is a lever: a small amount of your own money controls a large asset. It amplifies gains and losses alike.",
+    "It only helps if the business earns more than the debt costs and can pay it.",
+    "Interviewers ask for the reason and the risk together."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Leverage",
+     "Using borrowed money."
+    ],
+    [
+     "Equity",
+     "Owners' money."
+    ],
+    [
+     "Fixed claim",
+     "A lender's set amount."
+    ],
+    [
+     "Debt service",
+     "Interest and principal payments."
+    ],
+    [
+     "Tax shield",
+     "Tax saved by interest."
+    ],
+    [
+     "Default",
+     "Failure to meet payments."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Compute exit value.**",
+    "2. **Subtract debt.**",
+    "3. **Divide by equity invested.**",
+    "4. **Compare with all equity.**",
+    "5. **Test a fall in value.**",
+    "6. **Check cash covers debt.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Sale values and results.",
+    "| Sale | All equity | $600M debt |",
+    "| $1,300M | 1.30× | 1.75× |",
+    "| $1,000M | 1.00× | 1.00× |",
+    "| $800M | 0.80× | 0.50× |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Treating levered returns as free.**",
+    "- **Assuming interest is covered.**",
+    "- **Comparing different amounts without noting risk.**",
+    "- **Forgetting debt repayment changes the outcome.**",
+    "- **Ignoring fees.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Mechanism, numbers, risk.",
+    "\"Lenders get a fixed amount, so the upside goes to less equity. Buying at 1,000 and selling at 1,300 returns 1.3 times unlevered but 1.75 with 600 of debt. A sale at 800 loses 20% unlevered but 50% levered.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is the single sentence for the interview?",
+     "Leverage magnifies the return on equity, both up and down."
+    ],
+    [
+     "How can a buyer reduce the risk?",
+     "Use less debt, keep cash, and choose steady businesses."
+    ],
+    [
+     "Why is equity cheaper than it looks in good times?",
+     "It isn't; it simply earns more when things go well and less when they do not."
+    ],
+    [
+     "What does a lender care about most?",
+     "Being repaid with interest on time."
+    ],
+    [
+     "How does the downside change the fund's view of price?",
+     "It may offer less or add equity to protect against loss."
+    ],
+    [
+     "Why does the tax deductibility of interest help?",
+     "It lowers tax, leaving more cash to repay debt."
+    ],
+    [
+     "How does leverage affect management behavior?",
+     "Fixed payments encourage careful spending."
+    ],
+    [
+     "What could go wrong with a highly leveraged firm?",
+     "A downturn can breach covenants or cause default."
+    ],
+    [
+     "How would you show the risk to an investor?",
+     "A table of returns at different exit values, including losses."
+    ],
+    [
+     "Can leverage hurt the company's growth?",
+     "Yes, if cash goes to debt payments instead of investment."
+    ],
+    [
+     "What if interest is paid in kind?",
+     "Debt grows each year, reducing the equity at exit."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Lenders get a fixed amount, so gains and losses fall on a smaller slice of your own money."
+    ],
+    [
+     "What is the risk of leverage for the company?",
+     "It must pay even in bad years."
+    ],
+    [
+     "How does a lender protect itself?",
+     "By limiting debt, taking security and setting covenants."
+    ],
+    [
+     "Why do some investors use little debt?",
+     "To protect against downturns and keep flexibility."
+    ],
+    [
+     "When does debt lower returns?",
+     "If the asset earns less than the debt costs."
+    ],
+    [
+     "How does paying down debt help?",
+     "It raises equity value dollar for dollar."
+    ],
+    [
+     "What is the breakeven value for equity?",
+     "$600M, the debt amount."
+    ],
+    [
+     "Why not use 90% debt?",
+     "Lenders won't lend that much and the risk of default is high."
+    ],
+    [
+     "Does leverage change enterprise value?",
+     "In theory not by itself; in practice taxes and distress affect it."
+    ],
+    [
+     "What happens if interest rises?",
+     "Cash flow to repay debt falls, lowering returns."
+    ],
+    [
+     "Which is riskier for the company?",
+     "The levered case."
+    ],
+    [
+     "Is a tax saving important?",
+     "It adds value, but less than the growth and risk effects."
+    ],
+    [
+     "How would you explain to a beginner?",
+     "Buying with borrowed money makes gains and losses larger on your own money."
+    ],
+    [
+     "What if cash flow only partly covers interest?",
+     "Debt grows or the company runs out of cash."
+    ],
+    [
+     "Is multiple arbitrage related?",
+     "No, that is about buying and selling at different multiples."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Buy a stand for **$100** with **$40** of yours and **$60** borrowed.",
+  "Sell for **$130**, pay back $60, keep **$70**.",
+  "Your **$40** grew by 75%, more than 30%.",
+  "If it sells for $80, you keep only $20."
+ ],
+ "deeper": [
+  {
+   "title": "With interest",
+   "body": [
+    "Debt $600 at 8% costs $48 a year. If cash flow is only $40, the shortfall adds $8 a year to debt, $40 over five years.",
+    "Equity at sale: $1,300 − $640 = $660, 1.65×."
+   ]
+  },
+  {
+   "title": "Break-even growth",
+   "body": [
+    "Leverage helps if value growth exceeds the after-tax cost of debt.",
+    "Here 5.4% value growth against ~6% after tax would not help much, but interest is paid by cash flow."
+   ]
+  },
+  {
+   "title": "Wipeout",
+   "body": [
+    "A 40% fall from $1,000 to $600 wipes out the equity.",
+    "Unlevered holders would still have $600."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "1300/1000",
+   1.3
+  ],
+  [
+   "(1.3**0.2-1)*100",
+   5.39
+  ],
+  [
+   "1000-600",
+   400
+  ],
+  [
+   "1300-600",
+   700
+  ],
+  [
+   "700/400",
+   1.75
+  ],
+  [
+   "(1.75**0.2-1)*100",
+   11.84
+  ],
+  [
+   "300/1000*100",
+   30
+  ],
+  [
+   "300/400*100",
+   75
+  ],
+  [
+   "800-600",
+   200
+  ],
+  [
+   "200/400-1",
+   -0.5
+  ],
+  [
+   "800/1000-1",
+   -0.2
+  ],
+  [
+   "600*0.08",
+   48
+  ],
+  [
+   "40*1",
+   40
+  ],
+  [
+   "1300-640",
+   660
+  ],
+  [
+   "660/400",
+   1.65
+  ],
+  [
+   "600+40",
+   640
+  ]
+ ]
+}

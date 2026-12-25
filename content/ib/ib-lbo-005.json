@@ -1,0 +1,940 @@
+{
+ "id": "ib-lbo-005",
+ "title": "IRR versus money multiple",
+ "question": "What is the difference between IRR and the money multiple? Deal A turns $100 into $200 in two years. Deal B turns $100 into $300 in seven years. Which is better?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Fast or big?",
+    "sub": "IRR versus the money multiple",
+    "tags": [
+     "A: 2× in 2 years",
+     "B: 3× in 7 years"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "What is the difference between IRR and the money multiple?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "One deal doubles $100 in two years. Another triples it in seven. Which is better?",
+     "show": [
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "tag1",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Define",
+   "scene": {
+    "type": "compare",
+    "heading": "Two measures",
+    "cards": [
+     {
+      "id": "m",
+      "title": "Money multiple",
+      "big": "Total",
+      "sub": "Money back ÷ money in"
+     },
+     {
+      "id": "i",
+      "title": "IRR",
+      "big": "Speed",
+      "sub": "Yearly compound return"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Use both"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The money multiple is total money back divided by money put in.",
+     "show": [
+      "m",
+      "i"
+     ],
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "The IRR is the yearly return that links them.",
+     "show": [
+      "i"
+     ],
+     "focus": [
+      "i"
+     ]
+    },
+    {
+     "say": "One measures size, the other speed.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Calc",
+   "scene": {
+    "type": "table",
+    "heading": "The two deals",
+    "rows": [
+     {
+      "id": "m",
+      "cells": [
+       "Multiple",
+       "2.0×",
+       "3.0×"
+      ]
+     },
+     {
+      "id": "y",
+      "cells": [
+       "Years",
+       "2",
+       "7"
+      ]
+     },
+     {
+      "id": "i",
+      "cells": [
+       "IRR",
+       "41.4%",
+       "17.0%"
+      ]
+     },
+     {
+      "id": "p",
+      "cells": [
+       "Profit on $100",
+       "$100",
+       "$200"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Deal A",
+     "Deal B"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Deal A doubles the money, Deal B triples it.",
+     "show": [
+      "m"
+     ],
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "Over two years, A's return is 41% a year.",
+     "show": [
+      "y",
+      "i"
+     ],
+     "focus": [
+      "y",
+      "i"
+     ]
+    },
+    {
+     "say": "B's is 17%.",
+     "show": [
+      "i"
+     ],
+     "focus": [
+      "i"
+     ]
+    },
+    {
+     "say": "But B makes twice the profit.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Which",
+   "scene": {
+    "type": "points",
+    "heading": "It depends",
+    "items": [
+     [
+      "r1",
+      "Fast winner: A",
+      "Higher IRR."
+     ],
+     [
+      "r2",
+      "Bigger winner: B",
+      "More money."
+     ],
+     [
+      "r3",
+      "Can you redeploy?",
+      "Cash back early needs a home."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "So which is better?"
+    },
+    {
+     "say": "A wins on speed.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "B wins on total profit.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "It depends whether you can reinvest A's money at a good rate.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Reinvest",
+   "scene": {
+    "type": "formula",
+    "heading": "If A is reinvested",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "$200 after year 2, invested 5 years"
+     },
+     {
+      "id": "f2",
+      "text": "At 15%: $200 × 1.15^5 = $402"
+     },
+     {
+      "id": "f3",
+      "text": "Total 4× in 7 years",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Suppose A's $200 is put to work for five more years.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "At 15% it grows to about $402.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Then A's route gives four times over seven years, beating B.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Low",
+   "scene": {
+    "type": "formula",
+    "heading": "If it just sits",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "$200 earning 4% for 5 years"
+     },
+     {
+      "id": "f2",
+      "text": "≈ $243"
+     },
+     {
+      "id": "f3",
+      "text": "B's $300 wins",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "But if it only earns 4%,",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "it reaches about $243,",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "and B is far better.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Funds",
+   "scene": {
+    "type": "points",
+    "heading": "Why funds care about both",
+    "items": [
+     [
+      "r1",
+      "Investors",
+      "Want a high IRR."
+     ],
+     [
+      "r2",
+      "Payout",
+      "Multiple shows real dollars."
+     ],
+     [
+      "r3",
+      "Games",
+      "Early dividends lift IRR."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Fund investors look at both."
+    },
+    {
+     "say": "A high IRR looks good,",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "but the multiple shows the dollars made.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "An early dividend can lift IRR without much profit.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Table",
+   "scene": {
+    "type": "table",
+    "heading": "Handy IRRs",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "2×",
+       "26%",
+       "15%"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "2.5×",
+       "36%",
+       "20%"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "3×",
+       "44%",
+       "25%"
+      ]
+     }
+    ],
+    "head": [
+     "Multiple",
+     "3 years",
+     "5 years"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Memorize a few."
+    },
+    {
+     "say": "Doubling: 26% over three years, 15% over five.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Two and a half times: 36% and 20%.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Tripling: 44% and 25%.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Early",
+   "scene": {
+    "type": "compare",
+    "heading": "A dividend trick",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Without dividend",
+      "big": "3×",
+      "sub": "Money at year 7"
+     },
+     {
+      "id": "b",
+      "title": "Early dividend",
+      "big": "Same total",
+      "sub": "But higher IRR"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Earlier cash raises IRR"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "One more idea. Cash that comes back early raises IRR.",
+     "show": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "The same total, partly paid as a dividend sooner,",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "shows a higher IRR with no extra profit.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Ask",
+   "scene": {
+    "type": "points",
+    "heading": "Questions to ask",
+    "items": [
+     [
+      "q1",
+      "How long?",
+      "Time changes everything."
+     ],
+     [
+      "q2",
+      "How much?",
+      "The dollars."
+     ],
+     [
+      "q3",
+      "What next?",
+      "Where the money goes."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "So ask three things about any deal."
+    },
+    {
+     "say": "How long does it take?",
+     "show": [
+      "q1"
+     ],
+     "focus": [
+      "q1"
+     ]
+    },
+    {
+     "say": "How many dollars does it make?",
+     "show": [
+      "q2"
+     ],
+     "focus": [
+      "q2"
+     ]
+    },
+    {
+     "say": "And what will you do with the money when it comes back?",
+     "show": [
+      "q3"
+     ],
+     "focus": [
+      "q3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Choosing on IRR alone",
+      "Look at dollars."
+     ],
+     [
+      "m2",
+      "Ignoring time",
+      "A multiple alone misleads."
+     ],
+     [
+      "m3",
+      "Assuming reinvestment",
+      "Not guaranteed."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not choose on IRR alone.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, a multiple without time means little.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, do not assume early cash earns the same rate.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Define",
+      "Size and speed."
+     ],
+     [
+      "a2",
+      "Compare",
+      "41% vs 17%."
+     ],
+     [
+      "a3",
+      "Judge",
+      "Depends on reinvestment."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "The multiple measures how much, IRR how fast.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "A has a 41% IRR; B has 17% but three times the money.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "The better one depends on what happens to the early cash.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Money multiple** = money returned ÷ money invested; **IRR** = the yearly compound return. **A:** 2× in 2 years ≈ **41.4%**; **B:** 3× in 7 years ≈ **17.0%**.",
+    "A is faster, B makes more money. If A's proceeds can be reinvested at about 15%, A wins overall; if they earn little, B wins."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine two friends lending money. One gives it back doubled next week, the other triples it next year. The first is faster, the second bigger. Which you prefer depends on what else you can do with the money you get back.",
+    "Investors face this every day, which is why funds report both numbers together.",
+    "IRR rewards speed; the multiple rewards size. A fund's investors need both, because a quick small win can look great on IRR yet add little wealth.",
+    "The key hidden assumption in comparing them is what happens to money returned early.",
+    "Interviewers want you to show you don't treat one number as the whole story."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "MOIC",
+     "Money on invested capital: the money multiple."
+    ],
+    [
+     "IRR",
+     "Yearly compound return."
+    ],
+    [
+     "Compounding",
+     "Earning on earnings."
+    ],
+    [
+     "Reinvestment rate",
+     "Return earned on early proceeds."
+    ],
+    [
+     "DPI",
+     "Cash distributed to investors ÷ cash paid in."
+    ],
+    [
+     "Hurdle rate",
+     "Minimum return a fund must beat."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Compute the multiple.**",
+    "2. **Note the time.**",
+    "3. **Solve IRR:** multiple^(1 ÷ years) − 1.",
+    "4. **Compare both.**",
+    "5. **Ask about reinvestment.**",
+    "6. **Consider cash flows in between.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "| Case | Multiple | IRR |",
+    "| $100 → $200 in 2 yrs | 2.0× | 41.4% |",
+    "| $100 → $200 in 5 yrs | 2.0× | 14.9% |",
+    "| $100 → $300 in 7 yrs | 3.0× | 17.0% |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Dividing the gain by years.**",
+    "- **Saying a higher IRR always wins.**",
+    "- **Ignoring interim cash flows.**",
+    "- **Comparing different risk levels only on returns.**",
+    "- **Forgetting fees.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Define, numbers, judgment.",
+    "\"The multiple tells how many times I get my money back, IRR tells how fast per year. Doubling in two years is about 41% IRR; tripling in seven is about 17% but makes more money. Which is better depends on whether I can redeploy the early cash.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What happens to IRR if the exit is delayed a year with the same price?",
+     "It falls, because the same money arrives later."
+    ],
+    [
+     "How would you compare two funds?",
+     "By IRR, by multiple and by cash actually returned, over similar periods."
+    ],
+    [
+     "Why can a very high IRR be misleading?",
+     "A tiny investment returned in weeks can show a huge IRR but little profit."
+    ],
+    [
+     "Does IRR assume reinvestment at the same rate?",
+     "Comparisons using it implicitly do, which may not be realistic."
+    ],
+    [
+     "Which number would an investor in a fund care about at the end?",
+     "How much money came back compared with what was paid in, and how long it took."
+    ],
+    [
+     "How would you estimate the IRR of 2.5× in four years?",
+     "Take 2.5 to the power of one quarter, about 1.26, so roughly 26%."
+    ],
+    [
+     "How would you explain it in one line?",
+     "One measures how much you get, the other how quickly."
+    ],
+    [
+     "Why might a fund prefer a quicker exit?",
+     "To return money to investors and raise the next fund."
+    ],
+    [
+     "What is a hurdle rate?",
+     "The minimum IRR a fund must beat before sharing in profits."
+    ],
+    [
+     "Can a longer hold be better?",
+     "Yes, if it keeps growing faster than alternatives."
+    ],
+    [
+     "What IRR does a fund usually target?",
+     "Often quoted around 20% or more, but it varies by strategy and market."
+    ],
+    [
+     "Can IRR be high while the multiple is low?",
+     "Yes, when money is returned very quickly."
+    ],
+    [
+     "What is the IRR of 1.5× in one year?",
+     "50%."
+    ],
+    [
+     "Why do dividends raise IRR?",
+     "Cash comes back earlier."
+    ],
+    [
+     "Which measure do limited partners watch?",
+     "Both, plus cash actually distributed."
+    ],
+    [
+     "If IRR is 25% over 3 years, multiple?",
+     "1.25 × 1.25 × 1.25 ≈ 1.95×."
+    ],
+    [
+     "Does a long hold lower IRR?",
+     "For the same multiple, yes."
+    ],
+    [
+     "Which matters for carried interest?",
+     "Fund terms usually use a hurdle return and total profit."
+    ],
+    [
+     "What if cash flows change sign twice?",
+     "IRR may have two answers; use NPV."
+    ],
+    [
+     "How would you explain to a client?",
+     "One says how much, the other how fast."
+    ],
+    [
+     "How does a 10% management fee affect the multiple?",
+     "It reduces the investor's net multiple and IRR."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "One friend gives back **$20 for $10** after **2 weeks**.",
+  "Another gives **$30** after **7 weeks**.",
+  "The first is **faster**, the second is **bigger**.",
+  "If your $20 can keep earning, fast may win."
+ ],
+ "deeper": [
+  {
+   "title": "Cash flows",
+   "body": [
+    "Invest $100, receive $50 in year 2 and $200 in year 5: 2.5× and about **23%**.",
+    "Timing changes IRR even with the same total."
+   ]
+  },
+  {
+   "title": "Net of fees",
+   "body": [
+    "A 2% yearly fee on $100 for five years is $10.",
+    "A $200 exit becomes $190 net, 1.9×, and IRR falls from 14.9% to about 13.7%."
+   ]
+  },
+  {
+   "title": "Scale",
+   "body": [
+    "A 2× on $10 is $10 of profit; 1.5× on $1,000 is $500.",
+    "Size of the check matters for a fund's total results."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "(2**0.5-1)*100",
+   41.42
+  ],
+  [
+   "(3**(1/7)-1)*100",
+   16.99
+  ],
+  [
+   "200*1.15**5",
+   402.27
+  ],
+  [
+   "200*1.04**5",
+   243.33
+  ],
+  [
+   "1.25**3",
+   1.953
+  ],
+  [
+   "(2**0.2-1)*100",
+   14.87
+  ],
+  [
+   "100+100",
+   200
+  ],
+  [
+   "50/1.23**2+200/1.23**5",
+   104.1
+  ],
+  [
+   "(1.9**0.2-1)*100",
+   13.7
+  ],
+  [
+   "1000*0.5",
+   500
+  ]
+ ]
+}

@@ -169,11 +169,11 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [x] 2 B walking through an LBO model
 - [x] 3 B what makes a good buyout target
 - [x] 4 B the three ways a buyout earns returns
-- [ ] 5 B IRR vs. money multiple
-- [ ] 6 A a quick paper LBO
-- [ ] 7 B sources and uses of funds
-- [ ] 8 A kinds of buyout debt
-- [ ] 9 B why debt raises returns
+- [x] 5 B IRR vs. money multiple
+- [x] 6 A a quick paper LBO
+- [x] 7 B sources and uses of funds
+- [x] 8 A kinds of buyout debt
+- [x] 9 B why debt raises returns
 - [ ] 10 A how the exit multiple changes IRR
 - [ ] 11 A cash sweeps
 - [ ] 12 A management rollover

@@ -115,6 +115,11 @@
     {"id": "ib-lbo-001", "file": "ib-lbo-001.json", "title": "What is a leveraged buyout?", "topic": "LBO", "level": "Basic", "audio": "audio/ib-lbo-001.json"},
     {"id": "ib-lbo-002", "file": "ib-lbo-002.json", "title": "Walking through an LBO model", "topic": "LBO", "level": "Basic", "audio": "audio/ib-lbo-002.json"},
     {"id": "ib-lbo-003", "file": "ib-lbo-003.json", "title": "What makes a good buyout target", "topic": "LBO", "level": "Basic", "audio": "audio/ib-lbo-003.json"},
-    {"id": "ib-lbo-004", "file": "ib-lbo-004.json", "title": "The three ways a buyout earns returns", "topic": "LBO", "level": "Basic", "audio": "audio/ib-lbo-004.json"}
+    {"id": "ib-lbo-004", "file": "ib-lbo-004.json", "title": "The three ways a buyout earns returns", "topic": "LBO", "level": "Basic", "audio": "audio/ib-lbo-004.json"},
+    {"id": "ib-lbo-005", "file": "ib-lbo-005.json", "title": "IRR versus money multiple", "topic": "LBO", "level": "Basic", "audio": "audio/ib-lbo-005.json"},
+    {"id": "ib-lbo-006", "file": "ib-lbo-006.json", "title": "A quick paper LBO", "topic": "LBO", "level": "Advanced", "audio": "audio/ib-lbo-006.json"},
+    {"id": "ib-lbo-007", "file": "ib-lbo-007.json", "title": "Sources and uses of funds", "topic": "LBO", "level": "Basic", "audio": "audio/ib-lbo-007.json"},
+    {"id": "ib-lbo-008", "file": "ib-lbo-008.json", "title": "Kinds of buyout debt", "topic": "LBO", "level": "Advanced", "audio": "audio/ib-lbo-008.json"},
+    {"id": "ib-lbo-009", "file": "ib-lbo-009.json", "title": "Why debt raises returns", "topic": "LBO", "level": "Basic", "audio": "audio/ib-lbo-009.json"}
   ]
 }
