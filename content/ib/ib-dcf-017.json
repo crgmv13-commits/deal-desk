@@ -1,0 +1,890 @@
+{
+ "id": "ib-dcf-017",
+ "title": "Cost of capital for a private company",
+ "question": "How would you estimate the cost of capital for a private company? The peers' unlevered beta is 0.9, the company's target debt to equity is 25%, the risk-free rate 4%, the market premium 6%, you add a 3% size premium, debt costs 7% before tax and tax is 25%.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "No share price",
+    "sub": "Cost of capital without a market",
+    "tags": [
+     "Unlevered beta 0.9",
+     "D/E 25%",
+     "Size premium 3%"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "How would you estimate the cost of capital for a private company?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Peers have an unlevered beta of 0.9, and the company targets debt at 25% of equity.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    },
+    {
+     "say": "Rates: safe 4%, premium 6%, debt 7%, tax 25%."
+    }
+   ]
+  },
+  {
+   "chapter": "Problem",
+   "scene": {
+    "type": "points",
+    "heading": "What is missing",
+    "items": [
+     [
+      "r1",
+      "No share price",
+      "No beta of its own."
+     ],
+     [
+      "r2",
+      "Few disclosures",
+      "Less data."
+     ],
+     [
+      "r3",
+      "Hard to sell",
+      "Investors want more."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "A private company has no share price,",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "often less information,",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "and its shares are hard to sell.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Beta",
+   "scene": {
+    "type": "formula",
+    "heading": "Borrow from peers",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Relevered = 0.9 × (1 + 0.75 × 25%)"
+     },
+     {
+      "id": "f2",
+      "text": "≈ 1.07",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Take peers' unlevered beta and add the company's own debt.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "0.9 times 1 plus 0.75 times 25% is about 1.07.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Equity",
+   "scene": {
+    "type": "formula",
+    "heading": "Cost of equity",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "4% + 1.07 × 6% = 10.4%"
+     },
+     {
+      "id": "f2",
+      "text": "+ size premium 3%"
+     },
+     {
+      "id": "f3",
+      "text": "≈ 13.4%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "CAPM gives 4% plus 1.07 times 6%, about 10.4%.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Add 3% for small size and illiquidity.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Cost of equity is about 13.4%.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Debt",
+   "scene": {
+    "type": "formula",
+    "heading": "Cost of debt",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "7% × (1 − 25%) = 5.25%"
+     },
+     {
+      "id": "f2",
+      "text": "From lenders or similar firms",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Debt costs 7% before tax, 5.25% after.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Take it from the company's lenders or similar borrowers.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "WACC",
+   "scene": {
+    "type": "formula",
+    "heading": "Weights from the target",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "D/E 25% means D/V 20%"
+     },
+     {
+      "id": "f2",
+      "text": "80% × 13.4% + 20% × 5.25%"
+     },
+     {
+      "id": "f3",
+      "text": "≈ 11.8%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Debt to equity of 25% means debt is 20% of value.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "80% of 13.4% plus 20% of 5.25%.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "WACC is about 11.8%.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Compare",
+   "scene": {
+    "type": "table",
+    "heading": "Versus a public peer",
+    "rows": [
+     {
+      "id": "e",
+      "cells": [
+       "Cost of equity",
+       "10.4%",
+       "13.4%"
+      ]
+     },
+     {
+      "id": "w",
+      "cells": [
+       "WACC",
+       "9.4%",
+       "11.8%"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Public",
+     "Private"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "A higher rate means a lower value"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A public peer might have 10.4% and a WACC near 9.4%."
+    },
+    {
+     "say": "Private: 13.4% and 11.8%.",
+     "show": [
+      "e",
+      "w"
+     ],
+     "focus": [
+      "e",
+      "w"
+     ]
+    },
+    {
+     "say": "A higher rate lowers the value.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Judgment",
+   "scene": {
+    "type": "points",
+    "heading": "Be careful",
+    "items": [
+     [
+      "r1",
+      "Premium is judgment",
+      "No single right figure."
+     ],
+     [
+      "r2",
+      "No double counting",
+      "Discount or rate, not both."
+     ],
+     [
+      "r3",
+      "Check the result",
+      "Against private deals."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "The size premium is a judgment call.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Do not add it and also take a big illiquidity discount for the same thing.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And check against prices in private deals.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "compare",
+    "heading": "What the premium does",
+    "cards": [
+     {
+      "id": "a",
+      "title": "At 9.4%",
+      "big": "$312M",
+      "sub": "Value of $20M growing 3%"
+     },
+     {
+      "id": "b",
+      "title": "At 11.8%",
+      "big": "$227M",
+      "sub": "Same cash flow"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "About 27% lower"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "See how much the rate matters.",
+     "show": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "For $20 million of cash growing 3%, a 9.4% rate gives $312 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At 11.8%, about $227 million.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "The value is about 27% lower.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Range",
+   "scene": {
+    "type": "table",
+    "heading": "Show a range",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "2%",
+       "11.0%"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "3%",
+       "11.8%"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "4%",
+       "12.6%"
+      ]
+     }
+    ],
+    "head": [
+     "Size premium",
+     "WACC"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Because the premium is judgment, show a range."
+    },
+    {
+     "say": "A 2% premium gives 11.0%.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "3% gives 11.8%.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "4% gives 12.6%.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Using a public peer's WACC as is",
+      "Risk differs."
+     ],
+     [
+      "m2",
+      "Double counting",
+      "Once only."
+     ],
+     [
+      "m3",
+      "Ignoring the target structure",
+      "Use a sensible mix."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not simply copy a public company's rate.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, count each risk once.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, use a sensible target mix.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Beta",
+      "Peers, relevered."
+     ],
+     [
+      "a2",
+      "Premiums",
+      "Size and illiquidity."
+     ],
+     [
+      "a3",
+      "Answer",
+      "About 11.8%."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I take peers' unlevered beta and relever it at the target.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Then I consider a premium, with reasons.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Here the cost of capital is about 11.8%.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Relevered beta** = 0.9 × (1 + 0.75 × 0.25) = 1.07. **Cost of equity** = 4% + 1.07 × 6% + 3% = **13.4%**. **After-tax debt** 5.25%. With D/V 20%: **WACC ≈ 11.8%**."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Buying into a small private firm is like buying a house on a quiet road with few buyers: it may be excellent, but selling takes time. Investors expect extra return for that.",
+    "There is no market quote to lean on, so every input must be borrowed, adjusted and explained.",
+    "Interviewers are checking that you can build a rate from parts and say where each part came from.",
+    "The method is the same as for a public company; only the inputs must be borrowed from comparable firms and adjusted for the extra risk.",
+    "Because the adjustments rest on judgment, show the calculation and a range rather than one figure.",
+    "Interviewers test that you know where each input comes from."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Unlevered beta",
+     "Business risk without debt."
+    ],
+    [
+     "Size premium",
+     "Extra return some analysts require for small firms."
+    ],
+    [
+     "Illiquidity",
+     "Difficulty selling a stake."
+    ],
+    [
+     "Target capital structure",
+     "Debt level expected over time."
+    ],
+    [
+     "D/V",
+     "Debt as a share of total value."
+    ],
+    [
+     "Specific risk premium",
+     "Extra for risks unique to a company."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "0. **Decide what is being valued,** the whole business or a small stake, since the answer differs.",
+    "1. **Pick peers.**",
+    "2. **Unlever and take the median beta.**",
+    "3. **Set a target debt level.**",
+    "4. **Relever.**",
+    "5. **Apply CAPM and premiums.**",
+    "6. **Estimate borrowing cost.**",
+    "7. **Weight and test sensitivity.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Value effect on $20M of next-year cash, 3% growth.",
+    "| Rate | Value |",
+    "| 9.4% | $312.5M |",
+    "| 11.8% | $227.3M |",
+    "A 2.4 point higher rate cuts value by about 27%."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using the owner's personal required return as a fact.**",
+    "- **Forgetting taxes on debt.**",
+    "- **Mixing book D/E with market-based betas.**",
+    "- **Adding several overlapping premiums.**",
+    "- **Using the current unusual debt level.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Peers, adjust, combine.",
+    "\"I'd estimate beta from comparable public companies, unlever and relever at a sensible target, add a size or illiquidity premium with a reason, get borrowing costs from lenders, and weight them. Here that's about 11.8%, and I'd show a range.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Would two analysts get the same answer?",
+     "Unlikely, because premiums and peers involve judgment, so show your inputs."
+    ],
+    [
+     "How would a buyer react to a high rate?",
+     "The buyer values the business lower; the seller will argue the risks are smaller."
+    ],
+    [
+     "What if the company is large and private?",
+     "The size premium may be small or zero."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Borrow the risk measures from public peers, adjust for debt and size, and weight by the planned mix."
+    ],
+    [
+     "Why unlever the peers' betas first?",
+     "Their debt levels differ, and you want only business risk before adding yours."
+    ],
+    [
+     "What is specific risk?",
+     "Risk particular to the company, such as dependence on one customer."
+    ],
+    [
+     "What is the most debatable input?",
+     "Usually the size and specific risk premium."
+    ],
+    [
+     "How would you check the result makes sense?",
+     "Compare the value it implies with prices paid for similar private companies."
+    ],
+    [
+     "What happens if the company has no debt and no plan to borrow?",
+     "Use zero debt, so the cost of capital equals the cost of equity."
+    ],
+    [
+     "Where could you find the size premium?",
+     "Published studies of historical returns by company size; figures vary, so treat them carefully."
+    ],
+    [
+     "Why not use the owner's opinion of their required return?",
+     "It may reflect personal circumstances, not the market's view of risk."
+    ],
+    [
+     "What if the company cannot borrow?",
+     "The target debt level should be lower, and cost of equity unchanged by financing."
+    ],
+    [
+     "How do you justify a premium to a seller?",
+     "Point to concentration, dependence on people and lack of liquidity."
+    ],
+    [
+     "Would a strategic buyer use a lower rate?",
+     "It may use its own cost of capital, adjusted for this business's risk."
+    ],
+    [
+     "What if no good peers exist?",
+     "Use a broader industry set and widen the range."
+    ],
+    [
+     "Is illiquidity better in the rate or as a discount?",
+     "Either, but not both."
+    ],
+    [
+     "How sensitive is value to the premium?",
+     "Very; each point can change value by about ten percent here."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "To price a **friend's small shop** with no share price, look at **similar public shops**.",
+  "But it's **smaller and harder to sell**, so ask for a **higher** return.",
+  "Higher return means a **lower** price today.",
+  "Explain why."
+ ],
+ "deeper": [
+  {
+   "title": "Sensitivity to premium",
+   "body": [
+    "Premium 2%: cost of equity 12.4%, WACC **11.0%**. Premium 4%: 14.4%, WACC **12.6%**.",
+    "Show this range."
+   ]
+  },
+  {
+   "title": "Alternative build-up",
+   "body": [
+    "Some analysts skip beta: safe 4% + market 6% + size 3% + industry 1% = **14%**.",
+    "It is simple but relies on judgment."
+   ]
+  },
+  {
+   "title": "Cost of debt check",
+   "body": [
+    "If lenders quote 9% for this borrower, use it; an investment-grade peer yield would be too low.",
+    "After tax, 9% × 75% = 6.75%."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "0.75*25",
+   18.75
+  ],
+  [
+   "0.9*1.1875",
+   1.069
+  ],
+  [
+   "4+1.069*6",
+   10.41
+  ],
+  [
+   "10.41+3",
+   13.41
+  ],
+  [
+   "7*0.75",
+   5.25
+  ],
+  [
+   "25/125*100",
+   20
+  ],
+  [
+   "0.8*13.41+0.2*5.25",
+   11.78
+  ],
+  [
+   "0.8*10.41+0.2*5.25",
+   9.378
+  ],
+  [
+   "20/(0.094-0.03)",
+   312.5
+  ],
+  [
+   "20/(0.118-0.03)",
+   227.27
+  ],
+  [
+   "(312.5-227.3)/312.5*100",
+   27.26
+  ],
+  [
+   "0.8*12.41+1.05",
+   10.98
+  ],
+  [
+   "0.8*14.41+1.05",
+   12.578
+  ],
+  [
+   "4+6+3+1",
+   14
+  ],
+  [
+   "9*0.75",
+   6.75
+  ]
+ ]
+}

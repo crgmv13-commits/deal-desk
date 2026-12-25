@@ -1,0 +1,963 @@
+{
+ "id": "ib-dcf-016",
+ "title": "Sensitivity tables",
+ "question": "Why do you build sensitivity tables in a DCF, and which inputs would you vary? A company has $100 million of next-year cash flow. Show values at discount rates of 9%, 10% and 11% and growth of 2% and 3%.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "How sure are you?",
+    "sub": "Sensitivity tables",
+    "tags": [
+     "Cash $100M",
+     "Rates 9-11%",
+     "Growth 2-3%"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "Why do you build sensitivity tables, and which inputs would you vary?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Let's use $100 million of cash, three discount rates and two growth rates.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "building",
+      "label": "Assumptions",
+      "sub": "Uncertain"
+     },
+     {
+      "arrow": "a1",
+      "label": "feed"
+     },
+     {
+      "node": "b",
+      "icon": "tower",
+      "label": "The model",
+      "sub": "Precise looking"
+     },
+     {
+      "arrow": "a2",
+      "label": "so show"
+     },
+     {
+      "node": "c",
+      "icon": "check",
+      "label": "A range",
+      "sub": "Honest about doubt"
+     }
+    ],
+    "heading": "A model is only as good as its inputs"
+   },
+   "steps": [
+    {
+     "say": "Every DCF rests on guesses about the future.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "The answer can look precise when it is not.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "A sensitivity table shows the range instead.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Table",
+   "scene": {
+    "type": "table",
+    "heading": "Value = $100M ÷ (rate − growth), $M",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Rate 9%",
+       "$1,429",
+       "$1,667"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Rate 10%",
+       "$1,250",
+       "$1,429"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Rate 11%",
+       "$1,111",
+       "$1,250"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "g = 2%",
+     "g = 3%"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is the grid."
+    },
+    {
+     "say": "At 9%, value is $1,429 or $1,667 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At 10%, $1,250 or $1,429.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "At 11%, $1,111 or $1,250.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Read",
+   "scene": {
+    "type": "points",
+    "heading": "Read the table",
+    "items": [
+     [
+      "r1",
+      "Spread",
+      "$1,111 to $1,667."
+     ],
+     [
+      "r2",
+      "Diagonal",
+      "Equal gaps give equal values."
+     ],
+     [
+      "r3",
+      "Center",
+      "The base case."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Read the spread first: from $1,111 to $1,667 million.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Cells with the same gap between rate and growth are equal.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "The center is your base case.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Inputs",
+   "scene": {
+    "type": "points",
+    "heading": "Which to vary",
+    "items": [
+     [
+      "r1",
+      "Discount rate",
+      "Big effect."
+     ],
+     [
+      "r2",
+      "Terminal growth or multiple",
+      "Big effect."
+     ],
+     [
+      "r3",
+      "Margins and sales growth",
+      "The business."
+     ],
+     [
+      "r4",
+      "Capex and working capital",
+      "Cash needs."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Vary the inputs that matter."
+    },
+    {
+     "say": "The discount rate and terminal assumption usually matter most.",
+     "show": [
+      "r1",
+      "r2"
+     ],
+     "focus": [
+      "r1",
+      "r2"
+     ]
+    },
+    {
+     "say": "Then margins and sales growth.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "And spending needs.",
+     "show": [
+      "r4"
+     ],
+     "focus": [
+      "r4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Scenario",
+   "scene": {
+    "type": "compare",
+    "heading": "Scenarios versus tables",
+    "cards": [
+     {
+      "id": "t",
+      "title": "Table",
+      "big": "One or two inputs",
+      "sub": "Holds others fixed"
+     },
+     {
+      "id": "s",
+      "title": "Scenario",
+      "big": "Many together",
+      "sub": "A coherent story"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Use both"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A table changes one or two inputs at a time.",
+     "show": [
+      "t",
+      "s"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "A scenario changes many together, like a recession.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "Use both.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Price",
+   "scene": {
+    "type": "table",
+    "heading": "Implied price per share",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Rate 9%",
+       "$24.57",
+       "$29.33"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Rate 10%",
+       "$21.00",
+       "$24.57"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "g = 2%",
+     "g = 3%"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Net debt $200M, 50M shares"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Boards think per share, so convert."
+    },
+    {
+     "say": "With $200 million of net debt and 50 million shares:",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "At 9%, about $24.57 to $29.33.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At 10%, $21 to $24.57.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Design",
+   "scene": {
+    "type": "points",
+    "heading": "Make it useful",
+    "items": [
+     [
+      "r1",
+      "Sensible steps",
+      "Small, realistic ranges."
+     ],
+     [
+      "r2",
+      "Label the axes",
+      "Clear units."
+     ],
+     [
+      "r3",
+      "Mark the base",
+      "Easy to find."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Design it so it can be read at a glance."
+    },
+    {
+     "say": "Use realistic steps.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Label the axes.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And mark the base case.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Break",
+   "scene": {
+    "type": "formula",
+    "heading": "Break-even growth",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "What growth justifies $1,500M at 10%?"
+     },
+     {
+      "id": "f2",
+      "text": "10% − g = $100M ÷ $1,500M"
+     },
+     {
+      "id": "f3",
+      "text": "g ≈ 3.3%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A powerful use is finding break-even points."
+    },
+    {
+     "say": "Suppose someone offers $1,500 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "At a 10% rate, what growth justifies that?",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "About 3.3%. Now debate whether that is believable.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Scenarios",
+   "scene": {
+    "type": "table",
+    "heading": "Three scenarios",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Strong",
+       "$1,800M",
+       "25%"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Base",
+       "$1,400M",
+       "50%"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Weak",
+       "$900M",
+       "25%"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Expected",
+       "$1,375M",
+       ""
+      ]
+     }
+    ],
+    "head": [
+     "Case",
+     "Value",
+     "Weight"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Scenarios group several changes into a story."
+    },
+    {
+     "say": "A strong case, a base case and a weak case.",
+     "show": [
+      "a",
+      "b",
+      "c"
+     ],
+     "focus": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "Weighted, the expected value is $1,375 million.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Ranges too wide",
+      "Meaningless."
+     ],
+     [
+      "m2",
+      "Only friendly inputs",
+      "Show downside."
+     ],
+     [
+      "m3",
+      "Ignoring links",
+      "Inputs move together."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, a range so wide it says nothing.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not show only comfortable cases.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, rate and growth may move together.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Why",
+      "Show uncertainty."
+     ],
+     [
+      "a2",
+      "Which",
+      "Rate, growth, margins."
+     ],
+     [
+      "a3",
+      "Read",
+      "Spread and base."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "To show how much the value depends on assumptions.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "I vary the discount rate, terminal growth and key business drivers.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Here the range is about $1.1 billion to $1.7 billion.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Sensitivity tables show how value changes with assumptions,** because a DCF is only as reliable as its inputs.",
+    "**Example range:** $1,111M to $1,667M as the rate moves from 11% to 9% and growth from 2% to 3%.",
+    "Vary the discount rate, terminal growth or exit multiple, and key operating drivers."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine planning a trip with no idea of the fuel price. You would not budget one exact figure; you would show what the trip costs at a low, medium and high price. A sensitivity table does the same for a valuation.",
+    "A good banker knows which assumption the answer depends on most, and says so before being asked.",
+    "A single number invites false confidence. Showing a grid tells the reader what you believe, how sensitive it is and which assumption to argue about.",
+    "Decisions often turn on whether an offer price sits inside the reasonable range, not on a single point.",
+    "Interviewers want to know which inputs matter and why."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Sensitivity analysis",
+     "Changing inputs to see the effect on output."
+    ],
+    [
+     "Data table",
+     "A spreadsheet tool that fills a grid of results."
+    ],
+    [
+     "Scenario",
+     "A coherent set of assumptions changed together."
+    ],
+    [
+     "Base case",
+     "The central set of assumptions."
+    ],
+    [
+     "Tornado chart",
+     "Bars ranking which inputs move value most."
+    ],
+    [
+     "Break-even",
+     "The input value at which a conclusion flips."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Identify the big drivers.**",
+    "2. **Choose sensible ranges.**",
+    "3. **Build one or two way tables.**",
+    "4. **Add scenarios** for coherent stories.",
+    "5. **Mark the base.**",
+    "6. **Explain the spread.**",
+    "7. **Find break-even points** such as the offer price."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Break-even: what growth justifies $1,500M at a 10% rate?",
+    "| | |",
+    "| $100 ÷ (10% − g) = $1,500 | |",
+    "| 10% − g | 6.67% |",
+    "| g | 3.33% |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Varying only unimportant inputs.**",
+    "- **Using ranges that are too small to matter.**",
+    "- **Ignoring correlation between inputs.**",
+    "- **Presenting a grid without saying what it means.**",
+    "- **Forgetting operating drivers.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Purpose, inputs, reading.",
+    "\"A DCF depends on uncertain inputs, so I show tables of value against discount rate and terminal growth, and often margins. Here it runs from about $1.1 to $1.7 billion. I'd also build scenarios and find break-even assumptions for any offer price.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you describe a tornado chart to a client?",
+     "Bars, one for each assumption, showing how far value moves when it changes, biggest at the top."
+    ],
+    [
+     "Would you show sensitivities for comps as well?",
+     "Yes, a range of multiples applied to the profit figure."
+    ],
+    [
+     "What is the risk in showing only the DCF midpoint?",
+     "The client may think the value is certain, and decisions may be made on a false precision."
+    ],
+    [
+     "How do correlated inputs change the picture?",
+     "A recession lowers growth and raises the discount rate together, so scenarios capture it better than a grid."
+    ],
+    [
+     "What do you do if the range is very wide?",
+     "Explain which assumption drives it and what evidence would narrow it."
+    ],
+    [
+     "How would you explain it in one line?",
+     "It shows how much the value changes when the key guesses change."
+    ],
+    [
+     "How many variables belong in one table?",
+     "Two at most, so it stays readable."
+    ],
+    [
+     "Why include the break-even?",
+     "It tells the client what must be true for an offer price to make sense."
+    ],
+    [
+     "Is a wider range better?",
+     "Only if it reflects real uncertainty."
+    ],
+    [
+     "Which input usually matters most?",
+     "Often the discount rate and terminal growth, through their difference."
+    ],
+    [
+     "What is a tornado chart?",
+     "A chart ranking inputs by how much each moves value."
+    ],
+    [
+     "How do you pick the range for WACC?",
+     "Around the estimate by a point or so, reflecting uncertainty in inputs."
+    ],
+    [
+     "Why scenarios?",
+     "Some inputs move together, such as sales growth and margins in a downturn."
+    ],
+    [
+     "How would you show a client their offer price?",
+     "Mark it on the grid or find the assumption set that justifies it."
+    ],
+    [
+     "Can you sensitize an exit multiple?",
+     "Yes, a grid of multiple and discount rate."
+    ],
+    [
+     "A board asks for one number. What do you say?",
+     "Give the base case and the range, with the assumption that drives it."
+    ],
+    [
+     "How do you check a data table works?",
+     "Verify the center cell equals the model's main output."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You guess your lemonade stand will earn **$100** next year.",
+  "What if it's **$80**? Or **$120**?",
+  "Write the worth for **each guess** in a little grid.",
+  "Now your friend sees how sure you are."
+ ],
+ "deeper": [
+  {
+   "title": "Two-way reading",
+   "body": [
+    "Rate 10% and growth 3% gives $1,429M, the same as 9% and 2%.",
+    "What matters is the 7% difference between them."
+   ]
+  },
+  {
+   "title": "Scenario weighting",
+   "body": [
+    "Scenarios of $1,800M (25%), $1,400M (50%), $900M (25%) give an expected value of **$1,375M**.",
+    "Say the weights are judgments."
+   ]
+  },
+  {
+   "title": "Break-even margin",
+   "body": [
+    "If value needs to be $1,500M at a 10% rate and 2% growth, cash must be $1,500 × 8% = **$120M**, 20% above $100M.",
+    "That shows the offer price implies a specific operating improvement."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100/0.07",
+   1428.57
+  ],
+  [
+   "100/0.06",
+   1666.67
+  ],
+  [
+   "100/0.08",
+   1250
+  ],
+  [
+   "100/0.07",
+   1428.57
+  ],
+  [
+   "100/0.09",
+   1111.11
+  ],
+  [
+   "100/0.08",
+   1250
+  ],
+  [
+   "(1428.57-200)/50",
+   24.57
+  ],
+  [
+   "(1666.67-200)/50",
+   29.33
+  ],
+  [
+   "(1250-200)/50",
+   21
+  ],
+  [
+   "1500*0.08",
+   120
+  ],
+  [
+   "10-100/1500*100",
+   3.333
+  ],
+  [
+   "0.25*1800+0.5*1400+0.25*900",
+   1375
+  ]
+ ]
+}

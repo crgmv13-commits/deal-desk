@@ -1,0 +1,848 @@
+{
+ "id": "ib-dcf-018",
+ "title": "Target versus current capital structure",
+ "question": "Should WACC use a company's current or target capital structure? A company has 10% debt now, but its industry averages 40%. The cost of equity is 11% at 10% debt and 13% at 40%, and debt costs 6% before tax at 25% tax.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Now or later?",
+    "sub": "Which mix of debt and equity?",
+    "tags": [
+     "Now 10% debt",
+     "Peers 40%",
+     "Tax 25%"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Should WACC use the current or the target capital structure?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "The company has 10% debt now, while its peers average 40%.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "compare",
+    "heading": "Two choices",
+    "cards": [
+     {
+      "id": "c",
+      "title": "Current",
+      "big": "10% debt",
+      "sub": "What exists today"
+     },
+     {
+      "id": "t",
+      "title": "Target",
+      "big": "40% debt",
+      "sub": "Where it is heading"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "WACC looks forward"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Current means today's mix.",
+     "show": [
+      "c",
+      "t"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Target means the mix expected over time.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "WACC applies to future cash, so the forward view usually fits.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Current",
+   "scene": {
+    "type": "formula",
+    "heading": "At 10% debt",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Equity: 90% × 11% = 9.9%"
+     },
+     {
+      "id": "f2",
+      "text": "Debt: 10% × 4.5% = 0.45%"
+     },
+     {
+      "id": "f3",
+      "text": "WACC = 10.35%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "At today's mix, equity costs 11%.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Debt after tax is 4.5%.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "WACC is 10.35%.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Target",
+   "scene": {
+    "type": "formula",
+    "heading": "At 40% debt",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Equity: 60% × 13% = 7.8%"
+     },
+     {
+      "id": "f2",
+      "text": "Debt: 40% × 4.5% = 1.8%"
+     },
+     {
+      "id": "f3",
+      "text": "WACC = 9.6%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "At the target, the cost of equity rises to 13%, since debt adds risk.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Debt's part is 1.8%.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "WACC is 9.6%.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "formula",
+    "heading": "Effect on value",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Cash $100M, growth 3%"
+     },
+     {
+      "id": "f2",
+      "text": "At 10.35%: $1,361M"
+     },
+     {
+      "id": "f3",
+      "text": "At 9.6%: $1,515M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "That matters.",
+     "show": [
+      "f1"
+     ]
+    },
+    {
+     "say": "With $100 million of cash and 3% growth, value is $1,361 million at 10.35%.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "At 9.6% it is $1,515 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Judge",
+   "scene": {
+    "type": "points",
+    "heading": "When is a target right?",
+    "items": [
+     [
+      "r1",
+      "Stable company",
+      "Likely to move to the norm."
+     ],
+     [
+      "r2",
+      "A change of control",
+      "Buyer sets the mix."
+     ],
+     [
+      "r3",
+      "No plan",
+      "Current may be better."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Use a target when there is good reason to believe it."
+    },
+    {
+     "say": "A mature company drifting to industry norms.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "A buyer who will refinance.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "If there is no plan or ability to change, the current mix may be truer.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Consistency",
+   "scene": {
+    "type": "points",
+    "heading": "Stay consistent",
+    "items": [
+     [
+      "r1",
+      "Beta",
+      "Relever at the same mix."
+     ],
+     [
+      "r2",
+      "Cost of debt",
+      "Rating at that debt level."
+     ],
+     [
+      "r3",
+      "Cash flow",
+      "Operations unaffected."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Use the same mix everywhere."
+    },
+    {
+     "say": "Relever beta at that mix.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Use the borrowing cost for that level of debt.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Unlevered cash flow stays the same.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Change",
+   "scene": {
+    "type": "table",
+    "heading": "Leverage in transition",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "1",
+       "10%"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "3",
+       "25%"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "5",
+       "40%"
+      ]
+     }
+    ],
+    "head": [
+     "Year",
+     "Debt share"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Or use adjusted present value"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "If leverage changes over time, a single rate is a simplification."
+    },
+    {
+     "say": "The share might go from 10% to 25% to 40%.",
+     "show": [
+      "a",
+      "b",
+      "c"
+     ],
+     "focus": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "Analysts may use adjusted present value instead.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Curve",
+   "scene": {
+    "type": "table",
+    "heading": "WACC at different mixes (example)",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "10%",
+       "10.35%"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "25%",
+       "10.13%"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "40%",
+       "9.60%"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "60%",
+       "10.00%"
+      ]
+     }
+    ],
+    "head": [
+     "Debt",
+     "WACC"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why not borrow even more?"
+    },
+    {
+     "say": "In this example, WACC falls from 10.35% to 10.13% and then 9.60%.",
+     "show": [
+      "a",
+      "b",
+      "c"
+     ],
+     "focus": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "At 60% debt it rises again to 10%.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Too much debt raises both costs."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Peer target without reason",
+      "Justify it."
+     ],
+     [
+      "m2",
+      "Changing weights only",
+      "Change costs too."
+     ],
+     [
+      "m3",
+      "Mixing book and market",
+      "Use market."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not assume the company will match peers without a reason.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, when the mix changes, the costs change too.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, use market values or a market-based target.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Choice",
+      "Usually target."
+     ],
+     [
+      "a2",
+      "Numbers",
+      "10.35% vs 9.6%."
+     ],
+     [
+      "a3",
+      "Caveat",
+      "Only if realistic."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I usually use a target structure, because WACC applies to the future.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here it moves WACC from 10.35% to 9.6%.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Only if the target is realistic.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Usually use a target structure,** since WACC applies to future cash flows. Current: 90% × 11% + 10% × 4.5% = **10.35%**. Target: 60% × 13% + 40% × 4.5% = **9.6%**.",
+    "Use the current mix if the company is unlikely or unable to change."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of a couple deciding what mortgage to use for the next twenty years. What they owe today matters less than how they plan to finance the home. Companies are similar: the discount rate should reflect the financing they will actually use.",
+    "But assuming a big change with no plan is wishful. Say why the target is believable.",
+    "This is also where interviewers check that you change the costs, not only the weights.",
+    "The value of a company depends on the financing its owners will actually use over time, not just on a snapshot.",
+    "But assuming a sharp change in structure is a strong claim. If the peer average is far from the company's habits, ask what would drive the change.",
+    "Good answers connect the weights, the beta and the borrowing cost."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Capital structure",
+     "Mix of debt and equity."
+    ],
+    [
+     "Target structure",
+     "The mix expected over time."
+    ],
+    [
+     "Market-value weights",
+     "Based on today's prices."
+    ],
+    [
+     "Optimal structure",
+     "The mix that minimizes WACC, in theory."
+    ],
+    [
+     "APV",
+     "Adjusted present value: value without debt plus the value of tax savings."
+    ],
+    [
+     "Leverage ratio",
+     "A measure such as debt to EBITDA."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Find the current market mix.**",
+    "2. **Look at peers and the company's plan.**",
+    "3. **Choose a target** with a reason.",
+    "4. **Relever beta** at it.",
+    "5. **Estimate cost of debt** at it.",
+    "6. **Compute WACC.**",
+    "7. **Test sensitivity.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "WACC across debt levels, using example costs.",
+    "| Debt | Cost of equity | After-tax debt | WACC |",
+    "| 10% | 11% | 4.5% | 10.35% |",
+    "| 25% | 12% | 4.5% | 10.13% |",
+    "| 40% | 13% | 4.5% | 9.60% |",
+    "| 60% | 16% | 6.0% | 10.00% |",
+    "The lowest point here is around 40%."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using book debt and equity.**",
+    "- **Keeping the cost of equity fixed when adding debt.**",
+    "- **Assuming the industry average is optimal.**",
+    "- **Ignoring the company's own policy.**",
+    "- **Forgetting preferred or leases.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Target, reason, consistency.",
+    "\"Generally a target structure, because we're discounting future cash flows, but only one the company can plausibly reach. I'd relever beta and set the cost of debt at that level. Here WACC goes from 10.35% to 9.6% at the target.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How often should the target be reviewed?",
+     "Whenever the company's plan, industry or borrowing conditions change."
+    ],
+    [
+     "What would make you keep the current mix?",
+     "A company with a stated policy of little debt, or one that cannot borrow more."
+    ],
+    [
+     "Why should the cost of debt change with the mix?",
+     "More debt means lenders face more risk of not being repaid."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Use the mix the company will actually have over time, and change the costs to match."
+    ],
+    [
+     "What if the peers have very different debt levels?",
+     "Look at how stable each peer's cash flows are and pick what suits this company."
+    ],
+    [
+     "What is a reasonable check?",
+     "Compare the implied debt to EBITDA with lenders' typical limits."
+    ],
+    [
+     "Why does cost of equity rise with debt?",
+     "Lenders are paid first, so what remains to owners swings more."
+    ],
+    [
+     "Is peer average the best target?",
+     "A useful guide, but the company's cash flow stability and plans matter."
+    ],
+    [
+     "Why not set 100% debt, the cheapest?",
+     "Cost of debt and equity would soar and distress risk would make it impossible."
+    ],
+    [
+     "How would a buyer's plan change the choice?",
+     "The buyer's intended financing should drive the value to them."
+    ],
+    [
+     "What if the company will delever after a deal?",
+     "Model the path or use adjusted present value."
+    ],
+    [
+     "Which should a minority investor use?",
+     "The structure the company is likely to keep, since they cannot change it."
+    ],
+    [
+     "Does the choice change enterprise value a lot?",
+     "It can; here by about 11%."
+    ],
+    [
+     "How is the current mix measured?",
+     "Market value of debt and equity today."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A family usually borrows **10%** to run their stall, but neighbors borrow **40%**.",
+  "Which counts? The one they'll **really use** later.",
+  "Borrow more and owners worry more, so they want **more** return.",
+  "Use the same mix everywhere."
+ ],
+ "deeper": [
+  {
+   "title": "APV",
+   "body": [
+    "Unlevered value of $1,300M plus debt tax savings worth $100M gives **$1,400M**.",
+    "Useful when debt changes year to year."
+   ]
+  },
+  {
+   "title": "Why the curve bends",
+   "body": [
+    "Past a point, extra debt raises both costs faster than it shifts weight to cheaper debt.",
+    "At 60% above, WACC rose back to 10%."
+   ]
+  },
+  {
+   "title": "Value gap",
+   "body": [
+    "$1,515M versus $1,361M is an **11%** difference from the debt assumption alone.",
+    "Show it to the client."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "0.9*11",
+   9.9
+  ],
+  [
+   "0.1*4.5",
+   0.45
+  ],
+  [
+   "9.9+0.45",
+   10.35
+  ],
+  [
+   "0.6*13",
+   7.8
+  ],
+  [
+   "0.4*4.5",
+   1.8
+  ],
+  [
+   "7.8+1.8",
+   9.6
+  ],
+  [
+   "100/(0.1035-0.03)",
+   1360.54
+  ],
+  [
+   "100/(0.096-0.03)",
+   1515.15
+  ],
+  [
+   "0.75*12+0.25*4.5",
+   10.125
+  ],
+  [
+   "0.4*16+0.6*6",
+   10
+  ],
+  [
+   "1300+100",
+   1400
+  ],
+  [
+   "(1515-1361)/1361*100",
+   11.32
+  ]
+ ]
+}

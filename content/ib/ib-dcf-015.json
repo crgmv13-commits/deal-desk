@@ -1,0 +1,892 @@
+{
+ "id": "ib-dcf-015",
+ "title": "A levered free cash flow DCF",
+ "question": "Can you value equity directly with levered free cash flow? Unlevered free cash flow is $100 million a year forever, debt is $250 million at 8%, tax is 25% and the cost of equity is 12%. No debt is repaid. What is the equity value, and why is it rarely used?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Straight to equity",
+    "sub": "Levered free cash flow",
+    "tags": [
+     "UFCF $100M",
+     "Debt $250M at 8%",
+     "Cost of equity 12%"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Can you value equity directly with levered free cash flow?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Unlevered cash is $100 million a year forever, with $250 million of debt at 8%.",
+     "show": [
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "The cost of equity is 12%.",
+     "show": [
+      "tag3"
+     ],
+     "focus": [
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "money",
+      "label": "Unlevered cash $100M",
+      "sub": "For everyone"
+     },
+     {
+      "arrow": "a1",
+      "label": "minus"
+     },
+     {
+      "node": "b",
+      "icon": "building",
+      "label": "Lenders' payments",
+      "sub": "Interest and repayment"
+     },
+     {
+      "arrow": "a2",
+      "label": "leaves"
+     },
+     {
+      "node": "c",
+      "icon": "person",
+      "label": "Levered cash",
+      "sub": "For shareholders"
+     }
+    ],
+    "heading": "What is left for owners"
+   },
+   "steps": [
+    {
+     "say": "Start with cash for all providers.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Pay the lenders: interest after tax, and any required repayment.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "What is left belongs to shareholders.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Flow",
+   "scene": {
+    "type": "formula",
+    "heading": "The calculation",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Interest = $250M × 8% = $20M"
+     },
+     {
+      "id": "f2",
+      "text": "After tax: $15M"
+     },
+     {
+      "id": "f3",
+      "text": "Levered cash = $100M − $15M = $85M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Interest is $20 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "After 25% tax, it costs $15 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Levered cash flow is $85 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "formula",
+    "heading": "Discount at cost of equity",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Equity = $85M ÷ 12%"
+     },
+     {
+      "id": "f2",
+      "text": "≈ $708M",
+      "big": true
+     },
+     {
+      "id": "f3",
+      "text": "No net debt to subtract",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Discount at the cost of equity, not WACC."
+    },
+    {
+     "say": "$85 million over 12% is about $708 million.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "Do not subtract debt again. It is already taken into account.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Check",
+   "scene": {
+    "type": "table",
+    "heading": "Consistency check",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Equity",
+       "$708M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Debt",
+       "$250M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Total value",
+       "$958M"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Implied WACC",
+       "10.4%"
+      ]
+     }
+    ],
+    "head": [
+     "Item",
+     "Value"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Check against the other route."
+    },
+    {
+     "say": "Equity plus debt is about $958 million.",
+     "show": [
+      "a",
+      "b",
+      "c"
+     ],
+     "focus": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "The matching WACC is about 10.4%, and $100 million over 10.4% gives $958.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Rare",
+   "scene": {
+    "type": "points",
+    "heading": "Why it is rarely used",
+    "items": [
+     [
+      "r1",
+      "Debt forecast",
+      "Every payment and borrowing."
+     ],
+     [
+      "r2",
+      "Changing leverage",
+      "Cost of equity changes too."
+     ],
+     [
+      "r3",
+      "Volatile",
+      "A big repayment swings the value."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "It is used less often for companies, for three reasons."
+    },
+    {
+     "say": "You must forecast every borrowing and repayment.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "As debt changes, the cost of equity should change too.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And a large repayment year can swing the cash flow.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Repay",
+   "scene": {
+    "type": "table",
+    "heading": "With repayment",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Unlevered",
+       "$100M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "− After-tax interest",
+       "−$15M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "− Debt repayment",
+       "−$40M"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Levered",
+       "$45M"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Suppose $40 million of debt must be repaid this year.",
+     "show": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "Levered cash drops to $45 million.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "The business is the same. Only the timing of payments changed."
+    }
+   ]
+  },
+  {
+   "chapter": "Used",
+   "scene": {
+    "type": "points",
+    "heading": "Where it fits",
+    "items": [
+     [
+      "r1",
+      "Banks and insurers",
+      "Debt is the business."
+     ],
+     [
+      "r2",
+      "Buyouts",
+      "Debt paydown matters."
+     ],
+     [
+      "r3",
+      "Stable debt",
+      "Easy to predict."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "It does have its places."
+    },
+    {
+     "say": "Banks and insurers, where borrowing is the business.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Buyouts, where debt paydown drives returns.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And firms whose debt is stable and predictable.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Which",
+   "scene": {
+    "type": "compare",
+    "heading": "Two roads to one value",
+    "cards": [
+     {
+      "id": "u",
+      "title": "Unlevered + WACC",
+      "big": "Enterprise",
+      "sub": "Then subtract debt"
+     },
+     {
+      "id": "l",
+      "title": "Levered + cost of equity",
+      "big": "Equity",
+      "sub": "Directly"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Consistent inputs give the same answer"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Both roads should agree if the inputs agree.",
+     "show": [
+      "u",
+      "l"
+     ]
+    },
+    {
+     "say": "One gives enterprise value, the other equity.",
+     "show": [
+      "u",
+      "l"
+     ],
+     "focus": [
+      "u",
+      "l"
+     ]
+    },
+    {
+     "say": "In practice they differ when assumptions are not consistent.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Growth",
+   "scene": {
+    "type": "formula",
+    "heading": "With 2% growth",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Equity = $85M × 1.02 ÷ (12% − 2%)"
+     },
+     {
+      "id": "f2",
+      "text": "≈ $867M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "And with growth of 2% a year?"
+    },
+    {
+     "say": "Next year's levered cash is $85 million times 1.02.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Divide by 12% minus 2%, giving about $867 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Discounting at WACC",
+      "Use cost of equity."
+     ],
+     [
+      "m2",
+      "Subtracting debt again",
+      "Already counted."
+     ],
+     [
+      "m3",
+      "Ignoring new borrowing",
+      "It adds cash."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, discount levered cash at the cost of equity.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not subtract debt a second time.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, include new borrowing as well as repayments.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Method",
+      "Cash to equity, cost of equity."
+     ],
+     [
+      "a2",
+      "Answer",
+      "About $708M."
+     ],
+     [
+      "a3",
+      "Why rare",
+      "Debt forecasting."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I compute cash after lenders and discount at the cost of equity.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here equity is about $708 million.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "It is rarer because it needs a full debt forecast.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Levered free cash flow** = $100M − $15M after-tax interest = $85M. **Equity** = $85M ÷ 12% = **$708M**, with no further debt subtraction.",
+    "It is used less often because it requires forecasting debt payments and a cost of equity that changes with leverage."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of a rental property. You can value the whole building from its rents and then subtract the mortgage, or you can value only what the owner receives after mortgage payments. Done consistently, both give the same answer for the owner.",
+    "The difficulty with the second route is that the owner's cash depends on every future loan decision, which is hard to guess.",
+    "Interviewers often ask this to check that you know which discount rate goes with which cash flow.",
+    "There are two consistent ways to value a company: value the whole business and subtract lenders' claims, or value only the owners' cash. Theory says they match when the assumptions match.",
+    "The unlevered route is usually cleaner, because operations and financing are treated separately.",
+    "Interviewers test that you match the cash flow with the discount rate."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Levered free cash flow",
+     "Cash available to shareholders after debt payments."
+    ],
+    [
+     "Unlevered free cash flow",
+     "Cash before debt payments."
+    ],
+    [
+     "Cost of equity",
+     "Return shareholders require."
+    ],
+    [
+     "Mandatory amortization",
+     "Required repayments of principal."
+    ],
+    [
+     "Net borrowing",
+     "New debt less repayments."
+    ],
+    [
+     "Enterprise value",
+     "Value of the whole business."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Start with unlevered free cash flow.**",
+    "2. **Subtract after-tax interest.**",
+    "3. **Subtract required repayments, add new borrowing.**",
+    "4. **Discount at the cost of equity.**",
+    "5. **Add non-operating assets** not already counted, such as excess cash.",
+    "6. **Don't subtract debt.**",
+    "7. **Cross-check** with the unlevered result."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "WACC check for the example.",
+    "| | Value |",
+    "| Equity weight | $708 ÷ $958 = 73.9% |",
+    "| Debt weight | 26.1% |",
+    "| WACC | 73.9% × 12% + 26.1% × 6% = 10.4% |",
+    "| $100M ÷ 10.4% | $958M |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using pre-tax interest.**",
+    "- **Forgetting required repayments.**",
+    "- **Keeping the cost of equity constant while leverage swings widely.**",
+    "- **Double counting cash.**",
+    "- **Comparing with a WACC result built on different debt assumptions.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Build, rate, result, limits.",
+    "\"Levered cash is unlevered cash less after-tax interest and required repayments plus new borrowing. Discounted at the cost of equity it gives equity directly. Here $85 million over 12% is about $708 million. I usually prefer the unlevered approach because debt is hard to forecast.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What happens to equity value if debt is repaid early at fair value?",
+     "Little changes: cash goes to lenders, and the owners' future payments fall by the same present value."
+    ],
+    [
+     "Why do banks often use dividends instead?",
+     "Because regulators limit how much cash can leave, dividends are the clearest measure of what owners receive."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Value the owners' cash after lenders are paid, using the return owners require."
+    ],
+    [
+     "What if interest rates on the debt are floating?",
+     "Forecast the interest from the expected rate, which adds another source of uncertainty."
+    ],
+    [
+     "When would the levered route be simpler?",
+     "When the debt is fixed, long dated and not changing."
+    ],
+    [
+     "Why does repaying debt lower levered cash but not equity value much?",
+     "It shifts value between lenders and owners; if repayment is at fair terms, it doesn't create or destroy value, but the model must treat it consistently."
+    ],
+    [
+     "What happens if the company borrows $40M?",
+     "Levered cash rises by $40M that year, at the cost of more debt and interest later."
+    ],
+    [
+     "Which discount rate would a buyout fund use?",
+     "Its required return on equity, often quoted as a high hurdle."
+    ],
+    [
+     "Does levered cash flow include dividends?",
+     "No. Dividends are paid out of it."
+    ],
+    [
+     "How does leverage change the cost of equity?",
+     "It rises with debt, through a higher levered beta."
+    ],
+    [
+     "For a bank, what is the cash flow?",
+     "Often dividends or excess capital that could be paid out."
+    ],
+    [
+     "Why might the two methods disagree?",
+     "Inconsistent debt, tax or cost of capital assumptions."
+    ],
+    [
+     "With interest only and no repayment, is this like a perpetuity?",
+     "Yes, with a constant cash flow, the perpetuity formula applies."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Your **stand** makes $100 a month.",
+  "You first pay your **lender $15**.",
+  "What's left, $85, is **yours**.",
+  "If you value only your part, don't subtract the loan again."
+ ],
+ "deeper": [
+  {
+   "title": "Growth",
+   "body": [
+    "With 2% growth, equity = $85M × 1.02 ÷ (12% − 2%) = **$867M**.",
+    "Debt might grow too, adding new borrowing to the cash flow."
+   ]
+  },
+  {
+   "title": "Debt held at a ratio",
+   "body": [
+    "If debt is kept at a fixed share, it rises with value, so net borrowing is positive each year and raises levered cash.",
+    "That is why a simple constant-debt model can understate equity for a growing firm."
+   ]
+  },
+  {
+   "title": "Buyout view",
+   "body": [
+    "In a buyout, levered cash is used to repay debt. Equity value at exit is the sale price less remaining debt.",
+    "That is a different, but related, way to value the owners' claim."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "250*0.08",
+   20
+  ],
+  [
+   "20*0.75",
+   15
+  ],
+  [
+   "100-15",
+   85
+  ],
+  [
+   "85/0.12",
+   708.33
+  ],
+  [
+   "708.33+250",
+   958.33
+  ],
+  [
+   "708.33/958.33*100",
+   73.91
+  ],
+  [
+   "0.739*12+0.261*6",
+   10.434
+  ],
+  [
+   "100/0.10435",
+   958.31
+  ],
+  [
+   "100-15-40",
+   45
+  ],
+  [
+   "85*1.02/0.1",
+   867
+  ]
+ ]
+}

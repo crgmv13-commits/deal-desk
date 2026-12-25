@@ -1,0 +1,938 @@
+{
+ "id": "ib-dcf-014",
+ "title": "Working capital in a DCF",
+ "question": "How do working capital needs affect a DCF? A company grows sales from $1,000 million to $1,100 million, and working capital is 15% of sales. What happens to free cash flow, and what if working capital rises to 20% of sales?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Cash tied up",
+    "sub": "Working capital and value",
+    "tags": [
+     "Sales $1,000 → $1,100",
+     "Working capital 15%"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "How do working capital needs affect a DCF?",
+     "show": [
+      "kicker",
+      "heading"
+     ],
+     "focus": [
+      "kicker",
+      "heading"
+     ]
+    },
+    {
+     "say": "Sales grow from $1,000 million to $1,100 million, and working capital is 15% of sales.",
+     "show": [
+      "sub",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "sub",
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "And what if it rose to 20%?"
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "building",
+      "label": "More sales",
+      "sub": "Need more stock and credit"
+     },
+     {
+      "arrow": "a1",
+      "label": "so"
+     },
+     {
+      "node": "b",
+      "icon": "server",
+      "label": "Cash tied up",
+      "sub": "Receivables and inventory"
+     },
+     {
+      "arrow": "a2",
+      "label": "less"
+     },
+     {
+      "node": "c",
+      "icon": "money",
+      "label": "Less free cash flow",
+      "sub": "Even if profit rises"
+     }
+    ],
+    "heading": "Growth ties up money"
+   },
+   "steps": [
+    {
+     "say": "To sell more, a company usually needs more inventory and lets more customers pay later.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "That money is locked inside the business.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "So free cash flow falls, even when profit rises.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Base",
+   "scene": {
+    "type": "formula",
+    "heading": "At 15%",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Working capital today: 15% × $1,000 = $150M"
+     },
+     {
+      "id": "f2",
+      "text": "Next year: 15% × $1,100 = $165M"
+     },
+     {
+      "id": "f3",
+      "text": "Cash absorbed: $15M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Today working capital is $150 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Next year it needs to be $165 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "The extra $15 million is subtracted from free cash flow.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Higher",
+   "scene": {
+    "type": "formula",
+    "heading": "At 20%",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "20% × $1,000 = $200M"
+     },
+     {
+      "id": "f2",
+      "text": "20% × $1,100 = $220M"
+     },
+     {
+      "id": "f3",
+      "text": "Cash absorbed: $20M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "At 20%, working capital goes from $200 to $220 million.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "The cash absorbed is now $20 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Shift",
+   "scene": {
+    "type": "compare",
+    "heading": "A one-time jump too",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Level stays 15%",
+      "big": "−$15M",
+      "sub": "Just growth"
+     },
+     {
+      "id": "b",
+      "title": "15% to 20%",
+      "big": "−$70M",
+      "sub": "Growth plus shift"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "The change in ratio matters most"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "But what if the ratio itself rises from 15% to 20% during the year?",
+     "show": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "Working capital goes from $150 to $220 million.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "That absorbs $70 million, far more than the $15 million from growth alone.",
+     "show": [
+      "a",
+      "b",
+      "n"
+     ],
+     "focus": [
+      "a",
+      "b",
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "formula",
+    "heading": "Effect on value",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Extra $5M a year at 20% versus 15%"
+     },
+     {
+      "id": "f2",
+      "text": "Growing 10%: the drag grows with sales"
+     },
+     {
+      "id": "f3",
+      "text": "Forever at 10% rate, no growth: −$50M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A higher ratio keeps costing money as sales grow.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "A lasting $5 million yearly drag at a 10% rate is worth about $50 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Negative",
+   "scene": {
+    "type": "points",
+    "heading": "Negative working capital helps",
+    "items": [
+     [
+      "r1",
+      "Customers pay early",
+      "Cash flows in with growth."
+     ],
+     [
+      "r2",
+      "Suppliers wait",
+      "Free funding."
+     ],
+     [
+      "r3",
+      "Unwinds if sales fall",
+      "The cash flows back out."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Some businesses have negative working capital."
+    },
+    {
+     "say": "Customers pay first,",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "and suppliers are paid later, so growth brings in cash.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "But if sales shrink, it runs in reverse.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Days",
+   "scene": {
+    "type": "table",
+    "heading": "Forecasting with days",
+    "rows": [
+     {
+      "id": "r",
+      "cells": [
+       "Receivables",
+       "45",
+       "$136M"
+      ]
+     },
+     {
+      "id": "i",
+      "cells": [
+       "Inventory (on sales)",
+       "30",
+       "$90M"
+      ]
+     },
+     {
+      "id": "p",
+      "cells": [
+       "Payables (on sales)",
+       "21",
+       "$63M"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Working capital",
+       "",
+       "$163M"
+      ]
+     }
+    ],
+    "head": [
+     "Item",
+     "Days",
+     "At $1,100 sales"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Analysts often forecast each item in days."
+    },
+    {
+     "say": "45 days of receivables on $1,100 million of sales is about $136 million.",
+     "show": [
+      "r"
+     ],
+     "focus": [
+      "r"
+     ]
+    },
+    {
+     "say": "30 days of inventory is $90 million.",
+     "show": [
+      "i"
+     ],
+     "focus": [
+      "i"
+     ]
+    },
+    {
+     "say": "21 days of payables is $63 million, leaving about $163 million.",
+     "show": [
+      "p",
+      "t"
+     ],
+     "focus": [
+      "p",
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Terminal",
+   "scene": {
+    "type": "points",
+    "heading": "In the terminal year",
+    "items": [
+     [
+      "r1",
+      "Grow with sales",
+      "Keep investing."
+     ],
+     [
+      "r2",
+      "Don't freeze it",
+      "Zero change overstates value."
+     ],
+     [
+      "r3",
+      "Use a normal ratio",
+      "No one-off squeeze."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Do not forget the terminal value."
+    },
+    {
+     "say": "Working capital must keep growing with sales.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Setting the change to zero overstates value.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And use a typical ratio, not a temporary squeeze.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Reverse",
+   "scene": {
+    "type": "compare",
+    "heading": "When sales fall",
+    "cards": [
+     {
+      "id": "u",
+      "title": "Sales grow 10%",
+      "big": "−$15M",
+      "sub": "Cash absorbed"
+     },
+     {
+      "id": "d",
+      "title": "Sales fall 10%",
+      "big": "+$15M",
+      "sub": "Cash released"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Only while the ratio holds"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A last twist. What if sales fall by 10% instead?",
+     "show": [
+      "u",
+      "d"
+     ]
+    },
+    {
+     "say": "Growth of 10% absorbed $15 million.",
+     "show": [
+      "u"
+     ],
+     "focus": [
+      "u"
+     ]
+    },
+    {
+     "say": "A fall of 10% releases $15 million.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "That only holds if customers keep paying on time.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Using the level, not the change",
+      "Cash flow uses change."
+     ],
+     [
+      "m2",
+      "Ignoring a ratio shift",
+      "Much bigger effect."
+     ],
+     [
+      "m3",
+      "Stopping in the terminal year",
+      "Keep funding it."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, subtract the change, not the whole balance.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, a change in the ratio has a large effect.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, keep funding working capital in the terminal year.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Rule",
+      "Subtract the increase."
+     ],
+     [
+      "a2",
+      "Numbers",
+      "$15M at 15%; $20M at 20%."
+     ],
+     [
+      "a3",
+      "Shift",
+      "A ratio change costs more."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Increases in working capital reduce free cash flow.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here growth absorbs $15 million at 15%, or $20 million at 20%.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "A ratio shift can absorb much more.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Increases in working capital are subtracted** from free cash flow. At 15%, growth absorbs **$15M**; at 20%, **$20M**. A shift in the ratio from 15% to 20% during the year absorbs **$70M**.",
+    "Higher working capital needs lower free cash flow and value."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Picture a bakery that wins a supermarket contract. It must buy more flour and wait months to be paid. Sales rise, but the bank account drains. A DCF that ignores this would praise the contract far too early.",
+    "Working capital is a frequent source of errors in real models, which is why interviewers probe the difference between the level and the change.",
+    "The terminal value deserves the same care as the forecast years, because a small yearly cost, kept up forever, adds up to a large amount.",
+    "A DCF values cash, and growth usually needs money parked in receivables and inventory before customers pay. Ignoring it makes a fast grower look better than it is.",
+    "The right level depends on the business model. Some firms collect in advance and gain cash as they grow.",
+    "Interviewers want you to separate the level from the change, and to keep funding it in the terminal value."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Working capital",
+     "Operating current assets less operating current liabilities."
+    ],
+    [
+     "Days sales outstanding",
+     "Average days to collect from customers."
+    ],
+    [
+     "Days inventory",
+     "Average days goods are held."
+    ],
+    [
+     "Days payable",
+     "Average days to pay suppliers."
+    ],
+    [
+     "Cash conversion cycle",
+     "Days inventory + receivable days − payable days."
+    ],
+    [
+     "Free cash flow",
+     "Cash after operations and reinvestment."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Forecast each item** as days or a share of sales or costs.",
+    "2. **Sum** operating assets and liabilities.",
+    "3. **Compute the change** each year.",
+    "4. **Subtract increases; add decreases.**",
+    "5. **Check history** for sensible ratios.",
+    "6. **Keep it in the terminal year.**",
+    "7. **Run a sensitivity** on the ratio."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Five years of sales growth at 10%, working capital 15%.",
+    "| Year | Sales | Working capital | Change |",
+    "| 0 | $1,000 | $150 | |",
+    "| 1 | $1,100 | $165 | $15 |",
+    "| 2 | $1,210 | $181.5 | $16.5 |",
+    "| 3 | $1,331 | $199.65 | $18.15 |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Subtracting the total balance each year.**",
+    "- **Using sales days for costs of inventory without noting it.**",
+    "- **Ignoring seasonality.**",
+    "- **Assuming improvement without a reason.**",
+    "- **Freezing it in the terminal year.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Rule, numbers, caveat.",
+    "\"Free cash flow subtracts increases in working capital. At 15% of sales, growing $100 million ties up $15 million. If the ratio rose to 20% it would be a bigger one-off hit of about $70 million. I keep funding it in the terminal value.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Why do interviewers like this topic?",
+     "It links the balance sheet, the cash flow statement and value in one move."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Growth usually needs cash parked in stock and unpaid bills, and a DCF must subtract it."
+    ],
+    [
+     "What would you look at first in a company's working capital?",
+     "The trend in each item in days over several years, and how it compares with peers."
+    ],
+    [
+     "Does a change in payment terms count?",
+     "Yes. It moves cash once, and should be modeled in the year it happens."
+    ],
+    [
+     "How can a company free up cash from working capital?",
+     "Collect faster, hold less stock and negotiate longer payment terms, within reason."
+    ],
+    [
+     "Is a one-time improvement repeatable?",
+     "No. Once the ratio is lower, the next cut must be further, so don't assume it every year."
+    ],
+    [
+     "What happens in a downturn?",
+     "Sales fall, working capital may release cash at first, though customers may pay later."
+    ],
+    [
+     "How does negative working capital affect a DCF?",
+     "Growth adds cash, raising free cash flow."
+    ],
+    [
+     "Should cash be in working capital?",
+     "No. Cash is handled separately in the bridge."
+    ],
+    [
+     "Which is more sensitive: margin or working capital?",
+     "Often margin, but a heavy-inventory business can be very sensitive to days."
+    ],
+    [
+     "A retailer cuts inventory days by 10 on $1,100 of sales, about $30M. Effect?",
+     "A one-off cash release of about $30M."
+    ],
+    [
+     "Why not just use a percentage of sales?",
+     "Fine for simplicity, but days show what is changing."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "To sell more cookies you buy **more flour** and let friends **pay later**.",
+  "Your money is **stuck** in flour and IOUs.",
+  "So even with more sales, you have **less cash in hand**.",
+  "A DCF counts that."
+ ],
+ "deeper": [
+  {
+   "title": "Cycle math",
+   "body": [
+    "Days inventory 30, receivables 45, payables 21 gives a **54-day** cycle.",
+    "On $1,100M of yearly sales each day is about $3.0M, so cutting 5 days frees about **$15M**."
+   ]
+  },
+  {
+   "title": "Valuing a permanent improvement",
+   "body": [
+    "A one-time $30M release is worth $30M today (roughly), not $30M every year.",
+    "Don't capitalize it at a multiple."
+   ]
+  },
+  {
+   "title": "Terminal growth",
+   "body": [
+    "If sales grow 3% forever from $1,500M, working capital at 15% needs 0.15 × $45M = **$6.75M** a year.",
+    "Leaving it out adds about $112M of value at a 9% rate and 3% growth."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "0.15*1000",
+   150
+  ],
+  [
+   "0.15*1100",
+   165
+  ],
+  [
+   "165-150",
+   15
+  ],
+  [
+   "0.2*1000",
+   200
+  ],
+  [
+   "0.2*1100",
+   220
+  ],
+  [
+   "220-200",
+   20
+  ],
+  [
+   "220-150",
+   70
+  ],
+  [
+   "5/0.1",
+   50
+  ],
+  [
+   "1100*45/365",
+   135.6
+  ],
+  [
+   "1100*30/365",
+   90.4
+  ],
+  [
+   "1100*21/365",
+   63.3
+  ],
+  [
+   "136+90-63",
+   163
+  ],
+  [
+   "0.15*1210",
+   181.5
+  ],
+  [
+   "181.5-165",
+   16.5
+  ],
+  [
+   "0.15*1331",
+   199.65
+  ],
+  [
+   "199.65-181.5",
+   18.15
+  ],
+  [
+   "45+30-21",
+   54
+  ],
+  [
+   "5*1100/365",
+   15.07
+  ],
+  [
+   "1500*0.03",
+   45
+  ],
+  [
+   "0.15*45",
+   6.75
+  ],
+  [
+   "6.75/0.06",
+   112.5
+  ]
+ ]
+}

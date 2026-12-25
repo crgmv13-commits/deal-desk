@@ -83,6 +83,11 @@
     {"id": "ib-dcf-011", "file": "ib-dcf-011.json", "title": "How much value comes from the terminal value", "topic": "DCF", "level": "Advanced", "audio": "audio/ib-dcf-011.json"},
     {"id": "ib-dcf-012", "file": "ib-dcf-012.json", "title": "The mid-year convention", "topic": "DCF", "level": "Advanced", "audio": "audio/ib-dcf-012.json"},
     {"id": "ib-dcf-013", "file": "ib-dcf-013.json", "title": "More depreciation in a DCF", "topic": "DCF", "level": "Advanced", "audio": "audio/ib-dcf-013.json"},
+    {"id": "ib-dcf-014", "file": "ib-dcf-014.json", "title": "Working capital in a DCF", "topic": "DCF", "level": "Basic", "audio": "audio/ib-dcf-014.json"},
+    {"id": "ib-dcf-015", "file": "ib-dcf-015.json", "title": "A levered free cash flow DCF", "topic": "DCF", "level": "Advanced", "audio": "audio/ib-dcf-015.json"},
+    {"id": "ib-dcf-016", "file": "ib-dcf-016.json", "title": "Sensitivity tables", "topic": "DCF", "level": "Basic", "audio": "audio/ib-dcf-016.json"},
+    {"id": "ib-dcf-017", "file": "ib-dcf-017.json", "title": "Cost of capital for a private company", "topic": "DCF", "level": "Advanced", "audio": "audio/ib-dcf-017.json"},
+    {"id": "ib-dcf-018", "file": "ib-dcf-018.json", "title": "Target versus current capital structure", "topic": "DCF", "level": "Advanced", "audio": "audio/ib-dcf-018.json"},
     {"id": "ib-ma-001", "file": "ib-ma-001.json", "title": "Walk me through a merger model", "topic": "M&A", "level": "Basic", "audio": "audio/ib-ma-001.json"},
     {"id": "ib-ma-002", "file": "ib-ma-002.json", "title": "Accretion and dilution", "topic": "M&A", "level": "Basic", "audio": "audio/ib-ma-002.json"},
     {"id": "ib-lbo-001", "file": "ib-lbo-001.json", "title": "What is a leveraged buyout?", "topic": "LBO", "level": "Basic", "audio": "audio/ib-lbo-001.json"}

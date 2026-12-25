@@ -132,11 +132,11 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [x] 11 A how much of the value comes from the terminal value
 - [x] 12 A the mid-year convention
 - [x] 13 A how more depreciation changes a DCF
-- [ ] 14 B how working capital needs change a DCF
-- [ ] 15 A levered free cash flow DCF
-- [ ] 16 B sensitivity tables
-- [ ] 17 A cost of capital for a private company
-- [ ] 18 A target vs. current capital structure
+- [x] 14 B how working capital needs change a DCF
+- [x] 15 A levered free cash flow DCF
+- [x] 16 B sensitivity tables
+- [x] 17 A cost of capital for a private company
+- [x] 18 A target vs. current capital structure
 - [ ] 19 A what more debt does to WACC
 - [ ] 20 A cash taxes vs. book taxes
 - [ ] 21 A dividend discount model
