@@ -100,6 +100,11 @@
     {"id": "ib-ma-004", "file": "ib-ma-004.json", "title": "Paying with cash, debt or stock", "topic": "M&A", "level": "Basic", "audio": "audio/ib-ma-004.json"},
     {"id": "ib-ma-005", "file": "ib-ma-005.json", "title": "Why companies buy other companies", "topic": "M&A", "level": "Basic", "audio": "audio/ib-ma-005.json"},
     {"id": "ib-ma-006", "file": "ib-ma-006.json", "title": "Cost synergies versus revenue synergies", "topic": "M&A", "level": "Basic", "audio": "audio/ib-ma-006.json"},
+    {"id": "ib-ma-007", "file": "ib-ma-007.json", "title": "How goodwill is created", "topic": "M&A", "level": "Advanced", "audio": "audio/ib-ma-007.json"},
+    {"id": "ib-ma-008", "file": "ib-ma-008.json", "title": "Purchase price allocation and write-ups", "topic": "M&A", "level": "Advanced", "audio": "audio/ib-ma-008.json"},
+    {"id": "ib-ma-009", "file": "ib-ma-009.json", "title": "Deferred tax from write-ups", "topic": "M&A", "level": "Advanced", "audio": "audio/ib-ma-009.json"},
+    {"id": "ib-ma-010", "file": "ib-ma-010.json", "title": "Earnouts", "topic": "M&A", "level": "Advanced", "audio": "audio/ib-ma-010.json"},
+    {"id": "ib-ma-011", "file": "ib-ma-011.json", "title": "Control premiums", "topic": "M&A", "level": "Basic", "audio": "audio/ib-ma-011.json"},
     {"id": "ib-lbo-001", "file": "ib-lbo-001.json", "title": "What is a leveraged buyout?", "topic": "LBO", "level": "Basic", "audio": "audio/ib-lbo-001.json"}
   ]
 }

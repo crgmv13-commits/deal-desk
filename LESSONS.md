@@ -151,11 +151,11 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [x] 4 B paying with cash, debt or stock
 - [x] 5 B why companies buy other companies
 - [x] 6 B cost synergies vs. revenue synergies
-- [ ] 7 A how goodwill is created
-- [ ] 8 A purchase price allocation and write-ups
-- [ ] 9 A deferred tax liability from write-ups
-- [ ] 10 A earnouts
-- [ ] 11 B control premiums
+- [x] 7 A how goodwill is created
+- [x] 8 A purchase price allocation and write-ups
+- [x] 9 A deferred tax liability from write-ups
+- [x] 10 A earnouts
+- [x] 11 B control premiums
 - [ ] 12 A buying shares vs. buying assets
 - [ ] 13 A breakup fees
 - [ ] 14 A fixed exchange ratios, fixed values and collars

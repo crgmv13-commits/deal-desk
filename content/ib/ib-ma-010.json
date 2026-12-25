@@ -1,0 +1,885 @@
+{
+ "id": "ib-ma-010",
+ "title": "Earnouts",
+ "question": "What is an earnout and why would a buyer and seller use one? A buyer pays $100 million now plus $30 million if sales hit a target, with a 50% chance. How is it recorded, and what could go wrong?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Pay if it delivers",
+    "sub": "What is an earnout?",
+    "tags": [
+     "$100M now",
+     "$30M later",
+     "50% chance"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "What is an earnout, and why use one?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "The buyer pays $100 million now, and $30 million more if sales hit a target.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "compare",
+    "heading": "Bridging the gap",
+    "cards": [
+     {
+      "id": "s",
+      "title": "Seller believes",
+      "big": "$130M",
+      "sub": "Growth will come"
+     },
+     {
+      "id": "b",
+      "title": "Buyer doubts",
+      "big": "$100M",
+      "sub": "Only pay if proven"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "The earnout bridges the gap"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Sellers and buyers often disagree about the future.",
+     "show": [
+      "s",
+      "b"
+     ]
+    },
+    {
+     "say": "The seller believes in growth and asks for more.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "The buyer is doubtful.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "An earnout pays the difference only if the results happen.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Terms",
+   "scene": {
+    "type": "points",
+    "heading": "What must be agreed",
+    "items": [
+     [
+      "r1",
+      "Measure",
+      "Sales, EBITDA or milestones."
+     ],
+     [
+      "r2",
+      "Period",
+      "How long."
+     ],
+     [
+      "r3",
+      "Payment",
+      "Cash or shares, all or in steps."
+     ],
+     [
+      "r4",
+      "Control",
+      "Who runs the business."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Good terms are very specific."
+    },
+    {
+     "say": "What is measured: sales, profit or a milestone.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Over what period.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "What is paid, and how.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "And who controls decisions meanwhile.",
+     "show": [
+      "r4"
+     ],
+     "focus": [
+      "r4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "formula",
+    "heading": "Expected value",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Expected = 50% × $30M"
+     },
+     {
+      "id": "f2",
+      "text": "= $15M"
+     },
+     {
+      "id": "f3",
+      "text": "Discounted 2 years at 10%: $12.4M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The chance of payment is 50%."
+    },
+    {
+     "say": "So the expected payment is $15 million.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "If paid in two years, at 10%, it is worth about $12.4 million today.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Record",
+   "scene": {
+    "type": "table",
+    "heading": "Accounting at closing",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Upfront cash",
+       "$100"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Earnout at fair value",
+       "$12.4"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Total purchase price",
+       "$112.4"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "$ millions"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Liability recorded; goodwill includes it"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Under US rules, the buyer records the earnout at its fair value on day one."
+    },
+    {
+     "say": "Total price for accounting is $112.4 million.",
+     "show": [
+      "a",
+      "b",
+      "c"
+     ],
+     "focus": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "A liability appears, and goodwill absorbs it.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Later",
+   "scene": {
+    "type": "table",
+    "heading": "If it is paid or missed",
+    "rows": [
+     {
+      "id": "p",
+      "cells": [
+       "Target hit: pay $30M",
+       "Loss of the extra"
+      ]
+     },
+     {
+      "id": "m",
+      "cells": [
+       "Target missed: $0",
+       "Gain"
+      ]
+     }
+    ],
+    "head": [
+     "Outcome",
+     "Income statement"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Later changes in the liability go through earnings."
+    },
+    {
+     "say": "If the full $30 is paid, the extra above the recorded value is an expense.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "If nothing is paid, the liability is released as a gain.",
+     "show": [
+      "m"
+     ],
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "This can look odd: bad news for the business gives a gain."
+    }
+   ]
+  },
+  {
+   "chapter": "Risk",
+   "scene": {
+    "type": "points",
+    "heading": "What can go wrong",
+    "items": [
+     [
+      "r1",
+      "Disputes",
+      "How to measure."
+     ],
+     [
+      "r2",
+      "Gaming",
+      "Short-term focus."
+     ],
+     [
+      "r3",
+      "Integration",
+      "Buyer changes the business."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Earnouts often end in arguments."
+    },
+    {
+     "say": "About how to measure results.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Sellers may chase short-term sales.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And buyers may change the business in ways that affect the target.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Fix",
+   "scene": {
+    "type": "points",
+    "heading": "Good practice",
+    "items": [
+     [
+      "r1",
+      "Simple measure",
+      "Hard to dispute."
+     ],
+     [
+      "r2",
+      "Clear accounting rules",
+      "Agreed upfront."
+     ],
+     [
+      "r3",
+      "Caps and steps",
+      "Not all or nothing."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "To avoid trouble:"
+    },
+    {
+     "say": "Choose a simple measure.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Agree the accounting rules up front.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Use steps and caps rather than all or nothing.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Tiers",
+   "scene": {
+    "type": "table",
+    "heading": "A stepped earnout (example)",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Below target",
+       "$0",
+       "40%"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Target",
+       "$20M",
+       "40%"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Stretch",
+       "$40M",
+       "20%"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Expected",
+       "$16M",
+       ""
+      ]
+     }
+    ],
+    "head": [
+     "Result",
+     "Payment",
+     "Chance"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Earnouts often have steps, not just yes or no."
+    },
+    {
+     "say": "Below target pays nothing.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "On target pays $20 million, and a stretch result $40.",
+     "show": [
+      "b",
+      "c"
+     ],
+     "focus": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "The expected payment is $16 million.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Counting it as certain",
+      "Probability and timing."
+     ],
+     [
+      "m2",
+      "Ignoring it in price",
+      "It is part of the price."
+     ],
+     [
+      "m3",
+      "Vague terms",
+      "Invite disputes."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not treat the earnout as certain.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, the fair value is part of what you pay.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, avoid vague targets.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "What",
+      "Contingent payment."
+     ],
+     [
+      "a2",
+      "Why",
+      "Bridges a valuation gap."
+     ],
+     [
+      "a3",
+      "Account",
+      "Fair value at closing."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "An earnout is a payment that depends on future performance.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "It bridges disagreement about the future.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Recorded at fair value at closing, then adjusted through earnings.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**An earnout** is deferred, conditional price based on future results. **Expected** $15M; about **$12.4M** today. **Accounting:** recorded at fair value at closing as part of the price; later changes of a liability-classified earnout go through earnings.",
+    "**Risks:** disputes, short-termism, loss of control and integration conflicts."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Picture buying a friend's stall when you doubt the sales forecast. Instead of arguing, you agree to pay extra later if it comes true. Both of you have something to prove.",
+    "The interviewer wants the reason, the accounting and the risks.",
+    "Earnouts turn a disagreement about the future into a contract that waits to see. They can keep a founder motivated after the sale.",
+    "They are common in young, fast-changing businesses where forecasts are uncertain.",
+    "The buyer's account and the valuation both need to treat the contingent amount honestly."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Earnout",
+     "Payment that depends on future performance."
+    ],
+    [
+     "Contingent consideration",
+     "Price payable only if conditions are met."
+    ],
+    [
+     "Fair value",
+     "Estimated value today, considering chance and timing."
+    ],
+    [
+     "Milestone",
+     "A specific event that triggers payment."
+    ],
+    [
+     "Escrow",
+     "Money held aside for claims."
+    ],
+    [
+     "Valuation gap",
+     "The difference between buyer's and seller's views."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Agree the headline price gap.**",
+    "2. **Choose a measurable target.**",
+    "3. **Set timing and amount.**",
+    "4. **Estimate fair value** using probabilities and discounting.",
+    "5. **Record it** in the price.",
+    "6. **Remeasure** each period.",
+    "7. **Monitor** performance and disputes."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "A tiered earnout.",
+    "| Sales reached | Payment | Probability |",
+    "| Below target | $0 | 40% |",
+    "| Target | $20M | 40% |",
+    "| Stretch | $40M | 20% |",
+    "Expected $16M: 40% × 0 + 40% × 20 + 20% × 40."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Ignoring time value.**",
+    "- **Using profit measures the buyer can influence without rules.**",
+    "- **Forgetting that the earnout can change goodwill at closing.**",
+    "- **Assuming earlier gains or losses don't matter to earnings.**",
+    "- **Leaving the dispute process undefined.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Define, why, value, record.",
+    "\"It's contingent consideration that bridges a valuation gap. Here $30 million with a 50% chance is about $12 million today; the buyer records that at closing, and later changes in the liability hit earnings.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "When might an earnout be a bad idea?",
+     "When the business will be merged so tightly that its results cannot be measured separately."
+    ],
+    [
+     "What happens if the buyer sells the business early?",
+     "The agreement usually says whether the payment speeds up, so it must be negotiated."
+    ],
+    [
+     "What is the accounting if the earnout is equity classified?",
+     "It is not remeasured after closing, under the rules for equity instruments."
+    ],
+    [
+     "What metric is most likely to cause disputes?",
+     "Profit, because many choices about costs and accounting affect it."
+    ],
+    [
+     "How might a lender view it?",
+     "As an obligation that could require cash, especially if likely to be paid."
+    ],
+    [
+     "Who prepares the measurement?",
+     "Usually the buyer, with rights for the seller to review and dispute."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Part of the price waits to see if the promised results happen."
+    ],
+    [
+     "What protects the seller?",
+     "Clear definitions, access to the books and limits on how the buyer can change the business."
+    ],
+    [
+     "What protects the buyer?",
+     "A cap on the payment and a target that reflects real value."
+    ],
+    [
+     "Why might a seller refuse an earnout?",
+     "Because they lose control and the payment is uncertain."
+    ],
+    [
+     "Which measure is less open to dispute?",
+     "Revenue is usually simpler than profit."
+    ],
+    [
+     "How does it affect the buyer's leverage?",
+     "Lenders often consider it a debt-like obligation if likely."
+    ],
+    [
+     "What happens to an earnout paid in shares?",
+     "It may be classified as equity, depending on terms, with different accounting."
+    ],
+    [
+     "Who benefits if the business beats expectations?",
+     "Both, the seller through the payment and the buyer through performance."
+    ],
+    [
+     "Why is a missed target a gain?",
+     "The liability is removed, even though the business did worse; analysts exclude it."
+    ],
+    [
+     "How would you value a complex earnout?",
+     "With scenarios or option-style simulation."
+    ],
+    [
+     "Is it part of enterprise value?",
+     "Include its fair value in the price paid and treat it as debt-like in analysis."
+    ],
+    [
+     "How long are earnouts?",
+     "Often one to three years, though it varies."
+    ],
+    [
+     "Could a buyer reduce the chance of payment?",
+     "Actions that do so may breach the agreement's duty provisions."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You sell your stand for **$100 now** and **$30 more if sales double**.",
+  "Your buyer isn't sure they will.",
+  "You get the extra **only if you're right**.",
+  "Write clearly what counts."
+ ],
+ "deeper": [
+  {
+   "title": "Discounting",
+   "body": [
+    "Expected $15M in two years at 10%: $15 ÷ 1.21 = **$12.4M**.",
+    "At 20%, $10.4M."
+   ]
+  },
+  {
+   "title": "Accounting swings",
+   "body": [
+    "Recorded $12.4M; if probability rises to 90%, value becomes $27 ÷ 1.21 ≈ $22.3M.",
+    "A **$9.9M** expense appears, though nothing has been paid."
+   ]
+  },
+  {
+   "title": "Negotiation",
+   "body": [
+    "A seller asks $40M contingent; a buyer counters with $30M capped and a 2-year period.",
+    "Small changes in terms shift the value and risk."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "0.5*30",
+   15
+  ],
+  [
+   "15/1.21",
+   12.4
+  ],
+  [
+   "100+12.4",
+   112.4
+  ],
+  [
+   "0.4*20+0.2*40",
+   16
+  ],
+  [
+   "15/1.44",
+   10.42
+  ],
+  [
+   "0.9*30",
+   27
+  ],
+  [
+   "27/1.21",
+   22.31
+  ],
+  [
+   "22.31-12.4",
+   9.91
+  ]
+ ]
+}

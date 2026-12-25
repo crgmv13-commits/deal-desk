@@ -1,0 +1,877 @@
+{
+ "id": "ib-ma-009",
+ "title": "Deferred tax from write-ups",
+ "question": "Why does a write-up in a share acquisition create a deferred tax liability? Assets are written up by $100 million, the tax rate is 25% and the write-up is amortized over 10 years. Walk through the start and each year.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Book versus tax",
+    "sub": "Why a liability appears",
+    "tags": [
+     "Write-up $100M",
+     "Tax 25%",
+     "10 years"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Why does a write-up in a share deal create a deferred tax liability?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Assets are written up by $100 million, amortized over 10 years, at 25% tax.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Two",
+   "scene": {
+    "type": "compare",
+    "heading": "Two values for the same asset",
+    "cards": [
+     {
+      "id": "b",
+      "title": "Book value",
+      "big": "Stepped up",
+      "sub": "Buyer records fair value"
+     },
+     {
+      "id": "t",
+      "title": "Tax value",
+      "big": "Unchanged",
+      "sub": "Tax authority keeps old value"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "A share deal usually keeps the tax basis"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The buyer records the asset at its higher fair value.",
+     "show": [
+      "b",
+      "t"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "But the tax authority still uses the old value.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "That happens in a share purchase, because the company itself did not change.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Gap",
+   "scene": {
+    "type": "formula",
+    "heading": "The gap",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Book value − tax value = $100M"
+     },
+     {
+      "id": "f2",
+      "text": "Deferred tax liability = $100M × 25%"
+     },
+     {
+      "id": "f3",
+      "text": "= $25M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The books are $100 million higher than for tax.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "25% of that gap is $25 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "That is the deferred tax liability.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Meaning",
+   "scene": {
+    "type": "points",
+    "heading": "What it means",
+    "items": [
+     [
+      "r1",
+      "Books will expense more",
+      "Than tax allows."
+     ],
+     [
+      "r2",
+      "Book tax expense looks lower",
+      "Than cash tax."
+     ],
+     [
+      "r3",
+      "The liability unwinds",
+      "As that gap closes."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why a liability?"
+    },
+    {
+     "say": "The books will record charges that tax does not allow.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "So book tax will be lower than the cash tax actually paid.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "The liability is what bridges the two, and it shrinks over time.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Year",
+   "scene": {
+    "type": "table",
+    "heading": "Year one, $M",
+    "rows": [
+     {
+      "id": "p",
+      "cells": [
+       "Profit before charge",
+       "$100",
+       "$100"
+      ]
+     },
+     {
+      "id": "a",
+      "cells": [
+       "Amortization of write-up",
+       "−$10",
+       "$0"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Taxable / pre-tax profit",
+       "$90",
+       "$100"
+      ]
+     },
+     {
+      "id": "x",
+      "cells": [
+       "Tax at 25%",
+       "$22.5",
+       "$25"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Books",
+     "Tax return"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Say the company earns $100 before the new charge.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "The books deduct $10; tax does not.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Books show $90, the tax return shows $100.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "Book tax is $22.5, but cash tax is $25.",
+     "show": [
+      "x"
+     ],
+     "focus": [
+      "x"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Unwind",
+   "scene": {
+    "type": "formula",
+    "heading": "How the liability falls",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Cash tax $25 − book tax $22.5 = $2.5"
+     },
+     {
+      "id": "f2",
+      "text": "Liability: $25M → $22.5M"
+     },
+     {
+      "id": "f3",
+      "text": "After 10 years: $0",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The extra $2.5 paid in cash reduces the liability.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "From $25 to $22.5 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "After ten years it is zero.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Goodwill",
+   "scene": {
+    "type": "table",
+    "heading": "Effect on goodwill",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Price $500, assets $300",
+       "$200"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Including $25 liability",
+       "$225"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Goodwill"
+    ]
+   },
+   "steps": [
+    {
+     "say": "The liability also affects goodwill."
+    },
+    {
+     "say": "Suppose a price of $500 and fair net assets of $300 before tax.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "The liability lowers net assets to $275, so goodwill rises to $225.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Asset",
+   "scene": {
+    "type": "compare",
+    "heading": "Asset purchase differs",
+    "cards": [
+     {
+      "id": "s",
+      "title": "Share deal",
+      "big": "DTL $25M",
+      "sub": "No tax step-up"
+     },
+     {
+      "id": "a",
+      "title": "Asset deal",
+      "big": "No DTL",
+      "sub": "Tax basis steps up too"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Structure matters"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "In an asset purchase, tax value steps up too.",
+     "show": [
+      "s",
+      "a"
+     ]
+    },
+    {
+     "say": "Share deal: a $25 million liability.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "Asset deal: no liability on the write-up.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "That is why structure matters.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Rate",
+   "scene": {
+    "type": "compare",
+    "heading": "If the tax rate falls",
+    "cards": [
+     {
+      "id": "a",
+      "title": "At 25%",
+      "big": "$25M",
+      "sub": "Liability"
+     },
+     {
+      "id": "b",
+      "title": "At 21%",
+      "big": "$21M",
+      "sub": "Liability"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "The $4M change goes through earnings"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is a follow-up. What if the tax rate falls to 21%?",
+     "show": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "At 25%, the liability was $25 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At 21%, it is $21 million.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "The $4 million reduction is a one-off gain in earnings, with no cash.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying no tax ever changes",
+      "Timing gap."
+     ],
+     [
+      "m2",
+      "Paying the DTL in cash at closing",
+      "No cash."
+     ],
+     [
+      "m3",
+      "Forgetting goodwill",
+      "It rises."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not ignore the gap between book and tax.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, no money is paid when it is recorded.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, the liability increases goodwill.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Why",
+      "Book above tax basis."
+     ],
+     [
+      "a2",
+      "Amount",
+      "Write-up × rate."
+     ],
+     [
+      "a3",
+      "Unwind",
+      "Over the asset life."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Book values exceed tax values, so more tax will be due relative to book.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "$100 million at 25% gives $25 million.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "It unwinds by $2.5 million a year.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Because book value rises but tax value doesn't** in a share purchase. **DTL** = $100M × 25% = **$25M**. Each year, book tax ($22.5 on the example) is $2.5 below cash tax ($25), and the liability falls by $2.5M, reaching zero after 10 years. It also raises goodwill."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of two records of the same bicycle: your own notebook says it is worth more than before, but the tax office still uses the old figure. Every time you write off the extra, the tax office does not let you deduct it, and you record that future difference in advance.",
+    "The interviewer wants direction, amount and how it unwinds.",
+    "Deferred taxes are the accounting way of saying: the tax on this difference is not settled yet.",
+    "When book and tax values differ because of an acquisition, the books must record the future effect up front.",
+    "Interviewers often ask for the direction and the reason, and then chain it into goodwill."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Tax basis",
+     "Value of an asset for tax."
+    ],
+    [
+     "Book basis",
+     "Value in the financial statements."
+    ],
+    [
+     "Temporary difference",
+     "A gap that will reverse."
+    ],
+    [
+     "Deferred tax liability",
+     "Tax to be recognized in the books later versus paid earlier or later."
+    ],
+    [
+     "Step-up",
+     "Raising tax basis to the price paid."
+    ],
+    [
+     "Share deal",
+     "Buying shares of the company."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Compare book and tax values** after the deal.",
+    "2. **Multiply the gap** by the rate.",
+    "3. **Record the liability.**",
+    "4. **Add it to goodwill calculation.**",
+    "5. **Each year,** reduce it as books expense more.",
+    "6. **End at zero.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Balance of the liability.",
+    "| Year end | Balance |",
+    "| 0 | $25.0M |",
+    "| 1 | $22.5M |",
+    "| 5 | $12.5M |",
+    "| 10 | $0 |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Recording a deferred tax asset for a write-up.** A write-up creates a liability.",
+    "- **Applying it to goodwill itself** in a share deal; no deferred tax is recorded for non-deductible goodwill.",
+    "- **Using the wrong rate.**",
+    "- **Forgetting to remeasure** if rates change."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Reason, amount, path.",
+    "\"In a share deal, assets are stepped up for books but not for tax, so book expense will exceed tax deductions and cash taxes will exceed book tax. We record a $25 million deferred tax liability, which unwinds over ten years and raises goodwill.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is the difference between a temporary and a permanent difference?",
+     "Temporary differences reverse and create deferred tax; permanent ones never reverse and create none."
+    ],
+    [
+     "Can a deal create both assets and liabilities?",
+     "Yes. Write-ups create liabilities, while accrued costs not yet deductible can create assets."
+    ],
+    [
+     "Where is it on the balance sheet?",
+     "Among non-current liabilities, netted against deferred tax assets where allowed."
+    ],
+    [
+     "How would you test understanding in one line?",
+     "Book value above tax value means a liability."
+    ],
+    [
+     "Does it affect the price paid?",
+     "Not the cash price, but it affects the goodwill recorded."
+    ],
+    [
+     "How would you explain it in one line?",
+     "The books will deduct more than the tax return, so more tax will be paid than the books show, and we record it up front."
+    ],
+    [
+     "Why does it matter to the merger model?",
+     "It changes goodwill and later tax expense."
+    ],
+    [
+     "Is it paid to anyone?",
+     "It is not a separate bill; it is the way future cash taxes are matched to book tax."
+    ],
+    [
+     "Does EBITDA change?",
+     "No."
+    ],
+    [
+     "If the write-up were deductible?",
+     "No liability; cash taxes would fall."
+    ],
+    [
+     "Why is there no DTL on goodwill?",
+     "Accounting rules exclude it for non-deductible goodwill."
+    ],
+    [
+     "What if the tax rate changes to 21%?",
+     "Remeasure: $100 × 21% = $21M, with the change through earnings."
+    ],
+    [
+     "What happens with a write-down?",
+     "A deferred tax asset is created instead."
+    ],
+    [
+     "Is the DTL debt-like?",
+     "Usually not, as it reverses without a separate payment; some analysts treat it differently."
+    ],
+    [
+     "Does it affect cash at closing?",
+     "No."
+    ],
+    [
+     "How does it affect the merger model?",
+     "It lowers net assets, raises goodwill, and unwinds against book tax."
+    ],
+    [
+     "What if the asset is land, not amortized?",
+     "The liability stays until sold or written down."
+    ],
+    [
+     "Can tax elections change this?",
+     "In some US share deals buyer and seller can elect to treat it like an asset purchase."
+    ],
+    [
+     "What is the cash tax on the $100 example?",
+     "$25, against book tax of $22.5."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Your notebook says your bike is worth **$100 more**, but the tax man still sees the **old value**.",
+  "When you write off that extra, the tax man won't let you subtract it.",
+  "So you'll pay **more tax than your notebook shows**.",
+  "You note it down ahead of time."
+ ],
+ "deeper": [
+  {
+   "title": "Balance sheet at day one",
+   "body": [
+    "Assets up $100, liability up $25, net assets up $75.",
+    "Goodwill is price minus the new net assets."
+   ]
+  },
+  {
+   "title": "Present value",
+   "body": [
+    "The unwinding costs $2.5M a year in extra cash tax relative to books: at 10% over ten years that is about **$15.4M**.",
+    "A buyer may consider this when comparing structures."
+   ]
+  },
+  {
+   "title": "Election",
+   "body": [
+    "A Section 338(h)(10) style election can make a share purchase taxed like an asset purchase in certain US cases.",
+    "It changes the seller's tax, so it is negotiated."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100*0.25",
+   25
+  ],
+  [
+   "100/10",
+   10
+  ],
+  [
+   "90*0.25",
+   22.5
+  ],
+  [
+   "25-22.5",
+   2.5
+  ],
+  [
+   "300-25",
+   275
+  ],
+  [
+   "500-275",
+   225
+  ],
+  [
+   "500-300",
+   200
+  ],
+  [
+   "100*0.21",
+   21
+  ],
+  [
+   "25-10*2.5",
+   0
+  ],
+  [
+   "25-5*2.5",
+   12.5
+  ],
+  [
+   "2.5*(1-1/1.1**10)/0.1",
+   15.36
+  ]
+ ]
+}

@@ -1,0 +1,917 @@
+{
+ "id": "ib-ma-011",
+ "title": "Control premiums",
+ "question": "What is a control premium and why would a buyer pay one? A company's shares traded at $20 before any news, rumors lifted them to $23, and the buyer offers $26. What premium is being paid, and how much does it cost on 50 million shares?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Paying for control",
+    "sub": "The control premium",
+    "tags": [
+     "Unaffected $20",
+     "Rumor $23",
+     "Offer $26"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "What is a control premium, and why pay one?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Shares were $20, rose to $23 on rumors, and the offer is $26.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "person",
+      "label": "One share",
+      "sub": "A tiny say"
+     },
+     {
+      "arrow": "a1",
+      "label": "versus"
+     },
+     {
+      "node": "b",
+      "icon": "building",
+      "label": "The whole company",
+      "sub": "You decide"
+     },
+     {
+      "arrow": "a2",
+      "label": "costs more"
+     },
+     {
+      "node": "c",
+      "icon": "money",
+      "label": "A premium",
+      "sub": "Above the market price"
+     }
+    ],
+    "heading": "Small stake versus control"
+   },
+   "steps": [
+    {
+     "say": "The market price is what a small shareholder pays.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "A buyer of the whole company gains control.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "So shareholders demand more. That extra is the control premium.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Measure",
+   "scene": {
+    "type": "formula",
+    "heading": "Which price is the base?",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Premium = (offer − unaffected) ÷ unaffected"
+     },
+     {
+      "id": "f2",
+      "text": "($26 − $20) ÷ $20"
+     },
+     {
+      "id": "f3",
+      "text": "= 30%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Use the price before any news or rumor.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "$26 minus $20, divided by $20.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "A 30% premium.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Wrong",
+   "scene": {
+    "type": "compare",
+    "heading": "Using the rumor price",
+    "cards": [
+     {
+      "id": "r",
+      "title": "Against $23",
+      "big": "13%",
+      "sub": "Looks small"
+     },
+     {
+      "id": "u",
+      "title": "Against $20",
+      "big": "30%",
+      "sub": "Real premium"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Leaks hide the premium"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "If you use $23, the premium looks like only 13%.",
+     "show": [
+      "r",
+      "u"
+     ],
+     "focus": [
+      "r"
+     ]
+    },
+    {
+     "say": "The real figure is 30%.",
+     "show": [
+      "u"
+     ],
+     "focus": [
+      "u"
+     ]
+    },
+    {
+     "say": "Leaks hide the premium.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Cost",
+   "scene": {
+    "type": "formula",
+    "heading": "The dollars",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Equity cost: $26 × 50M = $1,300M"
+     },
+     {
+      "id": "f2",
+      "text": "Premium: $6 × 50M"
+     },
+     {
+      "id": "f3",
+      "text": "= $300M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "At $26 with 50 million shares, the equity costs $1,300 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "$6 above the unaffected price on each share",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "is $300 million of premium.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "points",
+    "heading": "Why pay it?",
+    "items": [
+     [
+      "r1",
+      "Synergies",
+      "Savings and sales."
+     ],
+     [
+      "r2",
+      "Fix management",
+      "Run it better."
+     ],
+     [
+      "r3",
+      "Competition",
+      "Other bidders."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Buyers justify the premium in a few ways."
+    },
+    {
+     "say": "Synergies from combining.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Running the business better.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Or simply having to outbid others.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Test",
+   "scene": {
+    "type": "table",
+    "heading": "Does the value cover it?",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Synergy value",
+       "$250"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Premium paid",
+       "$300"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Shortfall",
+       "$50"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "$ millions"
+    ]
+   },
+   "steps": [
+    {
+     "say": "The test is simple."
+    },
+    {
+     "say": "Suppose the synergies are worth $250 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "The premium is $300 million.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "The buyer destroys $50 million of value.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Vary",
+   "scene": {
+    "type": "points",
+    "heading": "What changes the premium",
+    "items": [
+     [
+      "r1",
+      "Industry and timing",
+      "Cycles differ."
+     ],
+     [
+      "r2",
+      "Auction or one buyer",
+      "More bids, higher price."
+     ],
+     [
+      "r3",
+      "Strategic or financial",
+      "Who is buying."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Premiums vary widely."
+    },
+    {
+     "say": "By industry and market conditions.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "By whether there is an auction.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And by the type of buyer.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Refs",
+   "scene": {
+    "type": "table",
+    "heading": "Premium against different dates",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Day before",
+       "$23",
+       "13%"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Month before",
+       "$20",
+       "30%"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "52-week high",
+       "$25",
+       "4%"
+      ]
+     }
+    ],
+    "head": [
+     "Base",
+     "Price",
+     "Premium"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Bankers show the premium against several dates."
+    },
+    {
+     "say": "Against the day before, only 13%.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Against a month before, 30%.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Against the year's high, only 4%.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Each tells a different story, so choose honestly."
+    }
+   ]
+  },
+  {
+   "chapter": "EV",
+   "scene": {
+    "type": "formula",
+    "heading": "On enterprise value",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Net debt $200M: EV $1,200M → $1,500M"
+     },
+     {
+      "id": "f2",
+      "text": "Change = 25%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The premium is a different number on enterprise value."
+    },
+    {
+     "say": "With $200 million of net debt, value goes from $1,200 to $1,500 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "That is 25%, not 30%.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Using the rumor price",
+      "Use unaffected."
+     ],
+     [
+      "m2",
+      "Believing premiums are fixed",
+      "They vary."
+     ],
+     [
+      "m3",
+      "Confusing premium with value",
+      "Test it."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, measure against the unaffected price.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, there is no fixed premium that is correct.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, a big premium does not mean value was created.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "What",
+      "Extra for control."
+     ],
+     [
+      "a2",
+      "Number",
+      "30%, $300M."
+     ],
+     [
+      "a3",
+      "Test",
+      "Synergies must exceed it."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "A control premium is the extra paid above the market price to gain control.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here it is 30%, or $300 million on 50 million shares.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "It is justified only if the value gained exceeds it.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**A control premium** is the amount paid above the unaffected share price to gain control. **Here:** ($26 − $20) ÷ $20 = **30%**, or **$300M** on 50M shares."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think about buying a single seat on a board versus taking the whole company. The second lets you decide everything, so sellers ask more for it.",
+    "Interviewers check that you quote the premium against the right price and that you can judge whether it is worth paying.",
+    "Share prices reflect small holders with no power over decisions. A buyer of the whole gains that power and pays for it.",
+    "The premium is where most value is won or lost in a deal: if the buyer can create more than it pays, good; otherwise, the seller captures the value.",
+    "Interviewers test that you use the unaffected price."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Unaffected price",
+     "Price before any news or rumor."
+    ],
+    [
+     "Offer price",
+     "What the buyer will pay per share."
+    ],
+    [
+     "Control premium",
+     "Offer minus unaffected price, as a percent."
+    ],
+    [
+     "Synergies",
+     "Extra value from combining."
+    ],
+    [
+     "Minority discount",
+     "The reverse idea: a small stake is worth less without control."
+    ],
+    [
+     "Auction",
+     "A process with several bidders."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Find the unaffected price** by looking before news or unusual moves.",
+    "2. **Compute the premium** at the offer.",
+    "3. **Translate to dollars.**",
+    "4. **Compare with synergy value.**",
+    "5. **Compare with premiums in past deals.**",
+    "6. **Decide whether to bid.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Premiums against different dates.",
+    "| Base | Price | Premium |",
+    "| One day before | $23 | 13% |",
+    "| One month before | $20 | 30% |",
+    "| 52-week high | $25 | 4% |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Choosing a favorable date** to make the premium look small or large.",
+    "- **Using only one reference point.**",
+    "- **Forgetting that the premium is on equity, not on enterprise value.**",
+    "- **Assuming a premium guarantees acceptance.**",
+    "- **Ignoring the stock price reaction of the buyer.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Define, compute, test.",
+    "\"It's the extra over the unaffected price that a buyer pays to get control. Here the offer of $26 against $20 is a 30% premium, $300 million. It only makes sense if synergies and improvements exceed that.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What would you say in one line in the interview?",
+     "A premium is justified only if the buyer can create more value than it pays for control."
+    ],
+    [
+     "Does the premium apply to debt too?",
+     "No. Debt is usually repaid or taken over at its terms; the premium is on equity."
+    ],
+    [
+     "How can a buyer keep the premium low?",
+     "A friendly, exclusive negotiation can avoid competitive bidding, though the board still seeks a fair price."
+    ],
+    [
+     "What do boards of targets look for?",
+     "Whether the premium is fair compared with standalone prospects and past deals."
+    ],
+    [
+     "How might a premium change after a rival bid?",
+     "It usually rises as each bidder tries to win."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Extra money paid to get the right to run the company."
+    ],
+    [
+     "What is a walk-away price?",
+     "The highest price at which the deal still creates value for the buyer."
+    ],
+    [
+     "What if the target's shares jump above the offer?",
+     "The market may be expecting a higher bid."
+    ],
+    [
+     "How does a premium compare with synergies?",
+     "Synergies must be at least as large as the premium, after costs and risk, for the buyer to gain."
+    ],
+    [
+     "Why can't you use the price the day before the announcement?",
+     "Leaks may have moved it already."
+    ],
+    [
+     "What premium would you expect?",
+     "Often cited as roughly 20% to 40%, but it varies widely; check comparable deals."
+    ],
+    [
+     "Is the premium in precedent transaction multiples?",
+     "Yes, those multiples already include it."
+    ],
+    [
+     "How does premium affect accretion?",
+     "A higher premium raises the price and makes dilution more likely."
+    ],
+    [
+     "Can a premium be negative?",
+     "Occasionally, in distressed sales."
+    ],
+    [
+     "Who benefits from it?",
+     "The target's shareholders."
+    ],
+    [
+     "Why do hostile bids often raise premiums?",
+     "Buyers may need to persuade shareholders or outbid defenses."
+    ],
+    [
+     "Why do buyer's shares sometimes fall on an announcement?",
+     "Investors may think the premium is too high."
+    ],
+    [
+     "Is a minority stake ever bought at a premium?",
+     "Sometimes, if it brings influence or blocking rights."
+    ],
+    [
+     "How do you measure value of control?",
+     "By the improvements a controller could make, discounted."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "One slice of a pizza costs **$2**, but buying the **whole pizza** so no one else decides might cost **$2.60** per slice.",
+  "The extra **60 cents** is the control premium.",
+  "You pay it to choose the toppings.",
+  "Check the choice is worth it."
+ ],
+ "deeper": [
+  {
+   "title": "Premium on EV",
+   "body": [
+    "With net debt $200M, EV goes from $1,200M to $1,500M: a **25%** rise in enterprise value against 30% on equity.",
+    "Always state which you mean."
+   ]
+  },
+  {
+   "title": "Value of control",
+   "body": [
+    "If new management could add $25M a year of after-tax cash and the rate is 10%, control is worth up to **$250M**.",
+    "Paying $300M still overshoots."
+   ]
+  },
+  {
+   "title": "Leak effect",
+   "body": [
+    "If the price drifted to $23 on rumors, a $26 offer is only 13% above the latest price, and holders may reject it.",
+    "Buyers may need to pay more to gain support."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "(26-20)/20*100",
+   30
+  ],
+  [
+   "(26-23)/23*100",
+   13.04
+  ],
+  [
+   "26*50",
+   1300
+  ],
+  [
+   "6*50",
+   300
+  ],
+  [
+   "300-250",
+   50
+  ],
+  [
+   "(26-25)/25*100",
+   4
+  ],
+  [
+   "1000+200",
+   1200
+  ],
+  [
+   "1300+200",
+   1500
+  ],
+  [
+   "(1500-1200)/1200*100",
+   25
+  ],
+  [
+   "25/0.1",
+   250
+  ]
+ ]
+}

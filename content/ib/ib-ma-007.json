@@ -1,0 +1,938 @@
+{
+ "id": "ib-ma-007",
+ "title": "How goodwill is created",
+ "question": "A buyer pays $500 million for a company whose books show $200 million of net assets. Equipment is worth $40 million more than book, and customer lists worth $60 million are not on the books at all. Tax is 25%. How much goodwill is created, and what happens to it afterwards?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "What is goodwill?",
+    "sub": "Price paid above identifiable assets",
+    "tags": [
+     "Price $500M",
+     "Book $200M",
+     "Write-ups $100M"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "A buyer pays $500 million for a company with $200 million of net assets on its books.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "Equipment is worth $40 million more, and unrecorded customer lists are worth $60.",
+     "show": [
+      "tag3"
+     ],
+     "focus": [
+      "tag3"
+     ]
+    },
+    {
+     "say": "With tax at 25%, how much goodwill is created?",
+     "show": [
+      "sub"
+     ],
+     "focus": [
+      "sub"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Idea",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "money",
+      "label": "Price paid $500M",
+      "sub": "What the buyer gives"
+     },
+     {
+      "arrow": "a1",
+      "label": "minus"
+     },
+     {
+      "node": "b",
+      "icon": "building",
+      "label": "Fair value of net assets",
+      "sub": "Things you can name"
+     },
+     {
+      "arrow": "a2",
+      "label": "leaves"
+     },
+     {
+      "node": "c",
+      "icon": "star",
+      "label": "Goodwill",
+      "sub": "Everything else"
+     }
+    ],
+    "heading": "Start with the price"
+   },
+   "steps": [
+    {
+     "say": "Goodwill is what is left after the price is assigned to things you can identify.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Take the price, and subtract the fair value of the net assets.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "What remains is goodwill.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Fair",
+   "scene": {
+    "type": "table",
+    "heading": "Restate to fair value, $M",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Book net assets",
+       "$200"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "+ Equipment write-up",
+       "$40"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "+ Customer lists",
+       "$60"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "− Deferred tax liability",
+       "−$25"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Fair value of net assets",
+       "$275"
+      ]
+     }
+    ],
+    "head": [
+     "Item",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Start from book net assets of $200 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Write up equipment by $40 and record customer lists of $60.",
+     "show": [
+      "b",
+      "c"
+     ],
+     "focus": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "The write-ups create a deferred tax liability of 25% of $100, or $25 million.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Net assets at fair value are $275 million.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Goodwill",
+   "scene": {
+    "type": "formula",
+    "heading": "The answer",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Goodwill = price − fair value of net assets"
+     },
+     {
+      "id": "f2",
+      "text": "$500M − $275M"
+     },
+     {
+      "id": "f3",
+      "text": "= $225M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Price minus $275 million.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "Goodwill is $225 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "points",
+    "heading": "What goodwill stands for",
+    "items": [
+     [
+      "r1",
+      "Reputation",
+      "Trusted name."
+     ],
+     [
+      "r2",
+      "Team",
+      "Skills that stay."
+     ],
+     [
+      "r3",
+      "Synergies",
+      "Value from combining."
+     ],
+     [
+      "r4",
+      "Or overpayment",
+      "If the price was too high."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "What is in that $225 million?"
+    },
+    {
+     "say": "A good name,",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "a skilled team,",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "expected synergies,",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "and sometimes simply overpayment.",
+     "show": [
+      "r4"
+     ],
+     "focus": [
+      "r4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "After",
+   "scene": {
+    "type": "table",
+    "heading": "After the deal",
+    "rows": [
+     {
+      "id": "g",
+      "cells": [
+       "Goodwill",
+       "Not amortized; tested for impairment"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Customer lists",
+       "Amortized"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Equipment write-up",
+       "Depreciated"
+      ]
+     }
+    ],
+    "head": [
+     "Item",
+     "What happens"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Under US rules for public companies, goodwill is not spread over years.",
+     "show": [
+      "g"
+     ],
+     "focus": [
+      "g"
+     ]
+    },
+    {
+     "say": "It is tested for impairment at least yearly.",
+     "show": [
+      "g"
+     ],
+     "focus": [
+      "g"
+     ]
+    },
+    {
+     "say": "The write-ups are different: they are amortized or depreciated.",
+     "show": [
+      "c",
+      "e"
+     ],
+     "focus": [
+      "c",
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Balance",
+   "scene": {
+    "type": "table",
+    "heading": "Buyer's balance sheet changes",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Cash paid",
+       "−$500"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Acquired assets at book",
+       "+$200"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Write-ups",
+       "+$100"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Deferred tax liability",
+       "+$25"
+      ]
+     },
+     {
+      "id": "g",
+      "cells": [
+       "Goodwill",
+       "+$225"
+      ]
+     }
+    ],
+    "head": [
+     "Line",
+     "Change"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Assets +$25 = liabilities +$25"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "On the buyer's balance sheet, cash falls $500 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "The acquired net assets come in at book, plus the write-ups.",
+     "show": [
+      "b",
+      "c"
+     ],
+     "focus": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "Goodwill of $225 is added, and a deferred tax liability of $25.",
+     "show": [
+      "g",
+      "d"
+     ],
+     "focus": [
+      "g",
+      "d"
+     ]
+    },
+    {
+     "say": "Assets rise by $25 net, matching the liability.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Old",
+   "scene": {
+    "type": "points",
+    "heading": "Details to remember",
+    "items": [
+     [
+      "r1",
+      "Target's old goodwill",
+      "Removed and recalculated."
+     ],
+     [
+      "r2",
+      "Deal fees",
+      "Expensed, not goodwill."
+     ],
+     [
+      "r3",
+      "Bargain purchase",
+      "Rare gain if price is below fair value."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Some details interviewers like."
+    },
+    {
+     "say": "Any old goodwill on the target's books is replaced by the new figure.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Advisory fees are expensed, not added to goodwill.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "If the price is below fair value, the rare result is a gain.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "None",
+   "scene": {
+    "type": "compare",
+    "heading": "With no write-ups",
+    "cards": [
+     {
+      "id": "w",
+      "title": "With write-ups",
+      "big": "$225M",
+      "sub": "Goodwill"
+     },
+     {
+      "id": "n",
+      "title": "Without",
+      "big": "$300M",
+      "sub": "Goodwill"
+     }
+    ],
+    "lines": [
+     {
+      "id": "x",
+      "text": "Write-ups move value out of goodwill"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Compare with a case with no write-ups.",
+     "show": [
+      "w",
+      "n"
+     ]
+    },
+    {
+     "say": "Goodwill would be price less book net assets, $300 million.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "With write-ups it is $225.",
+     "show": [
+      "w"
+     ],
+     "focus": [
+      "w"
+     ]
+    },
+    {
+     "say": "The difference moved into assets that will be expensed over time.",
+     "show": [
+      "x"
+     ],
+     "focus": [
+      "x"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Price minus book value",
+      "Restate first."
+     ],
+     [
+      "m2",
+      "Forgetting deferred tax",
+      "It adds to goodwill."
+     ],
+     [
+      "m3",
+      "Amortizing goodwill",
+      "Tested, not amortized."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, goodwill is not simply price less book value.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, the deferred tax liability increases goodwill.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, public companies do not amortize goodwill.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Formula",
+      "Price − fair value of net assets."
+     ],
+     [
+      "a2",
+      "Number",
+      "$225M."
+     ],
+     [
+      "a3",
+      "After",
+      "Test, don't amortize."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Goodwill is the price paid above the fair value of identifiable net assets.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here it is $225 million, including the effect of $25 million of deferred tax.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "It is tested for impairment rather than amortized.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Goodwill** = price − fair value of identifiable net assets = $500 − ($200 + $40 + $60 − $25) = **$225M**.",
+    "It isn't amortized for US public companies; it is tested for impairment. The write-ups are amortized or depreciated."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Picture buying a bakery for more than its ovens and counters are worth. You are also paying for a loved name and regular customers. Accounting first tries to name everything it can, like the customer list, and only then calls the rest goodwill.",
+    "The interviewer is testing whether you can walk through the steps in order without forgetting tax.",
+    "When one company buys another, accounting must assign the price to what was acquired. Things that can be named get recorded at fair value. The remainder is goodwill, a catch-all for value you can't separate.",
+    "This step is called purchase price allocation. It affects future earnings, since write-ups add depreciation and amortization but goodwill does not.",
+    "Interviewers ask it because it tests the mechanics, the tax effect and the difference between goodwill and other intangibles."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Goodwill",
+     "Price above fair value of identifiable net assets."
+    ],
+    [
+     "Book value",
+     "Carrying amount on the target's books."
+    ],
+    [
+     "Fair value",
+     "Market-based value."
+    ],
+    [
+     "Intangible asset",
+     "A non-physical asset such as a customer list or patent."
+    ],
+    [
+     "Deferred tax liability",
+     "Future tax on book values above tax values."
+    ],
+    [
+     "Purchase price allocation",
+     "Assigning the price to assets and liabilities."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Determine the purchase price.**",
+    "2. **Take the target's book net assets,** excluding old goodwill.",
+    "3. **Write assets up or down** to fair value.",
+    "4. **Record new intangibles.**",
+    "5. **Record deferred tax** on the differences.",
+    "6. **Goodwill is the remainder.**",
+    "7. **Test it each year** afterward."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "No write-ups case, for comparison.",
+    "| | With write-ups | Without |",
+    "| Price | $500M | $500M |",
+    "| Net assets | $275M | $200M |",
+    "| Goodwill | $225M | $300M |",
+    "Writing assets up shifts $75M (net of tax) from goodwill into assets that will be expensed over time."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using equity value instead of purchase price for equity.**",
+    "- **Including the target's old goodwill.**",
+    "- **Ignoring deferred taxes.**",
+    "- **Adding transaction fees to goodwill.**",
+    "- **Assuming goodwill is tax deductible** in a share purchase; usually it isn't."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Formula, numbers, after.",
+    "\"Goodwill is what you pay above the fair value of the net assets acquired. After writing up equipment and recording customer lists, less deferred tax of $25 million, net assets are $275 million, so goodwill is $225 million. It's tested for impairment, not amortized.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Would two buyers record the same goodwill?",
+     "Not necessarily. They may pay different prices and value the assets differently."
+    ],
+    [
+     "How would you explain goodwill in one line?",
+     "It is the part of the price that can't be assigned to anything specific."
+    ],
+    [
+     "Why does accounting separate intangibles from goodwill?",
+     "Because they have different lives and tests; some are expensed over time."
+    ],
+    [
+     "What if the price later proves too high?",
+     "Goodwill is written down through an impairment charge."
+    ],
+    [
+     "Does goodwill matter to lenders?",
+     "Little, since it cannot be sold on its own to repay debt."
+    ],
+    [
+     "Why does the deferred tax liability increase goodwill?",
+     "It lowers net assets, so more of the price is left over."
+    ],
+    [
+     "Can goodwill be deducted for tax?",
+     "In the US it can be in some asset purchases or elections, spread over 15 years, but generally not in a share purchase."
+    ],
+    [
+     "What happens to the target's equity in consolidation?",
+     "It is eliminated, since the buyer now owns the assets and liabilities."
+    ],
+    [
+     "What is negative goodwill?",
+     "When the price is below fair value of net assets; the buyer rechecks the values and records a gain."
+    ],
+    [
+     "Why would a buyer prefer higher intangibles or goodwill?",
+     "Goodwill avoids yearly amortization that lowers profit; intangibles add charges."
+    ],
+    [
+     "How does goodwill affect EBITDA?",
+     "Not at all."
+    ],
+    [
+     "What if the target has in-process research?",
+     "It is recorded as an intangible asset at fair value."
+    ],
+    [
+     "How is the valuation of assets done?",
+     "Specialists estimate fair values using market, income and cost approaches."
+    ],
+    [
+     "Does goodwill affect cash flow?",
+     "No, it is non-cash."
+    ],
+    [
+     "Where does it sit on the balance sheet?",
+     "Among non-current assets."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You buy a friend's **stand for $50**. The table and pitcher are worth **$20**.",
+  "The other **$30** buys the name and loyal customers.",
+  "That extra is **goodwill**.",
+  "If the customers leave, you admit some was lost."
+ ],
+ "deeper": [
+  {
+   "title": "Bigger write-ups",
+   "body": [
+    "If customer lists were worth $160 instead of $60, net assets = $200 + $40 + $160 − $50 = $350 and goodwill **$150**.",
+    "Higher intangibles raise future amortization."
+   ]
+  },
+  {
+   "title": "A liability found",
+   "body": [
+    "A $20M lawsuit exposure at fair value adds a liability (and $5M deferred tax asset if deductible).",
+    "Net assets fall by $15, goodwill rises to **$240**."
+   ]
+  },
+  {
+   "title": "Earn-out",
+   "body": [
+    "A contingent payment with fair value $30M raises the price to $530.",
+    "Goodwill becomes **$255**."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "0.25*100",
+   25
+  ],
+  [
+   "200+40+60-25",
+   275
+  ],
+  [
+   "500-275",
+   225
+  ],
+  [
+   "500-200",
+   300
+  ],
+  [
+   "200+40+160-50",
+   350
+  ],
+  [
+   "500-350",
+   150
+  ],
+  [
+   "20*0.25",
+   5
+  ],
+  [
+   "225+15",
+   240
+  ],
+  [
+   "530-275",
+   255
+  ]
+ ]
+}
