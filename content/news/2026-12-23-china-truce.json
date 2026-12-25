@@ -1,0 +1,576 @@
+{
+  "id": "news-2026-12-23-china-truce",
+  "title": "U.S. and China extend trade truce",
+  "date": "2026-12-23",
+  "video": [
+    {
+      "chapter": "What happened",
+      "scene": {
+        "type": "flow",
+        "items": [
+          {
+            "node": "us",
+            "icon": "building",
+            "label": "United States",
+            "sub": "announced it December 23"
+          },
+          {
+            "arrow": "a1",
+            "label": "trade truce"
+          },
+          {
+            "node": "cn",
+            "icon": "building",
+            "label": "China",
+            "sub": "confirmed it December 24"
+          },
+          {
+            "arrow": "a2",
+            "label": "now lasts to"
+          },
+          {
+            "node": "date",
+            "icon": "check",
+            "label": "July 10, 2027",
+            "sub": "was January 10",
+            "style": "accent"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "say": "On December 23, 2026, the US said it and China agreed to extend their trade truce.",
+          "show": [
+            "us",
+            "a1",
+            "cn"
+          ],
+          "focus": [
+            "us",
+            "cn"
+          ]
+        },
+        {
+          "say": "The next day, China's Commerce Ministry confirmed it.",
+          "focus": [
+            "cn"
+          ]
+        },
+        {
+          "say": "The truce was due to end on January 10. It now runs to July 10, 2027.",
+          "show": [
+            "a2",
+            "date"
+          ],
+          "focus": [
+            "date"
+          ]
+        },
+        {
+          "say": "That is six more months. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced it.",
+          "focus": [
+            "date"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "Background",
+      "scene": {
+        "type": "points",
+        "heading": "The truce",
+        "items": [
+          [
+            "b1",
+            "Made in Busan",
+            "Trump and Xi agreed it on October 30, 2025."
+          ],
+          [
+            "b2",
+            "Tariffs",
+            "It holds tariffs down instead of letting them jump."
+          ],
+          [
+            "b3",
+            "Rare earths",
+            "China eased curbs on minerals used in electronics."
+          ],
+          [
+            "b4",
+            "A truce, not a peace",
+            "Big disputes are still open."
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "say": "Some background. A tariff is a tax on goods brought into a country."
+        },
+        {
+          "say": "In late 2025, President Trump and President Xi agreed a truce in Busan, South Korea.",
+          "show": [
+            "b1"
+          ],
+          "focus": [
+            "b1"
+          ]
+        },
+        {
+          "say": "It kept tariffs from climbing higher.",
+          "show": [
+            "b2"
+          ],
+          "focus": [
+            "b2"
+          ]
+        },
+        {
+          "say": "China also eased limits on exporting rare earths, minerals used in magnets and electronics.",
+          "show": [
+            "b3"
+          ],
+          "focus": [
+            "b3"
+          ]
+        },
+        {
+          "say": "It is a pause, not a full settlement. Big disputes remain open.",
+          "show": [
+            "b4"
+          ],
+          "focus": [
+            "b4"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "The numbers",
+      "scene": {
+        "type": "bars",
+        "heading": "Markets on December 24",
+        "max": 0.9,
+        "bars": [
+          {
+            "id": "dow",
+            "label": "Dow",
+            "value": 0.86,
+            "text": "+0.86%"
+          },
+          {
+            "id": "spx",
+            "label": "S&P 500",
+            "value": 0.71,
+            "text": "+0.71%"
+          },
+          {
+            "id": "ndq",
+            "label": "Nasdaq",
+            "value": 0.63,
+            "text": "+0.63%"
+          }
+        ],
+        "note": {
+          "id": "n",
+          "text": ""
+        }
+      },
+      "steps": [
+        {
+          "say": "Now the market. December 24 was a short trading day, closing at 1 p.m. in New York."
+        },
+        {
+          "say": "The Dow rose 0.86% to 50,539.15.",
+          "show": [
+            "dow"
+          ],
+          "focus": [
+            "dow"
+          ]
+        },
+        {
+          "say": "The S&P 500 rose 0.71% to 7,430.93.",
+          "show": [
+            "spx"
+          ],
+          "focus": [
+            "spx"
+          ]
+        },
+        {
+          "say": "The Nasdaq rose 0.63% to 25,187.15.",
+          "show": [
+            "ndq"
+          ],
+          "focus": [
+            "ndq"
+          ]
+        },
+        {
+          "say": "News reports linked the gains partly to the truce.",
+          "show": [
+            "n"
+          ],
+          "focus": [
+            "n"
+          ],
+          "set": {
+            "n": "Short session: one day, many causes"
+          }
+        },
+        {
+          "say": "But a market moves for many reasons at once, especially on a thin holiday day.",
+          "focus": [
+            "n"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "Why it matters",
+      "scene": {
+        "type": "points",
+        "heading": "Why it matters",
+        "items": [
+          [
+            "w1",
+            "Planning",
+            "Companies get six more months of known rules."
+          ],
+          [
+            "w2",
+            "The chip bill",
+            "Congress passed new limits on chip exports."
+          ],
+          [
+            "w3",
+            "Possible retaliation",
+            "Reports say China is weighing rare earth curbs."
+          ],
+          [
+            "w4",
+            "A new date to watch",
+            "July 10, 2027."
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "say": "Why does it matter? Companies that trade with China get six more months of known rules.",
+          "show": [
+            "w1"
+          ],
+          "focus": [
+            "w1"
+          ]
+        },
+        {
+          "say": "But there is a catch. Congress passed a bill further limiting China's access to advanced chips.",
+          "show": [
+            "w2"
+          ],
+          "focus": [
+            "w2"
+          ]
+        },
+        {
+          "say": "On Thursday, President Trump said he planned to sign it, despite misgivings.",
+          "focus": [
+            "w2"
+          ]
+        },
+        {
+          "say": "A senior US official said the truce is narrow and does not cover export controls.",
+          "focus": [
+            "w2"
+          ]
+        },
+        {
+          "say": "Reports say China has been weighing new curbs on rare earths in response.",
+          "show": [
+            "w3"
+          ],
+          "focus": [
+            "w3"
+          ]
+        },
+        {
+          "say": "So the truce lowers one risk, while another is still live.",
+          "show": [
+            "w4"
+          ],
+          "focus": [
+            "w4"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "Interview angle",
+      "scene": {
+        "type": "points",
+        "heading": "Talking about markets",
+        "items": [
+          [
+            "i1",
+            "The news",
+            "Truce extended from January 10 to July 10, 2027."
+          ],
+          [
+            "i2",
+            "Who is exposed",
+            "Chipmakers, rare earth users, importers."
+          ],
+          [
+            "i3",
+            "The risk",
+            "The chip bill could restart the fight."
+          ],
+          [
+            "i4",
+            "For deals",
+            "Less uncertainty helps buyers plan."
+          ]
+        ],
+        "icon": "check"
+      },
+      "steps": [
+        {
+          "say": "If asked what is moving markets, lead with the news: the truce now runs to July 2027.",
+          "show": [
+            "i1"
+          ],
+          "focus": [
+            "i1"
+          ]
+        },
+        {
+          "say": "Then say who is exposed: chipmakers, companies that need rare earths, and importers.",
+          "show": [
+            "i2"
+          ],
+          "focus": [
+            "i2"
+          ]
+        },
+        {
+          "say": "Then the risk: the chip bill could restart the fight.",
+          "show": [
+            "i3"
+          ],
+          "focus": [
+            "i3"
+          ]
+        },
+        {
+          "say": "And link it to banking. Uncertainty makes buyers and boards slower to commit.",
+          "show": [
+            "i4"
+          ],
+          "focus": [
+            "i4"
+          ]
+        },
+        {
+          "say": "That last point is general reasoning, not a fact about any one deal.",
+          "focus": [
+            "i4"
+          ]
+        }
+      ]
+    }
+  ],
+  "lesson": [
+    {
+      "h": "What happened",
+      "body": [
+        "On **Wednesday, December 23, 2026**, the U.S. announced that the U.S. and China had agreed to extend their trade truce by six months. China's Commerce Ministry confirmed it on **Thursday, December 24**.",
+        "- The truce had been due to expire on **January 10, 2027**. It now runs to **July 10, 2027**.",
+        "- Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer announced it in a joint statement."
+      ]
+    },
+    {
+      "h": "Background",
+      "body": [
+        "A **tariff** is a tax on imported goods. In 2025 the two countries fought a tariff battle. On **October 30, 2025**, at Busan, South Korea, President Trump and President Xi agreed a truce that eased tariffs and China's limits on **rare earth** exports. Rare earths are minerals used in magnets, electronics and weapons.",
+        "The truce was extended before, to January 10, 2027, around President Xi's state visit in September."
+      ]
+    },
+    {
+      "h": "The numbers",
+      "body": [
+        "| Index | December 24 close | Change |",
+        "| Dow Jones Industrial Average | 50,539.15 | +0.86% |",
+        "| S&P 500 | 7,430.93 | +0.71% |",
+        "| Nasdaq Composite | 25,187.15 | +0.63% |",
+        "It was a shortened session that ended at 1 p.m. New York time. News reports linked the rise partly to the truce. One day's move has many causes."
+      ]
+    },
+    {
+      "h": "Why it matters",
+      "body": [
+        "- **More certainty for a while.** Importers and manufacturers can plan six months further out.",
+        "- **The chip fight continues.** Trump said on December 24 that he planned to sign a bill that further restricts China's access to powerful computing chips, while voicing misgivings. A senior administration official said the truce does not cover export controls.",
+        "- **Retaliation risk.** Reports say China has been considering broad new controls on rare earth exports if the bill becomes law.",
+        "- **Watch:** whether the bill is signed, how China responds, and what happens around July 2027."
+      ]
+    },
+    {
+      "h": "Interview angle",
+      "body": [
+        "**A 30-second version:** \"The U.S. and China extended their trade truce by six months to July 2027, and stocks rose in the short Christmas Eve session. It cuts near-term tariff risk, but the new chip export bill isn't covered, and China could answer with rare earth limits. I'd watch companies that depend on either chips or rare earths.\""
+      ]
+    },
+    {
+      "h": "Likely follow-up questions",
+      "qa": [
+        [
+          "How do tariffs affect a company's valuation?",
+          "They can raise costs or cut sales, which lowers expected cash flow. Uncertainty about them can also raise the return investors require. Both reduce value in a discounted cash flow model."
+        ],
+        [
+          "Why did markets rise only modestly?",
+          "A truce extension removes a risk that many may already have expected to be handled. Markets react to surprises. This is general reasoning, not a measured fact about this day."
+        ],
+        [
+          "Does the truce cover chip exports?",
+          "A senior official said it is narrowly focused and does not cover export controls."
+        ],
+        [
+          "Who would rare earth limits hurt?",
+          "Makers of products that use strong magnets and special minerals, such as electric motors, electronics and defense equipment."
+        ]
+      ]
+    },
+    {
+      "h": "Every term, defined",
+      "terms": [
+        [
+          "Tariff",
+          "A tax on goods brought into a country."
+        ],
+        [
+          "Trade truce",
+          "A temporary agreement to stop raising barriers while talks continue."
+        ],
+        [
+          "Export controls",
+          "Government limits on what can be sold abroad."
+        ],
+        [
+          "Rare earths",
+          "A group of metals used in magnets, electronics and more."
+        ],
+        [
+          "Index",
+          "One number that tracks a group of stocks."
+        ],
+        [
+          "Thin trading",
+          "Fewer buyers and sellers than usual, so prices can move more easily."
+        ]
+      ]
+    }
+  ],
+  "simpler": [
+    "Two neighbors are arguing. They agree not to build the fence higher for six more months while they keep talking. They have not solved the argument.",
+    "The U.S. and China did that with taxes on each other's goods. Businesses like it because they know the rules for longer.",
+    "A separate quarrel about computer chips is still going on."
+  ],
+  "deeper": [
+    {
+      "title": "How a tariff moves through a business",
+      "body": [
+        "These figures are **made up for practice**. A shop imports a toy for $10 and sells it for $15, earning $5.",
+        "A 20% tariff adds $2, so the cost is $12. If the price stays $15, profit falls to $3, down 40%.",
+        "To keep $5, the price would need to be $17, about 13.3% higher.",
+        "**Why it matters:** someone pays. It can be the seller, the importer or the shopper, usually some of each."
+      ]
+    },
+    {
+      "title": "Why uncertainty lowers value",
+      "body": [
+        "These figures are **made up for practice**. A business is expected to earn $100M of cash flow each year forever.",
+        "At a 10% required return it is worth $100M ÷ 0.10 = **$1,000M**.",
+        "If trade uncertainty makes investors demand 11%, it is worth about **$909M**, roughly 9% less, even though the cash flow forecast did not change."
+      ]
+    },
+    {
+      "title": "Expected values and surprises",
+      "body": [
+        "These figures are **made up for practice**. A stock is worth $100 if the truce holds and $80 if it breaks.",
+        "If investors see a 90% chance it holds, the fair price is 0.9 × $100 + 0.1 × $80 = **$98**.",
+        "When the extension is announced, the price goes to $100, a gain of only about 2%. At a 50% chance beforehand, the price would have been $90 and the jump about 11%.",
+        "**Lesson:** how much a price moves depends on how surprising the news is."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "publisher": "CNBC",
+      "date": "2026-12-23",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+    },
+    {
+      "title": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
+      "publisher": "Euronews",
+      "date": "2026-12-24",
+      "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+    },
+    {
+      "title": "Trump Says He Will Sign a Bill Curbing China's Access to Advanced US Computing Chips",
+      "publisher": "U.S. News & World Report",
+      "date": "2026-12-24",
+      "url": "https://www.usnews.com/news/business/articles/2026-12-24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips"
+    },
+    {
+      "title": "Stock market news for Dec. 24, 2026",
+      "publisher": "CNBC",
+      "date": "2026-12-24",
+      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+    }
+  ],
+  "checks": [
+    [
+      "(3-5)/5*100",
+      -40
+    ],
+    [
+      "(17-15)/15*100",
+      13.33
+    ],
+    [
+      "10*1.2",
+      12
+    ],
+    [
+      "100/0.1",
+      1000
+    ],
+    [
+      "100/0.11",
+      909.09
+    ],
+    [
+      "(1000-909.09)/1000*100",
+      9.09
+    ],
+    [
+      "0.9*100+0.1*80",
+      98
+    ],
+    [
+      "(100-98)/98*100",
+      2.04
+    ],
+    [
+      "0.5*100+0.5*80",
+      90
+    ],
+    [
+      "(100-90)/90*100",
+      11.11
+    ]
+  ]
+}

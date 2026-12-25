@@ -1,0 +1,590 @@
+{
+  "id": "news-2026-12-21-dupont-nelipak",
+  "title": "DuPont buys a medical packager",
+  "date": "2026-12-21",
+  "video": [
+    {
+      "chapter": "What happened",
+      "scene": {
+        "type": "flow",
+        "items": [
+          {
+            "node": "seller",
+            "icon": "building",
+            "label": "Kohlberg",
+            "sub": "the seller, an investment firm"
+          },
+          {
+            "arrow": "a1",
+            "label": "sells"
+          },
+          {
+            "node": "target",
+            "icon": "check",
+            "label": "Nelipak",
+            "sub": "sterile medical packaging",
+            "style": "accent"
+          },
+          {
+            "arrow": "a2",
+            "label": "for $1.625 billion in cash to"
+          },
+          {
+            "node": "buyer",
+            "icon": "building",
+            "label": "DuPont",
+            "sub": "the buyer"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "say": "On December 21, 2026, DuPont announced a deal. It agreed to buy Nelipak for $1.625 billion.",
+          "show": [
+            "target",
+            "a2",
+            "buyer"
+          ],
+          "focus": [
+            "target",
+            "buyer"
+          ]
+        },
+        {
+          "say": "The seller is Kohlberg, a private investment firm. DuPont will pay all in cash.",
+          "show": [
+            "seller",
+            "a1"
+          ],
+          "focus": [
+            "seller"
+          ]
+        },
+        {
+          "say": "Nothing is final yet. DuPont expects to close in the second half of 2027.",
+          "focus": [
+            "buyer"
+          ]
+        },
+        {
+          "say": "Regulators must approve it first, among other usual conditions."
+        },
+        {
+          "say": "DuPont also expects the deal to add to its adjusted earnings per share in the first full year."
+        }
+      ]
+    },
+    {
+      "chapter": "Background",
+      "scene": {
+        "type": "flow",
+        "items": [
+          {
+            "node": "dev",
+            "icon": "server",
+            "label": "Medical device",
+            "sub": "for example, a surgical tool"
+          },
+          {
+            "arrow": "b1",
+            "label": "sealed inside"
+          },
+          {
+            "node": "pack",
+            "icon": "check",
+            "label": "Sterile barrier package",
+            "sub": "keeps germs out",
+            "style": "accent"
+          },
+          {
+            "arrow": "b2",
+            "label": "arrives clean at"
+          },
+          {
+            "node": "hosp",
+            "icon": "building",
+            "label": "The hospital",
+            "sub": "opens it just before use"
+          }
+        ],
+        "heading": "What Nelipak makes"
+      },
+      "steps": [
+        {
+          "say": "Some background. Think of a surgical tool. It has to stay germ free until someone uses it.",
+          "show": [
+            "dev"
+          ],
+          "focus": [
+            "dev"
+          ]
+        },
+        {
+          "say": "Nelipak makes the sealed trays, pouches and other packaging that keep it that way.",
+          "show": [
+            "b1",
+            "pack"
+          ],
+          "focus": [
+            "pack"
+          ]
+        },
+        {
+          "say": "This is called sterile barrier packaging. It is used for devices, diagnostics and drug delivery.",
+          "show": [
+            "b2",
+            "hosp"
+          ],
+          "focus": [
+            "pack",
+            "hosp"
+          ]
+        },
+        {
+          "say": "Nelipak expects about $550 million of revenue in 2026, counted on a pro forma basis.",
+          "focus": [
+            "pack"
+          ]
+        },
+        {
+          "say": "It has over 1,800 employees at 16 sites around the world.",
+          "focus": [
+            "pack"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "The price",
+      "scene": {
+        "type": "compare",
+        "heading": "Same price, two multiples",
+        "cards": [
+          {
+            "id": "c1",
+            "title": "Before savings",
+            "big": "~15×",
+            "sub": "2026 forecast adjusted EBITDA"
+          },
+          {
+            "id": "c2",
+            "title": "With savings",
+            "big": "~12×",
+            "sub": "adds expected cost synergies"
+          }
+        ],
+        "lines": [
+          {
+            "id": "l1",
+            "text": "$1.625B ÷ 15 ≈ **$108M** (our math)"
+          },
+          {
+            "id": "l2",
+            "text": "$1.625B ÷ 12 ≈ **$135M** (our math)"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "say": "Now the price. DuPont says it is about 15 times Nelipak's forecast adjusted EBITDA for 2026.",
+          "show": [
+            "c1"
+          ],
+          "focus": [
+            "c1"
+          ]
+        },
+        {
+          "say": "EBITDA is a rough measure of yearly operating profit. So our math gives about $108 million.",
+          "show": [
+            "l1"
+          ],
+          "focus": [
+            "l1"
+          ]
+        },
+        {
+          "say": "DuPont also gives a second number: about 12 times, if you include expected cost synergies.",
+          "show": [
+            "c2"
+          ],
+          "focus": [
+            "c2"
+          ]
+        },
+        {
+          "say": "Synergies are savings from putting two businesses together.",
+          "focus": [
+            "c2"
+          ]
+        },
+        {
+          "say": "At 12 times, profit would be about $135 million. The gap, about $27 million, is the implied savings.",
+          "show": [
+            "l2"
+          ],
+          "focus": [
+            "l1",
+            "l2"
+          ]
+        },
+        {
+          "say": "Those figures are our math from rounded multiples, so treat them as estimates."
+        }
+      ]
+    },
+    {
+      "chapter": "Why it matters",
+      "scene": {
+        "type": "points",
+        "heading": "Why it matters",
+        "items": [
+          [
+            "w1",
+            "More healthcare",
+            "Over 30% of DuPont sales will be in faster-growing health markets."
+          ],
+          [
+            "w2",
+            "A natural fit",
+            "DuPont already sells Tyvek and healthcare products."
+          ],
+          [
+            "w3",
+            "A bigger market",
+            "DuPont says its reachable market grows by over 20%."
+          ],
+          [
+            "w4",
+            "The risk",
+            "Savings and growth are forecasts, not facts."
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "say": "Why does this matter? DuPont is reshaping itself toward faster growing markets.",
+          "show": [
+            "w1"
+          ],
+          "focus": [
+            "w1"
+          ]
+        },
+        {
+          "say": "After the deal, it says more than 30% of its sales will be in higher growth healthcare.",
+          "focus": [
+            "w1"
+          ]
+        },
+        {
+          "say": "It says Nelipak fits with its Tyvek business, a material used in this kind of packaging.",
+          "show": [
+            "w2"
+          ],
+          "focus": [
+            "w2"
+          ]
+        },
+        {
+          "say": "And it says the market it can sell into grows by more than 20%.",
+          "show": [
+            "w3"
+          ],
+          "focus": [
+            "w3"
+          ]
+        },
+        {
+          "say": "The risk is that the savings or the growth do not arrive.",
+          "show": [
+            "w4"
+          ],
+          "focus": [
+            "w4"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "Interview angle",
+      "scene": {
+        "type": "points",
+        "heading": "Talking about this deal",
+        "items": [
+          [
+            "i1",
+            "The facts",
+            "DuPont buys Nelipak from Kohlberg for $1.625B cash."
+          ],
+          [
+            "i2",
+            "The valuation",
+            "About 15× 2026 EBITDA, about 12× with synergies."
+          ],
+          [
+            "i3",
+            "The logic",
+            "More healthcare, and a fit with Tyvek."
+          ],
+          [
+            "i4",
+            "What you'd check",
+            "Can the synergies really be delivered?"
+          ]
+        ],
+        "icon": "check"
+      },
+      "steps": [
+        {
+          "say": "If you're asked about a recent deal, start with the facts.",
+          "show": [
+            "i1"
+          ],
+          "focus": [
+            "i1"
+          ]
+        },
+        {
+          "say": "DuPont is buying Nelipak from Kohlberg for $1.625 billion in cash.",
+          "focus": [
+            "i1"
+          ]
+        },
+        {
+          "say": "Then the valuation: about 15 times 2026 EBITDA, or about 12 times with synergies.",
+          "show": [
+            "i2"
+          ],
+          "focus": [
+            "i2"
+          ]
+        },
+        {
+          "say": "Then the logic: more healthcare exposure and a close fit with what DuPont sells.",
+          "show": [
+            "i3"
+          ],
+          "focus": [
+            "i3"
+          ]
+        },
+        {
+          "say": "Then say what you would check. Are the savings realistic, and how long will they take?",
+          "show": [
+            "i4"
+          ],
+          "focus": [
+            "i4"
+          ]
+        },
+        {
+          "say": "Asking that question shows you do not take a company's forecast on faith.",
+          "focus": [
+            "i4"
+          ]
+        }
+      ]
+    }
+  ],
+  "lesson": [
+    {
+      "h": "What happened",
+      "body": [
+        "On **Monday, December 21, 2026**, DuPont announced a definitive agreement to buy **Nelipak Corporation** from **Kohlberg**, a private investment firm, for **$1.625 billion in an all-cash transaction** (subject to customary adjustments).",
+        "- Expected to close in the second half of 2027, subject to regulatory approvals and other customary conditions.",
+        "- DuPont expects it to add to adjusted earnings per share in the first full year of ownership.",
+        "- Nelipak's 2026 pro forma revenue is expected to be about $550 million, with strong mid-single-digit growth expected to continue in 2027."
+      ]
+    },
+    {
+      "h": "Background",
+      "body": [
+        "**Nelipak** makes rigid and flexible **sterile-barrier packaging**: the sealed trays and pouches that keep medical devices, diagnostics and drug-delivery products clean until they are used. The announcement says it has over 1,800 employees at 16 sites.",
+        "**DuPont** says Nelipak combines well with its **Tyvek** business (Tyvek is a tough sheet material) and its healthcare products.",
+        "**Kohlberg** is a U.S. middle-market investment firm that says it manages about $19 billion."
+      ]
+    },
+    {
+      "h": "The numbers, step by step",
+      "body": [
+        "| Item | Amount | Where it comes from |",
+        "| Price | $1.625 billion | Announcement |",
+        "| Multiple of 2026 forecast adjusted EBITDA | about 15× | Announcement |",
+        "| Multiple including run-rate cost synergies | about 12× | Announcement |",
+        "| Implied EBITDA | about $108 million | Our math: $1,625M ÷ 15 |",
+        "| Implied EBITDA with synergies | about $135 million | Our math: $1,625M ÷ 12 |",
+        "| Implied yearly synergies | about $27 million | Our math: $135M − $108M |",
+        "| Price to 2026 revenue | about 3× | Our math: $1,625M ÷ $550M |",
+        "Because the company rounded both multiples, our figures are estimates only."
+      ]
+    },
+    {
+      "h": "Why it matters",
+      "body": [
+        "- **A portfolio shift.** DuPont says more than 30% of its net sales will be in higher-growth healthcare markets after the deal.",
+        "- **A bigger reachable market.** It says the deal expands its total addressable market by more than 20%.",
+        "- **A private equity exit.** Kohlberg is selling to a company in the industry, one of the common ways an investment firm turns a holding back into cash.",
+        "- **The risk:** the lower multiple only holds if the savings happen."
+      ]
+    },
+    {
+      "h": "Interview angle",
+      "body": [
+        "**A 30-second version:** \"DuPont agreed to buy Nelipak, a sterile medical packaging company, from Kohlberg for $1.625 billion in cash. That's about 15 times 2026 adjusted EBITDA, or about 12 times with cost synergies. It pushes DuPont further into healthcare and fits with Tyvek. I'd want to know how quickly the synergies arrive.\""
+      ]
+    },
+    {
+      "h": "Likely follow-up questions",
+      "qa": [
+        [
+          "Why quote a multiple with synergies?",
+          "It shows what the buyer thinks it is really paying once savings are in place. But synergies are a forecast and often cost money to achieve, so compare the headline multiple too."
+        ],
+        [
+          "What is run-rate?",
+          "The yearly amount once the change is fully in effect. A plan to save $27 million a year may deliver much less in its first year."
+        ],
+        [
+          "How is DuPont paying?",
+          "The announcement says all cash. The parts we could read do not say how much comes from cash on hand or new debt, so don't guess."
+        ],
+        [
+          "Why would a strategic buyer pay more than a financial buyer?",
+          "An operating company can combine the two businesses, cutting duplicate costs or selling more together. That extra value can support a higher price."
+        ]
+      ]
+    },
+    {
+      "h": "Every term, defined",
+      "terms": [
+        [
+          "Sterile-barrier packaging",
+          "Packaging sealed to keep germs out until it is opened."
+        ],
+        [
+          "Private equity firm",
+          "A firm that raises money to buy companies, improve them and later sell them."
+        ],
+        [
+          "EBITDA",
+          "Earnings before interest, taxes, depreciation and amortization: a rough measure of operating profit."
+        ],
+        [
+          "Adjusted EBITDA",
+          "EBITDA after the company adds back or removes items it calls unusual."
+        ],
+        [
+          "Multiple",
+          "A price divided by a measure of profit or sales."
+        ],
+        [
+          "Synergies",
+          "Extra value from combining businesses, such as lower costs."
+        ],
+        [
+          "Pro forma",
+          "Figures shown as if certain changes had already happened for the whole period."
+        ],
+        [
+          "Accretive",
+          "Raises earnings per share."
+        ],
+        [
+          "Total addressable market",
+          "All the sales a company could in theory compete for."
+        ]
+      ]
+    }
+  ],
+  "simpler": [
+    "Imagine you run a bakery and buy the shop that makes your boxes. You pay once, then hope to save money by sharing one delivery van and one office.",
+    "Nelipak makes the sealed wrapping that keeps medical tools clean. DuPont already makes materials and products for healthcare, so it is buying Nelipak to sell more in that area.",
+    "The price is $1.625 billion. That is about $15 for every $1 of yearly operating profit Nelipak expects in 2026. If the two businesses save money together, it works out to about $12 per $1."
+  ],
+  "deeper": [
+    {
+      "title": "Why the multiple falls with synergies",
+      "body": [
+        "A multiple is price divided by profit. The price does not change, but if you expect more profit, the multiple gets smaller.",
+        "$1,625M ÷ $108M ≈ 15.0. $1,625M ÷ $135M ≈ 12.0.",
+        "**Why:** the buyer, not the seller, has to deliver that extra profit. If it pays the seller for all of it in advance, the buyer keeps none of the benefit."
+      ]
+    },
+    {
+      "title": "Synergies cost money and time",
+      "body": [
+        "These figures are **made up for practice**. Suppose a buyer expects $30M of yearly savings, but gets one third in year 1, two thirds in year 2 and all of it from year 3. It also spends $40M once to make the changes.",
+        "| Year | Savings | One-time cost | Net |",
+        "| 1 | $10M | $40M | −$30M |",
+        "| 2 | $20M | $0 | $20M |",
+        "| 3 | $30M | $0 | $30M |",
+        "Over three years the net is $20M, far less than the $90M you might assume by multiplying $30M by three.",
+        "**Lesson:** ask when the savings arrive and what they cost."
+      ]
+    },
+    {
+      "title": "What are savings worth today?",
+      "body": [
+        "These figures are **made up for practice**. A steady $30M of yearly pretax savings, taxed at 25%, is $22.5M a year after tax.",
+        "Valued as if it lasts forever with no growth, at a 9% required return: $22.5M ÷ 0.09 = **$250M**.",
+        "Take off a $40M one-time cost and you have about $210M, before allowing for the slow start. A buyer that pays a premium larger than that for control has destroyed value, unless it gains something else.",
+        "These are not DuPont's or Nelipak's figures."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "DuPont to Acquire Nelipak Healthcare Packaging (company press release)",
+      "publisher": "PR Newswire",
+      "date": "2026-12-21",
+      "url": "https://www.prnewswire.com/news-releases/dupont-to-acquire-nelipak-healthcare-packaging-302972350.html"
+    }
+  ],
+  "checks": [
+    [
+      "1625/15",
+      108.33
+    ],
+    [
+      "1625/12",
+      135.42
+    ],
+    [
+      "135-108",
+      27
+    ],
+    [
+      "1625/550",
+      2.95
+    ],
+    [
+      "1625/108",
+      15.05
+    ],
+    [
+      "1625/135",
+      12.04
+    ],
+    [
+      "30*3",
+      90
+    ],
+    [
+      "10-40+20+30",
+      20
+    ],
+    [
+      "30*0.75",
+      22.5
+    ],
+    [
+      "22.5/0.09",
+      250
+    ],
+    [
+      "250-40",
+      210
+    ]
+  ]
+}

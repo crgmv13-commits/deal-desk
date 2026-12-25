@@ -85,6 +85,13 @@ export function toNarration(text) {
       }
       return `${lead}${whole}${dec ? '.' + dec : ''}${unit || ''} dollars`;
     })
+    .replace(/£(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d+))?(\s(?:thousand|million|billion))?/g, (m, whole, dec, unit) => {
+      if (dec && dec.length === 2 && !unit) return dec === '00' ? `${whole} pounds` : `${whole} pounds ${dec}`;   // "36 pounds 40"
+      return `${whole}${dec ? '.' + dec : ''}${unit || ''} pounds`;
+    })
+    .replace(/S&P/g, 'S and P')
+    .replace(/\bXi\b/g, 'Shee')
+    .replace(/\bTyvek\b/g, 'Tie-vek')
     .replace(/(\d)\s?%/g, '$1 percent')
     .replace(/\b(\d+\.\d*[1-9])0+\b/g, '$1')   // 1.10 is read "one point one"
     .replace(/\b(January|February|March|April|May|June|July|August|September|October|November|December) (\d{1,2})(?:st|nd|rd|th)?\b/g,

@@ -40,9 +40,10 @@ A mobile web app (iPhone) that replaces TikTok and teaches investment banking an
 - [x] Owner tried the new style and voice: "everything looks great" (2026-12-24), with two requests: voice slightly slower, and a way to type a question about a lesson.
 - [x] Both done: slower recordings; **Ask** button (`js/ask.js`) sends the question plus lesson context to the owner's own Claude (free, their plan) and copies it too; they can paste the answer back. Saved on the device only. The share menu was removed: on the owner's laptop it offered Outlook email instead of Claude. Phones open `claude://claude.ai/new?q=` (the app; prefill on phones is undocumented), computers open `https://claude.ai/new?q=` (prefill unconfirmed).
 - [x] Owner tested Ask on the iPhone: "It worked" (2026-12-24). Samples and both changes approved; **now building the rest in small batches**.
-- [ ] Daily news: instructions in `NEWS.md`. Scheduled task "Deal Desk daily news" (id `trig_01JgjYJrQ1c31Tdz2B9g4Gmi`, weekdays 7:12 a.m. New York, new session each run). **Owner must add this repository to the task** at https://claude.ai/code/routines/trig_01JgjYJrQ1c31Tdz2B9g4Gmi, then fire one test run and check it publishes.
+- [x] Daily news: `NEWS.md` holds the instructions. Scheduled task "Deal Desk daily news" (id `trig_01KEY8YwBXTLBmYYGLbT9xt6`, weekdays 7:12 a.m. New York) wakes a dedicated session "Deal Desk news runner" (`session_018WKdCiVYo649XcsgdYQpvy`), which has this repository attached and can push (checked 2026-12-25). The owner has nothing to do. A first try with a new session per run could not push (no add_repo there), so that task is switched off. If the runner session gets very long (say monthly), start a new one with create_session (source_url = this repo) and point a new task at it.
 - [ ] Batches (after approval): batch 1 = 3 terms (debt vs equity, EBITDA, efficient markets) + 3 fun facts (Buttonwood, Panic of 1907, Black Monday). Totals so far: IB 1 of 120+, Terms 4 of 40, Fun Facts 3 of 25.
-- [ ] Ask the owner for the PDF guide next (before IB batches).
+- [x] First news stories (Dec 21-24, four) recovered from the first test run and published.
+- [ ] Ask the owner for the PDF guide next (before IB batches). **Waiting here.**
 - [ ] Home Screen icon: instructions sent; not yet confirmed.
 - [ ] Owner's PDF guide: **not received yet** (needed to match its style, build the reader and confirm the count).
 - [ ] Import button (pdf.js vendored into `vendor/`, IndexedDB, on-device only).

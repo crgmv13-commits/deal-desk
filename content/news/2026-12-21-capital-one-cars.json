@@ -1,0 +1,572 @@
+{
+  "id": "news-2026-12-21-capital-one-cars",
+  "title": "Capital One buys Cars.com",
+  "date": "2026-12-21",
+  "video": [
+    {
+      "chapter": "What happened",
+      "scene": {
+        "type": "flow",
+        "items": [
+          {
+            "node": "buyer",
+            "icon": "building",
+            "label": "Capital One",
+            "sub": "a bank and car lender"
+          },
+          {
+            "arrow": "a1",
+            "label": "offers $17 a share in cash"
+          },
+          {
+            "node": "target",
+            "icon": "star",
+            "label": "Cars.com",
+            "sub": "an online car shopping site",
+            "style": "accent"
+          },
+          {
+            "arrow": "a2",
+            "label": "owned until then by"
+          },
+          {
+            "node": "holders",
+            "icon": "person",
+            "label": "Cars.com shareholders",
+            "sub": "they get the cash"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "say": "On December 21, 2026, Capital One agreed to buy Cars.com.",
+          "show": [
+            "buyer",
+            "target"
+          ],
+          "focus": [
+            "buyer",
+            "target"
+          ]
+        },
+        {
+          "say": "It will pay $17 in cash for each share. That values the company's shares at about $993 million.",
+          "show": [
+            "a1",
+            "a2",
+            "holders"
+          ],
+          "focus": [
+            "a1",
+            "holders"
+          ]
+        },
+        {
+          "say": "Cars.com's board approved the deal and recommends that shareholders accept it.",
+          "focus": [
+            "target"
+          ]
+        },
+        {
+          "say": "The companies expect to close in the first quarter of 2027, if conditions are met."
+        }
+      ]
+    },
+    {
+      "chapter": "Background",
+      "scene": {
+        "type": "flow",
+        "items": [
+          {
+            "node": "shop",
+            "icon": "person",
+            "label": "Car shopper",
+            "sub": "searches online"
+          },
+          {
+            "arrow": "b1",
+            "label": "visits"
+          },
+          {
+            "node": "site",
+            "icon": "star",
+            "label": "Cars.com",
+            "sub": "listings and dealers",
+            "style": "accent"
+          },
+          {
+            "arrow": "b2",
+            "label": "then needs"
+          },
+          {
+            "node": "loan",
+            "icon": "money",
+            "label": "A car loan",
+            "sub": "Capital One's business"
+          }
+        ],
+        "heading": "Where the car loan starts"
+      },
+      "steps": [
+        {
+          "say": "Some background. Cars.com is a website where people shop for cars.",
+          "show": [
+            "shop",
+            "b1",
+            "site"
+          ],
+          "focus": [
+            "site"
+          ]
+        },
+        {
+          "say": "It says more than 24 million people use it each month, along with nearly 20,000 dealers.",
+          "focus": [
+            "site"
+          ]
+        },
+        {
+          "say": "Capital One is one of the big lenders for car purchases.",
+          "show": [
+            "b2",
+            "loan"
+          ],
+          "focus": [
+            "loan"
+          ]
+        },
+        {
+          "say": "Usually a lender meets the buyer late, at the dealership. Owning the website means meeting them early.",
+          "focus": [
+            "shop",
+            "loan"
+          ]
+        },
+        {
+          "say": "Capital One already has a car shopping tool called Auto Navigator.",
+          "focus": [
+            "loan"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "The price",
+      "scene": {
+        "type": "bars",
+        "heading": "The premium",
+        "max": 17,
+        "bars": [
+          {
+            "id": "old",
+            "label": "Close on Dec 18",
+            "value": 12.83,
+            "text": "$12.83",
+            "style": "ghost"
+          },
+          {
+            "id": "new",
+            "label": "Offer",
+            "value": 17,
+            "text": "$17.00"
+          }
+        ],
+        "note": {
+          "id": "n",
+          "text": ""
+        }
+      },
+      "steps": [
+        {
+          "say": "Now the price. On Friday, December 18, the shares closed at $12.83.",
+          "show": [
+            "old"
+          ],
+          "focus": [
+            "old"
+          ]
+        },
+        {
+          "say": "The offer is $17. That is a premium of about 32.5%.",
+          "show": [
+            "new",
+            "n"
+          ],
+          "focus": [
+            "new"
+          ],
+          "set": {
+            "n": "$17 ÷ $12.83 − 1 ≈ **32.5%**"
+          }
+        },
+        {
+          "say": "A premium is the extra a buyer pays over the market price, to win the owners' agreement.",
+          "focus": [
+            "n"
+          ]
+        },
+        {
+          "say": "On Monday the shares closed up nearly 32%, close to the offer price.",
+          "focus": [
+            "new",
+            "old"
+          ]
+        },
+        {
+          "say": "One careful point. $993 million is the value of the shares, called equity value.",
+          "focus": [
+            "new"
+          ]
+        },
+        {
+          "say": "Enterprise value also counts debt and cash. We did not find that figure, so we will not guess it."
+        }
+      ]
+    },
+    {
+      "chapter": "Why it matters",
+      "scene": {
+        "type": "points",
+        "heading": "Why it matters",
+        "items": [
+          [
+            "w1",
+            "A bank buys a website",
+            "Capital One wants to reach borrowers earlier."
+          ],
+          [
+            "w2",
+            "Vertical integration",
+            "Owning an earlier step in the buying journey."
+          ],
+          [
+            "w3",
+            "A tender offer",
+            "Shareholders are asked to hand in their shares."
+          ],
+          [
+            "w4",
+            "The open question",
+            "Will other lenders and dealers trust the site?"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "say": "Why does it matter? A bank is buying the place where car shopping begins.",
+          "show": [
+            "w1"
+          ],
+          "focus": [
+            "w1"
+          ]
+        },
+        {
+          "say": "This is a form of vertical integration: owning another step on the path to a sale.",
+          "show": [
+            "w2"
+          ],
+          "focus": [
+            "w2"
+          ]
+        },
+        {
+          "say": "The structure is a tender offer. Capital One asks shareholders directly to sell their shares.",
+          "show": [
+            "w3"
+          ],
+          "focus": [
+            "w3"
+          ]
+        },
+        {
+          "say": "Then a second step merger buys any shares that were not handed in.",
+          "focus": [
+            "w3"
+          ]
+        },
+        {
+          "say": "One open question is whether dealers will worry that the site favors Capital One's loans.",
+          "show": [
+            "w4"
+          ],
+          "focus": [
+            "w4"
+          ]
+        },
+        {
+          "say": "That is our question, not something the companies have said.",
+          "focus": [
+            "w4"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "Interview angle",
+      "scene": {
+        "type": "points",
+        "heading": "Talking about this deal",
+        "items": [
+          [
+            "i1",
+            "The facts",
+            "Capital One buys Cars.com at $17 a share in cash."
+          ],
+          [
+            "i2",
+            "The valuation",
+            "About $993M equity value, a 32.5% premium."
+          ],
+          [
+            "i3",
+            "The logic",
+            "Reach car shoppers before they pick a loan."
+          ],
+          [
+            "i4",
+            "The conditions",
+            "Approvals, and a majority of shares tendered."
+          ]
+        ],
+        "icon": "check"
+      },
+      "steps": [
+        {
+          "say": "In an interview, give the facts first: a cash tender offer at $17 a share.",
+          "show": [
+            "i1"
+          ],
+          "focus": [
+            "i1"
+          ]
+        },
+        {
+          "say": "Then the valuation: about $993 million of equity, a premium of about 32.5%.",
+          "show": [
+            "i2"
+          ],
+          "focus": [
+            "i2"
+          ]
+        },
+        {
+          "say": "Then the logic: meet car shoppers before they choose where to borrow.",
+          "show": [
+            "i3"
+          ],
+          "focus": [
+            "i3"
+          ]
+        },
+        {
+          "say": "Then the conditions. Antitrust review in the US, approval in Canada, and enough shares handed in.",
+          "show": [
+            "i4"
+          ],
+          "focus": [
+            "i4"
+          ]
+        },
+        {
+          "say": "A good follow up is to ask what enterprise value and multiple the price implies."
+        }
+      ]
+    }
+  ],
+  "lesson": [
+    {
+      "h": "What happened",
+      "body": [
+        "On **Monday, December 21, 2026**, Capital One announced an agreement to buy **Cars.com** for **$17.00 per share in cash**, an equity value of about **$993 million**.",
+        "- A Capital One subsidiary will make a **tender offer** for all shares, followed promptly by a second-step merger for any not tendered.",
+        "- Cars.com's board unanimously approved the agreement and recommends that shareholders tender.",
+        "- Expected to close in the first quarter of 2027. Conditions include the U.S. Hart-Scott-Rodino antitrust waiting period, approval under Canada's Competition Act and a majority of shares being tendered."
+      ]
+    },
+    {
+      "h": "Background",
+      "body": [
+        "**Cars.com** is an online marketplace where shoppers look for cars and dealers advertise them and buy software. It is described as serving more than 24 million monthly shoppers and nearly 20,000 dealers.",
+        "**Capital One** lends money for car purchases. It already runs **Auto Navigator**, for shoppers, and **Dealer Navigator**, a financing tool for dealers. It reported more than $13 billion of new car loans in the third quarter.",
+        "Cars.com's chief executive, Tobi Hartmann, is expected to keep leading the business, reporting to the head of Capital One Auto."
+      ]
+    },
+    {
+      "h": "The numbers, step by step",
+      "body": [
+        "| Item | Amount | Where it comes from |",
+        "| Offer per share | $17.00 | Announcement |",
+        "| Equity value | about $993 million | Announcement |",
+        "| Close on December 18 | $12.83 | News reports |",
+        "| Premium | about 32.5% | Our math: $17.00 ÷ $12.83 − 1 |",
+        "| Implied shares | about 58 million | Our math: $993M ÷ $17 |",
+        "The implied share count is rough: deal values usually count options and similar awards, so it is not the exact number of shares."
+      ]
+    },
+    {
+      "h": "Why it matters",
+      "body": [
+        "- **Reaching the borrower early.** A lender that owns a shopping site can offer financing while the shopper is still choosing.",
+        "- **Banks buying software and marketplaces.** It is a reminder that a bank can be an acquirer outside banking.",
+        "- **The risk:** dealers who use other lenders may be wary of a site owned by one of them. That is our view of a possible concern.",
+        "- **Some shareholders may challenge it.** Law firms have announced investigations into the price. These are announcements, not findings of wrongdoing."
+      ]
+    },
+    {
+      "h": "Interview angle",
+      "body": [
+        "**A 30-second version:** \"Capital One agreed to buy Cars.com for $17 a share in cash, about $993 million of equity and a premium of about 32% to the last close. It's a tender offer followed by a second-step merger. The logic is to reach car shoppers before they choose a lender. I'd want to know whether dealers stay on the platform.\""
+      ]
+    },
+    {
+      "h": "Likely follow-up questions",
+      "qa": [
+        [
+          "What is the difference between a tender offer and a merger vote?",
+          "In a tender offer the buyer asks shareholders to sell their shares to it directly. In a one-step merger, shareholders vote at a meeting. Tender offers can often close faster."
+        ],
+        [
+          "Why do the shares trade just below $17 before closing?",
+          "Buyers of the shares wait months for the money and take the risk the deal fails. That small gap is called the merger spread. This is general background."
+        ],
+        [
+          "Is $993 million the enterprise value?",
+          "No. It is equity value, the value of the shares. Enterprise value adds debt and subtracts cash. We did not find a figure for this deal."
+        ],
+        [
+          "Why pay a premium?",
+          "Shareholders will not give up control at the price they could already get by selling in the market."
+        ]
+      ]
+    },
+    {
+      "h": "Every term, defined",
+      "terms": [
+        [
+          "Tender offer",
+          "A public offer to buy shares directly from shareholders at a set price."
+        ],
+        [
+          "Second-step merger",
+          "A merger that follows a tender offer to buy the remaining shares."
+        ],
+        [
+          "Equity value",
+          "The value of a company's shares."
+        ],
+        [
+          "Enterprise value",
+          "The value of the whole business: equity plus debt, minus cash, with other adjustments."
+        ],
+        [
+          "Premium",
+          "The amount paid above the market price."
+        ],
+        [
+          "Vertical integration",
+          "Owning more than one step on the way to a sale."
+        ],
+        [
+          "Hart-Scott-Rodino",
+          "A U.S. law requiring large deals to be reported and to wait while antitrust authorities look."
+        ],
+        [
+          "Merger spread",
+          "The gap between the market price and the offer price before closing."
+        ]
+      ]
+    }
+  ],
+  "simpler": [
+    "Think of a shop that lends money for bikes buying the town's bike classifieds page. Now it meets buyers while they are still browsing.",
+    "Capital One lends people money to buy cars. Cars.com is where many people look for cars. By owning it, Capital One can offer a loan earlier.",
+    "Each share of Cars.com was worth $12.83 in the market. Capital One offers $17, so owners get about a third more."
+  ],
+  "deeper": [
+    {
+      "title": "Reading a premium",
+      "body": [
+        "The premium compares the offer with a price **before** the news, because the price after the news already reflects the offer.",
+        "$17.00 ÷ $12.83 = 1.325, so about 32.5%.",
+        "**Why it matters:** bankers also compare with average prices over one or three months, since a single day can be unusually high or low. A premium is only one test. A high premium on a very low share price can still be a modest value."
+      ]
+    },
+    {
+      "title": "Equity value to enterprise value",
+      "body": [
+        "Equity value is what shareholders get. A buyer also takes on the company's debt and gets its cash.",
+        "These figures are **made up for practice**: a company has $800M of equity value, $300M of debt and $50M of cash. Enterprise value = $800M + $300M − $50M = **$1,050M**.",
+        "If its EBITDA were $150M, EV/EBITDA would be 7.0×. Dividing equity value by EBITDA would give 5.3×, which mixes up the two and understates the multiple.",
+        "These are not Cars.com's figures."
+      ]
+    },
+    {
+      "title": "The merger spread",
+      "body": [
+        "These figures are **made up for practice**. A target trades at $16.70 with a $17.00 cash offer expected to close in 3 months.",
+        "Return if it closes: $0.30 ÷ $16.70 ≈ 1.8% in a quarter, roughly 7.2% a year.",
+        "If the deal fails and the price falls back to $13.00, the loss is $3.70 a share. To break even, the chance of success must be $3.70 ÷ ($3.70 + $0.30) = **92.5%**.",
+        "**Why:** a small gain and a large loss mean investors need to be very confident. A wider spread signals more doubt or a longer wait."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Capital One to Acquire Cars.com (company press release)",
+      "publisher": "Capital One",
+      "date": "2026-12-21",
+      "url": "https://investor.capitalone.com/news-releases/news-release-details/capital-one-acquire-carscom"
+    },
+    {
+      "title": "Capital One to buy Cars.com for about $993 million",
+      "publisher": "CNBC",
+      "date": "2026-12-21",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+    },
+    {
+      "title": "Capital One makes a $993 million bet it can change how Americans buy cars",
+      "publisher": "Yahoo Finance",
+      "date": "2026-12-21",
+      "url": "https://finance.yahoo.com/markets/stocks/article/capital-one-makes-a-993-million-bet-it-can-change-how-americans-buy-cars-150358360.html"
+    }
+  ],
+  "checks": [
+    [
+      "(17/12.83-1)*100",
+      32.5
+    ],
+    [
+      "993/17",
+      58.41
+    ],
+    [
+      "800+300-50",
+      1050
+    ],
+    [
+      "1050/150",
+      7
+    ],
+    [
+      "800/150",
+      5.33
+    ],
+    [
+      "0.3/16.7*100",
+      1.8
+    ],
+    [
+      "0.3/16.7*400",
+      7.19
+    ],
+    [
+      "17-13-0.3",
+      3.7
+    ],
+    [
+      "3.7/(3.7+0.3)*100",
+      92.5
+    ]
+  ]
+}

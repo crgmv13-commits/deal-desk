@@ -1,5 +1,9 @@
 {
   "lessons": [
+    {"id": "news-2026-12-24-imperial-bid", "file": "2026-12-24-imperial-bid.json", "title": "Imperial leans to a £30bn bid", "topic": "Deals", "date": "2026-12-24", "audio": "audio/news-2026-12-24-imperial-bid.json"},
+    {"id": "news-2026-12-23-china-truce", "file": "2026-12-23-china-truce.json", "title": "U.S. and China extend trade truce", "topic": "Markets", "date": "2026-12-23", "audio": "audio/news-2026-12-23-china-truce.json"},
+    {"id": "news-2026-12-21-capital-one-cars", "file": "2026-12-21-capital-one-cars.json", "title": "Capital One buys Cars.com", "topic": "Deals", "date": "2026-12-21", "audio": "audio/news-2026-12-21-capital-one-cars.json"},
+    {"id": "news-2026-12-21-dupont-nelipak", "file": "2026-12-21-dupont-nelipak.json", "title": "DuPont buys a medical packager", "topic": "Deals", "date": "2026-12-21", "audio": "audio/news-2026-12-21-dupont-nelipak.json"},
     {"id": "news-2026-12-21-trane-bac", "file": "2026-12-21-trane-bac.json", "title": "Trane buys a cooling-tower maker", "topic": "Deals", "date": "2026-12-21", "audio": "audio/news-2026-12-21-trane-bac.json"}
   ]
 }

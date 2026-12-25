@@ -32,6 +32,8 @@ Read `PROGRESS.md` and this file.
 - Add each story to the **top** of `content/news/index.json`: `{"id", "file", "title" (40 characters or fewer), "topic" (Deals, IPOs, Banks, Fed, Markets or Rules), "date"}`.
 
 ## 5. Record, check, publish
+First look for words the voice may stumble on (names, currencies, abbreviations): `node tools/sentences.mjs <new files>` shows the spoken form. Add rules to `toNarration` in `js/text.js` if needed (then `node tools/stamp.mjs` and include `index.html` and `js/text.js` in the commit).
+
     python3 tools/narrate.py
     node tools/validate.mjs
     node tests/lessons.mjs --shots /tmp/news-shots <new ids>

@@ -1,0 +1,578 @@
+{
+  "id": "news-2026-12-24-imperial-bid",
+  "title": "Imperial leans to a £30bn bid",
+  "date": "2026-12-24",
+  "video": [
+    {
+      "chapter": "What happened",
+      "scene": {
+        "type": "flow",
+        "items": [
+          {
+            "node": "bid",
+            "icon": "building",
+            "label": "Altria and Japan Tobacco",
+            "sub": "bidding together"
+          },
+          {
+            "arrow": "a1",
+            "label": "offer £40 a share in cash for"
+          },
+          {
+            "node": "target",
+            "icon": "star",
+            "label": "Imperial Brands",
+            "sub": "a British tobacco company",
+            "style": "accent"
+          },
+          {
+            "arrow": "a2",
+            "label": "whose board says"
+          },
+          {
+            "node": "board",
+            "icon": "check",
+            "label": "Likely yes",
+            "sub": "if a firm offer comes"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "say": "On December 24, 2026, the board of Imperial Brands said it is minded to back a takeover proposal.",
+          "show": [
+            "target",
+            "a2",
+            "board"
+          ],
+          "focus": [
+            "target",
+            "board"
+          ]
+        },
+        {
+          "say": "The bidders are two tobacco companies working together: Altria, from the US, and Japan Tobacco.",
+          "show": [
+            "bid",
+            "a1"
+          ],
+          "focus": [
+            "bid"
+          ]
+        },
+        {
+          "say": "They offer £40 in cash for each share. That values Imperial's shares at about £30.2 billion.",
+          "focus": [
+            "a1"
+          ]
+        },
+        {
+          "say": "News reports put that near $38.5 billion.",
+          "focus": [
+            "target"
+          ]
+        },
+        {
+          "say": "But careful. This is not a signed deal, and no firm offer has been made yet.",
+          "focus": [
+            "board"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "Background",
+      "scene": {
+        "type": "bars",
+        "heading": "Five tries, pounds per share",
+        "max": 40,
+        "bars": [
+          {
+            "id": "p1",
+            "label": "1st",
+            "value": 36.4,
+            "text": "36.40",
+            "style": "ghost"
+          },
+          {
+            "id": "p2",
+            "label": "2nd",
+            "value": 37.4,
+            "text": "37.40",
+            "style": "ghost"
+          },
+          {
+            "id": "p3",
+            "label": "3rd",
+            "value": 38,
+            "text": "38.00",
+            "style": "ghost"
+          },
+          {
+            "id": "p4",
+            "label": "4th",
+            "value": 38.5,
+            "text": "38.50",
+            "style": "ghost"
+          },
+          {
+            "id": "p5",
+            "label": "Final",
+            "value": 40,
+            "text": "40.00"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "say": "Some background. The board rejected four earlier proposals."
+        },
+        {
+          "say": "They started at £36.40 a share.",
+          "show": [
+            "p1"
+          ],
+          "focus": [
+            "p1"
+          ]
+        },
+        {
+          "say": "Then came £37.40, and then £38.",
+          "show": [
+            "p2",
+            "p3"
+          ],
+          "focus": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "say": "The fourth, at £38.50, was turned down too.",
+          "show": [
+            "p4"
+          ],
+          "focus": [
+            "p4"
+          ]
+        },
+        {
+          "say": "The fifth is £40. The bidders call it best and final.",
+          "show": [
+            "p5"
+          ],
+          "focus": [
+            "p5"
+          ]
+        },
+        {
+          "say": "That is about 10% above their first try. Under UK takeover rules, saying final limits raising it.",
+          "focus": [
+            "p1",
+            "p5"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "The price",
+      "scene": {
+        "type": "compare",
+        "heading": "Two premiums",
+        "cards": [
+          {
+            "id": "c1",
+            "title": "Vs. one day",
+            "big": "32%",
+            "sub": "over £30.30 on November 25"
+          },
+          {
+            "id": "c2",
+            "title": "Vs. 3 months",
+            "big": "47.5%",
+            "sub": "over the £27.12 average"
+          }
+        ],
+        "lines": [
+          {
+            "id": "l1",
+            "text": "£40 ÷ £30.30 − 1 ≈ **32%**"
+          },
+          {
+            "id": "l2",
+            "text": "£40 ÷ £27.12 − 1 ≈ **47.5%**"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "say": "Now the premium, the extra paid over the market price before the bid talk."
+        },
+        {
+          "say": "Against £30.30, the closing price on November 25, it is about 32%.",
+          "show": [
+            "c1",
+            "l1"
+          ],
+          "focus": [
+            "c1"
+          ]
+        },
+        {
+          "say": "Against the average price over the three months to that date, it is about 47.5%.",
+          "show": [
+            "c2",
+            "l2"
+          ],
+          "focus": [
+            "c2"
+          ]
+        },
+        {
+          "say": "Why two numbers? One day can be unusual. An average smooths it out.",
+          "focus": [
+            "c1",
+            "c2"
+          ]
+        },
+        {
+          "say": "Shareholders would also keep certain dividends without the price being cut."
+        }
+      ]
+    },
+    {
+      "chapter": "Why it matters",
+      "scene": {
+        "type": "points",
+        "heading": "Why it matters",
+        "items": [
+          [
+            "w1",
+            "Two buyers, one target",
+            "Japan Tobacco takes the US business."
+          ],
+          [
+            "w2",
+            "Altria gets the rest",
+            "Through a company it would own."
+          ],
+          [
+            "w3",
+            "Regulators",
+            "Who bears the risk if approval fails?"
+          ],
+          [
+            "w4",
+            "Deadline",
+            "Firm offer or walk away by January 15, 2027."
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "say": "Why does it matter? This is a joint bid that splits the target.",
+          "show": [
+            "w1"
+          ],
+          "focus": [
+            "w1"
+          ]
+        },
+        {
+          "say": "Under the proposal, Japan Tobacco would take over Imperial's US business right after completion.",
+          "focus": [
+            "w1"
+          ]
+        },
+        {
+          "say": "Altria would keep the rest.",
+          "show": [
+            "w2"
+          ],
+          "focus": [
+            "w2"
+          ]
+        },
+        {
+          "say": "The board wants firm commitments on winning regulatory approval, and on who carries that risk.",
+          "show": [
+            "w3"
+          ],
+          "focus": [
+            "w3"
+          ]
+        },
+        {
+          "say": "The deadline for a firm offer moved to January 15, 2027.",
+          "show": [
+            "w4"
+          ],
+          "focus": [
+            "w4"
+          ]
+        },
+        {
+          "say": "By then the bidders must commit, walk away, or win another extension.",
+          "focus": [
+            "w4"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": "Interview angle",
+      "scene": {
+        "type": "points",
+        "heading": "Talking about this deal",
+        "items": [
+          [
+            "i1",
+            "The facts",
+            "£40 a share cash, about £30.2B for the equity."
+          ],
+          [
+            "i2",
+            "The structure",
+            "A joint bid, with the US arm going to Japan Tobacco."
+          ],
+          [
+            "i3",
+            "The tactics",
+            "Five proposals before the board leaned yes."
+          ],
+          [
+            "i4",
+            "The risk",
+            "No firm offer yet, and approvals matter."
+          ]
+        ],
+        "icon": "check"
+      },
+      "steps": [
+        {
+          "say": "In an interview, say it clearly: a proposal of £40 a share, not yet a firm offer.",
+          "show": [
+            "i1"
+          ],
+          "focus": [
+            "i1"
+          ]
+        },
+        {
+          "say": "Then the structure: two buyers who plan to divide the business.",
+          "show": [
+            "i2"
+          ],
+          "focus": [
+            "i2"
+          ]
+        },
+        {
+          "say": "Then the negotiation: four rejections before the board leaned yes on the fifth.",
+          "show": [
+            "i3"
+          ],
+          "focus": [
+            "i3"
+          ]
+        },
+        {
+          "say": "Then the risk: regulators, and the chance that no firm offer is made.",
+          "show": [
+            "i4"
+          ],
+          "focus": [
+            "i4"
+          ]
+        }
+      ]
+    }
+  ],
+  "lesson": [
+    {
+      "h": "What happened",
+      "body": [
+        "On **Thursday, December 24, 2026**, the board of **Imperial Brands** said it would unanimously be **minded to recommend** the price of a \"best and final\" proposal from **Altria** and **Japan Tobacco**: **£40.00 in cash per share**, valuing Imperial's share capital at about **£30.2 billion** (about $38.5 billion in news reports).",
+        "- It is **not a firm offer**. There is no certainty one will be made.",
+        "- The board's support depends on agreeing other terms, including commitments on regulatory approvals, the allocation of regulatory risk and the treatment of employees.",
+        "- The deadline to announce a firm offer or walk away was extended from December 24 to **January 15, 2027**."
+      ]
+    },
+    {
+      "h": "Background",
+      "body": [
+        "Imperial Brands is a tobacco company listed in London. The board rejected four earlier proposals: **£36.40** (December 12), **£37.40** (December 15), **£38.00** (December 16) and **£38.50** (December 21). The £40 proposal followed on December 23.",
+        "Under the structure described, a company owned by Altria would buy all of Imperial, and Japan Tobacco would immediately take over Imperial's **U.S. business**."
+      ]
+    },
+    {
+      "h": "The numbers, step by step",
+      "body": [
+        "| Item | Amount | Where it comes from |",
+        "| Offer per share | £40.00 cash | Proposal |",
+        "| Value of all shares | about £30.2 billion | Imperial's statement |",
+        "| Premium to £30.30 (November 25 close) | about 32% | Our math: £40 ÷ £30.30 − 1 |",
+        "| Premium to £27.12 (3-month volume-weighted average) | about 47.5% | Our math: £40 ÷ £27.12 − 1 |",
+        "| Above the first proposal | about 10% | Our math: £40 ÷ £36.40 − 1 |",
+        "| Implied shares | about 755 million | Our math: £30.2B ÷ £40 |",
+        "Shareholders would also keep certain permitted dividends on top, without the £40 being reduced."
+      ]
+    },
+    {
+      "h": "Why it matters",
+      "body": [
+        "- **A very large cross-border deal** announced into the holidays.",
+        "- **A consortium bid.** Two buyers can each take the part that suits them, which may let them pay more together than either would alone.",
+        "- **Regulatory risk is the sticking point.** A high price is worth little if the deal is blocked.",
+        "- **Negotiation in public.** Each rejection was followed by a higher proposal."
+      ]
+    },
+    {
+      "h": "Interview angle",
+      "body": [
+        "**A 30-second version:** \"Imperial Brands' board says it's minded to recommend a £40 a share cash proposal from Altria and Japan Tobacco, about £30 billion for the equity and a 32% premium to the undisturbed price. Japan Tobacco would take the U.S. business and Altria the rest. It isn't firm yet. I'd watch the January 15 deadline and the regulatory terms.\""
+      ]
+    },
+    {
+      "h": "Likely follow-up questions",
+      "qa": [
+        [
+          "What does \"minded to recommend\" mean?",
+          "The board signals it is likely to advise shareholders to accept, if the offer is formally made on acceptable terms. It is not yet a recommendation."
+        ],
+        [
+          "What is \"put up or shut up\"?",
+          "Under UK takeover rules, a named possible bidder gets a deadline to announce a firm offer or say it won't. The deadline can be extended."
+        ],
+        [
+          "Why would the bidders call a price final?",
+          "It tells the target no more money is coming. Under UK rules it restricts them from raising it, except in cases such as a rival bidder or the Takeover Panel's consent."
+        ],
+        [
+          "What is the undisturbed price?",
+          "The share price before the market learned of a possible bid. Premiums are measured from it."
+        ]
+      ]
+    },
+    {
+      "h": "Every term, defined",
+      "terms": [
+        [
+          "Proposal",
+          "An approach saying what a buyer might offer. It does not yet bind anyone to buy."
+        ],
+        [
+          "Firm offer",
+          "A formal announcement that commits the bidder to make the offer, subject to its stated conditions."
+        ],
+        [
+          "Consortium",
+          "Two or more buyers acting together."
+        ],
+        [
+          "Premium",
+          "The amount paid above the market price."
+        ],
+        [
+          "Volume-weighted average price",
+          "An average price that gives more weight to prices where more shares traded."
+        ],
+        [
+          "Takeover Panel",
+          "The body that oversees takeovers of UK companies."
+        ],
+        [
+          "Dividend",
+          "Cash a company pays its shareholders."
+        ]
+      ]
+    }
+  ],
+  "simpler": [
+    "Imagine two neighbors want to buy a farm together. One wants the orchard, the other wants the fields. They keep raising their price until the owner says, \"I'm inclined to agree.\"",
+    "Nothing is signed yet. The owner still wants to know what happens if the town will not approve the sale.",
+    "Here the price is £40 for each share, about a third more than the shares cost before the news."
+  ],
+  "deeper": [
+    {
+      "title": "Why measure from before the news",
+      "body": [
+        "Once a bid is rumored, the share price jumps toward the expected offer. Measuring from that price would make the premium look tiny.",
+        "So bankers use the **undisturbed** price: £30.30 on November 25 gives £40 ÷ £30.30 − 1 ≈ 32%.",
+        "The three-month average, £27.12, gives about 47.5%. A seller's board may stress the bigger number; a good analyst shows both."
+      ]
+    },
+    {
+      "title": "Why two buyers can pay more",
+      "body": [
+        "These figures are **made up for practice**. A target is worth $100 as it is. Buyer A can add $15 of savings to one half, and Buyer B can add $15 to the other half.",
+        "Alone, each would pay at most $115. Together, if each runs the half it improves, the business is worth $130 to them.",
+        "**Why it matters:** splitting a company can raise what bidders can afford. It also adds work: separating systems, staff and legal approvals."
+      ]
+    },
+    {
+      "title": "Pricing the risk of no deal",
+      "body": [
+        "These figures are **made up for practice**. Shares trade at £38. The offer is £40. If talks fail, they fall to £30.",
+        "The market price implies a chance of success p where 40p + 30(1 − p) = 38, so p = **80%** (ignoring time and dividends).",
+        "**Why:** the closer the market price is to the offer, the more confident investors are. If regulators sound doubtful, the price falls before anything is formally decided."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Imperial Brands response to statement from Altria, acting together with Japan Tobacco, and deadline extension",
+      "publisher": "Imperial Brands",
+      "date": "2026-12-24",
+      "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/imperial-brands-response-to-statement-from-altria--acting-togeth1"
+    },
+    {
+      "title": "Altria update regarding best and final proposal for Imperial Brands plc",
+      "publisher": "Business Wire",
+      "date": "2026-12-24",
+      "url": "https://www.businesswire.com/news/home/20261224919119/en/Altria-Update-Regarding-Best-and-Final-Proposal-for-Imperial-Brands-plc"
+    },
+    {
+      "title": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco offer (Reuters)",
+      "publisher": "U.S. News & World Report",
+      "date": "2026-12-24",
+      "url": "https://money.usnews.com/investing/news/articles/2026-12-24/imperial-provisionally-backs-final-38-5-billion-altria-japan-tobacco-offer"
+    },
+    {
+      "title": "Imperial Brands is inclined to back £30.2 billion Altria bid",
+      "publisher": "Quartz",
+      "date": "2026-12-24",
+      "url": "https://qz.com/imperial-brands-altria-japan-tobacco-takeover-board-122426"
+    }
+  ],
+  "checks": [
+    [
+      "(40/30.3-1)*100",
+      32.01
+    ],
+    [
+      "(40/27.12-1)*100",
+      47.49
+    ],
+    [
+      "(40/36.4-1)*100",
+      9.89
+    ],
+    [
+      "30200/40",
+      755
+    ],
+    [
+      "100+15",
+      115
+    ],
+    [
+      "100+15+15",
+      130
+    ],
+    [
+      "(38-30)/(40-30)*100",
+      80
+    ]
+  ]
+}
