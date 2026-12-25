@@ -1,0 +1,790 @@
+{
+ "id": "ib-acc-014",
+ "title": "Goodwill impairment",
+ "question": "A company writes down goodwill by $100. Walk me through the three statements, assuming the write-down is not deductible for tax. What is goodwill, and why does cash not move?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Goodwill write-down",
+    "sub": "A $100 impairment",
+    "tags": [
+     "$100",
+     "Not tax deductible"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "A company writes down goodwill by $100. Walk me through the statements.",
+     "show": [
+      "kicker",
+      "heading",
+      "sub",
+      "tag1"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub",
+      "tag1"
+     ]
+    },
+    {
+     "say": "Assume it cannot be deducted for tax. And what is goodwill, anyway?",
+     "show": [
+      "tag2"
+     ],
+     "focus": [
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Goodwill",
+   "scene": {
+    "type": "table",
+    "heading": "Where goodwill comes from",
+    "rows": [
+     {
+      "id": "p",
+      "cells": [
+       "Price paid",
+       "$500"
+      ]
+     },
+     {
+      "id": "a",
+      "cells": [
+       "Fair value of net assets",
+       "$400"
+      ]
+     },
+     {
+      "id": "g",
+      "cells": [
+       "Goodwill",
+       "$100"
+      ]
+     }
+    ],
+    "head": [
+     "Purchase",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Goodwill appears when one company buys another.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "Suppose the buyer pays $500, but the identifiable assets, less debts, are worth $400.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "The extra $100 is recorded as goodwill. It stands for things like reputation and expected growth.",
+     "show": [
+      "g"
+     ],
+     "focus": [
+      "g"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Impairment",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "money",
+      "label": "The deal disappoints",
+      "sub": "Profits below plan"
+     },
+     {
+      "arrow": "a1",
+      "label": "so"
+     },
+     {
+      "node": "b",
+      "icon": "cross",
+      "label": "Value has fallen",
+      "sub": "Test: below book value"
+     },
+     {
+      "arrow": "a2",
+      "label": "then"
+     },
+     {
+      "node": "c",
+      "icon": "building",
+      "label": "Goodwill is cut",
+      "sub": "An expense of $100"
+     }
+    ],
+    "heading": "Why write it down"
+   },
+   "steps": [
+    {
+     "say": "Companies must test goodwill at least once a year.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "If the business bought is worth less than its value on the books,",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "goodwill is written down, and the loss goes through the income statement.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Statements",
+   "scene": {
+    "type": "statements",
+    "blocks": [
+     {
+      "name": "Income statement",
+      "rows": [
+       [
+        "x",
+        "Impairment",
+        "$0"
+       ],
+       [
+        "t",
+        "Tax effect",
+        "$0"
+       ],
+       [
+        "ni",
+        "Net income",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Cash flow statement",
+      "rows": [
+       [
+        "cni",
+        "Net income",
+        "$0"
+       ],
+       [
+        "add",
+        "Add back impairment",
+        "$0"
+       ],
+       [
+        "cc",
+        "Change in cash",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Balance sheet: what changed",
+      "rows": [
+       [
+        "cash",
+        "Cash",
+        "$0"
+       ],
+       [
+        "gw",
+        "Goodwill",
+        "$0"
+       ],
+       [
+        "re",
+        "Retained earnings",
+        "$0"
+       ]
+      ]
+     }
+    ],
+    "check": "chk"
+   },
+   "steps": [
+    {
+     "say": "Income statement: a $100 expense with no tax saving, so net income is down $100.",
+     "show": [
+      "x",
+      "t",
+      "ni"
+     ],
+     "focus": [
+      "x",
+      "t",
+      "ni"
+     ],
+     "set": {
+      "x": "−$100",
+      "ni": "−$100"
+     }
+    },
+    {
+     "say": "Cash flow statement: minus $100, and add back $100, because no money moved.",
+     "show": [
+      "cni",
+      "add"
+     ],
+     "focus": [
+      "cni",
+      "add"
+     ],
+     "set": {
+      "cni": "−$100",
+      "add": "+$100"
+     }
+    },
+    {
+     "say": "So cash does not change.",
+     "show": [
+      "cc",
+      "cash"
+     ],
+     "focus": [
+      "cc",
+      "cash"
+     ]
+    },
+    {
+     "say": "Balance sheet: goodwill down $100, retained earnings down $100. It balances.",
+     "show": [
+      "gw",
+      "re",
+      "chk"
+     ],
+     "focus": [
+      "gw",
+      "re",
+      "chk"
+     ],
+     "set": {
+      "gw": "−$100",
+      "re": "−$100",
+      "chk": "Assets −$100 = Equity −$100 ✓"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Deductible",
+   "scene": {
+    "type": "compare",
+    "heading": "If tax goodwill exists",
+    "cards": [
+     {
+      "id": "n",
+      "title": "No tax effect",
+      "big": "−$100",
+      "sub": "Change in net income"
+     },
+     {
+      "id": "d",
+      "title": "With deferred tax",
+      "big": "−$75",
+      "sub": "Change in net income"
+     }
+    ],
+    "lines": [
+     {
+      "id": "x",
+      "text": "Cash is still unchanged"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A twist. Sometimes goodwill can be deducted for tax, spread over 15 years in the US.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Then the write-down records a deferred tax benefit of $25, and net income falls only $75.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Cash still does not move today, since the tax deductions follow their own schedule.",
+     "show": [
+      "x"
+     ],
+     "focus": [
+      "x"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Signal",
+   "scene": {
+    "type": "points",
+    "heading": "What it tells investors",
+    "items": [
+     [
+      "r1",
+      "The deal underperformed",
+      "Plans were not met."
+     ],
+     [
+      "r2",
+      "The price may have been too high",
+      "Money already spent."
+     ],
+     [
+      "r3",
+      "Equity shrinks",
+      "Can affect borrowing terms."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "So why does anyone care, if no cash moves?"
+    },
+    {
+     "say": "It says the business bought is not doing as hoped.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "It suggests the buyer paid too much, with money that is already gone.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And it shrinks equity on the books, which can matter for loan agreements.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Test",
+   "scene": {
+    "type": "formula",
+    "heading": "How big is the write-down?",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Books: $600, including $100 goodwill"
+     },
+     {
+      "id": "f2",
+      "text": "Business now worth $560"
+     },
+     {
+      "id": "f3",
+      "text": "Write-down = $40",
+      "big": true
+     },
+     {
+      "id": "f4",
+      "text": "Never more than the goodwill",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is how the size is set. Say the business is carried at $600.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "A new estimate says it is worth $560.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "The shortfall of $40 is written off goodwill.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "The charge can never be bigger than the goodwill recorded there.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying cash falls",
+      "Nothing is paid."
+     ],
+     [
+      "m2",
+      "Writing it back up later",
+      "Not allowed for goodwill."
+     ],
+     [
+      "m3",
+      "Calling it meaningless",
+      "It admits overpaying."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, an impairment spends no cash today.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, goodwill that has been written down is never written back up.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, do not call it meaningless. It often says the buyer paid too much.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Income",
+      "NI −$100."
+     ],
+     [
+      "a2",
+      "Cash",
+      "Add back; no change."
+     ],
+     [
+      "a3",
+      "Balance",
+      "Goodwill and equity −$100."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Net income falls $100, since there is no tax deduction.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "I add back the non-cash charge, so cash is unchanged.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Goodwill and retained earnings are each down $100.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Income statement:** impairment expense $100, no tax benefit, net income −$100. **Cash flow statement:** −$100 + $100 add-back = no change in cash. **Balance sheet:** goodwill −$100, retained earnings −$100.",
+    "**Goodwill** is the price paid for a business above the fair value of its identifiable net assets.",
+    "**If goodwill is deductible for tax,** a deferred tax effect of $25 (at 25%) reduces the hit to net income to $75; cash is still unchanged at the time of the write-down."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "When one company buys another, it often pays for things that cannot be listed item by item: a trained team, a good name, the hope of growing faster together. Accounting parks that extra in goodwill. If the hope fades, the books must admit it.",
+    "The question is popular because it tests two ideas at once: a non-cash charge, and the difference between book rules and tax rules.",
+    "An impairment is the accounting admission that something bought is now worth less than the books say. The money was spent long ago, when the acquisition was made.",
+    "Markets often react little on the announcement day, because investors saw the trouble earlier. It still matters: book equity shrinks, which can affect lending terms."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Goodwill",
+     "Purchase price above fair value of identifiable net assets."
+    ],
+    [
+     "Identifiable assets",
+     "Assets that can be named and valued separately, including many intangibles such as patents and customer lists."
+    ],
+    [
+     "Impairment",
+     "Writing an asset down because its value has fallen."
+    ],
+    [
+     "Fair value",
+     "The price at which an asset would change hands in an orderly market."
+    ],
+    [
+     "Reporting unit",
+     "The part of the company at which goodwill is tested."
+    ],
+    [
+     "Deferred tax",
+     "Tax effects recognized in one period but paid or saved in another."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Goodwill arises** only from acquisitions.",
+    "2. **US public companies do not amortize it;** they test it at least annually and when warning signs appear.",
+    "3. **Compare fair value** of the reporting unit with its book value.",
+    "4. **Write down** by the shortfall, limited to the goodwill there.",
+    "5. **Run it through** the income statement, add it back in cash flow.",
+    "6. **Never reverse it.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "A reporting unit is carried at $600, including $100 of goodwill.",
+    "| Fair value | Shortfall | Goodwill written down |",
+    "| $650 | $0 | $0 |",
+    "| $560 | $40 | $40 |",
+    "| $450 | $150 | $100 (capped) |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Assuming a tax saving** without checking.",
+    "- **Putting the add-back in investing.** It is an operating adjustment.",
+    "- **Writing off more goodwill than exists.**",
+    "- **Including it in EBITDA.** It is usually excluded as a non-recurring charge."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Define, walk, note the signal.",
+    "\"Goodwill is what a buyer paid above the fair value of net assets. A $100 impairment with no tax deduction lowers net income $100; it's added back, so cash is flat; goodwill and retained earnings both fall $100. It signals the acquisition isn't performing as expected.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What would trigger a test between annual reviews?",
+     "A sharp fall in the share price, the loss of a major customer, much weaker results than planned or a serious change in the industry."
+    ],
+    [
+     "How does it affect enterprise value?",
+     "Not mechanically. EV comes from market values. The news that led to the write-down may affect value."
+    ],
+    [
+     "How does it affect ratios?",
+     "Total assets and book equity fall, so debt to equity rises and return on equity in later years can look better, because the base is smaller."
+    ],
+    [
+     "Can private companies amortize goodwill?",
+     "Under US GAAP, private companies may elect to amortize it, generally over ten years or less."
+    ],
+    [
+     "Which other assets are tested for impairment?",
+     "Long-lived assets such as PP&E and intangibles, when events suggest their value may not be recovered. Indefinite-life intangibles are tested at least annually."
+    ],
+    [
+     "Why is there often no tax deduction?",
+     "When a buyer purchases shares, the tax values of the assets usually carry over, so the book goodwill has no tax counterpart. Buying assets can create deductible goodwill."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You pay **$50** for a neighbor's dog-walking round. The leashes are worth **$40**. The extra **$10** is for the happy customers.",
+  "That extra is **goodwill**.",
+  "If half the customers leave, the extra is no longer worth $10. You cross some out.",
+  "You don't pay anything that day. You're admitting what you lost."
+ ],
+ "deeper": [
+  {
+   "title": "A fuller test",
+   "body": [
+    "A unit has net assets of $600 on the books, including $100 goodwill. New forecasts give cash of $45 next year growing 2%, at a 10% rate.",
+    "Fair value = $45 ÷ 8% = **$562.50**. Shortfall $37.50, so goodwill falls to $62.50.",
+    "Raise the rate to 11% and value is $500: the whole $100 is written off."
+   ]
+  },
+  {
+   "title": "Effect on future returns",
+   "body": [
+    "Net income $60, book equity $600: return on equity 10%.",
+    "After a $100 write-down, equity is $500. The same $60 earns **12%**.",
+    "Returns look better only because past money was written off. Analysts sometimes add impairments back to the capital base."
+   ]
+  },
+  {
+   "title": "Deal models",
+   "body": [
+    "A buyer pays a high price and records large goodwill. The model shows no goodwill charge, since it isn't amortized.",
+    "That makes the deal's earnings look better than if part of the price had gone to assets that are amortized.",
+    "If the plan is missed, the impairment shows up later, all at once."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "500-400",
+   100
+  ],
+  [
+   "100*0.25",
+   25
+  ],
+  [
+   "100-25",
+   75
+  ],
+  [
+   "600-560",
+   40
+  ],
+  [
+   "600-450",
+   150
+  ],
+  [
+   "45/0.08",
+   562.5
+  ],
+  [
+   "600-562.5",
+   37.5
+  ],
+  [
+   "100-37.5",
+   62.5
+  ],
+  [
+   "45/0.09",
+   500
+  ],
+  [
+   "60/600*100",
+   10
+  ],
+  [
+   "60/500*100",
+   12
+  ]
+ ]
+}

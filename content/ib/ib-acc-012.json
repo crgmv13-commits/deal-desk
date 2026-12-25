@@ -1,0 +1,758 @@
+{
+ "id": "ib-acc-012",
+ "title": "Paying employees in stock",
+ "question": "A company records $10 of stock-based compensation. Walk me through the three statements, using a 25% tax rate and assuming for now that the expense is deductible right away. Is it really a non-cash cost?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Paid in shares",
+    "sub": "$10 of stock-based pay",
+    "tags": [
+     "$10",
+     "25% tax"
+    ],
+    "icon": "person"
+   },
+   "steps": [
+    {
+     "say": "A company records $10 of stock-based compensation. Walk me through the statements.",
+     "show": [
+      "kicker",
+      "heading",
+      "sub",
+      "tag1"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub",
+      "tag1"
+     ]
+    },
+    {
+     "say": "Assume the tax deduction comes right away. And tell me, is it really free?",
+     "show": [
+      "tag2"
+     ],
+     "focus": [
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "person",
+      "label": "Employees work",
+      "sub": "The company gets a benefit"
+     },
+     {
+      "arrow": "a1",
+      "label": "paid with"
+     },
+     {
+      "node": "b",
+      "icon": "star",
+      "label": "Shares or options",
+      "sub": "A slice of ownership"
+     },
+     {
+      "arrow": "a2",
+      "label": "so"
+     },
+     {
+      "node": "c",
+      "icon": "building",
+      "label": "Cash stays put",
+      "sub": "But owners are diluted"
+     }
+    ],
+    "heading": "Ownership instead of cash"
+   },
+   "steps": [
+    {
+     "say": "Some pay comes as shares or options instead of money.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "The company gets the work and hands over ownership.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "Accounting treats it as a real expense, even though no cash leaves.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Statements",
+   "scene": {
+    "type": "statements",
+    "blocks": [
+     {
+      "name": "Income statement",
+      "rows": [
+       [
+        "x",
+        "Stock-based pay",
+        "$0"
+       ],
+       [
+        "t",
+        "Tax saved (25%)",
+        "$0"
+       ],
+       [
+        "ni",
+        "Net income",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Cash flow statement",
+      "rows": [
+       [
+        "cni",
+        "Net income",
+        "$0"
+       ],
+       [
+        "add",
+        "Add back stock-based pay",
+        "$0"
+       ],
+       [
+        "cc",
+        "Change in cash",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Balance sheet: what changed",
+      "rows": [
+       [
+        "cash",
+        "Cash",
+        "$0"
+       ],
+       [
+        "apic",
+        "Paid-in capital",
+        "$0"
+       ],
+       [
+        "re",
+        "Retained earnings",
+        "$0"
+       ]
+      ]
+     }
+    ],
+    "check": "chk"
+   },
+   "steps": [
+    {
+     "say": "Income statement: a $10 expense, $2.50 less tax, so net income is down $7.50.",
+     "show": [
+      "x",
+      "t",
+      "ni"
+     ],
+     "focus": [
+      "x",
+      "t",
+      "ni"
+     ],
+     "set": {
+      "x": "−$10",
+      "t": "+$2.50",
+      "ni": "−$7.50"
+     }
+    },
+    {
+     "say": "Cash flow statement: start at minus $7.50.",
+     "show": [
+      "cni"
+     ],
+     "focus": [
+      "cni"
+     ],
+     "set": {
+      "cni": "−$7.50"
+     }
+    },
+    {
+     "say": "Add back the $10, because no cash was paid. Cash is up $2.50.",
+     "show": [
+      "add",
+      "cc"
+     ],
+     "focus": [
+      "add",
+      "cc"
+     ],
+     "set": {
+      "add": "+$10",
+      "cc": "+$2.50"
+     }
+    },
+    {
+     "say": "Balance sheet: cash up $2.50.",
+     "show": [
+      "cash"
+     ],
+     "focus": [
+      "cash"
+     ],
+     "set": {
+      "cash": "+$2.50"
+     }
+    },
+    {
+     "say": "In equity, paid-in capital rises $10 and retained earnings fall $7.50.",
+     "show": [
+      "apic",
+      "re"
+     ],
+     "focus": [
+      "apic",
+      "re"
+     ],
+     "set": {
+      "apic": "+$10",
+      "re": "−$7.50"
+     }
+    },
+    {
+     "say": "Assets up $2.50, equity up $2.50. It balances.",
+     "show": [
+      "chk"
+     ],
+     "focus": [
+      "chk"
+     ],
+     "set": {
+      "chk": "Assets +$2.50 = Equity +$2.50 ✓"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Real tax",
+   "scene": {
+    "type": "compare",
+    "heading": "In practice, tax comes later",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Deductible now",
+      "big": "+$2.50",
+      "sub": "Change in cash"
+     },
+     {
+      "id": "b",
+      "title": "Deductible later",
+      "big": "$0",
+      "sub": "Change in cash"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "A deferred tax asset of $2.50 appears"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A more advanced point. In the US, the tax deduction usually comes later, when shares vest or options are used.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Then today no cash is saved, and the books record a deferred tax asset.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "The final deduction depends on the share price at that later date."
+    }
+   ]
+  },
+  {
+   "chapter": "Real cost",
+   "scene": {
+    "type": "table",
+    "heading": "The owners pay for it",
+    "rows": [
+     {
+      "id": "sh",
+      "cells": [
+       "Shares",
+       "100",
+       "101"
+      ]
+     },
+     {
+      "id": "v",
+      "cells": [
+       "Value of business",
+       "$1,000",
+       "$1,000"
+      ]
+     },
+     {
+      "id": "p",
+      "cells": [
+       "Value per share",
+       "$10.00",
+       "$9.90"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Before",
+     "After"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Is it free? Suppose 1 new share goes to staff.",
+     "show": [
+      "sh"
+     ],
+     "focus": [
+      "sh"
+     ]
+    },
+    {
+     "say": "The business is worth the same $1,000, now split 101 ways.",
+     "show": [
+      "v"
+     ],
+     "focus": [
+      "v"
+     ]
+    },
+    {
+     "say": "Each share is worth about $9.90. The existing owners paid, through dilution.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "In value",
+   "scene": {
+    "type": "compare",
+    "heading": "Do you add it back in valuation?",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Add it back",
+      "big": "Higher value",
+      "sub": "Treats it as free"
+     },
+     {
+      "id": "b",
+      "title": "Treat as cash cost",
+      "big": "Lower value",
+      "sub": "Treats it as pay"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Say which you chose, and why"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "This matters in valuation. Many models add stock pay back, which makes cash flow look larger.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "A careful analyst may treat it like cash pay, which gives a lower value.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Either way, never ignore both the expense and the extra shares.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "If an interviewer asks, say what you chose and why."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Calling it free",
+      "Owners are diluted."
+     ],
+     [
+      "m2",
+      "Putting it in financing",
+      "It is an operating add-back."
+     ],
+     [
+      "m3",
+      "Forgetting the equity entry",
+      "Paid-in capital rises."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, non-cash does not mean free.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, the add-back sits in operating activities.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, do not forget that equity increases, or the sheet will not balance.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Income",
+      "NI −$7.50."
+     ],
+     [
+      "a2",
+      "Cash and balance",
+      "Cash +$2.50; APIC +$10; RE −$7.50."
+     ],
+     [
+      "a3",
+      "Judgment",
+      "Non-cash, but a real cost."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Net income falls $7.50 after tax.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Adding back $10, cash is up $2.50. Paid-in capital is up $10 and retained earnings down $7.50.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "It is non-cash, but it is a real cost because it dilutes owners.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Income statement:** expense $10, tax −$2.50, net income −$7.50. **Cash flow statement:** −$7.50 + $10 add-back = +$2.50. **Balance sheet:** cash +$2.50; additional paid-in capital +$10; retained earnings −$7.50.",
+    "**In practice,** US tax deductions for stock awards generally arrive at vesting or exercise, so at first there is no cash saving and a deferred tax asset is recorded instead.",
+    "**Non-cash but not free:** new shares reduce each existing owner's share of the business."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of a startup that cannot afford high salaries, so it offers staff a stake instead. The staff are being paid with a share of the future, and the founders own less of it as a result.",
+    "Accounting insists on showing that cost, because otherwise a company that pays in shares would look far more profitable than an identical one that pays in cash.",
+    "Stock-based pay is large at many technology companies. Because it is added back in cash flow and in many 'adjusted' earnings figures, it can make a business look more profitable than it is for its owners.",
+    "In a valuation you must count it somewhere: as a cost in the forecast cash flows, or through a larger share count, and ideally think carefully about both."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Stock-based compensation",
+     "Pay given as shares, restricted stock units or options."
+    ],
+    [
+     "Restricted stock unit",
+     "A promise to deliver shares later if conditions are met."
+    ],
+    [
+     "Option",
+     "The right to buy a share at a set price."
+    ],
+    [
+     "Vesting",
+     "Earning the right to an award over time."
+    ],
+    [
+     "Additional paid-in capital",
+     "Equity contributed above par value, including stock awards."
+    ],
+    [
+     "Deferred tax asset",
+     "A future tax saving recorded now."
+    ],
+    [
+     "Dilution",
+     "Each owner's share getting smaller."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Value the award** at the grant date.",
+    "2. **Spread the expense** over the vesting period.",
+    "3. **Credit equity** (paid-in capital) rather than cash or a liability, for awards settled in shares.",
+    "4. **Add it back** in operating cash flow.",
+    "5. **Handle tax** according to when the deduction is allowed.",
+    "6. **Count dilution** in per-share values."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "An award worth $40 vesting evenly over four years: $10 a year.",
+    "| Year | Expense | Paid-in capital, total |",
+    "| 1 | $10 | $10 |",
+    "| 2 | $10 | $20 |",
+    "| 3 | $10 | $30 |",
+    "| 4 | $10 | $40 |",
+    "No cash moves for the award itself in any year."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Recording a liability** for an ordinary share-settled award. It goes to equity. Cash-settled awards are different and are liabilities.",
+    "- **Expensing it all on the grant date** when it vests over years.",
+    "- **Ignoring it in valuation** because it is non-cash."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Walk the statements, then show judgment.",
+    "\"Net income falls $7.50. I add back the $10 non-cash charge, so cash is up $2.50 assuming an immediate deduction. Paid-in capital is up $10 and retained earnings down $7.50. I'd flag that the deduction usually comes later, and that it's a real cost to shareholders through dilution.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How is the value of an option estimated?",
+     "Usually with an option pricing model, such as Black-Scholes or a lattice model, using inputs like the share price, the exercise price, the expected life and volatility."
+    ],
+    [
+     "Should you add it back when calculating free cash flow?",
+     "Mechanically it is non-cash. For valuation, many argue it should be treated as a cost, since paying staff in cash instead would reduce cash flow. State your choice."
+    ],
+    [
+     "Does it affect EBITDA?",
+     "It is an operating expense, so it lowers reported EBITDA. Adjusted EBITDA often adds it back, which makes comparisons across companies tricky."
+    ],
+    [
+     "What if the share price falls after the grant?",
+     "The book expense stays based on the grant-date value for equity awards. The tax deduction would be smaller, which creates a shortfall."
+    ],
+    [
+     "How is $10 of cash salary different on the statements?",
+     "Cash salary lowers net income by $7.50 and cash by $7.50, with no change to paid-in capital. Stock pay lowers net income the same but raises cash by $2.50."
+    ],
+    [
+     "Where do the future shares show up in value per share?",
+     "In the diluted share count, often using the treasury stock method for options."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You run a **lemonade stand** with a helper.",
+  "Instead of paying **$10**, you give the helper a **small slice** of the stand.",
+  "Your money tin stays full. But now you **own less** of the stand.",
+  "So the help wasn't free. You paid with a piece of your business."
+ ],
+ "deeper": [
+  {
+   "title": "Comparing two companies",
+   "body": [
+    "Both earn $100 of EBITDA before any stock pay. X pays $20 in stock, Y pays $20 in cash bonuses.",
+    "Reported EBITDA is $80 for both. Adjusted EBITDA often shows X at **$100** and Y at $80.",
+    "At 10 times, X would look $200 more valuable for doing essentially the same thing."
+   ]
+  },
+  {
+   "title": "Deferred tax over time",
+   "body": [
+    "Books expense $10 a year for four years; tax deducts the full value only at vesting.",
+    "Each year a deferred tax asset of $2.50 builds, reaching **$10**. At vesting, the tax deduction is taken and it unwinds.",
+    "If the shares are worth $60 then instead of $40, the deduction is $60 and the saving $15, $5 more than recorded."
+   ]
+  },
+  {
+   "title": "In a DCF",
+   "body": [
+    "Unlevered free cash flow is $100 a year forever at 10%, including a $20 add-back for stock pay.",
+    "Keeping the add-back: value $1,000. Treating the pay as cash: $80 ÷ 10% = **$800**.",
+    "A 20% gap from one modeling choice. Say which you used."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "10*0.25",
+   2.5
+  ],
+  [
+   "10-2.5",
+   7.5
+  ],
+  [
+   "10-7.5",
+   2.5
+  ],
+  [
+   "1000/100",
+   10
+  ],
+  [
+   "1000/101",
+   9.9
+  ],
+  [
+   "40/4",
+   10
+  ],
+  [
+   "100-20",
+   80
+  ],
+  [
+   "20*10",
+   200
+  ],
+  [
+   "4*2.5",
+   10
+  ],
+  [
+   "60*0.25",
+   15
+  ],
+  [
+   "100/0.1",
+   1000
+  ],
+  [
+   "80/0.1",
+   800
+  ]
+ ]
+}

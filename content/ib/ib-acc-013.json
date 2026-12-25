@@ -1,0 +1,782 @@
+{
+ "id": "ib-acc-013",
+ "title": "Selling an asset at a gain",
+ "question": "A company sells equipment with a book value of $80 for $100 in cash. Walk me through the three statements with a 25% tax rate. Why do you subtract the gain on the cash flow statement?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Sold at a gain",
+    "sub": "Book value $80, sold for $100",
+    "tags": [
+     "Gain $20",
+     "25% tax"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "Equipment on the books at $80 is sold for $100 in cash.",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Walk through the statements with a 25% tax rate.",
+     "show": [
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "tag1",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "formula",
+    "heading": "First find the gain",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Gain = price − book value"
+     },
+     {
+      "id": "f2",
+      "text": "$100 − $80 = $20",
+      "big": true
+     },
+     {
+      "id": "f3",
+      "text": "Tax on the gain: $5",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Book value is what the asset is carried at: cost minus depreciation so far.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Selling it for more than that creates a gain. Here it is $20.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "The gain is taxed. At 25%, that is $5. We assume the tax and book values match.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Income",
+   "scene": {
+    "type": "statements",
+    "blocks": [
+     {
+      "name": "Income statement",
+      "rows": [
+       [
+        "g",
+        "Gain on sale",
+        "$0"
+       ],
+       [
+        "ni",
+        "Net income (after tax)",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Cash flow statement",
+      "rows": [
+       [
+        "cni",
+        "Net income",
+        "$0"
+       ],
+       [
+        "lg",
+        "Remove gain",
+        "$0"
+       ],
+       [
+        "inv",
+        "Cash from sale (investing)",
+        "$0"
+       ],
+       [
+        "cc",
+        "Change in cash",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Balance sheet: what changed",
+      "rows": [
+       [
+        "cash",
+        "Cash",
+        "$0"
+       ],
+       [
+        "ppe",
+        "Equipment",
+        "$0"
+       ],
+       [
+        "re",
+        "Retained earnings",
+        "$0"
+       ]
+      ]
+     }
+    ],
+    "check": "chk"
+   },
+   "steps": [
+    {
+     "say": "Income statement: only the $20 gain appears, not the $100 price.",
+     "show": [
+      "g"
+     ],
+     "focus": [
+      "g"
+     ],
+     "set": {
+      "g": "+$20"
+     }
+    },
+    {
+     "say": "Tax of $5 leaves net income up $15.",
+     "show": [
+      "ni"
+     ],
+     "focus": [
+      "ni"
+     ],
+     "set": {
+      "ni": "+$15"
+     }
+    },
+    {
+     "say": "Cash flow statement: start with $15, then take the $20 gain back out.",
+     "show": [
+      "cni",
+      "lg"
+     ],
+     "focus": [
+      "cni",
+      "lg"
+     ],
+     "set": {
+      "cni": "+$15",
+      "lg": "−$20"
+     }
+    },
+    {
+     "say": "Then show the full $100 received, under investing activities.",
+     "show": [
+      "inv"
+     ],
+     "focus": [
+      "inv"
+     ],
+     "set": {
+      "inv": "+$100"
+     }
+    },
+    {
+     "say": "Cash is up $95 in total.",
+     "show": [
+      "cc"
+     ],
+     "focus": [
+      "cc"
+     ],
+     "set": {
+      "cc": "+$95"
+     }
+    },
+    {
+     "say": "Balance sheet: cash up $95, equipment down $80, retained earnings up $15.",
+     "show": [
+      "cash",
+      "ppe",
+      "re"
+     ],
+     "focus": [
+      "cash",
+      "ppe",
+      "re"
+     ],
+     "set": {
+      "cash": "+$95",
+      "ppe": "−$80",
+      "re": "+$15"
+     }
+    },
+    {
+     "say": "Assets up $15, matching equity.",
+     "show": [
+      "chk"
+     ],
+     "focus": [
+      "chk"
+     ],
+     "set": {
+      "chk": "Assets +$15 = Equity +$15 ✓"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "table",
+    "heading": "Why remove the gain?",
+    "rows": [
+     {
+      "id": "o",
+      "cells": [
+       "Operating: $15 − $20",
+       "−$5"
+      ]
+     },
+     {
+      "id": "i",
+      "cells": [
+       "Investing",
+       "+$100"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Total",
+       "+$95"
+      ]
+     }
+    ],
+    "head": [
+     "Section",
+     "Amount"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Without removing it, $20 is counted twice"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why subtract the gain? Because it is already part of the $100 sale price.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "Net income includes it, and investing includes all the cash. Counting both would double it.",
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "So operating cash shows minus $5, which is just the tax.",
+     "show": [
+      "o"
+     ],
+     "focus": [
+      "o"
+     ]
+    },
+    {
+     "say": "Investing shows $100, for a total of $95.",
+     "show": [
+      "i",
+      "t"
+     ],
+     "focus": [
+      "i",
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Loss",
+   "scene": {
+    "type": "compare",
+    "heading": "And if it sold for $60?",
+    "cards": [
+     {
+      "id": "g",
+      "title": "Sold for $100",
+      "big": "+$95",
+      "sub": "Change in cash"
+     },
+     {
+      "id": "l",
+      "title": "Sold for $60",
+      "big": "+$65",
+      "sub": "Change in cash"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Loss $20 saves $5 of tax"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A common follow-up: sell it for only $60 instead.",
+     "show": [
+      "l"
+     ],
+     "focus": [
+      "l"
+     ]
+    },
+    {
+     "say": "That is a $20 loss, which lowers tax by $5.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "Net income falls $15. Add back the loss, show $60 in investing, and cash rises $65.",
+     "focus": [
+      "l"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Cost",
+   "scene": {
+    "type": "table",
+    "heading": "If you are given cost instead",
+    "rows": [
+     {
+      "id": "c",
+      "cells": [
+       "Original cost",
+       "$120"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Depreciation so far",
+       "−$40"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Book value",
+       "$80"
+      ]
+     }
+    ],
+    "head": [
+     "Machine",
+     "Amount"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Sold for $100: gain $20"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Sometimes you are told the machine cost $120, with $40 of depreciation so far.",
+     "show": [
+      "c",
+      "d"
+     ],
+     "focus": [
+      "c",
+      "d"
+     ]
+    },
+    {
+     "say": "Book value is cost minus that depreciation, so $80.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Then the gain is the same $20, and nothing else changes.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Booking $100 as revenue",
+      "Only the gain is profit."
+     ],
+     [
+      "m2",
+      "Leaving the gain in operations",
+      "Investing has all the cash."
+     ],
+     [
+      "m3",
+      "Removing $100 from equipment",
+      "Remove the book value."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, the sale price is not revenue.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, remove the gain from operating cash flow.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, take the book value of $80 off the balance sheet, not the price.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Income",
+      "Gain $20, NI +$15."
+     ],
+     [
+      "a2",
+      "Cash flow",
+      "−$5 operating, +$100 investing."
+     ],
+     [
+      "a3",
+      "Balance",
+      "Cash +$95, equipment −$80, equity +$15."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "There is a $20 gain, so net income is up $15 after tax.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "I take the gain out of operations and put the $100 in investing, for $95 of cash.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Cash is up $95, equipment down $80 and retained earnings up $15.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Gain** = $100 − $80 = $20; tax $5; **net income +$15.**",
+    "**Cash flow statement:** operating: $15 net income less the $20 gain = −$5; investing: +$100; **net cash +$95**.",
+    "**Balance sheet:** cash +$95, PP&E −$80 (assets +$15); retained earnings +$15.",
+    "**Why subtract the gain:** the whole $100 is reported in investing, so leaving the $20 in operating cash flow would count it twice."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Selling a used car is a good picture. If your records say it is worth a certain amount and someone pays more, the extra is your gain. The cash you receive is the whole price, though, not just the gain. The three statements have to show both facts without counting anything twice.",
+    "Interviewers use this to test whether you understand why the cash flow statement starts from profit and then removes items that belong in other sections.",
+    "A gain is the difference between what an asset brings in and what the books said it was worth. It usually says the company depreciated the asset faster than it really lost value.",
+    "Analysts remove gains and losses from operating profit when judging a business, because selling old equipment isn't what the company does for a living."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Book value",
+     "Original cost less accumulated depreciation."
+    ],
+    [
+     "Accumulated depreciation",
+     "All depreciation charged on an asset so far."
+    ],
+    [
+     "Gain on sale",
+     "Proceeds above book value."
+    ],
+    [
+     "Proceeds",
+     "The cash received."
+    ],
+    [
+     "Investing activities",
+     "Buying and selling long-term assets."
+    ],
+    [
+     "Tax basis",
+     "The value used for tax purposes, which can differ from book value."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Find book value:** $80.",
+    "2. **Compare with price:** gain $20.",
+    "3. **Income statement:** show the gain and tax it.",
+    "4. **Operating cash flow:** start at net income and subtract the non-operating gain.",
+    "5. **Investing:** show the proceeds.",
+    "6. **Balance sheet:** remove the asset at book value, add the cash, add profit to retained earnings."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Example: a machine cost $120 and has $40 of accumulated depreciation.",
+    "| Sold for | Gain or loss | Tax effect | Cash change |",
+    "| $100 | +$20 | −$5 | +$95 |",
+    "| $80 | $0 | $0 | +$80 |",
+    "| $60 | −$20 | +$5 | +$65 |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Ignoring tax** on the gain.",
+    "- **Taking gross cost off without removing accumulated depreciation.** The net effect is the book value.",
+    "- **Including the gain in EBITDA** when analyzing the business."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Gain first, then statements.",
+    "\"Book value is $80, so there's a $20 gain and net income rises $15. In operating cash flow I subtract the $20 gain, giving minus $5, then show $100 of proceeds in investing, so cash is up $95. Cash up $95 and PP&E down $80 is $15, matching retained earnings.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Why not simply leave the gain out of the income statement?",
+     "Accounting rules require it: the company is better off by $20 compared with its books, and that has to be shown in profit and in equity."
+    ],
+    [
+     "What is depreciation recapture?",
+     "A tax rule under which some of a gain, up to past depreciation on equipment, is taxed as ordinary income. It affects the tax rate to use in real deals."
+    ],
+    [
+     "If the sale is on credit, what changes?",
+     "There is no investing inflow yet. A receivable of $100 appears, the gain is still recorded, and cash falls only by any tax paid."
+    ],
+    [
+     "The tax basis is only $50. What changes?",
+     "The taxable gain is $50, so tax paid is $12.50. Book tax expense on the $20 gain is still $5 if a deferred tax liability of $7.50 reverses. Cash is up $87.50."
+    ],
+    [
+     "How would this affect EBITDA?",
+     "A gain is normally shown outside EBITDA or removed from adjusted EBITDA, so it doesn't affect it."
+    ],
+    [
+     "Is a gain good news?",
+     "It adds cash and profit once, but says little about the business. If the company keeps selling assets to hit earnings targets, that is a warning."
+    ],
+    [
+     "Where would the gain be if equipment sales were the company's business?",
+     "For a company whose business is selling equipment, the sales would be revenue, and the cost would be cost of goods sold."
+    ],
+    [
+     "Walk me through only the cash, quickly.",
+     "$100 received minus $5 of tax equals $95."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You bought a **bike**, and in your notebook it is now worth **$80**.",
+  "Someone buys it for **$100**. You have **$100** in hand, but you only **gained $20**.",
+  "If you pay a quarter of your gain as tax, that's **$5**.",
+  "You end with **$95** and no bike."
+ ],
+ "deeper": [
+  {
+   "title": "Accumulated depreciation",
+   "body": [
+    "Cost $120, accumulated depreciation $40, book value $80.",
+    "On sale, both the $120 cost and the $40 accumulated depreciation leave the balance sheet. The net reduction is $80.",
+    "Interviewers may give cost and depreciation instead of book value, to see if you can find it."
+   ]
+  },
+  {
+   "title": "Free cash flow",
+   "body": [
+    "A one-off $100 sale can make a year's cash flow look strong.",
+    "If free cash flow was $50 before the sale, reported cash could rise by $145. An analyst forecasting the future would use the $50."
+   ]
+  },
+  {
+   "title": "Sale and leaseback",
+   "body": [
+    "A company sells a building for $100 (book $80) and rents it back.",
+    "It gets cash now but takes on rent. If it qualifies as a sale, a lease liability and right-of-use asset also appear, and the accounting limits how the gain is measured.",
+    "Economically it resembles borrowing against the building, so analysts often treat the lease as debt-like."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100-80",
+   20
+  ],
+  [
+   "20*0.25",
+   5
+  ],
+  [
+   "20-5",
+   15
+  ],
+  [
+   "15-20",
+   -5
+  ],
+  [
+   "100-5",
+   95
+  ],
+  [
+   "95-80",
+   15
+  ],
+  [
+   "120-40",
+   80
+  ],
+  [
+   "60+5",
+   65
+  ],
+  [
+   "100-50",
+   50
+  ],
+  [
+   "50*0.25",
+   12.5
+  ],
+  [
+   "100-12.5",
+   87.5
+  ],
+  [
+   "12.5-5",
+   7.5
+  ],
+  [
+   "50+95",
+   145
+  ]
+ ]
+}

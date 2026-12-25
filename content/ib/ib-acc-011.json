@@ -1,0 +1,752 @@
+{
+ "id": "ib-acc-011",
+ "title": "Buying back shares",
+ "question": "A company spends $100 of spare cash buying back its own shares at $10 each. Walk me through the three statements. It earns $50 and had 50 shares. What happens to earnings per share, and does the buyback create value?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "A $100 buyback",
+    "sub": "The company buys its own shares",
+    "tags": [
+     "$10 a share",
+     "50 shares",
+     "Earns $50"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "A company spends $100 of spare cash buying its own shares at $10 each.",
+     "show": [
+      "kicker",
+      "heading",
+      "sub",
+      "tag1"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub",
+      "tag1"
+     ]
+    },
+    {
+     "say": "It earns $50 and has 50 shares. Walk me through the statements, then earnings per share.",
+     "show": [
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "building",
+      "label": "Company has spare cash",
+      "sub": "$100"
+     },
+     {
+      "arrow": "a1",
+      "label": "pays holders"
+     },
+     {
+      "node": "b",
+      "icon": "person",
+      "label": "Some sell their shares",
+      "sub": "10 shares"
+     },
+     {
+      "arrow": "a2",
+      "label": "so"
+     },
+     {
+      "node": "c",
+      "icon": "check",
+      "label": "Fewer shares remain",
+      "sub": "40 instead of 50"
+     }
+    ],
+    "heading": "Cash out, shares back"
+   },
+   "steps": [
+    {
+     "say": "In a buyback, the company uses cash to purchase its own shares from shareholders.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Those holders get money and give up their ownership.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "The remaining holders each own a bigger slice.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Statements",
+   "scene": {
+    "type": "table",
+    "heading": "The buyback",
+    "rows": [
+     {
+      "id": "is",
+      "cells": [
+       "Net income",
+       "$0"
+      ]
+     },
+     {
+      "id": "cf",
+      "cells": [
+       "Financing cash flow",
+       "−$100"
+      ]
+     },
+     {
+      "id": "cash",
+      "cells": [
+       "Cash",
+       "−$100"
+      ]
+     },
+     {
+      "id": "ts",
+      "cells": [
+       "Treasury stock (in equity)",
+       "−$100"
+      ]
+     }
+    ],
+    "head": [
+     "Statement",
+     "Change"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Assets −$100 = Equity −$100 ✓"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Income statement: nothing happens. Buying your own shares is not an expense.",
+     "show": [
+      "is"
+     ],
+     "focus": [
+      "is"
+     ]
+    },
+    {
+     "say": "Cash flow statement: $100 goes out under financing.",
+     "show": [
+      "cf"
+     ],
+     "focus": [
+      "cf"
+     ]
+    },
+    {
+     "say": "Balance sheet: cash falls $100.",
+     "show": [
+      "cash"
+     ],
+     "focus": [
+      "cash"
+     ]
+    },
+    {
+     "say": "Equity falls $100, in a line called treasury stock that is subtracted from equity.",
+     "show": [
+      "ts"
+     ],
+     "focus": [
+      "ts"
+     ]
+    },
+    {
+     "say": "Both sides are down by the same $100.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "EPS",
+   "scene": {
+    "type": "table",
+    "heading": "Earnings per share",
+    "rows": [
+     {
+      "id": "ni",
+      "cells": [
+       "Net income",
+       "$50",
+       "$50"
+      ]
+     },
+     {
+      "id": "sh",
+      "cells": [
+       "Shares",
+       "50",
+       "40"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Earnings per share",
+       "$1.00",
+       "$1.25"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Before",
+     "After"
+    ]
+   },
+   "steps": [
+    {
+     "say": "$100 buys back 10 shares at $10, so 40 remain.",
+     "show": [
+      "sh"
+     ],
+     "focus": [
+      "sh"
+     ]
+    },
+    {
+     "say": "Profit of $50 over 40 shares is $1.25, up from $1.",
+     "show": [
+      "ni",
+      "e"
+     ],
+     "focus": [
+      "ni",
+      "e"
+     ]
+    },
+    {
+     "say": "That looks like growth, but the business earned exactly the same.",
+     "focus": [
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Lost interest",
+   "scene": {
+    "type": "formula",
+    "heading": "The cash was earning something",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Cash earned 4%, so $4 a year before tax"
+     },
+     {
+      "id": "f2",
+      "text": "After 25% tax: $3 lost"
+     },
+     {
+      "id": "f3",
+      "text": "New EPS = $47 ÷ 40 = $1.175",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "To be careful, remember the cash was earning interest, say 4%.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "After tax, the company loses $3 of profit a year.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "So earnings per share become $1.175. Still higher, but less than $1.25.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "points",
+    "heading": "Does it create value?",
+    "items": [
+     [
+      "r1",
+      "If shares are cheap",
+      "Buying below their worth helps those who stay."
+     ],
+     [
+      "r2",
+      "If shares are dear",
+      "Overpaying hurts those who stay."
+     ],
+     [
+      "r3",
+      "No better use",
+      "Returning spare cash beats wasting it."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Higher earnings per share does not by itself mean value was created."
+    },
+    {
+     "say": "If the shares are bought for less than they are worth, the holders who stay gain.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "If the company overpays, they lose.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And returning cash can be wise if there is no project that earns more.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Debt",
+   "scene": {
+    "type": "formula",
+    "heading": "What if it borrows the $100?",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Interest at 8% = $8, or $6 after tax"
+     },
+     {
+      "id": "f2",
+      "text": "New EPS = $44 ÷ 40 = $1.10",
+      "big": true
+     },
+     {
+      "id": "f3",
+      "text": "Higher, but with more debt",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A follow-up: what if the company borrows the $100 instead, at 8%?"
+    },
+    {
+     "say": "Interest costs $8 a year, or $6 after tax.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Earnings per share become $44 over 40 shares, or $1.10.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Still higher than $1, but the company now owes money, so each share carries more risk.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Booking a loss or gain",
+      "No income statement entry."
+     ],
+     [
+      "m2",
+      "Saying higher EPS means richer",
+      "The share count changed."
+     ],
+     [
+      "m3",
+      "Forgetting the lost interest",
+      "Cash had a return."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, trading in your own shares never makes a profit or a loss.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, a higher earnings per share is not proof of value.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, remember what the cash was earning before.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Statements",
+      "Cash −$100, equity −$100."
+     ],
+     [
+      "a2",
+      "EPS",
+      "$1.00 to $1.25, or $1.175."
+     ],
+     [
+      "a3",
+      "Value",
+      "Depends on the price paid."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "No income statement effect. Financing cash flow, cash and equity are each down $100.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Earnings per share rise to $1.25, or about $1.18 after lost interest.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Whether it creates value depends on the price paid and the other uses for the cash.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Income statement:** no entry. **Cash flow statement:** financing −$100. **Balance sheet:** cash −$100 and treasury stock (a deduction from equity) −$100.",
+    "**EPS:** 10 shares are repurchased, leaving 40. $50 ÷ 40 = **$1.25** (from $1.00). If the cash earned 4%, after-tax profit drops to $47 and EPS is **$1.175**.",
+    "**Value:** not automatic. It depends on whether the price is below the shares' worth and on what else the cash could have done."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine a family business where one cousin wants out and the company pays them for their share. Nothing about the shop changes: same customers, same profit. There is less money in the till and fewer people dividing what is left. A public buyback is the same thing on a large scale.",
+    "Buybacks and dividends are the two main ways to hand money back to owners. A buyback is flexible: a company can do more in a good year and less in a bad one without the signal that cutting a dividend sends.",
+    "Interviewers like this question because it mixes statements, per-share math and judgment. The last part, whether it creates value, is where strong candidates stand out."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Share buyback (repurchase)",
+     "A company buying its own shares."
+    ],
+    [
+     "Treasury stock",
+     "Repurchased shares held by the company; shown as a reduction of equity."
+    ],
+    [
+     "Earnings per share",
+     "Net income ÷ shares outstanding."
+    ],
+    [
+     "Earnings yield",
+     "Earnings per share ÷ share price."
+    ],
+    [
+     "Capital allocation",
+     "Deciding what to do with a company's money."
+    ],
+    [
+     "Intrinsic value",
+     "What a share is worth based on its future cash, as opposed to its market price."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Cash leaves** the company.",
+    "2. **Equity is reduced** through treasury stock.",
+    "3. **Cash flow:** financing outflow.",
+    "4. **Share count falls** by amount ÷ price.",
+    "5. **EPS** rises if the earnings yield (10% here: $1 ÷ $10) exceeds the after-tax return on the cash (3%).",
+    "6. **Value per share** rises only if the price paid is below intrinsic value."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "The same $100, paid for in different ways. All numbers are examples.",
+    "| | Spare cash at 4% | Borrowed at 8% |",
+    "| After-tax cost | $3 | $6 |",
+    "| Net income | $47 | $44 |",
+    "| Shares | 40 | 40 |",
+    "| EPS | $1.175 | $1.10 |",
+    "Both still beat $1.00, because each cost is below the 10% earnings yield."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Treating repurchased shares as an asset** under US GAAP.",
+    "- **Using the old share count** after the buyback.",
+    "- **Ignoring the extra risk** if the buyback is paid for with debt.",
+    "- **Assuming the share price must rise.** It may not."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Statements, math, judgment.",
+    "\"There's no income statement effect. Cash and equity both drop $100 through a financing outflow. We retire 10 of 50 shares, so EPS goes from $1 to about $1.18 after the lost interest. Whether it creates value depends on whether the shares are bought below intrinsic value and what else the cash could earn.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Where would you find the share count used for earnings per share?",
+     "On the income statement and its notes, which show the weighted average number of shares, both basic and diluted. A buyback late in the year affects that average only partly."
+    ],
+    [
+     "When does a buyback lower EPS?",
+     "When the after-tax return given up (or the cost of borrowing) is higher than the earnings yield. With shares at $50 and EPS of $1, the yield is 2%, below the 3% the cash earns, so EPS would fall."
+    ],
+    [
+     "How does it change enterprise value?",
+     "In the basic view it doesn't. Equity value falls $100 and cash falls $100."
+    ],
+    [
+     "How do debt ratios change?",
+     "Cash is lower, so net debt rises by $100, and book equity falls. The company is more leveraged."
+    ],
+    [
+     "Why might managers like buybacks too much?",
+     "If pay is tied to EPS, a buyback can lift the number without improving the business. Look at total profit and returns too."
+    ],
+    [
+     "Is there a tax on buybacks?",
+     "US law has imposed a 1% excise tax on many public company repurchases since 2023. It is a small extra cost."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A pizza is cut into **5 slices**, owned by five friends.",
+  "The group pays one friend to **leave**. Now there are **4 owners**.",
+  "Each has a **bigger share** of the pizza, but the group has **less money** in its pocket.",
+  "Was it a good deal? Only if they didn't **overpay** the friend who left."
+ ],
+ "deeper": [
+  {
+   "title": "Price matters",
+   "body": [
+    "Suppose the business, including $100 cash, is truly worth $600, or $12 a share.",
+    "Buy 10 shares at $10: the company is worth $500 across 40 shares, **$12.50** each. Stayers gain.",
+    "Buy at $15: you get 6.67 shares; $500 across 43.33 shares is **$11.54**. Stayers lose."
+   ]
+  },
+  {
+   "title": "The P/E effect",
+   "body": [
+    "Before: price $10, EPS $1, P/E 10. After: EPS $1.175.",
+    "If the market kept a P/E of 10, the price would be $11.75. But the company now holds less cash and more risk per share, so the multiple may well fall.",
+    "Be wary of arguments that assume the multiple never changes."
+   ]
+  },
+  {
+   "title": "Offsetting dilution",
+   "body": [
+    "Companies that pay staff in stock often buy back shares just to keep the count flat.",
+    "If 2 new shares are issued to staff and 2 bought back for $20, the count is unchanged and $20 of cash is gone.",
+    "That cash is a real cost of the pay, even though the buyback appears under financing."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100/10",
+   10
+  ],
+  [
+   "50-10",
+   40
+  ],
+  [
+   "50/40",
+   1.25
+  ],
+  [
+   "100*0.04*0.75",
+   3
+  ],
+  [
+   "47/40",
+   1.175
+  ],
+  [
+   "100*0.08*0.75",
+   6
+  ],
+  [
+   "44/40",
+   1.1
+  ],
+  [
+   "600/50",
+   12
+  ],
+  [
+   "500/40",
+   12.5
+  ],
+  [
+   "100/15",
+   6.6667
+  ],
+  [
+   "500/(50-100/15)",
+   11.54
+  ],
+  [
+   "1.175*10",
+   11.75
+  ],
+  [
+   "1/50*100",
+   2
+  ]
+ ]
+}

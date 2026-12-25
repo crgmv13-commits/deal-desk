@@ -1,0 +1,813 @@
+{
+ "id": "ib-acc-015",
+ "title": "How the three statements connect",
+ "question": "How do the three financial statements connect to one another? Show me with a small company that earns $30 after tax, has $10 of depreciation, buys $15 of equipment, borrows $20 and pays a $5 dividend.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Link them up",
+    "sub": "How do the three statements connect?",
+    "tags": [
+     "Earns $30",
+     "Spends $15",
+     "Borrows $20"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "How do the three financial statements connect to one another?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Show me with a small company that earns, invests, borrows and pays a dividend.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Three",
+   "scene": {
+    "type": "points",
+    "heading": "What each one shows",
+    "items": [
+     [
+      "r1",
+      "Income statement",
+      "Profit over a period."
+     ],
+     [
+      "r2",
+      "Cash flow statement",
+      "Cash in and out over the period."
+     ],
+     [
+      "r3",
+      "Balance sheet",
+      "What is owned and owed on one date."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "The income statement shows profit over a period.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "The cash flow statement shows where cash came from and went over that period.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "The balance sheet is a snapshot: what the company owns and owes on one day.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Link one",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "money",
+      "label": "Net income $30",
+      "sub": "Bottom of the income statement"
+     },
+     {
+      "arrow": "a1",
+      "label": "goes to"
+     },
+     {
+      "node": "b",
+      "icon": "building",
+      "label": "Cash flow statement",
+      "sub": "Its first line"
+     },
+     {
+      "arrow": "a2",
+      "label": "and"
+     },
+     {
+      "node": "c",
+      "icon": "check",
+      "label": "Retained earnings",
+      "sub": "On the balance sheet"
+     }
+    ],
+    "heading": "Net income travels twice"
+   },
+   "steps": [
+    {
+     "say": "The first link is net income.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "It is the starting line of the cash flow statement.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "It also adds to retained earnings on the balance sheet, less any dividends.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Cash flow",
+   "scene": {
+    "type": "table",
+    "heading": "The cash flow statement",
+    "rows": [
+     {
+      "id": "ni",
+      "cells": [
+       "Net income",
+       "$30"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "+ Depreciation",
+       "$10"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "− Equipment bought",
+       "−$15"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "+ Borrowing",
+       "$20"
+      ]
+     },
+     {
+      "id": "v",
+      "cells": [
+       "− Dividend",
+       "−$5"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Change in cash",
+       "+$40"
+      ]
+     }
+    ],
+    "head": [
+     "Line",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Start with $30. Add back $10 of depreciation, which used no cash. That is $40 from operations.",
+     "show": [
+      "ni",
+      "d"
+     ],
+     "focus": [
+      "ni",
+      "d"
+     ]
+    },
+    {
+     "say": "Buying equipment is an investing outflow of $15.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Borrowing $20 and paying a $5 dividend are financing.",
+     "show": [
+      "b",
+      "v"
+     ],
+     "focus": [
+      "b",
+      "v"
+     ]
+    },
+    {
+     "say": "Cash rises $40.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Balance",
+   "scene": {
+    "type": "table",
+    "heading": "Balance sheet: what changed",
+    "rows": [
+     {
+      "id": "cash",
+      "cells": [
+       "Cash",
+       "+$40"
+      ]
+     },
+     {
+      "id": "ppe",
+      "cells": [
+       "Equipment: +$15 − $10",
+       "+$5"
+      ]
+     },
+     {
+      "id": "a",
+      "cells": [
+       "Total assets",
+       "+$45"
+      ]
+     },
+     {
+      "id": "debt",
+      "cells": [
+       "Debt",
+       "+$20"
+      ]
+     },
+     {
+      "id": "re",
+      "cells": [
+       "Retained earnings: $30 − $5",
+       "+$25"
+      ]
+     },
+     {
+      "id": "l",
+      "cells": [
+       "Liabilities + equity",
+       "+$45"
+      ]
+     }
+    ],
+    "head": [
+     "Line",
+     "Change"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now the balance sheet. Cash rises $40, taken from the cash flow statement.",
+     "show": [
+      "cash"
+     ],
+     "focus": [
+      "cash"
+     ]
+    },
+    {
+     "say": "Equipment rises by what was bought, less depreciation: $5.",
+     "show": [
+      "ppe"
+     ],
+     "focus": [
+      "ppe"
+     ]
+    },
+    {
+     "say": "Debt rises $20, and retained earnings rise $30 minus $5.",
+     "show": [
+      "debt",
+      "re"
+     ],
+     "focus": [
+      "debt",
+      "re"
+     ]
+    },
+    {
+     "say": "Both sides rise $45. It balances, and that is your proof the links are right.",
+     "show": [
+      "a",
+      "l"
+     ],
+     "focus": [
+      "a",
+      "l"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Order",
+   "scene": {
+    "type": "points",
+    "heading": "Build order in a model",
+    "items": [
+     [
+      "s1",
+      "Income statement",
+      "Forecast profit."
+     ],
+     [
+      "s2",
+      "Balance sheet items",
+      "Working capital, assets, debt."
+     ],
+     [
+      "s3",
+      "Cash flow",
+      "Derive the change in cash."
+     ],
+     [
+      "s4",
+      "Check",
+      "Assets equal liabilities plus equity."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "In a model, you usually start with the income statement.",
+     "show": [
+      "s1"
+     ],
+     "focus": [
+      "s1"
+     ]
+    },
+    {
+     "say": "Next, forecast the balance sheet items that drive cash.",
+     "show": [
+      "s2"
+     ],
+     "focus": [
+      "s2"
+     ]
+    },
+    {
+     "say": "Then build the cash flow statement, which gives you the ending cash.",
+     "show": [
+      "s3"
+     ],
+     "focus": [
+      "s3"
+     ]
+    },
+    {
+     "say": "If the balance sheet balances, the pieces fit.",
+     "show": [
+      "s4"
+     ],
+     "focus": [
+      "s4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Trace",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "money",
+      "label": "Income statement",
+      "sub": "Expense lowers profit"
+     },
+     {
+      "arrow": "a1",
+      "label": "then"
+     },
+     {
+      "node": "b",
+      "icon": "building",
+      "label": "Cash flow statement",
+      "sub": "Added back, no cash"
+     },
+     {
+      "arrow": "a2",
+      "label": "then"
+     },
+     {
+      "node": "c",
+      "icon": "check",
+      "label": "Balance sheet",
+      "sub": "Asset goes down"
+     }
+    ],
+    "heading": "Trace one item: depreciation"
+   },
+   "steps": [
+    {
+     "say": "A good habit is to trace a single item. Take depreciation."
+    },
+    {
+     "say": "On the income statement, it lowers profit.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "On the cash flow statement, it is added back.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "On the balance sheet, it lowers the value of equipment.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    },
+    {
+     "say": "Any item can be traced this way, and interviewers will ask you to."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Plugging cash to force a balance",
+      "Cash comes from the cash flow."
+     ],
+     [
+      "m2",
+      "Forgetting depreciation hits two places",
+      "Add-back and asset."
+     ],
+     [
+      "m3",
+      "Putting dividends in profit",
+      "They hit retained earnings."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, never just type in the number that makes it balance.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, depreciation appears on the cash flow and lowers the asset.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, dividends skip the income statement.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Net income",
+      "Top of cash flow; into retained earnings."
+     ],
+     [
+      "a2",
+      "Cash",
+      "Ending cash lands on the balance sheet."
+     ],
+     [
+      "a3",
+      "Changes",
+      "Balance sheet moves explain cash flow."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Net income starts the cash flow statement and flows into retained earnings.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "The cash flow statement's ending cash is the cash on the balance sheet.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "And changes in balance sheet items appear on the cash flow statement.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Three links:** (1) net income from the income statement starts the cash flow statement and, after dividends, increases retained earnings; (2) changes in balance sheet accounts (working capital, PP&E, debt, equity) appear as lines on the cash flow statement; (3) the ending cash on the cash flow statement is the cash on the balance sheet.",
+    "**Example:** cash from operations $40, investing −$15, financing +$15, so cash +$40. Assets +$45 (cash $40, PP&E $5); debt +$20 and retained earnings +$25, also $45."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of a bathtub. The balance sheet is the water level at a moment. The cash flow statement is the water coming in from the tap and leaving by the drain between two moments. The income statement explains how much of that came from actually running the business profitably.",
+    "When all three agree, you can trust that nothing has been left out.",
+    "The three statements are one story told three ways. Profit explains performance, cash flow explains money, and the balance sheet records where everything ended up.",
+    "Almost every technical accounting question is a test of this wiring. If you can trace one item through all three and check that the sheet balances, you can handle the rest."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Net income",
+     "Profit after all expenses and tax."
+    ],
+    [
+     "Retained earnings",
+     "Cumulative profit kept in the business."
+    ],
+    [
+     "Working capital",
+     "Short-term operating assets less short-term operating liabilities."
+    ],
+    [
+     "Operating, investing, financing",
+     "The three sections of the cash flow statement."
+    ],
+    [
+     "PP&E",
+     "Property, plant and equipment, net of depreciation."
+    ],
+    [
+     "Balance sheet equation",
+     "Assets = liabilities + equity."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Income statement:** revenue less expenses gives net income.",
+    "2. **Operating cash:** net income, plus non-cash charges, adjusted for working capital.",
+    "3. **Investing cash:** asset purchases and sales.",
+    "4. **Financing cash:** debt, shares and dividends.",
+    "5. **Ending cash** = beginning cash + the three.",
+    "6. **Roll forward** each balance: PP&E = old + capex − depreciation; retained earnings = old + net income − dividends; debt = old + borrowing − repayment."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Full roll forward, with made-up opening balances.",
+    "| | Start | Change | End |",
+    "| Cash | $50 | +$40 | $90 |",
+    "| PP&E | $200 | +$5 | $205 |",
+    "| Total assets | $250 | +$45 | $295 |",
+    "| Debt | $100 | +$20 | $120 |",
+    "| Common stock | $50 | $0 | $50 |",
+    "| Retained earnings | $100 | +$25 | $125 |",
+    "| Total | $250 | +$45 | $295 |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Describing each statement without linking them.**",
+    "- **Saying depreciation increases cash by itself.**",
+    "- **Using ending balances when you need changes.**",
+    "- **Forgetting working capital** when explaining the cash flow statement."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Three sentences, then offer an example.",
+    "\"Net income flows from the income statement to the top of the cash flow statement and into retained earnings. The cash flow statement adjusts for non-cash items and changes in balance sheet accounts, plus investing and financing, to get the change in cash. That ending cash goes on the balance sheet, which should balance.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Which statement would you look at to see how much the company borrowed this year?",
+     "The financing section of the cash flow statement shows borrowing and repayments, and the balance sheet shows what is still owed."
+    ],
+    [
+     "Receivables rise by $8. Where does it show?",
+     "Subtracted in operating cash flow, and receivables are $8 higher on the balance sheet. Cash is $8 lower than it would have been."
+    ],
+    [
+     "Which items on the balance sheet connect to financing?",
+     "Debt, common stock and paid-in capital, treasury stock and, for dividends, retained earnings."
+    ],
+    [
+     "Can a change appear on the balance sheet with no cash flow line?",
+     "Yes, for non-cash deals such as buying a building by issuing shares. It is disclosed separately, not shown as a cash flow."
+    ],
+    [
+     "If the balance sheet doesn't balance, what do you check first?",
+     "Signs on working capital changes, that retained earnings include net income less dividends, and that ending cash is linked from the cash flow statement."
+    ],
+    [
+     "How do interest payments connect?",
+     "Interest expense is on the income statement, inside net income, so under US GAAP the payment sits in operating cash flow."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Think of your **piggy bank**.",
+  "A list of what you **earned and used up** is like the income statement.",
+  "A list of every **coin in and out** is like the cash flow statement.",
+  "A photo of **what you own and owe today** is like the balance sheet. The coins list tells you how many coins are in the photo."
+ ],
+ "deeper": [
+  {
+   "title": "A circularity",
+   "body": [
+    "Interest depends on the debt balance. The debt balance depends on how much cash is left to repay it. Cash depends on net income, which depends on interest.",
+    "Models solve this by using the opening debt balance for interest, or by letting the spreadsheet iterate."
+   ]
+  },
+  {
+   "title": "A non-cash example",
+   "body": [
+    "A company buys a $50 machine by handing the seller shares.",
+    "No cash flow line. PP&E +$50 and equity +$50. It is noted as a non-cash investing and financing activity."
+   ]
+  },
+  {
+   "title": "Working backward",
+   "body": [
+    "Given only two balance sheets, you can rebuild much of the cash flow.",
+    "If retained earnings rose $25 and a $5 dividend was paid, net income was **$30**. If PP&E rose $5 and depreciation was $10, equipment bought was **$15**, assuming nothing was sold."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "30+10",
+   40
+  ],
+  [
+   "40-15+20-5",
+   40
+  ],
+  [
+   "15-10",
+   5
+  ],
+  [
+   "40+5",
+   45
+  ],
+  [
+   "30-5",
+   25
+  ],
+  [
+   "20+25",
+   45
+  ],
+  [
+   "50+40",
+   90
+  ],
+  [
+   "200+5",
+   205
+  ],
+  [
+   "90+205",
+   295
+  ],
+  [
+   "120+50+125",
+   295
+  ],
+  [
+   "25+5",
+   30
+  ],
+  [
+   "5+10",
+   15
+  ]
+ ]
+}

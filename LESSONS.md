@@ -61,11 +61,11 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [x] 8 B borrowing money, then a year of interest
 - [x] 9 B issuing new shares for cash
 - [x] 10 B paying a cash dividend
-- [ ] 11 B buying back shares
-- [ ] 12 A paying employees with stock
-- [ ] 13 A selling an asset for more than its book value
-- [ ] 14 A goodwill impairment
-- [ ] 15 B how the three statements connect
+- [x] 11 B buying back shares
+- [x] 12 A paying employees with stock
+- [x] 13 A selling an asset for more than its book value
+- [x] 14 A goodwill impairment
+- [x] 15 B how the three statements connect
 - [ ] 16 B if you could see only one statement, which and why
 - [ ] 17 B profitable company that runs out of cash
 - [ ] 18 B working capital, and when negative is good
