@@ -1,0 +1,576 @@
+{
+ "id": "ib-fin-001",
+ "title": "A dollar today beats a dollar later",
+ "question": "I can give you $1,000 today or $1,000 one year from now. Which do you take, and why? If a safe savings account pays 5%, what amount a year from now would make you indifferent? What about two years from now?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Today or next year?",
+    "sub": "The same $1,000, at two different times",
+    "tags": [
+     "$1,000",
+     "Safe rate 5%"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "I can give you $1,000 today, or $1,000 one year from now. Which do you take, and why?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub",
+      "tag1"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub",
+      "tag1"
+     ]
+    },
+    {
+     "say": "Then a harder part. If a safe account pays 5%, what amount next year would be just as good?",
+     "show": [
+      "tag2"
+     ],
+     "focus": [
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "points",
+    "heading": "Three reasons to take it now",
+    "items": [
+     [
+      "r1",
+      "You can put it to work",
+      "Money in hand earns a return."
+     ],
+     [
+      "r2",
+      "Prices tend to rise",
+      "The same cash may buy less later."
+     ],
+     [
+      "r3",
+      "A promise can break",
+      "Later money might never arrive."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Take the money today. This idea is called the time value of money, and there are three reasons for it."
+    },
+    {
+     "say": "First, you can put today's money to work. In a year, it can grow into more than $1,000.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Second, prices tend to rise. This is inflation, so $1,000 next year will usually buy less.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Third, a promise can break. Whoever owes you might not pay. Money in your hand has no such doubt.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "Even with no inflation and no doubt at all, the first reason is still enough on its own.",
+     "focus": [
+      "r1"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Growing",
+   "scene": {
+    "type": "stairs",
+    "heading": "Money that works",
+    "steps": [
+     {
+      "id": "s0",
+      "label": "Today",
+      "value": "$1,000"
+     },
+     {
+      "id": "s1",
+      "label": "Year 1",
+      "value": "$1,050"
+     },
+     {
+      "id": "s2",
+      "label": "Year 2",
+      "value": "$1,102.50"
+     }
+    ],
+    "links": [
+     {
+      "id": "g1",
+      "label": "+$50"
+     },
+     {
+      "id": "g2",
+      "label": "+$52.50"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Start with $1,000 today, and put it in the safe account at 5%.",
+     "show": [
+      "s0"
+     ],
+     "focus": [
+      "s0"
+     ]
+    },
+    {
+     "say": "After one year you earn $50, so you have $1,050. That is the amount that makes you indifferent.",
+     "show": [
+      "g1",
+      "s1"
+     ],
+     "focus": [
+      "g1",
+      "s1"
+     ]
+    },
+    {
+     "say": "In year two, you earn 5% on $1,050, not just on the first $1,000. That is $52.50.",
+     "show": [
+      "g2",
+      "s2"
+     ],
+     "focus": [
+      "g2",
+      "s2"
+     ]
+    },
+    {
+     "say": "So two years from now, you would need $1,102.50. Earning interest on interest is called compounding.",
+     "focus": [
+      "s2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Backward",
+   "scene": {
+    "type": "formula",
+    "heading": "Turn it around",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Future value = today × 1.05",
+      "muted": true
+     },
+     {
+      "id": "f2",
+      "text": "Today's value = future ÷ 1.05"
+     },
+     {
+      "id": "f3",
+      "text": "$1,000 ÷ 1.05 = $952.38",
+      "big": true
+     },
+     {
+      "id": "f4",
+      "text": "$1,000 ÷ 1.05 ÷ 1.05 = $907.03"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now run it backward. To go forward one year, you multiply by 1.05.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "To bring a future amount back to today, you divide by 1.05. That is called discounting.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "So $1,000 arriving in one year is worth $952.38 today.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "Why? Because $952.38 in the account now would grow to exactly $1,000 in a year.",
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "If it arrives in two years, divide twice. It is worth only $907.03 today.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying inflation is the only reason",
+      "Returns matter even with flat prices."
+     ],
+     [
+      "m2",
+      "Adding simple interest",
+      "Year two earns on $1,050."
+     ],
+     [
+      "m3",
+      "Taking 5% off instead of dividing",
+      "$950 grows to only $997.50."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Watch for three traps. First, don't say inflation is the only reason. Money can earn a return either way.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, don't just add $50 twice. In year two you earn on the whole balance.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, don't take 5% off $1,000 to get $950. That would grow to only $997.50.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Choose",
+      "Take $1,000 today: it can earn, inflation erodes, promises carry risk."
+     ],
+     [
+      "a2",
+      "Forward",
+      "At 5%: $1,050 in one year, $1,102.50 in two."
+     ],
+     [
+      "a3",
+      "Backward",
+      "$1,000 next year is worth about $952 today."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I would take it today. I could invest it, inflation erodes later money, and a promise has some risk.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "At a safe 5%, I would need $1,050 in one year, or $1,102.50 in two years.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Put the other way, $1,000 next year is worth about $952 to me today.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**I take the $1,000 today.** I can invest it and have more than $1,000 in a year, rising prices mean later money usually buys less, and a promise of later payment carries some risk of not being paid.",
+    "**At a safe 5%, I am indifferent at $1,050 in one year,** because that is exactly what today's $1,000 would become. **For two years the figure is $1,102.50,** because the second year earns interest on $1,050. Turned around, $1,000 received in one year is worth $1,000 ÷ 1.05 = $952.38 today."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Almost everything in finance compares money at different times. A company spends cash now to build a plant that pays back over years. An investor pays today for a share of future profits. You cannot simply add or compare those amounts, because a dollar in year five is not the same thing as a dollar today.",
+    "The fix is to move every amount to the same date, usually today, using a rate of return. This one habit sits underneath present value, internal rate of return, discounted cash flow valuation and buyout math."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Time value of money",
+     "Money available now is worth more than the same amount later."
+    ],
+    [
+     "Present value",
+     "What a future amount is worth today."
+    ],
+    [
+     "Future value",
+     "What an amount today will grow into by a later date."
+    ],
+    [
+     "Compounding",
+     "Earning a return on earlier returns as well as on the original amount."
+    ],
+    [
+     "Discounting",
+     "The reverse of compounding: shrinking a future amount back to today's value."
+    ],
+    [
+     "Discount rate",
+     "The yearly rate used to move money through time."
+    ],
+    [
+     "Inflation",
+     "A general rise in prices, so each dollar buys less."
+    ],
+    [
+     "Indifferent",
+     "Seeing two choices as equally good."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Ask what today's money could become.** At 5%, $1,000 becomes $1,000 × 1.05 = $1,050 after a year.",
+    "2. **That is your break-even offer.** Anything above $1,050 next year beats taking $1,000 today. Anything below it loses.",
+    "3. **For a second year, compound.** $1,050 × 1.05 = $1,102.50. The extra $2.50 above $1,100 is interest earned on the first year's interest.",
+    "4. **In general,** future value = amount today × (1 + rate) raised to the number of years.",
+    "5. **To go backward, divide.** Present value = future amount ÷ (1 + rate) raised to the number of years.",
+    "6. **Read the pattern.** The longer you wait, or the higher the rate, the less a future dollar is worth today.",
+    "7. **Separate the reasons.** The rate you use should reflect what you give up by waiting: a return, including compensation for expected inflation, plus extra for risk."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "All amounts are examples, using a 5% yearly rate.",
+    "| $1,000 received | Value today | Why |",
+    "| Now | $1,000.00 | No waiting |",
+    "| In 1 year | $952.38 | $1,000 ÷ 1.05 |",
+    "| In 2 years | $907.03 | $1,000 ÷ 1.05 ÷ 1.05 |",
+    "| In 10 years | $613.91 | $1,000 ÷ 1.05 ten times |",
+    "**Check one of them:** $907.03 × 1.05 = $952.38, and $952.38 × 1.05 = $1,000."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Blaming inflation alone.** With zero inflation, you would still give up a return by waiting.",
+    "- **Using simple interest.** Two years at 5% is 10.25% in total, not 10%.",
+    "- **Multiplying by 0.95 to discount.** Discounting is dividing by 1.05.",
+    "- **Ignoring risk.** A shaky promise deserves a higher rate than a safe bank account."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "State your choice, give the reasons, then give the number.",
+    "\"I'd take it today, for three reasons: I can earn a return on it, inflation tends to erode later money, and there's some risk a future payment never arrives. At a safe 5%, today's $1,000 is equivalent to $1,050 in one year or $1,102.50 in two. So $1,000 a year from now is only worth about $952 today.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "When would you take the money later instead?",
+     "When the later amount beats what I could turn today's money into with similar risk. At 5%, I would happily take $1,100 next year over $1,000 today, since I could only grow $1,000 to $1,050 safely."
+    ],
+    [
+     "What if interest rates were zero and prices were flat?",
+     "Then a safe promise of $1,000 next year would be worth about the same as $1,000 today. I would still slightly prefer cash now, because I keep the freedom to use it and remove any doubt about being paid."
+    ],
+    [
+     "The offer now comes from a friend who is often short of money. What changes?",
+     "The risk of not being paid is higher, so I need a bigger future amount. I would discount at a higher rate. At 20%, for example, $1,000 next year is worth only $833.33 to me today."
+    ],
+    [
+     "Does compounding monthly change the answer?",
+     "Yes, a little. A 5% yearly rate paid as 5% ÷ 12 each month grows $1,000 to about $1,051.16 in a year, because interest starts earning interest sooner."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A friend offers you a **slice of pizza now** or the same slice **next week**. You take it now. You're hungry now, and your friend might forget.",
+  "Money is similar, with one bonus: it can **grow** while you hold it.",
+  "Put $100 in a jar that adds $5 every year for each $100 inside. Next year you have $105. So $100 today is as good as $105 next year.",
+  "That also means a promise of $100 next year is worth a bit **less** than $100 today: about $95."
+ ],
+ "deeper": [
+  {
+   "title": "Why the rate matters so much",
+   "body": [
+    "The rate is the price of waiting. A small change in it has a small effect over one year and a large effect over many.",
+    "| $1,000 received in 20 years | Value today |",
+    "| at 3% | $553.68 |",
+    "| at 5% | $376.89 |",
+    "| at 10% | $148.64 |",
+    "This is why prices of long-lived investments, such as long bonds or young growth companies, tend to fall sharply when interest rates rise."
+   ]
+  },
+  {
+   "title": "Real versus nominal",
+   "body": [
+    "A **nominal** rate is the one you see quoted. A **real** rate is what's left after inflation, measuring the change in what you can buy.",
+    "Say your account pays 5% and prices rise 3%. $1,000 grows to $1,050, but goods that cost $1,000 now cost $1,030. Your buying power rose by $1,050 ÷ $1,030 − 1, about **1.94%**, not quite 2%.",
+    "Rule for valuation: discount nominal cash flows (which include inflation) at nominal rates, and real cash flows at real rates. Mixing them gives a wrong value."
+   ]
+  },
+  {
+   "title": "Choosing between uneven offers",
+   "body": [
+    "Offer A is $1,000 today. Offer B is $400 in one year and $700 in two years, so $1,100 in total.",
+    "At 5%: $400 ÷ 1.05 = $380.95 and $700 ÷ 1.05 ÷ 1.05 = $634.92, for a present value of **$1,015.87**. B wins.",
+    "At 8%: $400 ÷ 1.08 = $370.37 and $700 ÷ 1.08 ÷ 1.08 = $600.14, for **$970.51**. Now A wins.",
+    "The same two offers swap places as the rate changes. The total dollars alone tell you nothing until you know the rate and the timing."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "1000*1.05",
+   1050
+  ],
+  [
+   "1050*0.05",
+   52.5
+  ],
+  [
+   "1000*1.05*1.05",
+   1102.5
+  ],
+  [
+   "1000/1.05",
+   952.38
+  ],
+  [
+   "1000/1.05/1.05",
+   907.03
+  ],
+  [
+   "950*1.05",
+   997.5
+  ],
+  [
+   "1000/(1.05*1.05*1.05*1.05*1.05*1.05*1.05*1.05*1.05*1.05)",
+   613.91
+  ],
+  [
+   "1000/1.2",
+   833.33
+  ],
+  [
+   "1000*(1+0.05/12)*(1+0.05/12)*(1+0.05/12)*(1+0.05/12)*(1+0.05/12)*(1+0.05/12)*(1+0.05/12)*(1+0.05/12)*(1+0.05/12)*(1+0.05/12)*(1+0.05/12)*(1+0.05/12)",
+   1051.16
+  ],
+  [
+   "1050/1030*100-100",
+   1.94
+  ],
+  [
+   "400/1.05+700/1.05/1.05",
+   1015.87
+  ],
+  [
+   "400/1.08+700/1.08/1.08",
+   970.51
+  ],
+  [
+   "1000/(1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03)",
+   553.68
+  ],
+  [
+   "1000/(1.05*1.05*1.05*1.05*1.05*1.05*1.05*1.05*1.05*1.05*1.05*1.05*1.05*1.05*1.05*1.05*1.05*1.05*1.05*1.05)",
+   376.89
+  ],
+  [
+   "1000/(1.1*1.1*1.1*1.1*1.1*1.1*1.1*1.1*1.1*1.1*1.1*1.1*1.1*1.1*1.1*1.1*1.1*1.1*1.1*1.1)",
+   148.64
+  ]
+ ]
+}

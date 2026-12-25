@@ -1,0 +1,665 @@
+{
+ "id": "ib-acc-002",
+ "title": "Depreciation goes up",
+ "question": "Walk me through the three financial statements if depreciation goes up by $20. Assume a 25% tax rate and that the same amount is deductible for tax. Then tell me why cash goes up when depreciation is an expense.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Depreciation up $20",
+    "sub": "Walk me through all three statements",
+    "tags": [
+     "$20",
+     "25% tax"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "Depreciation goes up by $20. Walk me through the three statements. Tax is 25%.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "And explain this puzzle. Why would cash go up when an expense goes up?",
+     "show": [
+      "sub"
+     ],
+     "focus": [
+      "sub"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "buy",
+      "icon": "money",
+      "label": "Buy equipment",
+      "sub": "Cash left back then"
+     },
+     {
+      "arrow": "a1",
+      "label": "years pass"
+     },
+     {
+      "node": "use",
+      "icon": "building",
+      "label": "Use it up",
+      "sub": "A slice of cost each year"
+     },
+     {
+      "arrow": "a2",
+      "label": "lowers taxable profit"
+     },
+     {
+      "node": "tax",
+      "icon": "check",
+      "label": "Smaller tax bill",
+      "sub": "This part is real cash"
+     }
+    ],
+    "heading": "No cash moves for the expense"
+   },
+   "steps": [
+    {
+     "say": "Depreciation spreads the cost of long-lasting equipment over the years you use it.",
+     "show": [
+      "buy"
+     ],
+     "focus": [
+      "buy"
+     ]
+    },
+    {
+     "say": "The cash was spent when the equipment was bought. The yearly expense moves no cash.",
+     "show": [
+      "a1",
+      "use"
+     ],
+     "focus": [
+      "a1",
+      "use"
+     ]
+    },
+    {
+     "say": "But it lowers taxable profit, and a lower profit means a smaller tax bill.",
+     "show": [
+      "a2",
+      "tax"
+     ],
+     "focus": [
+      "a2",
+      "tax"
+     ]
+    },
+    {
+     "say": "So the only real cash effect is the tax you save. That is the whole puzzle.",
+     "focus": [
+      "tax"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Statements",
+   "scene": {
+    "type": "statements",
+    "blocks": [
+     {
+      "name": "Income statement",
+      "rows": [
+       [
+        "dep",
+        "Depreciation",
+        "$0"
+       ],
+       [
+        "tax",
+        "Tax saved (25%)",
+        "$0"
+       ],
+       [
+        "ni",
+        "Net income",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Cash flow statement",
+      "rows": [
+       [
+        "cni",
+        "Net income",
+        "$0"
+       ],
+       [
+        "cda",
+        "Add back depreciation",
+        "$0"
+       ],
+       [
+        "ccash",
+        "Change in cash",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Balance sheet: what changed",
+      "rows": [
+       [
+        "cash",
+        "Cash",
+        "$0"
+       ],
+       [
+        "ppe",
+        "Equipment (PP&E)",
+        "$0"
+       ],
+       [
+        "re",
+        "Retained earnings",
+        "$0"
+       ]
+      ]
+     }
+    ],
+    "check": "chk"
+   },
+   "steps": [
+    {
+     "say": "Income statement first. Expenses are $20 higher, so profit before tax falls by $20.",
+     "show": [
+      "dep"
+     ],
+     "focus": [
+      "dep"
+     ],
+     "set": {
+      "dep": "−$20"
+     }
+    },
+    {
+     "say": "At 25%, taxes fall by $5. So net income is down $15.",
+     "show": [
+      "tax",
+      "ni"
+     ],
+     "focus": [
+      "tax",
+      "ni"
+     ],
+     "set": {
+      "tax": "+$5",
+      "ni": "−$15"
+     }
+    },
+    {
+     "say": "Cash flow statement. Start with net income, down $15.",
+     "show": [
+      "cni"
+     ],
+     "focus": [
+      "cni"
+     ],
+     "set": {
+      "cni": "−$15"
+     }
+    },
+    {
+     "say": "Add back the $20 of depreciation, because no cash left the business for it.",
+     "show": [
+      "cda"
+     ],
+     "focus": [
+      "cda"
+     ],
+     "set": {
+      "cda": "+$20"
+     }
+    },
+    {
+     "say": "So cash is up $5. That is exactly the tax saved.",
+     "show": [
+      "ccash"
+     ],
+     "focus": [
+      "ccash"
+     ],
+     "set": {
+      "ccash": "+$5"
+     }
+    },
+    {
+     "say": "Balance sheet. Cash is up $5, and equipment is down $20.",
+     "show": [
+      "cash",
+      "ppe"
+     ],
+     "focus": [
+      "cash",
+      "ppe"
+     ],
+     "set": {
+      "cash": "+$5",
+      "ppe": "−$20"
+     }
+    },
+    {
+     "say": "Assets are down $15. Retained earnings are down $15, so it balances.",
+     "show": [
+      "re",
+      "chk"
+     ],
+     "focus": [
+      "re",
+      "chk"
+     ],
+     "set": {
+      "re": "−$15",
+      "chk": "Assets −$15 = Equity −$15 ✓"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Twist",
+   "scene": {
+    "type": "compare",
+    "heading": "What if tax rules don't change?",
+    "cards": [
+     {
+      "id": "c1",
+      "title": "Deductible for tax",
+      "big": "+$5",
+      "sub": "Change in cash"
+     },
+     {
+      "id": "c2",
+      "title": "Books only",
+      "big": "$0",
+      "sub": "Change in cash"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n1",
+      "text": "Books only: a deferred tax asset of +$5"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is a common twist. What if only the company's books record the extra depreciation?",
+     "show": [
+      "c1"
+     ],
+     "focus": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Then the tax actually paid does not change, so cash does not change at all.",
+     "show": [
+      "c2"
+     ],
+     "focus": [
+      "c2"
+     ]
+    },
+    {
+     "say": "Books show $5 less tax than was paid. That gap is recorded as a deferred tax asset of $5.",
+     "show": [
+      "n1"
+     ],
+     "focus": [
+      "n1"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying depreciation adds $20 of cash",
+      "Only the tax saved is new cash."
+     ],
+     [
+      "m2",
+      "Forgetting to reduce equipment",
+      "PP&E falls by $20."
+     ],
+     [
+      "m3",
+      "Skipping the tax assumption",
+      "Book and tax rules can differ."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, depreciation does not create $20 of cash. The add-back only undoes a non-cash expense.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, remember to lower the equipment on the balance sheet, or it will not balance.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, say your assumption. We treated the $20 as deductible for tax.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Income statement",
+      "Pre-tax −$20, net income −$15."
+     ],
+     [
+      "a2",
+      "Cash flow statement",
+      "−$15 + $20 = cash +$5."
+     ],
+     [
+      "a3",
+      "Balance sheet",
+      "Cash +$5, PP&E −$20, retained earnings −$15."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Pre-tax income falls $20, so with 25% tax, net income falls $15.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "On the cash flow statement, I add back the $20, so cash is up $5.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "On the balance sheet, assets are down $15 and so are retained earnings.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Income statement:** depreciation expense rises $20, so pre-tax income falls $20. At 25%, taxes fall $5 and net income falls $15.",
+    "**Cash flow statement:** net income is down $15, and the $20 of depreciation is added back because it used no cash. Cash from operations, and cash, are up $5.",
+    "**Balance sheet:** cash is up $5 and net equipment (PP&E) is down $20, so assets are down $15. Retained earnings are down $15. It balances.",
+    "**Why cash rises:** the expense itself is non-cash, but it reduces taxable income, so $5 less tax is paid."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "This is the most common three-statement question, because it tests whether you know the difference between profit and cash. Profit includes charges that move no money. The cash flow statement starts with profit and undoes those charges.",
+    "Depreciation lowers reported earnings while raising cash (through taxes). That is also why measures such as EBITDA, which leaves depreciation out, get used to compare companies."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Depreciation",
+     "Spreading the cost of a long-lasting asset over the years it is used."
+    ],
+    [
+     "PP&E",
+     "Property, plant and equipment: buildings, machines and similar long-lasting assets, shown net of depreciation."
+    ],
+    [
+     "Non-cash expense",
+     "A cost that lowers profit without any money leaving at that moment."
+    ],
+    [
+     "Tax shield",
+     "The tax saved because an expense is deductible. Here $20 × 25% = $5."
+    ],
+    [
+     "Add-back",
+     "Putting a non-cash expense back when moving from net income to cash."
+    ],
+    [
+     "Deferred tax asset",
+     "Tax paid, or a tax benefit built up, that will reduce tax bills later."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Income statement:** $20 more expense means pre-tax income is $20 lower.",
+    "2. **Tax:** 25% of $20 is $5 less tax, so net income is $15 lower.",
+    "3. **Cash flow statement:** begin with −$15.",
+    "4. **Add back the non-cash charge:** +$20, giving +$5.",
+    "5. **Balance sheet assets:** cash +$5 and PP&E −$20, a net −$15.",
+    "6. **Equity:** retained earnings −$15 because net income is $15 lower.",
+    "7. **Check:** assets −$15 = liabilities $0 + equity −$15."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Example company before and after the extra $20. Revenue is $200 and other cash costs are $100.",
+    "| | Before | After |",
+    "| Revenue | $200 | $200 |",
+    "| Cash costs | $100 | $100 |",
+    "| Depreciation | $20 | $40 |",
+    "| Pre-tax income | $80 | $60 |",
+    "| Tax at 25% | $20 | $15 |",
+    "| Net income | $60 | $45 |",
+    "| Cash produced | $80 | $85 |",
+    "Net income fell by $15 while cash produced rose by $5."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Adding $20 to cash.** The net change is $5.",
+    "- **Showing depreciation as an investing cash flow.** It is an add-back in operating activities.",
+    "- **Lowering cash on the balance sheet.** Depreciation lowers PP&E, not cash.",
+    "- **Using $20 for retained earnings.** Use the after-tax $15."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Go statement by statement and finish with the check.",
+    "\"Pre-tax income falls $20, and at 25% net income falls $15. On the cash flow statement net income is down $15, I add back $20 of depreciation, so cash is up $5. On the balance sheet cash is up $5, PP&E is down $20 and retained earnings are down $15, so both sides are down $15.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Why isn't depreciation a cash expense?",
+     "Because the cash was paid when the asset was bought, and that payment appeared as capital spending in investing activities. Depreciation only spreads that earlier cost across the years."
+    ],
+    [
+     "Would the company want higher depreciation?",
+     "For tax, faster deductions are helpful because saving tax sooner is worth more, given the time value of money. For reported earnings, higher depreciation looks worse. Companies can use different methods for books and for tax."
+    ],
+    [
+     "Now depreciation goes up by $100 and tax is 25%. Quickly?",
+     "Net income down $75, cash up $25, PP&E down $100, retained earnings down $75. Assets fall $25 minus $100, which is $75, matching equity."
+    ],
+    [
+     "What happens if the company is losing money and pays no tax?",
+     "Then the extra depreciation saves no tax now. Net income falls by the full $20 and cash does not change. The loss may be usable against future profits, which could be recorded as a deferred tax asset if it is likely to be used."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You buy a **$100 bike** to run a delivery job for five years.",
+  "Your money left on the day you bought it. Each year, you say **\"$20 of my bike got used up.\"** No coins leave your pocket when you say it.",
+  "But the tax collector lets you subtract that $20 from your earnings. If tax is a quarter, you pay **$5 less**.",
+  "So on paper you earned less, and in your pocket you have **$5 more**."
+ ],
+ "deeper": [
+  {
+   "title": "Straight-line depreciation",
+   "body": [
+    "The simplest method spreads cost evenly. A $120 machine expected to last 6 years with nothing left at the end is charged $120 ÷ 6 = **$20 a year**.",
+    "If it is expected to be sold for $30 at the end, you spread only the part that gets used up: ($120 − $30) ÷ 6 = **$15 a year**.",
+    "Depreciation is an estimate. Changing the expected life changes reported profit without changing anything about the machine."
+   ]
+  },
+  {
+   "title": "Timing is worth money",
+   "body": [
+    "Total depreciation over an asset's life is the same whichever method you use. What changes is **when**.",
+    "Take a $100 asset and 25% tax, so total tax saved is $25. Deduct it all in year 1 and you save $25 in one year. Spread it over 5 years and you save $5 a year.",
+    "At an 8% discount rate, $25 in one year is worth $23.15 today. Five yearly savings of $5 are worth only $19.96. Same total, different value."
+   ]
+  },
+  {
+   "title": "Effect on a valuation",
+   "body": [
+    "In a discounted cash flow model, you subtract depreciation to work out tax, then add it back. So more tax-deductible depreciation raises free cash flow by **depreciation × tax rate**.",
+    "But depreciation usually goes with capital spending. A company that wears out assets must replace them. If a model assumes high depreciation and little new spending for many years, the business is quietly shrinking.",
+    "For example: EBITDA $100, depreciation $20, tax 25%, spending $20. Tax is $20 and free cash flow is $60. With depreciation of $40 instead, tax is $15 and free cash flow is $65."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "20*0.25",
+   5
+  ],
+  [
+   "20-5",
+   15
+  ],
+  [
+   "20-15",
+   5
+  ],
+  [
+   "5-20",
+   -15
+  ],
+  [
+   "200-100-20",
+   80
+  ],
+  [
+   "80*0.25",
+   20
+  ],
+  [
+   "200-100-40",
+   60
+  ],
+  [
+   "60*0.25",
+   15
+  ],
+  [
+   "60+20",
+   80
+  ],
+  [
+   "45+40",
+   85
+  ],
+  [
+   "100*0.25",
+   25
+  ],
+  [
+   "120/6",
+   20
+  ],
+  [
+   "(120-30)/6",
+   15
+  ],
+  [
+   "25/1.08",
+   23.15
+  ],
+  [
+   "5/1.08+5/1.08/1.08+5/1.08/1.08/1.08+5/1.08/1.08/1.08/1.08+5/1.08/1.08/1.08/1.08/1.08",
+   19.96
+  ],
+  [
+   "100-(100-20)*0.25-20",
+   60
+  ],
+  [
+   "100-(100-40)*0.25-20",
+   65
+  ]
+ ]
+}

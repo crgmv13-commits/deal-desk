@@ -1,0 +1,719 @@
+{
+ "id": "ib-acc-004",
+ "title": "Selling on credit",
+ "question": "A company sells goods for $200 on credit. The goods cost it $120, paid for last month. Walk me through the three statements when the sale is made, and again when the customer pays. Use a 25% tax rate and assume tax is paid right away.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Sell now, get paid later",
+    "sub": "Two moments: the sale, then the cash",
+    "tags": [
+     "Price $200",
+     "Cost $120",
+     "25% tax"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "A company sells goods for $200 on credit. The goods cost $120, and were paid for last month.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "Walk through the statements at the sale, then when the customer pays. Tax is 25%.",
+     "show": [
+      "sub",
+      "tag3"
+     ],
+     "focus": [
+      "sub",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "g",
+      "icon": "building",
+      "label": "Goods leave",
+      "sub": "Cost $120"
+     },
+     {
+      "arrow": "a1",
+      "label": "revenue is earned now"
+     },
+     {
+      "node": "iou",
+      "icon": "person",
+      "label": "Customer owes $200",
+      "sub": "Accounts receivable"
+     },
+     {
+      "arrow": "a2",
+      "label": "later"
+     },
+     {
+      "node": "cash",
+      "icon": "money",
+      "label": "Customer pays",
+      "sub": "Cash arrives"
+     }
+    ],
+    "heading": "Sale first, cash later"
+   },
+   "steps": [
+    {
+     "say": "The goods are handed over, so the company has earned the revenue.",
+     "show": [
+      "g",
+      "a1"
+     ],
+     "focus": [
+      "g",
+      "a1"
+     ]
+    },
+    {
+     "say": "No money has arrived. Instead the customer owes $200.",
+     "show": [
+      "iou"
+     ],
+     "focus": [
+      "iou"
+     ]
+    },
+    {
+     "say": "That IOU is an asset called accounts receivable.",
+     "focus": [
+      "iou"
+     ]
+    },
+    {
+     "say": "Later the customer pays, and the IOU turns into cash.",
+     "show": [
+      "a2",
+      "cash"
+     ],
+     "focus": [
+      "a2",
+      "cash"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The sale",
+   "scene": {
+    "type": "statements",
+    "blocks": [
+     {
+      "name": "Income statement",
+      "rows": [
+       [
+        "rev",
+        "Revenue",
+        "$0"
+       ],
+       [
+        "cogs",
+        "Cost of goods sold",
+        "$0"
+       ],
+       [
+        "ni",
+        "Net income (after tax)",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Cash flow statement",
+      "rows": [
+       [
+        "cni",
+        "Net income",
+        "$0"
+       ],
+       [
+        "car",
+        "Receivables",
+        "$0"
+       ],
+       [
+        "cinv",
+        "Inventory",
+        "$0"
+       ],
+       [
+        "cc",
+        "Change in cash",
+        "$0"
+       ]
+      ]
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "At the sale, revenue is $200, and the $120 cost of the goods is now an expense.",
+     "show": [
+      "rev",
+      "cogs"
+     ],
+     "focus": [
+      "rev",
+      "cogs"
+     ],
+     "set": {
+      "rev": "+$200",
+      "cogs": "−$120"
+     }
+    },
+    {
+     "say": "Profit before tax is $80. Tax is $20, so net income is $60.",
+     "show": [
+      "ni"
+     ],
+     "focus": [
+      "ni"
+     ],
+     "set": {
+      "ni": "+$60"
+     }
+    },
+    {
+     "say": "Start the cash flow statement with $60. Subtract $200 of receivables, since no cash came.",
+     "show": [
+      "cni",
+      "car"
+     ],
+     "focus": [
+      "cni",
+      "car"
+     ],
+     "set": {
+      "cni": "+$60",
+      "car": "−$200"
+     }
+    },
+    {
+     "say": "Add $120 for inventory, which was paid for last month. Cash is down $20.",
+     "show": [
+      "cinv",
+      "cc"
+     ],
+     "focus": [
+      "cinv",
+      "cc"
+     ],
+     "set": {
+      "cinv": "+$120",
+      "cc": "−$20"
+     }
+    },
+    {
+     "say": "That $20 is the tax on a sale that has not been collected yet.",
+     "focus": [
+      "cc"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Balance",
+   "scene": {
+    "type": "table",
+    "heading": "Balance sheet at the sale",
+    "rows": [
+     {
+      "id": "cash",
+      "cells": [
+       "Cash",
+       "−$20"
+      ]
+     },
+     {
+      "id": "ar",
+      "cells": [
+       "Accounts receivable",
+       "+$200"
+      ]
+     },
+     {
+      "id": "inv",
+      "cells": [
+       "Inventory",
+       "−$120"
+      ]
+     },
+     {
+      "id": "ta",
+      "cells": [
+       "Total assets",
+       "+$60"
+      ]
+     },
+     {
+      "id": "re",
+      "cells": [
+       "Retained earnings",
+       "+$60"
+      ]
+     }
+    ],
+    "head": [
+     "What changed",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now the balance sheet. Cash is down $20, receivables are up $200, and inventory is down $120.",
+     "show": [
+      "cash",
+      "ar",
+      "inv"
+     ],
+     "focus": [
+      "cash",
+      "ar",
+      "inv"
+     ]
+    },
+    {
+     "say": "Add those up, and total assets are $60 higher.",
+     "show": [
+      "ta"
+     ],
+     "focus": [
+      "ta"
+     ]
+    },
+    {
+     "say": "Retained earnings are also up $60, the net income. So it balances.",
+     "show": [
+      "re"
+     ],
+     "focus": [
+      "re"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Payment",
+   "scene": {
+    "type": "table",
+    "heading": "When the customer pays",
+    "rows": [
+     {
+      "id": "is",
+      "cells": [
+       "Net income",
+       "$0"
+      ]
+     },
+     {
+      "id": "ar",
+      "cells": [
+       "Receivables",
+       "−$200"
+      ]
+     },
+     {
+      "id": "cash",
+      "cells": [
+       "Cash",
+       "+$200"
+      ]
+     },
+     {
+      "id": "tot",
+      "cells": [
+       "Sale + payment: cash",
+       "+$180"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Change"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now the customer pays. Nothing hits the income statement, because the sale is already counted.",
+     "show": [
+      "is"
+     ],
+     "focus": [
+      "is"
+     ]
+    },
+    {
+     "say": "Receivables fall by $200, and cash rises by $200.",
+     "show": [
+      "ar",
+      "cash"
+     ],
+     "focus": [
+      "ar",
+      "cash"
+     ]
+    },
+    {
+     "say": "Across both moments, cash is up $180: the $200 collected, less $20 of tax.",
+     "show": [
+      "tot"
+     ],
+     "focus": [
+      "tot"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Booking revenue again at payment",
+      "It was counted at the sale."
+     ],
+     [
+      "m2",
+      "Forgetting the cost of goods",
+      "Inventory becomes an expense."
+     ],
+     [
+      "m3",
+      "Thinking profit means cash",
+      "Cash fell while profit rose."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not count the revenue twice.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not forget that the inventory leaves and becomes an expense.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, profit went up $60 while cash went down. Say why.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Sale",
+      "Net income +$60, cash −$20."
+     ],
+     [
+      "a2",
+      "Balance sheet",
+      "Receivables +$200, inventory −$120, equity +$60."
+     ],
+     [
+      "a3",
+      "Payment",
+      "Cash +$200, receivables −$200."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "At the sale, net income is up $60, but cash is down $20, the tax.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Receivables are up $200, inventory down $120, and retained earnings up $60.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "When paid, cash rises $200 and receivables fall $200. No income statement effect.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**At the sale:** revenue $200, cost of goods sold $120, tax $20, net income $60. On the cash flow statement: net income +$60, increase in receivables −$200, decrease in inventory +$120, so cash −$20. On the balance sheet: cash −$20, receivables +$200, inventory −$120 (assets +$60) and retained earnings +$60.",
+    "**At collection:** no income statement change. Cash flow statement: the drop in receivables adds $200. Balance sheet: cash +$200, receivables −$200. Total assets unchanged.",
+    "**Both together:** cash +$180, inventory −$120, retained earnings +$60."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Profit is recorded when the company delivers, not when it is paid. Selling on credit is normal between businesses, but it means a fast-growing company can report strong profits while running short of cash.",
+    "That is why analysts watch receivables. If they grow much faster than sales, customers may be slow to pay, or the company may be pushing sales with easy terms."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "On credit",
+     "Sold now, paid for later."
+    ],
+    [
+     "Accounts receivable",
+     "Money customers owe for goods or services already delivered. An asset."
+    ],
+    [
+     "Inventory",
+     "Goods held for sale, recorded at cost until sold."
+    ],
+    [
+     "Cost of goods sold",
+     "The cost of the items that were sold, charged as an expense when the sale is recorded."
+    ],
+    [
+     "Gross profit",
+     "Revenue minus cost of goods sold."
+    ],
+    [
+     "Working capital",
+     "Short-term assets and liabilities used to run the business, including receivables and inventory."
+    ],
+    [
+     "Bad debt",
+     "Money that customers are not going to pay."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Recognize the revenue** when control of the goods passes to the customer: +$200.",
+    "2. **Move the cost from inventory to expense:** $120.",
+    "3. **Tax the $80 profit:** $20, assumed paid now.",
+    "4. **Cash flow statement:** an operating asset that rises uses cash (−$200); one that falls frees cash (+$120).",
+    "5. **Total:** $60 − $200 + $120 = −$20.",
+    "6. **Balance sheet:** −$20 − $120 + $200 = +$60, matching retained earnings.",
+    "7. **When paid,** swap one asset for another: receivable to cash."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "| | At sale | At payment | Total |",
+    "| Revenue | $200 | $0 | $200 |",
+    "| Net income | $60 | $0 | $60 |",
+    "| Change in receivables | +$200 | −$200 | $0 |",
+    "| Change in inventory | −$120 | $0 | −$120 |",
+    "| Change in cash | −$20 | +$200 | +$180 |",
+    "The total cash, +$180, plus the inventory given up, −$120, equals the $60 gain in equity."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Recording the cost when the inventory was bought.** It was an asset until the sale.",
+    "- **Getting the sign backward.** Receivables up means subtract.",
+    "- **Showing the cash payment to the supplier again.** It happened last month.",
+    "- **Leaving out the tax timing assumption.** Say that tax is paid immediately."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Handle the two moments one at a time.",
+    "\"At the sale, revenue is $200 and cost is $120, so after 25% tax net income is $60. Cash flow starts at $60, less $200 of receivables, plus $120 of inventory, so cash is down $20. Receivables up $200 and inventory down $120 make assets up $60, matching retained earnings. When the customer pays, cash is up $200 and receivables down $200, with no income statement effect.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "The customer goes bankrupt and will never pay. What happens?",
+     "Write off the $200. Expense is $200, and assuming it is deductible, tax falls $50 and net income falls $150. On the cash flow statement, add back the non-cash $200 drop in receivables, so cash is up $50. Balance sheet: cash +$50, receivables −$200, retained earnings −$150."
+    ],
+    [
+     "The customer had paid $200 in advance instead. How does that differ?",
+     "Cash would rise at once, with a $200 deferred revenue liability and no revenue until delivery. Receivables arise when delivery comes first; deferred revenue when cash comes first."
+    ],
+    [
+     "Receivables are growing 30% while sales grow 10%. What would you ask?",
+     "Are payment terms longer, are particular customers paying late, was a lot sold right before the period ended, and is the allowance for unpaid accounts high enough?"
+    ],
+    [
+     "How do you measure how fast customers pay?",
+     "Days sales outstanding: receivables divided by yearly revenue, times 365. With receivables of $200 and revenue of $2,000, that is 36.5 days."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You bake a cake that cost you **$12** in ingredients, and give it to a neighbor for **$20**. They say, \"I'll pay Friday.\"",
+  "You've **earned** the money, so you made $8. But your pocket is empty until Friday.",
+  "If you have to pay your tax of $2 today, you're actually **$2 poorer** in cash for now.",
+  "On Friday they hand you $20. You don't earn anything new. The IOU simply turns into money."
+ ],
+ "deeper": [
+  {
+   "title": "The cash conversion cycle",
+   "body": [
+    "Three measures show how long cash is tied up: days to sell inventory, plus days to collect from customers, minus days taken to pay suppliers.",
+    "If goods sit 60 days, customers pay in 45 and you pay suppliers in 30, cash is tied up for 60 + 45 − 30 = **75 days**.",
+    "Shortening that cycle releases cash without selling a single extra item."
+   ]
+  },
+  {
+   "title": "Expecting some customers not to pay",
+   "body": [
+    "Companies don't wait for a bankruptcy. Under US GAAP they set up an **allowance** for losses they expect, lowering net receivables and profit early.",
+    "Say receivables are $10,000 and you expect to lose 3%. The allowance is $300 and receivables are shown at $9,700.",
+    "For tax, a deduction is generally taken only when a specific debt goes bad, so book and tax timing differ, creating a deferred tax asset of $300 × 25% = **$75**."
+   ]
+  },
+  {
+   "title": "Growth that eats cash",
+   "body": [
+    "Suppose sales double from $1,000 to $2,000, customers take 73 days to pay (a fifth of a year), and inventory is a tenth of sales.",
+    "Receivables rise from $200 to $400 and inventory from $100 to $200. That absorbs **$300** of cash before counting any profit.",
+    "If net income for the year is $240 and nothing else changes, cash falls by $60. A profitable, fast-growing company can need to borrow. This is one of the most important ideas in credit analysis."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "200-120",
+   80
+  ],
+  [
+   "80*0.25",
+   20
+  ],
+  [
+   "80-20",
+   60
+  ],
+  [
+   "60-200+120",
+   -20
+  ],
+  [
+   "200-20",
+   180
+  ],
+  [
+   "180-120",
+   60
+  ],
+  [
+   "200*0.25",
+   50
+  ],
+  [
+   "200-50",
+   150
+  ],
+  [
+   "200/2000*365",
+   36.5
+  ],
+  [
+   "20-12",
+   8
+  ],
+  [
+   "60+45-30",
+   75
+  ],
+  [
+   "10000*0.03",
+   300
+  ],
+  [
+   "10000-300",
+   9700
+  ],
+  [
+   "300*0.25",
+   75
+  ],
+  [
+   "2000/5-1000/5",
+   200
+  ],
+  [
+   "200+100",
+   300
+  ],
+  [
+   "240-300",
+   -60
+  ]
+ ]
+}

@@ -1,0 +1,577 @@
+{
+ "id": "ib-fin-002",
+ "title": "What a discount rate really is",
+ "question": "What is a discount rate, in your own words? Suppose I offer you an investment that pays $1,100 in one year. Other investments with the same risk earn 8%. What is the most you should pay? What happens if those other investments start earning 12%?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "The discount rate",
+    "sub": "What is the most you should pay?",
+    "tags": [
+     "Pays $1,100",
+     "In 1 year",
+     "Elsewhere: 8%"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "What is a discount rate, in your own words? Here is a case to test it.",
+     "show": [
+      "kicker",
+      "heading"
+     ],
+     "focus": [
+      "kicker",
+      "heading"
+     ]
+    },
+    {
+     "say": "An investment pays $1,100 in one year. Others with the same risk earn 8%. What should you pay?",
+     "show": [
+      "sub",
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "sub",
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "you",
+      "icon": "person",
+      "label": "Your money",
+      "sub": "You can only spend it once"
+     },
+     {
+      "arrow": "a1",
+      "label": "choose one"
+     },
+     {
+      "node": "deal",
+      "icon": "building",
+      "label": "This investment",
+      "sub": "Pays $1,100 next year"
+     },
+     {
+      "arrow": "a2",
+      "label": "so you give up",
+      "dir": "up"
+     },
+     {
+      "node": "alt",
+      "icon": "money",
+      "label": "The next best choice",
+      "sub": "Same risk, earns 8%"
+     }
+    ],
+    "heading": "The return you give up"
+   },
+   "steps": [
+    {
+     "say": "Your money can only be in one place at a time.",
+     "show": [
+      "you"
+     ],
+     "focus": [
+      "you"
+     ]
+    },
+    {
+     "say": "If you put it into this deal, you cannot put it anywhere else.",
+     "show": [
+      "a1",
+      "deal"
+     ],
+     "focus": [
+      "a1",
+      "deal"
+     ]
+    },
+    {
+     "say": "What you give up is the return on the next best choice with the same risk. Here, that is 8% a year.",
+     "show": [
+      "a2",
+      "alt"
+     ],
+     "focus": [
+      "a2",
+      "alt"
+     ]
+    },
+    {
+     "say": "That is the discount rate. It is also called the opportunity cost of capital, or the required return.",
+     "focus": [
+      "alt"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Price it",
+   "scene": {
+    "type": "formula",
+    "heading": "The most to pay",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Price × 1.08 = $1,100",
+      "muted": true
+     },
+     {
+      "id": "f2",
+      "text": "Price = $1,100 ÷ 1.08"
+     },
+     {
+      "id": "f3",
+      "text": "Price = $1,018.52",
+      "big": true
+     },
+     {
+      "id": "f4",
+      "text": "Pay more: you earn under 8%",
+      "muted": true
+     },
+     {
+      "id": "f5",
+      "text": "Pay less: you earn over 8%",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "So ask this. What price today would earn exactly 8% and end at $1,100?",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Divide $1,100 by 1.08.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "The answer is $1,018.52. That is the present value, and the most you should pay.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "Pay more than that, and you would earn less than you could get elsewhere.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    },
+    {
+     "say": "Pay less, say $1,000, and you earn 10%. That beats 8%, so it is a good deal.",
+     "show": [
+      "f5"
+     ],
+     "focus": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Rates rise",
+   "scene": {
+    "type": "bars",
+    "heading": "Same $1,100, different rates",
+    "bars": [
+     {
+      "id": "b1",
+      "label": "At 8%",
+      "value": 1018.52,
+      "text": "$1,019"
+     },
+     {
+      "id": "b2",
+      "label": "At 12%",
+      "value": 982.14,
+      "text": "$982"
+     }
+    ],
+    "max": 1100
+   },
+   "steps": [
+    {
+     "say": "Now the other investments start earning 12%. The promised $1,100 has not changed.",
+     "show": [
+      "b1"
+     ],
+     "focus": [
+      "b1"
+     ]
+    },
+    {
+     "say": "But you now divide by 1.12, so the most you should pay drops to $982.14.",
+     "show": [
+      "b2"
+     ],
+     "focus": [
+      "b2"
+     ]
+    },
+    {
+     "say": "At a price of $1,000, this was a yes at 8%. At 12%, it is a no.",
+     "focus": [
+      "b2"
+     ]
+    },
+    {
+     "say": "Remember the rule. A higher discount rate means a lower value today.",
+     "focus": [
+      "b1",
+      "b2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Using the bank rate for a risky deal",
+      "Match the risk first."
+     ],
+     [
+      "m2",
+      "Using your cost of borrowing",
+      "The risk of the deal sets the rate."
+     ],
+     [
+      "m3",
+      "Thinking a higher rate helps value",
+      "It lowers it."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not compare a risky deal with a bank account. Match the risk first.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, your own loan rate is not the answer. The risk of the investment sets the rate.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, do not get the direction backward. A higher rate lowers what future money is worth today.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Define",
+      "The return available elsewhere at the same risk."
+     ],
+     [
+      "a2",
+      "Apply",
+      "$1,100 ÷ 1.08 = about $1,019."
+     ],
+     [
+      "a3",
+      "Change",
+      "At 12%, the most is about $982."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "The discount rate is the return I could earn on another investment with the same risk.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "At 8%, I would pay at most $1,019 for $1,100 due in a year.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "If comparable returns rise to 12%, my limit falls to about $982.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**A discount rate is the yearly return you could earn on another investment of similar risk.** It is the hurdle an investment must clear, and the rate used to turn future cash into a value today.",
+    "**At 8%, the most to pay is $1,100 ÷ 1.08 = $1,018.52.** At that price you earn exactly what you would earn elsewhere. **If comparable investments earn 12%, the most falls to $1,100 ÷ 1.12 = $982.14,** even though the payment itself has not changed."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Valuation is comparison shopping. Nothing is cheap or expensive on its own; it is cheap or expensive compared with the other things you could buy with the same money at the same risk. The discount rate packs that comparison into one number.",
+    "When bankers value a whole company, they usually discount its cash flows at the **weighted average cost of capital**: the blended return its lenders and shareholders require. It is the same idea, seen from the side of everyone who provided the money."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Discount rate",
+     "The yearly rate used to turn future money into present value."
+    ],
+    [
+     "Opportunity cost",
+     "What you give up by choosing one thing over the next best one."
+    ],
+    [
+     "Required return",
+     "The lowest return that makes an investment worth its risk."
+    ],
+    [
+     "Present value",
+     "Today's worth of a future payment."
+    ],
+    [
+     "Risk-free rate",
+     "The return on an investment treated as having no default risk, usually US government debt."
+    ],
+    [
+     "Risk premium",
+     "The extra return demanded for taking on uncertainty."
+    ],
+    [
+     "WACC",
+     "Weighted average cost of capital: the blended required return of a company's lenders and shareholders."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Describe the cash.** How much, when, and how certain? Here: $1,100, in one year.",
+    "2. **Find the comparison.** Ask what similar-risk investments earn. Here: 8%.",
+    "3. **Discount.** Divide by 1 plus the rate, once for each year of waiting: $1,100 ÷ 1.08 = $1,018.52.",
+    "4. **Compare with the price.** Below that value, the investment earns more than your alternative. Above it, less.",
+    "5. **Check with the return.** Buying at $1,000 earns $100 ÷ $1,000 = 10%.",
+    "6. **Re-run when conditions change.** Higher rates elsewhere, or more doubt about the payment, raise the discount rate and lower the value."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "All figures are examples.",
+    "| Comparable return | Most to pay | Buy at $1,000? |",
+    "| 6% | $1,037.74 | Yes |",
+    "| 8% | $1,018.52 | Yes |",
+    "| 10% | $1,000.00 | Break-even |",
+    "| 12% | $982.14 | No |",
+    "At 10% you are exactly indifferent, because $1,000 to $1,100 is a 10% return."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Choosing the rate from your own cash situation.** The rate comes from the risk of the investment.",
+    "- **Comparing with a safer alternative.** A risky deal that only just beats a government bond is a poor deal.",
+    "- **Confusing the rate with the return.** The discount rate is what you require. The return is what the price actually gives you.",
+    "- **Getting the direction wrong.** Higher rate, lower present value."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Define it in one line, then use numbers.",
+    "\"A discount rate is the return I could get on another investment with similar risk, so it's my opportunity cost. If $1,100 is due in a year and comparable investments earn 8%, I'd pay at most about $1,019. If they earned 12%, I'd pay at most about $982. Same cash, higher hurdle, lower value.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Where would you start to find a discount rate?",
+     "Start with the risk-free rate, usually a US Treasury yield for a similar time period, then add a premium for the risk of this investment. For shares, the CAPM formula is one common way to estimate that premium."
+    ],
+    [
+     "Should a company use one discount rate for every project?",
+     "No. The company's overall WACC fits projects with about the same risk as the business as a whole. A much riskier venture should face a higher rate, and a very safe one a lower rate. Using one rate for everything would favor risky projects."
+    ],
+    [
+     "Two investments pay the same $1,100, but one is less certain. Which is worth more?",
+     "The more certain one. You would demand a higher rate from the uncertain one, so it has a lower present value."
+    ],
+    [
+     "If interest rates across the economy rise, what tends to happen to company values?",
+     "All else equal they fall, because required returns rise. In practice other things can move too, such as the cash flows themselves, so the price effect is not guaranteed."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You have **$100** and two places to put it.",
+  "Your cousin's lemonade stand, or your aunt's cookie stall. Both are about equally likely to work out.",
+  "Your aunt will give you **$108** back in a year. So your cousin must offer **at least** that. That 8% is your bar: your discount rate.",
+  "If your cousin promises $110 next year, you would pay up to about $101.85 for that promise, because that much would grow to $110 at your aunt's."
+ ],
+ "deeper": [
+  {
+   "title": "Building the rate from parts",
+   "body": [
+    "A required return is often thought of as **risk-free rate + risk premium**.",
+    "Say government debt yields 4% and you want 6 points more for this business risk. Your rate is 10%.",
+    "A payment of $1,100 in a year is then worth $1,000. If the government yield rose to 5% and your premium stayed at 6 points, the rate would be 11% and the value $1,100 ÷ 1.11 = **$990.99**."
+   ]
+  },
+  {
+   "title": "Many years, one rate",
+   "body": [
+    "An investment pays $100 at the end of each of the next three years. At 8%:",
+    "| Year | Cash | Present value |",
+    "| 1 | $100 | $92.59 |",
+    "| 2 | $100 | $85.73 |",
+    "| 3 | $100 | $79.38 |",
+    "The total is **$257.71**, not $300. Each later payment is divided by 1.08 one more time. At 12%, the same three payments are worth only $240.18."
+   ]
+  },
+  {
+   "title": "When certainty is not 100%",
+   "body": [
+    "Suppose a payment of $1,100 will arrive with 90% probability, and otherwise nothing arrives.",
+    "The **expected** cash is 90% × $1,100 = $990. You then discount the expected cash at a rate that reflects how the uncertainty feels to an investor, say 10%: $990 ÷ 1.10 = **$900**.",
+    "A common shortcut is to discount the full promised $1,100 at a much higher rate instead. Here that rate would be $1,100 ÷ $900 − 1, about 22.2%. Be clear which one you are doing, and never do both, which counts the risk twice."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "1100/1.08",
+   1018.52
+  ],
+  [
+   "1100/1.12",
+   982.14
+  ],
+  [
+   "100/1000*100",
+   10
+  ],
+  [
+   "1100/1.06",
+   1037.74
+  ],
+  [
+   "1100/1.10",
+   1000
+  ],
+  [
+   "1100/1.11",
+   990.99
+  ],
+  [
+   "110/1.08",
+   101.85
+  ],
+  [
+   "100/1.08",
+   92.59
+  ],
+  [
+   "100/1.08/1.08",
+   85.73
+  ],
+  [
+   "100/1.08/1.08/1.08",
+   79.38
+  ],
+  [
+   "100/1.08+100/1.08/1.08+100/1.08/1.08/1.08",
+   257.71
+  ],
+  [
+   "100/1.12+100/1.12/1.12+100/1.12/1.12/1.12",
+   240.18
+  ],
+  [
+   "0.9*1100",
+   990
+  ],
+  [
+   "990/1.1",
+   900
+  ],
+  [
+   "1100/900*100-100",
+   22.22
+  ]
+ ]
+}

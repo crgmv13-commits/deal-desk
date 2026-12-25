@@ -1,5 +1,10 @@
 {
   "lessons": [
-    {"id": "ib-acc-001", "file": "ib-acc-001.json", "title": "Cash before revenue", "topic": "Accounting", "level": "Basic", "audio": "audio/ib-acc-001.json"}
+    {"id": "ib-fin-001", "file": "ib-fin-001.json", "title": "A dollar today beats a dollar later", "topic": "Finance concepts", "level": "Basic", "audio": "audio/ib-fin-001.json"},
+    {"id": "ib-fin-002", "file": "ib-fin-002.json", "title": "What a discount rate really is", "topic": "Finance concepts", "level": "Basic", "audio": "audio/ib-fin-002.json"},
+    {"id": "ib-acc-001", "file": "ib-acc-001.json", "title": "Cash before revenue", "topic": "Accounting", "level": "Basic", "audio": "audio/ib-acc-001.json"},
+    {"id": "ib-acc-002", "file": "ib-acc-002.json", "title": "Depreciation goes up", "topic": "Accounting", "level": "Basic", "audio": "audio/ib-acc-002.json"},
+    {"id": "ib-acc-003", "file": "ib-acc-003.json", "title": "Equipment: cash or loan", "topic": "Accounting", "level": "Basic", "audio": "audio/ib-acc-003.json"},
+    {"id": "ib-acc-004", "file": "ib-acc-004.json", "title": "Selling on credit", "topic": "Accounting", "level": "Basic", "audio": "audio/ib-acc-004.json"}
   ]
 }

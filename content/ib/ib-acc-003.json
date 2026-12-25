@@ -1,0 +1,789 @@
+{
+ "id": "ib-acc-003",
+ "title": "Equipment: cash or loan",
+ "question": "A company buys a $100 machine. Walk me through the three statements on the day of purchase, first if it pays cash and then if it borrows the whole amount. Now walk me through the first year. The loan charges 10% interest with no repayment yet, the machine is depreciated over 10 years, and tax is 25%.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Cash or loan?",
+    "sub": "A $100 machine, two ways to pay",
+    "tags": [
+     "10% interest",
+     "10 years",
+     "25% tax"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "A company buys a $100 machine. It either pays cash, or borrows all of it. Walk me through day one.",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Then walk through year one. Interest is 10%, the machine lasts 10 years, and tax is 25%.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Day one",
+   "scene": {
+    "type": "table",
+    "heading": "Day one: nothing is earned",
+    "rows": [
+     {
+      "id": "is",
+      "cells": [
+       "Net income",
+       "$0",
+       "$0"
+      ]
+     },
+     {
+      "id": "inv",
+      "cells": [
+       "Investing",
+       "−$100",
+       "−$100"
+      ]
+     },
+     {
+      "id": "fin",
+      "cells": [
+       "Financing",
+       "$0",
+       "+$100"
+      ]
+     },
+     {
+      "id": "chg",
+      "cells": [
+       "Change in cash",
+       "−$100",
+       "$0"
+      ]
+     },
+     {
+      "id": "ppe",
+      "cells": [
+       "Equipment",
+       "+$100",
+       "+$100"
+      ]
+     },
+     {
+      "id": "debt",
+      "cells": [
+       "Debt",
+       "$0",
+       "+$100"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Cash",
+     "Loan"
+    ]
+   },
+   "steps": [
+    {
+     "say": "On day one, buying is not an expense. The income statement does not change either way.",
+     "show": [
+      "is"
+     ],
+     "focus": [
+      "is"
+     ]
+    },
+    {
+     "say": "On the cash flow statement, the purchase is a $100 outflow under investing.",
+     "show": [
+      "inv"
+     ],
+     "focus": [
+      "inv"
+     ]
+    },
+    {
+     "say": "With a loan, $100 also comes in under financing.",
+     "show": [
+      "fin"
+     ],
+     "focus": [
+      "fin"
+     ]
+    },
+    {
+     "say": "So cash falls $100 if you pay yourself, and does not move at all with the loan.",
+     "show": [
+      "chg"
+     ],
+     "focus": [
+      "chg"
+     ]
+    },
+    {
+     "say": "On the balance sheet, equipment rises $100 both times. With the loan, debt rises $100 too.",
+     "show": [
+      "ppe",
+      "debt"
+     ],
+     "focus": [
+      "ppe",
+      "debt"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Year: cash",
+   "scene": {
+    "type": "statements",
+    "blocks": [
+     {
+      "name": "Income statement",
+      "rows": [
+       [
+        "d",
+        "Depreciation",
+        "$0"
+       ],
+       [
+        "t",
+        "Tax saved",
+        "$0"
+       ],
+       [
+        "ni",
+        "Net income",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Cash flow statement",
+      "rows": [
+       [
+        "cni",
+        "Net income",
+        "$0"
+       ],
+       [
+        "cda",
+        "Add back depreciation",
+        "$0"
+       ],
+       [
+        "cc",
+        "Change in cash",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Balance sheet: what changed",
+      "rows": [
+       [
+        "cash",
+        "Cash",
+        "$0"
+       ],
+       [
+        "ppe",
+        "Equipment",
+        "$0"
+       ],
+       [
+        "re",
+        "Retained earnings",
+        "$0"
+       ]
+      ]
+     }
+    ],
+    "check": "chk"
+   },
+   "steps": [
+    {
+     "say": "Now year one with cash. Depreciation is $100 over 10 years, so $10.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ],
+     "set": {
+      "d": "−$10"
+     }
+    },
+    {
+     "say": "Tax falls by $2.50, so net income is down $7.50.",
+     "show": [
+      "t",
+      "ni"
+     ],
+     "focus": [
+      "t",
+      "ni"
+     ],
+     "set": {
+      "t": "+$2.50",
+      "ni": "−$7.50"
+     }
+    },
+    {
+     "say": "Add back the $10 of depreciation, and cash is up $2.50.",
+     "show": [
+      "cni",
+      "cda",
+      "cc"
+     ],
+     "focus": [
+      "cni",
+      "cda",
+      "cc"
+     ],
+     "set": {
+      "cni": "−$7.50",
+      "cda": "+$10",
+      "cc": "+$2.50"
+     }
+    },
+    {
+     "say": "Cash up $2.50 and equipment down $10. Retained earnings down $7.50. It balances.",
+     "show": [
+      "cash",
+      "ppe",
+      "re",
+      "chk"
+     ],
+     "focus": [
+      "cash",
+      "ppe",
+      "re",
+      "chk"
+     ],
+     "set": {
+      "cash": "+$2.50",
+      "ppe": "−$10",
+      "re": "−$7.50",
+      "chk": "Assets −$7.50 = Equity −$7.50 ✓"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Year: loan",
+   "scene": {
+    "type": "statements",
+    "blocks": [
+     {
+      "name": "Income statement",
+      "rows": [
+       [
+        "d",
+        "Depreciation + interest",
+        "$0"
+       ],
+       [
+        "t",
+        "Tax saved",
+        "$0"
+       ],
+       [
+        "ni",
+        "Net income",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Cash flow statement",
+      "rows": [
+       [
+        "cni",
+        "Net income",
+        "$0"
+       ],
+       [
+        "cda",
+        "Add back depreciation",
+        "$0"
+       ],
+       [
+        "cc",
+        "Change in cash",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Balance sheet: what changed",
+      "rows": [
+       [
+        "cash",
+        "Cash",
+        "$0"
+       ],
+       [
+        "ppe",
+        "Equipment",
+        "$0"
+       ],
+       [
+        "re",
+        "Retained earnings",
+        "$0"
+       ]
+      ]
+     }
+    ],
+    "check": "chk"
+   },
+   "steps": [
+    {
+     "say": "Year one with the loan. Now there is $10 of depreciation plus $10 of interest.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ],
+     "set": {
+      "d": "−$20"
+     }
+    },
+    {
+     "say": "Tax falls by $5, so net income is down $15.",
+     "show": [
+      "t",
+      "ni"
+     ],
+     "focus": [
+      "t",
+      "ni"
+     ],
+     "set": {
+      "t": "+$5",
+      "ni": "−$15"
+     }
+    },
+    {
+     "say": "Only depreciation gets added back. Interest was really paid. So cash is down $5.",
+     "show": [
+      "cni",
+      "cda",
+      "cc"
+     ],
+     "focus": [
+      "cni",
+      "cda",
+      "cc"
+     ],
+     "set": {
+      "cni": "−$15",
+      "cda": "+$10",
+      "cc": "−$5"
+     }
+    },
+    {
+     "say": "Cash down $5 and equipment down $10. Retained earnings down $15. It balances.",
+     "show": [
+      "cash",
+      "ppe",
+      "re",
+      "chk"
+     ],
+     "focus": [
+      "cash",
+      "ppe",
+      "re",
+      "chk"
+     ],
+     "set": {
+      "cash": "−$5",
+      "ppe": "−$10",
+      "re": "−$15",
+      "chk": "Assets −$15 = Equity −$15 ✓"
+     }
+    },
+    {
+     "say": "The debt stays at $100, because nothing has been repaid."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Expensing the machine on day one",
+      "It is an asset, spread over years."
+     ],
+     [
+      "m2",
+      "Adding back interest",
+      "Interest was paid in cash."
+     ],
+     [
+      "m3",
+      "Treating loan cash as income",
+      "It is financing, and a debt."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, the $100 is not an expense on day one. It becomes an asset.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, never add back interest. It left the bank account.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, borrowed money is not revenue. It is a financing inflow that you owe back.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Day one",
+      "Cash: cash −$100. Loan: cash unchanged, debt +$100."
+     ],
+     [
+      "a2",
+      "Year one, cash",
+      "Net income −$7.50, cash +$2.50."
+     ],
+     [
+      "a3",
+      "Year one, loan",
+      "Net income −$15, cash −$5."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "On day one there is no income statement effect. Equipment rises $100, paid with cash or with new debt.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Paying cash, year one net income is down $7.50 and cash is up $2.50.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "With the loan, net income is down $15 and cash is down $5.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Day one, paying cash:** no income statement change. Cash flow statement: −$100 in investing. Balance sheet: cash −$100, PP&E +$100.",
+    "**Day one, borrowing:** no income statement change. Cash flow statement: −$100 investing and +$100 financing, so no net change. Balance sheet: PP&E +$100, debt +$100.",
+    "**Year one, cash purchase (changes during the year):** depreciation of $10 lowers net income by $7.50; adding back $10 gives cash +$2.50; PP&E −$10; retained earnings −$7.50.",
+    "**Year one, loan:** depreciation $10 plus interest $10 lowers net income by $15; adding back $10 gives cash −$5; PP&E −$10; retained earnings −$15; debt unchanged.",
+    "These figures leave out whatever revenue the machine earns, so we see only the effect of owning and paying for it."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Two decisions are mixed together here: **what to buy** (investing) and **how to pay** (financing). The machine is the same either way, so its depreciation is the same. The loan only adds interest and a debt.",
+    "Interviewers use this to check that you can separate operating, investing and financing activity, and that you know interest reduces profit while loan principal does not."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Capital expenditure",
+     "Spending on long-lasting assets such as machines. Often called capex."
+    ],
+    [
+     "Investing activities",
+     "Cash spent on or received from long-term assets."
+    ],
+    [
+     "Financing activities",
+     "Cash from or to lenders and owners, such as borrowing and repaying."
+    ],
+    [
+     "Depreciation",
+     "The yearly slice of an asset's cost that is charged as an expense."
+    ],
+    [
+     "Interest expense",
+     "The price of borrowing, charged on the income statement."
+    ],
+    [
+     "Principal",
+     "The amount borrowed. Repaying it is not an expense."
+    ],
+    [
+     "PP&E",
+     "Property, plant and equipment, shown net of depreciation."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Record the purchase as an asset.** The company has swapped money (or a promise) for a machine.",
+    "2. **Put the cash movement in investing.** It is −$100 in both cases.",
+    "3. **If borrowed, add the loan in financing:** +$100, and record debt.",
+    "4. **In year one, charge depreciation:** $100 ÷ 10 = $10.",
+    "5. **With the loan, charge interest:** $100 × 10% = $10, paid in cash.",
+    "6. **Tax:** each $1 of expense saves $0.25.",
+    "7. **Cash flow:** start at net income and add back only the depreciation.",
+    "8. **Check the balance sheet** after each step."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Change during year one, by way of paying. We assume US GAAP, where interest paid sits in operating activities.",
+    "| | Paid cash | Borrowed |",
+    "| Depreciation | $10 | $10 |",
+    "| Interest | $0 | $10 |",
+    "| Tax saved at 25% | $2.50 | $5 |",
+    "| Net income | −$7.50 | −$15 |",
+    "| Change in cash | +$2.50 | −$5 |",
+    "| Change in PP&E | −$10 | −$10 |",
+    "| Change in debt | $0 | $0 |",
+    "| Change in retained earnings | −$7.50 | −$15 |",
+    "The gap in cash, $7.50, is the $10 of interest less the $2.50 of tax it saves."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Calling the purchase an expense.** It goes on the balance sheet first.",
+    "- **Netting the loan against the purchase** and showing nothing on the cash flow statement. Show both lines.",
+    "- **Putting interest in financing** under US GAAP. Interest paid is an operating cash flow.",
+    "- **Reducing debt for interest.** Paying interest does not reduce what you borrowed."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Say which case you're on, and say that you're showing changes during the year.",
+    "\"Day one there's no income statement effect. If we pay cash, investing is down $100 and PP&E replaces cash. If we borrow, financing is up $100, so cash is flat, and both PP&E and debt rise. In year one the cash case has $10 of depreciation, so net income is down $7.50 and cash up $2.50. The loan case adds $10 of interest, so net income is down $15 and cash down $5.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Paying cash looks better. Is it free?",
+     "No. The company gives up the return that $100 could have earned, such as interest on its bank balance or a better project. That cost doesn't appear as an expense line, but it is real."
+    ],
+    [
+     "At the end of year one, $20 of the loan is repaid. What changes?",
+     "The income statement is unchanged from the loan case. Financing shows −$20, so cash is down $25 for the year instead of $5. Debt is down $20. Assets fall $35 while liabilities and equity fall $20 plus $15, so it balances."
+    ],
+    [
+     "How would next year's interest change after that repayment?",
+     "Interest would be charged on the $80 still owed: $8 instead of $10. This assumes interest on the balance at the start of the year."
+    ],
+    [
+     "Which case has higher EBITDA?",
+     "They are the same. EBITDA is before interest and depreciation, so how the machine was financed does not affect it."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You want a **$100 lawn mower** to earn money mowing.",
+  "**Way one:** pay from your jar. The jar has $100 less, and you own a mower.",
+  "**Way two:** borrow $100 from your uncle, who wants **$10 a year** for the favor. Your jar is unchanged, but you now owe $100.",
+  "Either way the mower wears out a bit each year. Only the second way also costs you the $10."
+ ],
+ "deeper": [
+  {
+   "title": "Why not expense it all at once?",
+   "body": [
+    "Accounting tries to match costs with the periods that benefit. A machine that works for 10 years helps earn 10 years of revenue.",
+    "If the whole $100 were charged in year one, that year would look terrible and the next nine would look better than they are.",
+    "Small items are often expensed anyway, because tracking them isn't worth the effort. Companies set a threshold for this."
+   ]
+  },
+  {
+   "title": "Now let the machine earn money",
+   "body": [
+    "Say the machine brings in $40 of extra revenue a year with $12 of cash operating costs. In the loan case:",
+    "| Line | Amount |",
+    "| Revenue | $40 |",
+    "| Operating costs | −$12 |",
+    "| Depreciation | −$10 |",
+    "| Interest | −$10 |",
+    "| Pre-tax income | $8 |",
+    "| Tax at 25% | −$2 |",
+    "| Net income | $6 |",
+    "Cash rises $6 + $10 = **$16**. If $16 keeps coming in each year, the $100 loan could be paid back over time while the machine is still working."
+   ]
+  },
+  {
+   "title": "Return on the owner's money",
+   "body": [
+    "Use the same $40 revenue and $12 costs.",
+    "**Paid cash:** pre-tax income is $18, tax $4.50, net income $13.50. The owner put up $100, so the return in year one is 13.5%.",
+    "**Borrowed:** net income is only $6, but the owner put up nothing of their own here. That is why debt can raise returns on equity.",
+    "It cuts both ways. If revenue fell to $20, the loan case would have pre-tax income of −$12 while interest is still due. In practice lenders rarely fund 100% of an asset, precisely because of that risk."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100/10",
+   10
+  ],
+  [
+   "100*0.1",
+   10
+  ],
+  [
+   "10*0.25",
+   2.5
+  ],
+  [
+   "10-2.5",
+   7.5
+  ],
+  [
+   "10-7.5",
+   2.5
+  ],
+  [
+   "20*0.25",
+   5
+  ],
+  [
+   "20-5",
+   15
+  ],
+  [
+   "10-15",
+   -5
+  ],
+  [
+   "10-2.5",
+   7.5
+  ],
+  [
+   "5+20",
+   25
+  ],
+  [
+   "10+25",
+   35
+  ],
+  [
+   "20+15",
+   35
+  ],
+  [
+   "80*0.1",
+   8
+  ],
+  [
+   "40-12-10-10",
+   8
+  ],
+  [
+   "8*0.25",
+   2
+  ],
+  [
+   "6+10",
+   16
+  ],
+  [
+   "40-12-10",
+   18
+  ],
+  [
+   "18*0.25",
+   4.5
+  ],
+  [
+   "18-4.5",
+   13.5
+  ],
+  [
+   "20-12-10-10",
+   -12
+  ]
+ ]
+}

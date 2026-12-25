@@ -41,8 +41,8 @@ First 20 (a taste of every topic): fin 1-2, acc 2-6, ev 1-3, val 1-4, dcf 1-3, m
 Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the headings. B = Basic, A = Advanced.
 
 ### Finance concepts (key fin)
-- [ ] 1 B why money today is worth more than money next year
-- [ ] 2 B the discount rate as the return you could get elsewhere
+- [x] 1 B why money today is worth more than money next year
+- [x] 2 B the discount rate as the return you could get elsewhere
 - [ ] 3 B present value and net present value
 - [ ] 4 B what to pay for a cash flow that lasts forever, flat or growing
 - [ ] 5 B internal rate of return and what moves it
@@ -52,9 +52,9 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 
 ### Accounting (key acc)
 - [x] 1 B cash collected before revenue (gym membership)
-- [ ] 2 B depreciation goes up: walk the three statements
-- [ ] 3 B buying equipment with cash vs. with a loan, day one and one year later
-- [ ] 4 B selling goods on credit, then collecting the cash
+- [x] 2 B depreciation goes up: walk the three statements
+- [x] 3 B buying equipment with cash vs. with a loan, day one and one year later
+- [x] 4 B selling goods on credit, then collecting the cash
 - [ ] 5 B inventory written down to a lower value
 - [ ] 6 B wages earned by staff but not yet paid
 - [ ] 7 B paying a supplier bill recorded last month
