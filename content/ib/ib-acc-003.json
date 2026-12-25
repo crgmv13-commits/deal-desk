@@ -1,7 +1,7 @@
 {
  "id": "ib-acc-003",
  "title": "Equipment: cash or loan",
- "question": "A company buys a $100 machine. Walk me through the three statements on the day of purchase, first if it pays cash and then if it borrows the whole amount. Now walk me through the first year. The loan charges 10% interest with no repayment yet, the machine is depreciated over 10 years, and tax is 25%.",
+ "question": "A company buys a $100 machine. Walk me through the three statements on the day of purchase, first if it pays cash and then if it borrows the whole amount. Now walk me through the first year. The loan charges 10% interest with no repayment yet, the machine is depreciated over 10 years, and tax is 25%. Assume tax follows the books, there is other profit so the saving is received that year, and ignore any revenue the machine earns.",
  "video": [
   {
    "chapter": "Question",

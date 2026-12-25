@@ -1,7 +1,7 @@
 {
  "id": "ib-ev-001",
  "title": "Equity value vs. enterprise value",
- "question": "What is the difference between equity value and enterprise value? Explain it using a house with a mortgage. Then tell me what happens to each if the owner uses $50,000 of savings to pay down the mortgage.",
+ "question": "What is the difference between equity value and enterprise value? Explain it using a $500,000 house with a $400,000 mortgage, whose owner also has $50,000 of savings. Then tell me what happens to each if the owner uses that $50,000 to pay down the mortgage.",
  "video": [
   {
    "chapter": "Question",

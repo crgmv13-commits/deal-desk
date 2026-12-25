@@ -1,7 +1,7 @@
 {
  "id": "ib-lbo-018",
  "title": "Why strategic buyers can outbid funds",
- "question": "Why can a strategic buyer often pay more than a private equity fund? A target earns $100 million. A fund's return limits it to 8 times. A company can add $20 million of savings and accepts a 12% return. What can each justify?",
+ "question": "Why can a strategic buyer often pay more than a private equity fund? A target earns $100 million. A fund's return limits it to 8 times. A company can add $20 million of savings and would also pay 8 times the combined profit. It accepts a 12% return. What can each justify?",
  "video": [
   {
    "chapter": "Question",
@@ -43,7 +43,7 @@
      ]
     },
     {
-     "say": "A company can add $20 million of savings.",
+     "say": "A company can add $20 million of savings, and also pay 8 times.",
      "show": [
       "tag3"
      ],

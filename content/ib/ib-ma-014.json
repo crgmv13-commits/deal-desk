@@ -1,7 +1,7 @@
 {
  "id": "ib-ma-014",
  "title": "Fixed ratios, fixed values and collars",
- "question": "In a stock deal, compare a fixed exchange ratio with a fixed value. The buyer offers 0.5 of its shares, priced at $40, for each target share. What happens if the buyer's share price falls to $32 or rises to $48? How would a collar help?",
+ "question": "In a stock deal, compare a fixed exchange ratio with a fixed value. The buyer offers 0.5 of its shares, priced at $40, for each target share. What happens if the buyer's share price falls to $32 or rises to $48? How would a collar help, if it keeps the 0.5 ratio from $36 to $44 and fixes the value outside that range?",
  "video": [
   {
    "chapter": "Question",

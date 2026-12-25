@@ -1,7 +1,7 @@
 {
  "id": "ib-ma-009",
  "title": "Deferred tax from write-ups",
- "question": "Why does a write-up in a share acquisition create a deferred tax liability? Assets are written up by $100 million, the tax rate is 25% and the write-up is amortized over 10 years. Walk through the start and each year.",
+ "question": "Why does a write-up in a share acquisition create a deferred tax liability? Assets are written up by $100 million, the tax rate is 25% and the write-up is amortized over 10 years. The company earns $100 million a year before that new charge. Walk through the start and each year.",
  "video": [
   {
    "chapter": "Question",
@@ -32,7 +32,7 @@
      ]
     },
     {
-     "say": "Assets are written up by $100 million, amortized over 10 years, at 25% tax.",
+     "say": "Assets are written up by $100 million, amortized over 10 years, at 25% tax. Profit before that charge is $100 million.",
      "show": [
       "tag1",
       "tag2",

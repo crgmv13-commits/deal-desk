@@ -1,7 +1,7 @@
 {
  "id": "ib-val-009",
  "title": "Median, average and outliers",
- "question": "Your five comparable companies trade at 7, 8, 8, 9 and 33 times EBITDA. Would you use the average or the median, and what do you do with the company at 33 times? Your company has $50 million of EBITDA.",
+ "question": "Your five comparable companies trade at 7, 8, 8, 9 and 33 times EBITDA. Would you use the average or the median, and what do you do with the company at 33 times? The fifth has an enterprise value of $330 million and EBITDA of $10 million after a one-off $25 million charge. Your company has $50 million of EBITDA.",
  "video": [
   {
    "chapter": "Question",

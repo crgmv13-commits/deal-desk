@@ -1,7 +1,7 @@
 {
   "id": "ib-acc-001",
   "title": "Cash before revenue",
-  "question": "A gym sells a one-year membership for $1,200 and collects all of the cash on January 1. Walk me through the three financial statements on that day. Then walk me through what changes between January 1 and March 31. Assume a 25% tax rate and ignore any costs.",
+  "question": "A gym sells a one-year membership for $1,200 and collects all of the cash on January 1. Walk me through the three financial statements on that day. Then walk me through what changes between January 1 and March 31. Assume a 25% tax rate ignore any costs, and assume tax is paid as the profit is earned.",
   "video": [
     {
       "chapter": "Question",

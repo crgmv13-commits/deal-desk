@@ -1,7 +1,7 @@
 {
  "id": "ib-ev-005",
  "title": "Borrow to buy back shares",
- "question": "A company borrows $200 and uses it all to buy back shares. What happens to equity value and enterprise value? It starts with 100 shares at $10, $200 of debt and $100 of cash. Would your answer change in the real world?",
+ "question": "A company borrows $200 and uses it all to buy back shares. What happens to equity value and enterprise value? It starts with 100 shares at $10, $200 of debt and $100 of cash. The tax rate is 25%. Would your answer change in the real world?",
  "video": [
   {
    "chapter": "Question",

@@ -1,7 +1,7 @@
 {
  "id": "ib-acc-027",
  "title": "A convertible bond turns into shares",
- "question": "A company has a $100 convertible bond on its books. Holders convert it into 5 new shares. Walk me through the three statements. What happens to earnings per share if net income was $50 on 45 shares and the bond paid 4% interest, with a 25% tax rate?",
+ "question": "A company has a $100 convertible bond on its books. Holders convert it into 5 new shares. The bond is carried at $100 and converts on its original terms. Walk me through the three statements. What happens to earnings per share if net income was $50 on 45 shares and the bond paid 4% interest, with a 25% tax rate?",
  "video": [
   {
    "chapter": "Question",

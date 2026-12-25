@@ -1,7 +1,7 @@
 {
  "id": "ib-ma-006",
  "title": "Cost synergies versus revenue synergies",
- "question": "What is the difference between cost synergies and revenue synergies, and which do you trust more? A deal promises $40 million of yearly cost savings and $100 million of extra sales at a 20% margin. Value each with a 25% tax rate and a 10% discount rate.",
+ "question": "What is the difference between cost synergies and revenue synergies, and which do you trust more? A deal promises $40 million of yearly cost savings and $100 million of extra sales at a 20% margin. Value each with a 25% tax rate and a 10% discount rate. Assume both last forever, with an 80% chance for the savings and 40% for the sales.",
  "video": [
   {
    "chapter": "Question",

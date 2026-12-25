@@ -1,7 +1,7 @@
 {
  "id": "ib-ma-007",
  "title": "How goodwill is created",
- "question": "A buyer pays $500 million for a company whose books show $200 million of net assets. Equipment is worth $40 million more than book, and customer lists worth $60 million are not on the books at all. Tax is 25%. How much goodwill is created, and what happens to it afterwards?",
+ "question": "A buyer pays $500 million for a company whose books show $200 million of net assets. Equipment is worth $40 million more than book, and customer lists worth $60 million are not on the books at all. Tax is 25%, and it is a share purchase, so the tax values do not change. How much goodwill is created, and what happens to it afterwards?",
  "video": [
   {
    "chapter": "Question",
@@ -190,7 +190,7 @@
      ]
     },
     {
-     "say": "The write-ups create a deferred tax liability of 25% of $100, or $25 million.",
+     "say": "In a share purchase, the write-ups create a deferred tax liability of 25% of $100, or $25 million.",
      "show": [
       "d"
      ],

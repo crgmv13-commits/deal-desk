@@ -1,7 +1,7 @@
 {
  "id": "ib-lbo-006",
  "title": "A quick paper LBO",
- "question": "Do a paper LBO. Buy a company with $100 million of EBITDA at 10 times, with 6 times debt. EBITDA grows to $150 million in five years. Each year, assume about $40 million of cash flow repays debt. Sell at 10 times. What are the return and IRR?",
+ "question": "Do a paper LBO. A fund buys a company with $80 million of EBITDA at 9 times, using debt of 5 times EBITDA. EBITDA grows to $110 million in five years, cash flow repays $30 million of debt a year, there are no fees, and the sale is at 9 times. What are the money multiple and IRR? Then check the $30 million, using 8% interest, 25% tax, $15 million of yearly depreciation and $22 million of capital spending and working capital.",
  "video": [
   {
    "chapter": "Question",
@@ -11,9 +11,9 @@
     "heading": "No spreadsheet",
     "sub": "A paper LBO in your head",
     "tags": [
-     "10× entry",
-     "6× debt",
-     "Exit 10×"
+     "9× entry",
+     "5× debt",
+     "Exit 9×"
     ],
     "icon": "building"
    },
@@ -32,7 +32,7 @@
      ]
     },
     {
-     "say": "$100 million of profit bought at 10 times, with 6 times debt.",
+     "say": "$80 million of profit bought at 9 times, with debt of 5 times profit.",
      "show": [
       "tag1",
       "tag2"
@@ -43,7 +43,7 @@
      ]
     },
     {
-     "say": "Profit grows to $150 million, $40 million a year repays debt, and it sells at 10 times.",
+     "say": "Profit grows to $110 million, $30 million a year repays debt, and it sells at 9 times.",
      "show": [
       "tag3"
      ],
@@ -61,22 +61,22 @@
     "lines": [
      {
       "id": "f1",
-      "text": "Price = 10 × $100 = $1,000M"
+      "text": "Price = 9 × $80 = $720M"
      },
      {
       "id": "f2",
-      "text": "Debt = 6 × $100 = $600M"
+      "text": "Debt = 5 × $80 = $400M"
      },
      {
       "id": "f3",
-      "text": "Equity = $400M",
+      "text": "Equity = $320M",
       "big": true
      }
     ]
    },
    "steps": [
     {
-     "say": "First the price: 10 times $100 is $1,000 million.",
+     "say": "First the price: 9 times $80 is $720 million.",
      "show": [
       "f1"
      ],
@@ -85,7 +85,7 @@
      ]
     },
     {
-     "say": "Debt at 6 times profit is $600 million.",
+     "say": "Debt at 5 times profit is $400 million.",
      "show": [
       "f2"
      ],
@@ -94,7 +94,7 @@
      ]
     },
     {
-     "say": "The fund puts in the other $400.",
+     "say": "With no fees, the fund puts in the other $320.",
      "show": [
       "f3"
      ],
@@ -112,22 +112,22 @@
     "lines": [
      {
       "id": "f1",
-      "text": "$40M a year × 5 = $200M"
+      "text": "$30M a year × 5 = $150M"
      },
      {
       "id": "f2",
-      "text": "Debt at exit = $600M − $200M"
+      "text": "Debt at exit = $400M − $150M"
      },
      {
       "id": "f3",
-      "text": "= $400M",
+      "text": "= $250M",
       "big": true
      }
     ]
    },
    "steps": [
     {
-     "say": "Over five years, $40 million a year repays $200 million.",
+     "say": "Over five years, $30 million a year repays $150 million.",
      "show": [
       "f1"
      ],
@@ -136,7 +136,7 @@
      ]
     },
     {
-     "say": "Debt falls to $400 million.",
+     "say": "Debt falls to $250 million.",
      "show": [
       "f2",
       "f3"
@@ -156,22 +156,22 @@
     "lines": [
      {
       "id": "f1",
-      "text": "Sale = 10 × $150 = $1,500M"
+      "text": "Sale = 9 × $110 = $990M"
      },
      {
       "id": "f2",
-      "text": "Less debt $400M"
+      "text": "Less debt $250M"
      },
      {
       "id": "f3",
-      "text": "Equity = $1,100M",
+      "text": "Equity = $740M",
       "big": true
      }
     ]
    },
    "steps": [
     {
-     "say": "At exit, 10 times $150 is $1,500 million.",
+     "say": "At exit, 9 times $110 is $990 million.",
      "show": [
       "f1"
      ],
@@ -180,7 +180,7 @@
      ]
     },
     {
-     "say": "Repay $400 of debt.",
+     "say": "Repay $250 of debt.",
      "show": [
       "f2"
      ],
@@ -189,7 +189,7 @@
      ]
     },
     {
-     "say": "Equity is $1,100 million.",
+     "say": "Equity is $740 million.",
      "show": [
       "f3"
      ],
@@ -207,18 +207,18 @@
     "lines": [
      {
       "id": "f1",
-      "text": "Multiple = $1,100 ÷ $400 = 2.75×"
+      "text": "Multiple = $740 ÷ $320 = 2.31×"
      },
      {
       "id": "f2",
-      "text": "IRR ≈ 22.4% a year",
+      "text": "IRR ≈ 18.3% a year",
       "big": true
      }
     ]
    },
    "steps": [
     {
-     "say": "1,100 over 400 is 2.75 times.",
+     "say": "740 over 320 is about 2.3 times.",
      "show": [
       "f1"
      ],
@@ -227,7 +227,7 @@
      ]
     },
     {
-     "say": "Between 2.5 times, about 20%, and 3 times, about 25%, so about 22%.",
+     "say": "Between 2 times, about 15%, and 2.5 times, about 20%, so about 18%.",
      "show": [
       "f2"
      ],
@@ -247,35 +247,35 @@
       "id": "a",
       "cells": [
        "EBITDA",
-       "$125"
+       "$95"
       ]
      },
      {
       "id": "b",
       "cells": [
        "− Interest at 8%",
-       "−$40"
+       "−$26"
       ]
      },
      {
       "id": "c",
       "cells": [
-       "− Tax",
-       "−$16"
+       "− Tax at 25%",
+       "−$14"
       ]
      },
      {
       "id": "d",
       "cells": [
        "− Capex and working capital",
-       "−$25"
+       "−$22"
       ]
      },
      {
       "id": "e",
       "cells": [
        "Cash to repay",
-       "$44"
+       "$33"
       ]
      }
     ],
@@ -286,25 +286,32 @@
    },
    "steps": [
     {
-     "say": "Is $40 a year reasonable?"
+     "say": "Is $30 million a year reasonable?"
     },
     {
-     "say": "Average profit of $125 less $40 of interest, $16 tax and $25 of reinvestment",
+     "say": "Average profit is $95, and interest at 8% on average debt is about $26.",
      "show": [
       "a",
-      "b",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "Tax at 25%, after $15 of depreciation, is about $14, and reinvestment is $22.",
+     "show": [
       "c",
       "d"
      ],
      "focus": [
-      "a",
-      "b",
       "c",
       "d"
      ]
     },
     {
-     "say": "leaves about $44. So $40 is fair.",
+     "say": "That leaves about $33, so $30 is fair.",
      "show": [
       "e"
      ],
@@ -323,8 +330,8 @@
      {
       "id": "a",
       "cells": [
-       "Profit growth: $50 × 10",
-       "$500"
+       "Profit growth: $30 × 9",
+       "$270"
       ]
      },
      {
@@ -338,14 +345,14 @@
       "id": "c",
       "cells": [
        "Debt paydown",
-       "$200"
+       "$150"
       ]
      },
      {
       "id": "t",
       "cells": [
        "Total",
-       "$700"
+       "$420"
       ]
      }
     ],
@@ -356,10 +363,10 @@
    },
    "steps": [
     {
-     "say": "The $700 gain is mostly growth."
+     "say": "The $420 gain is mostly growth."
     },
     {
-     "say": "$50 more profit at 10 times is $500.",
+     "say": "$30 more profit at 9 times is $270.",
      "show": [
       "a"
      ],
@@ -377,7 +384,7 @@
      ]
     },
     {
-     "say": "And $200 of debt paid down.",
+     "say": "And $150 of debt paid down.",
      "show": [
       "c",
       "t"
@@ -398,25 +405,25 @@
      {
       "id": "a",
       "cells": [
-       "8×",
-       "2.00×",
-       "14.9%"
+       "7×",
+       "1.63×",
+       "10.2%"
       ]
      },
      {
       "id": "b",
       "cells": [
-       "10×",
-       "2.75×",
-       "22.4%"
+       "9×",
+       "2.31×",
+       "18.3%"
       ]
      },
      {
       "id": "c",
       "cells": [
-       "12×",
-       "3.50×",
-       "28.5%"
+       "11×",
+       "3.00×",
+       "24.6%"
       ]
      }
     ],
@@ -431,7 +438,7 @@
      "say": "Always give a sensitivity."
     },
     {
-     "say": "At 8 times, 2 times and about 15%.",
+     "say": "At 7 times, about 1.6 times your money and 10%.",
      "show": [
       "a"
      ],
@@ -440,7 +447,7 @@
      ]
     },
     {
-     "say": "At 10, about 22%.",
+     "say": "At 9, about 18%.",
      "show": [
       "b"
      ],
@@ -449,7 +456,7 @@
      ]
     },
     {
-     "say": "At 12, about 28%.",
+     "say": "At 11, 3 times and about 25%.",
      "show": [
       "c"
      ],
@@ -469,28 +476,28 @@
       "id": "e",
       "cells": [
        "EBITDA",
-       "$110"
+       "$85"
       ]
      },
      {
       "id": "x",
       "cells": [
-       "Exit at 8×",
-       "$880"
+       "Exit at 7×",
+       "$595"
       ]
      },
      {
       "id": "d",
       "cells": [
        "Debt left",
-       "$460"
+       "$300"
       ]
      },
      {
       "id": "q",
       "cells": [
        "Equity",
-       "$420"
+       "$295"
       ]
      }
     ],
@@ -501,7 +508,7 @@
     "lines": [
      {
       "id": "n",
-      "text": "1.05×: barely money back"
+      "text": "0.92×: money is lost"
      }
     ]
    },
@@ -510,7 +517,7 @@
      "say": "Now a downside."
     },
     {
-     "say": "Profit reaches only $110 and the exit is 8 times,",
+     "say": "Profit reaches only $85 and the exit is 7 times,",
      "show": [
       "e",
       "x"
@@ -521,7 +528,7 @@
      ]
     },
     {
-     "say": "with $460 of debt left.",
+     "say": "with $300 of debt left.",
      "show": [
       "d"
      ],
@@ -530,7 +537,7 @@
      ]
     },
     {
-     "say": "Equity is $420 on $400 invested: almost nothing earned.",
+     "say": "Equity is $295 on $320 invested: the fund loses money.",
      "show": [
       "q",
       "n"
@@ -646,17 +653,17 @@
      [
       "a1",
       "Entry",
-      "$1,000; debt $600; equity $400."
+      "$720; debt $400; equity $320."
      ],
      [
       "a2",
       "Exit",
-      "Equity $1,100."
+      "Equity $740."
      ],
      [
       "a3",
       "Return",
-      "2.75×, about 22%."
+      "2.3×, about 18%."
      ]
     ],
     "icon": "check"
@@ -666,7 +673,7 @@
      "say": "Here is a clean answer you could say out loud."
     },
     {
-     "say": "Price $1,000, debt $600, equity $400.",
+     "say": "Price $720, debt $400, equity $320.",
      "show": [
       "a1"
      ],
@@ -675,7 +682,7 @@
      ]
     },
     {
-     "say": "Sale $1,500 less debt $400 gives $1,100.",
+     "say": "Sale $990 less debt $250 gives $740.",
      "show": [
       "a2"
      ],
@@ -684,7 +691,7 @@
      ]
     },
     {
-     "say": "About 2.75 times and 22% a year.",
+     "say": "About 2.3 times and 18% a year.",
      "show": [
       "a3"
      ],
@@ -699,7 +706,7 @@
   {
    "h": "The full answer",
    "body": [
-    "**Price** $1,000M, **debt** $600M, **equity** $400M. **Debt at exit** $400M. **Exit** $1,500M, equity **$1,100M**. **2.75×**, about **22.4%** IRR."
+    "**Price** $720M, **debt** $400M, **equity** $320M. **Debt at exit** $250M. **Exit** $990M, equity **$740M**. **2.31×**, about **18.3%** IRR. **Check:** $95 − $26 interest − $14 tax − $22 reinvestment = **$33M** a year, so $30M is fair."
    ]
   },
   {
@@ -757,7 +764,7 @@
   {
    "h": "Worked example with numbers",
    "body": [
-    "With $30M of fees funded by equity: equity = $430M; 1,100 ÷ 430 = 2.56×, about 20.7%."
+    "With $20M of fees funded by equity: equity = $340M; 740 ÷ 340 = 2.18×, about 16.8%."
    ]
   },
   {
@@ -774,7 +781,7 @@
    "h": "How to say it in an interview",
    "body": [
     "Talk through, then check.",
-    "\"Price is 10 times 100, so 1,000. Six turns of debt is 600, equity 400. 40 a year pays 200, leaving 400. Exit is 10 times 150, 1,500, less 400 is 1,100. That's 2.75 times, about 22%.\""
+    "\"Price is 9 times 80, so 720. Five turns of debt is 400, equity 320. 30 a year pays 150, leaving 250. Exit is 9 times 110, 990, less 250 is 740. That's about 2.3 times, or 18%.\""
    ]
   },
   {
@@ -782,7 +789,7 @@
    "qa": [
     [
      "How would you answer if asked for the IRR in one breath?",
-     "About twenty two percent: 2.75 times over five years sits between the 20% and 25% anchors."
+     "About eighteen percent: 2.3 times over five years sits between the 15% and 20% anchors."
     ],
     [
      "Why is interest estimated on the average debt?",
@@ -790,7 +797,7 @@
     ],
     [
      "What is the biggest risk in this case?",
-     "The growth to $150M, which supplies most of the gain."
+     "The growth to $110M, which supplies most of the gain."
     ],
     [
      "What is the first check after computing?",
@@ -814,7 +821,7 @@
     ],
     [
      "How would you flex growth?",
-     "Show exit EBITDA of $130M and $170M around the base of $150M."
+     "Show exit EBITDA of $95M and $125M around the base of $110M: 1.89× and 2.73×."
     ],
     [
      "How would you explain it in one line?",
@@ -830,15 +837,15 @@
     ],
     [
      "What if interest is 12%?",
-     "Interest on roughly $500M is $60M, leaving much less for paydown, about $28M a year, so debt at exit is about $460M."
+     "Interest on average debt is about $11M higher after tax, so about $22M a year repays debt and $290M is left."
     ],
     [
-     "What if EBITDA stays at $100M?",
-     "Sale $1,000M less $400M debt gives $600M, 1.5×, about 8.4%."
+     "What if EBITDA stays at $80M?",
+     "Sale $720M less $250M debt gives $470M, 1.47×, about 8%."
     ],
     [
      "What price gets 25% IRR?",
-     "3.05× needs equity of $361M (1,100 ÷ 3.05), so price about $961M."
+     "3.05× needs equity of about $242M (740 ÷ 3.052), so price about $642M."
     ],
     [
      "How do you estimate IRR quickly?",
@@ -853,8 +860,8 @@
      "Fees add to uses, raising equity."
     ],
     [
-     "What if debt is 5×?",
-     "Equity $500M, exit 1,100 + 100 = $1,200M, 2.4×, about 19%."
+     "What if debt is 4×?",
+     "Debt $320M, equity $400M; $170M left at exit, equity $820M, 2.05×, about 15%."
     ],
     [
      "Is more debt always better?",
@@ -862,172 +869,220 @@
     ],
     [
      "Why is growth so important here?",
-     "It gives $500M of the $700M gain."
+     "It gives $270M of the $420M gain."
     ],
     [
      "What would you flag as risk?",
      "Dependence on growth and the exit multiple."
     ],
     [
-     "If exit is after three years with $130M?",
-     "Sale $1,300M, debt $480M, equity $820M, 2.05×, about 27%."
+     "If exit is after three years with $98M?",
+     "Sale $882M, debt $310M, equity $572M, 1.79×, about 21%."
     ]
    ]
   }
  ],
  "simpler": [
-  "Buy a stand for **$1,000** with **$600** borrowed and **$400** yours.",
-  "Pay back **$200** over five summers.",
-  "Sell for **$1,500**, pay the **$400** left.",
-  "You keep **$1,100**: 2.75 times your money."
+  "Buy a stand for **$720** with **$400** borrowed and **$320** yours.",
+  "Pay back **$150** over five summers.",
+  "Sell for **$990**, pay the **$250** left.",
+  "You keep **$740**: about 2.3 times your money."
  ],
  "deeper": [
   {
    "title": "Higher rate",
    "body": [
-    "At 12% interest, paydown falls to about $28M a year: debt at exit $460M, equity $1,040M, 2.6×, about **21%**.",
+    "At 12% interest, paydown falls to about $22M a year: debt at exit $290M, equity $700M, 2.19×, about **17%**.",
     "A rate rise matters less than the exit multiple."
    ]
   },
   {
    "title": "Fees",
    "body": [
-    "Transaction fees of $30M raise equity to $430M: 2.56×, **20.7%**.",
+    "Transaction fees of $20M raise equity to $340M: 2.18×, **16.8%**.",
     "Always ask about fees."
    ]
   },
   {
    "title": "Downside",
    "body": [
-    "EBITDA $110M, exit 8×, debt $460M: equity $420M, 1.05×.",
-    "The fund barely gets its money back."
+    "EBITDA $85M, exit 7×, debt $300M: equity $295M, 0.92×.",
+    "The fund loses money."
    ]
   }
  ],
  "checks": [
   [
-   "10*100",
-   1000
+   "9*80",
+   720
   ],
   [
-   "6*100",
-   600
-  ],
-  [
-   "1000-600",
+   "5*80",
    400
   ],
   [
-   "40*5",
-   200
+   "720-400",
+   320
   ],
   [
-   "600-200",
-   400
+   "30*5",
+   150
   ],
   [
-   "10*150",
-   1500
+   "400-150",
+   250
   ],
   [
-   "1500-400",
-   1100
+   "9*110",
+   990
   ],
   [
-   "1100/400",
-   2.75
+   "990-250",
+   740
   ],
   [
-   "(2.75**0.2-1)*100",
-   22.42
+   "740/320",
+   2.3125
   ],
   [
-   "125-40-16-25",
-   44
+   "((740/320)**0.2-1)*100",
+   18.25
   ],
   [
-   "50*10",
-   500
+   "(80+110)/2",
+   95
   ],
   [
-   "500+200",
-   700
+   "(400+250)/2*0.08",
+   26
   ],
   [
-   "(2**0.2-1)*100",
-   14.87
+   "(95-26-15)*0.25",
+   13.5
   ],
   [
-   "(3.5**0.2-1)*100",
-   28.47
+   "95-26-14-22",
+   33
   ],
   [
-   "(12*150-400)/400",
-   3.5
+   "(110-80)*9",
+   270
   ],
   [
-   "1100/430",
-   2.558
-  ],
-  [
-   "((1100/430)**0.2-1)*100",
-   20.66
-  ],
-  [
-   "1000-400",
-   600
-  ],
-  [
-   "(1.5**0.2-1)*100",
-   8.45
-  ],
-  [
-   "1100/3.052",
-   360.4
-  ],
-  [
-   "600+360",
-   960
-  ],
-  [
-   "1100+100",
-   1200
-  ],
-  [
-   "1200/500",
-   2.4
-  ],
-  [
-   "1500-460",
-   1040
-  ],
-  [
-   "1040/400",
-   2.6
-  ],
-  [
-   "((2.6)**0.2-1)*100",
-   21.06
-  ],
-  [
-   "110*8-460",
+   "270+150",
    420
   ],
   [
-   "420/400",
-   1.05
+   "7*110-250",
+   520
+  ],
+  [
+   "520/320",
+   1.625
+  ],
+  [
+   "((520/320)**0.2-1)*100",
+   10.2
+  ],
+  [
+   "11*110-250",
+   960
+  ],
+  [
+   "960/320",
+   3
+  ],
+  [
+   "(3**0.2-1)*100",
+   24.57
+  ],
+  [
+   "7*85-300",
+   295
+  ],
+  [
+   "295/320",
+   0.922
+  ],
+  [
+   "740/340",
+   2.176
+  ],
+  [
+   "((740/340)**0.2-1)*100",
+   16.83
+  ],
+  [
+   "990-290",
+   700
+  ],
+  [
+   "700/320",
+   2.1875
+  ],
+  [
+   "((700/320)**0.2-1)*100",
+   16.95
+  ],
+  [
+   "9*80-250",
+   470
+  ],
+  [
+   "470/320",
+   1.469
+  ],
+  [
+   "((470/320)**0.2-1)*100",
+   7.99
+  ],
+  [
+   "740/3.052",
+   242.46
+  ],
+  [
+   "400+242",
+   642
+  ],
+  [
+   "9*110-170",
+   820
   ],
   [
    "820/400",
    2.05
   ],
   [
-   "((2.05)**(1/3)-1)*100",
-   27.03
+   "(2.05**0.2-1)*100",
+   15.44
   ],
   [
-   "130*10-480",
-   820
+   "9*95-250",
+   605
+  ],
+  [
+   "605/320",
+   1.89
+  ],
+  [
+   "9*125-250",
+   875
+  ],
+  [
+   "875/320",
+   2.734
+  ],
+  [
+   "9*98-310",
+   572
+  ],
+  [
+   "572/320",
+   1.7875
+  ],
+  [
+   "((572/320)**(1/3)-1)*100",
+   21.36
   ]
  ]
 }

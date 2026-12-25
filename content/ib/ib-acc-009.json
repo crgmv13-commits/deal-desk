@@ -1,7 +1,7 @@
 {
  "id": "ib-acc-009",
  "title": "Issuing new shares",
- "question": "A company sells $100 of new shares for cash. Walk me through the three statements. Is this free money? What happens to earnings per share if the company earns $50 and had 50 shares, and the new shares are sold at $10 each?",
+ "question": "A company sells $100 of new shares for cash. Walk me through the three statements. Is this free money? What happens to earnings per share if the company earns $50 and had 50 shares, and the new shares are sold at $10 each? What if the new cash earns 5%, taxed at 25%?",
  "video": [
   {
    "chapter": "Question",

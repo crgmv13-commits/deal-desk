@@ -1,7 +1,7 @@
 {
  "id": "ib-acc-013",
  "title": "Selling an asset at a gain",
- "question": "A company sells equipment with a book value of $80 for $100 in cash. Walk me through the three statements with a 25% tax rate. Why do you subtract the gain on the cash flow statement?",
+ "question": "A company sells equipment with a book value of $80 for $100 in cash. Walk me through the three statements with a 25% tax rate, assuming its value for tax is also $80. Why do you subtract the gain on the cash flow statement?",
  "video": [
   {
    "chapter": "Question",

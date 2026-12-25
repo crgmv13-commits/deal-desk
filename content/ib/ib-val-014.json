@@ -1,7 +1,7 @@
 {
  "id": "ib-val-014",
  "title": "Sum of the parts",
- "question": "A company has three divisions: software earning $50 million of EBITDA, hardware earning $80 million and services earning $40 million. Peers trade at 16, 7 and 10 times respectively. Head office costs $10 million a year, and net debt is $300 million. What is it worth per share with 40 million shares, and why might the market value it lower?",
+ "question": "A company has three divisions: software earning $50 million of EBITDA, hardware earning $80 million and services earning $40 million. Peers trade at 16, 7 and 10 times respectively. Head office costs $10 million a year, and net debt is $300 million. Value the head office cost at 10 times. What is it worth per share with 40 million shares, and why might the market value it lower?",
  "video": [
   {
    "chapter": "Question",

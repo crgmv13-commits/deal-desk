@@ -1,7 +1,7 @@
 {
  "id": "ib-ma-008",
  "title": "Purchase price allocation and write-ups",
- "question": "In a purchase price allocation, a buyer writes up equipment by $40 million with 8 years left and records $60 million of customer lists with a 10-year life. Both are not deductible for tax. What happens to earnings each year, and to EBITDA and cash flow?",
+ "question": "In a purchase price allocation, a buyer writes up equipment by $40 million with 8 years left and records $60 million of customer lists with a 10-year life. Tax is 25%, and neither is deductible. What happens to earnings each year, and to EBITDA and cash flow?",
  "video": [
   {
    "chapter": "Question",
@@ -219,7 +219,7 @@
      ]
     },
     {
-     "say": "Book tax falls by $2.75 million.",
+     "say": "At 25% tax, book tax falls by $2.75 million.",
      "show": [
       "f2"
      ],

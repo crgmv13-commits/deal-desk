@@ -1,7 +1,7 @@
 {
  "id": "ib-acc-020",
  "title": "Deferred tax from faster tax depreciation",
- "question": "A company buys a $100 machine. For its books it depreciates it evenly over 5 years. For tax it may deduct $40 in the first year. With a 25% tax rate, what appears on the balance sheet at the end of year one, and what happens to cash and net income?",
+ "question": "A company buys a $100 machine. For its books it depreciates it evenly over 5 years. For tax it may deduct $40 in the first year. The company earns $100 a year before depreciation and tax. With a 25% tax rate, what appears on the balance sheet at the end of year one, and what happens to cash and net income?",
  "video": [
   {
    "chapter": "Question",
@@ -34,7 +34,7 @@
      ]
     },
     {
-     "say": "For tax, the company may deduct $40 in year one. Tax is 25%. What happens?",
+     "say": "It earns $100 a year before depreciation. For tax, it may deduct $40 in year one. Tax is 25%. What happens?",
      "show": [
       "sub",
       "tag3"

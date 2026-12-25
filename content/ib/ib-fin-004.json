@@ -1,7 +1,7 @@
 {
  "id": "ib-fin-004",
  "title": "Cash that lasts forever",
- "question": "What would you pay for a payment of $100 a year that lasts forever, if you require 10%? What if the payment grows 3% a year? And what happens if the growth rate reaches the discount rate?",
+ "question": "What would you pay for a payment of $100 a year that lasts forever, with the first payment a year from now, if you require 10%? What if the payment grows 3% a year? And what happens if the growth rate reaches the discount rate?",
  "video": [
   {
    "chapter": "Question",

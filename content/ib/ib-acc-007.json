@@ -1,7 +1,7 @@
 {
  "id": "ib-acc-007",
  "title": "Paying last month's bill",
- "question": "Last month a company received a $50 electricity bill and recorded it. This month it pays. Walk me through the three statements in both months, using a 25% tax rate.",
+ "question": "Last month a company received a $50 electricity bill and recorded it. This month it pays. Walk me through the three statements in both months, using a 25% tax rate and assuming the tax saving is received when the bill is recorded.",
  "video": [
   {
    "chapter": "Question",

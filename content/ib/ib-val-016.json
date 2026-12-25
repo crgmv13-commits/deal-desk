@@ -1,7 +1,7 @@
 {
  "id": "ib-val-016",
  "title": "Discounts for private companies",
- "question": "Public peers trade at 10 times EBITDA. You're valuing a small private company with $20 million of EBITDA. Would you use 10 times? What discounts or premiums might apply, and when is a private company worth more than a public one?",
+ "question": "Public peers trade at 10 times EBITDA. You're valuing a small private company with $20 million of EBITDA. After adjusting for the owner's pay and personal costs, EBITDA is $24 million. Assume a 25% discount for being hard to sell. Would you use 10 times? What discounts or premiums might apply, and when is a private company worth more than a public one?",
  "video": [
   {
    "chapter": "Question",

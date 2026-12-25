@@ -1,7 +1,7 @@
 {
  "id": "ib-dcf-013",
  "title": "More depreciation in a DCF",
- "question": "In a DCF, depreciation rises by $10 million in one year, with a 25% tax rate. What happens to free cash flow and value? Would the answer change if the extra depreciation were not deductible for tax?",
+ "question": "In a DCF, depreciation rises by $10 million in one year, with a 25% tax rate. Take it as year one and discount at 10%. What happens to free cash flow and value? Would the answer change if the extra depreciation were not deductible for tax?",
  "video": [
   {
    "chapter": "Question",

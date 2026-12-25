@@ -1,7 +1,7 @@
 {
  "id": "ib-acc-032",
  "title": "Buy with debt, use it, sell it",
- "question": "A company borrows $100 at 10% to buy equipment, depreciated over 10 years. After one year it sells the equipment for $80 and repays the loan. Walk me through day one, year one, and the sale, with a 25% tax rate.",
+ "question": "A company borrows $100 at 10% to buy equipment, depreciated over 10 years. After one year it sells the equipment for $80 and repays the loan. Walk me through day one, year one, and the sale, with a 25% tax rate. Interest is paid in cash and tax is settled each year.",
  "video": [
   {
    "chapter": "Question",

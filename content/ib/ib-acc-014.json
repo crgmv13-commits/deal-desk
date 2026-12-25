@@ -1,7 +1,7 @@
 {
  "id": "ib-acc-014",
  "title": "Goodwill impairment",
- "question": "A company writes down goodwill by $100. Walk me through the three statements, assuming the write-down is not deductible for tax. What is goodwill, and why does cash not move?",
+ "question": "A company writes down goodwill by $100. Walk me through the three statements, assuming the write-down is not deductible for tax, which is 25%. What is goodwill, and why does cash not move?",
  "video": [
   {
    "chapter": "Question",
@@ -344,7 +344,7 @@
      ]
     },
     {
-     "say": "Then the write-down records a deferred tax benefit of $25, and net income falls only $75.",
+     "say": "At 25% tax, the write-down then records a deferred tax benefit of $25, and net income falls only $75.",
      "show": [
       "d"
      ],

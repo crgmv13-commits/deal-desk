@@ -1,7 +1,7 @@
 {
  "id": "ib-acc-011",
  "title": "Buying back shares",
- "question": "A company spends $100 of spare cash buying back its own shares at $10 each. Walk me through the three statements. It earns $50 and had 50 shares. What happens to earnings per share, and does the buyback create value?",
+ "question": "A company spends $100 of spare cash buying back its own shares at $10 each. Walk me through the three statements. It earns $50 after tax and had 50 shares. The cash had been earning 4%, and tax is 25%. What happens to earnings per share, and does the buyback create value?",
  "video": [
   {
    "chapter": "Question",
@@ -306,7 +306,7 @@
      ]
     },
     {
-     "say": "After tax, the company loses $3 of profit a year.",
+     "say": "After 25% tax, the company loses $3 of profit a year.",
      "show": [
       "f2"
      ],

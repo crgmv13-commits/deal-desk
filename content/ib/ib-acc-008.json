@@ -1,7 +1,7 @@
 {
  "id": "ib-acc-008",
  "title": "Borrowing money, then interest",
- "question": "A company borrows $100 at 10% interest. Walk me through the statements on the day it borrows, and then over the first year. Use a 25% tax rate and assume interest is paid in cash at year end. What changes if it repays the loan?",
+ "question": "A company borrows $100 at 10% interest. Walk me through the statements on the day it borrows, and then over the first year. Use a 25% tax rate and assume interest is paid in cash at year end and saves tax that same year. What changes if it repays the loan?",
  "video": [
   {
    "chapter": "Question",
