@@ -1,0 +1,770 @@
+{
+ "id": "ib-ev-005",
+ "title": "Borrow to buy back shares",
+ "question": "A company borrows $200 and uses it all to buy back shares. What happens to equity value and enterprise value? It starts with 100 shares at $10, $200 of debt and $100 of cash. Would your answer change in the real world?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Debt for shares",
+    "sub": "Borrow $200, buy back stock",
+    "tags": [
+     "100 shares at $10",
+     "Debt $200",
+     "Cash $100"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "A company borrows $200 and spends all of it buying back shares.",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "It starts with 100 shares at $10, $200 of debt and $100 of cash.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Before",
+   "scene": {
+    "type": "formula",
+    "heading": "Where it starts",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Equity = 100 × $10 = $1,000"
+     },
+     {
+      "id": "f2",
+      "text": "EV = $1,000 + $200 − $100"
+     },
+     {
+      "id": "f3",
+      "text": "EV = $1,100",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Start with equity value: 100 shares at $10 is $1,000.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Add debt, take off cash.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Enterprise value is $1,100.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "After",
+   "scene": {
+    "type": "table",
+    "heading": "Before and after",
+    "rows": [
+     {
+      "id": "d",
+      "cells": [
+       "Debt",
+       "$200",
+       "$400"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Cash",
+       "$100",
+       "$100"
+      ]
+     },
+     {
+      "id": "s",
+      "cells": [
+       "Shares",
+       "100",
+       "80"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Equity value",
+       "$1,000",
+       "$800"
+      ]
+     },
+     {
+      "id": "ev",
+      "cells": [
+       "Enterprise value",
+       "$1,100",
+       "$1,100"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Before",
+     "After"
+    ]
+   },
+   "steps": [
+    {
+     "say": "The company borrows $200, so debt rises to $400.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "All of it goes to shareholders, so cash is unchanged.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "At $10 it buys 20 shares, leaving 80.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "Equity value falls to $800.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "Enterprise value is still $1,100. The operations did not change.",
+     "show": [
+      "ev"
+     ],
+     "focus": [
+      "ev"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Per share",
+   "scene": {
+    "type": "formula",
+    "heading": "Are holders poorer?",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "$800 ÷ 80 shares = $10"
+     },
+     {
+      "id": "f2",
+      "text": "Price per share unchanged",
+      "big": true
+     },
+     {
+      "id": "f3",
+      "text": "Those who sold took $200 in cash",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Equity value fell, but did anyone lose?"
+    },
+    {
+     "say": "$800 over 80 shares is still $10 a share.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "And those who sold have the $200. Total value in their hands is the same.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Real world",
+   "scene": {
+    "type": "points",
+    "heading": "Why it might not be neutral",
+    "items": [
+     [
+      "r1",
+      "Tax on interest",
+      "A saving that can add value."
+     ],
+     [
+      "r2",
+      "Risk of distress",
+      "Too much debt destroys value."
+     ],
+     [
+      "r3",
+      "Signal",
+      "A buyback may suggest the shares are cheap."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "In the real world, three things can move enterprise value."
+    },
+    {
+     "say": "Interest is often tax-deductible, which can add value.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Too much debt raises the chance of trouble, which lowers it.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And the announcement may tell investors something about management's view.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Shield",
+   "scene": {
+    "type": "formula",
+    "heading": "The size of the tax saving",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Extra interest: $200 × 6% = $12"
+     },
+     {
+      "id": "f2",
+      "text": "Tax saved: $12 × 25% = $3 a year"
+     },
+     {
+      "id": "f3",
+      "text": "Worth about $50 if permanent at 6%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is a rough size for the tax effect."
+    },
+    {
+     "say": "At 6%, the new debt costs $12 a year.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "At 25% tax, that saves $3 a year.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "If it lasted forever, it would be worth about $50 today, before any distress costs.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Earnings",
+   "scene": {
+    "type": "table",
+    "heading": "Earnings per share, interest 6%",
+    "rows": [
+     {
+      "id": "n",
+      "cells": [
+       "Net income",
+       "$60",
+       "$51"
+      ]
+     },
+     {
+      "id": "s",
+      "cells": [
+       "Shares",
+       "100",
+       "80"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Earnings per share",
+       "$0.60",
+       "$0.64"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Before",
+     "After"
+    ]
+   },
+   "steps": [
+    {
+     "say": "What about earnings per share? Say the company earned $60.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "The new debt costs $12, or $9 after tax, leaving $51.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "Divided by 80 shares, earnings per share rise from 60 cents to about 64 cents.",
+     "show": [
+      "s",
+      "e"
+     ],
+     "focus": [
+      "s",
+      "e"
+     ]
+    },
+    {
+     "say": "Higher earnings per share, but also more risk. It is not proof of more value."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying EV rises with debt",
+      "Debt replaces equity."
+     ],
+     [
+      "m2",
+      "Saying shareholders lost $200",
+      "They received it."
+     ],
+     [
+      "m3",
+      "Ignoring the added risk",
+      "Each share is riskier."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, borrowing does not by itself raise enterprise value.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, lower equity value is not a loss when cash went to holders.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, the remaining shares are now more risky.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "EV",
+      "Unchanged in the basic view."
+     ],
+     [
+      "a2",
+      "Equity",
+      "Falls $200."
+     ],
+     [
+      "a3",
+      "Caveat",
+      "Tax, distress, signal."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Enterprise value is unchanged, since operations are the same.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Equity value falls by $200, with 20 fewer shares.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "In practice taxes, distress risk and signaling can change it.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Basic view:** enterprise value unchanged at $1,100. Debt +$200, equity value −$200 to $800. Shares fall from 100 to 80, price stays $10.",
+    "**Real world:** enterprise value can rise from the interest tax saving (roughly $50 in the illustration, if permanent) or fall from distress risk; the price can move on what the buyback signals."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of a house again. If you take a second mortgage and hand the money to one co-owner who leaves, the house is worth what it was. The remaining owners simply owe more.",
+    "The interviewer wants to see that you separate the value of the business from how that value is split.",
+    "This is a change in who finances the business, not in the business. Lenders now have a bigger claim and shareholders a smaller one.",
+    "The idea that financing does not change value in a frictionless world is a cornerstone of finance. The interesting part is the frictions: taxes, the cost of distress and information.",
+    "A good answer starts with the clean result and then names the frictions."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Capital structure",
+     "The mix of debt and equity."
+    ],
+    [
+     "Leverage",
+     "The use of debt."
+    ],
+    [
+     "Buyback",
+     "A company purchasing its own shares."
+    ],
+    [
+     "Tax shield",
+     "Tax saved because interest is deductible."
+    ],
+    [
+     "Distress costs",
+     "Losses from being close to unable to pay."
+    ],
+    [
+     "Signaling",
+     "What an action tells investors about managers' beliefs."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Compute starting values.**",
+    "2. **Adjust debt** and cash.",
+    "3. **Count the shares** bought: amount ÷ price.",
+    "4. **Hold enterprise value** constant in the basic case.",
+    "5. **Derive equity** = EV − debt + cash = $1,100 − $400 + $100 = $800.",
+    "6. **Price per share** = $800 ÷ 80 = $10.",
+    "7. **Then discuss** frictions."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "| | Borrow and buy back | Borrow and hold | Use cash $100 to buy back |",
+    "| Debt | $400 | $400 | $200 |",
+    "| Cash | $100 | $300 | $0 |",
+    "| Equity | $800 | $1,000 | $900 |",
+    "| EV | $1,100 | $1,100 | $1,100 |",
+    "Each route leaves enterprise value alone in the basic view."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Adding the debt to equity value.**",
+    "- **Keeping the share count the same.**",
+    "- **Claiming EPS rising proves value creation.**",
+    "- **Forgetting that cash didn't change** because it was all spent."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Clean answer first, frictions second.",
+    "\"Enterprise value is unchanged because the operations are the same. Debt goes up $200 and equity value down $200; with 20 fewer shares the price stays about $10. In reality, the interest tax shield can add some value, distress risk can take it away, and the market may read a signal into the buyback.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How does this differ from a dividend paid with borrowed money?",
+     "Enterprise value and equity value move the same way. With a dividend the share count stays the same, so the price per share falls instead."
+    ],
+    [
+     "Which investors gain if the shares were undervalued?",
+     "Those who keep their shares, because the company bought a slice of the business for less than it is worth."
+    ],
+    [
+     "What happens to EPS?",
+     "Earnings fall by after-tax interest, $9 a year at 6%, but shares fall 20%. If earnings were $60: before $0.60, after $51 ÷ 80 = $0.64."
+    ],
+    [
+     "And the P/E ratio?",
+     "Price $10 over $0.64 is about 15.7, down from 16.7: each share is riskier, so a lower multiple is natural."
+    ],
+    [
+     "What happens to WACC?",
+     "At modest debt levels it may fall, thanks to the tax saving; at high levels the rising costs of debt and equity push it up."
+    ],
+    [
+     "Would the price really stay $10?",
+     "In practice buybacks are often made at a premium, and announcements move prices."
+    ],
+    [
+     "What if the shares were bought at $12?",
+     "Only 16.7 shares are retired; $800 ÷ 83.3 = $9.60. Remaining holders lose."
+    ],
+    [
+     "What limits how much it can borrow?",
+     "Lenders look at debt compared with EBITDA and interest coverage."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Your family's stand is worth **$100**. You owe **$20**.",
+  "You borrow **$20 more** and pay your brother to give up some of his share.",
+  "The stand is still worth $100. The family now owes **$40**, and owns **$60** of it.",
+  "Your brother has the $20 in his pocket. Nothing vanished."
+ ],
+ "deeper": [
+  {
+   "title": "Returns get sharper",
+   "body": [
+    "Before, a 10% rise in enterprise value ($110) lifts equity from $1,000 to $1,110 (net debt $100): +11%.",
+    "After, net debt is $300 and equity goes from $800 to $910: **+13.75%**. A fall hurts just as much."
+   ]
+  },
+  {
+   "title": "Too much of it",
+   "body": [
+    "If the same company borrowed $900, net debt would be $1,000 against an enterprise value of $1,100.",
+    "A 10% drop in EV to $990 would leave equity below zero. Lenders would demand high rates long before this."
+   ]
+  },
+  {
+   "title": "Signal",
+   "body": [
+    "Managers who use debt to buy back shares commit to future payments. Some investors read that as confidence.",
+    "Others worry the company has run out of good projects. The reading depends on the facts."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100*10",
+   1000
+  ],
+  [
+   "1000+200-100",
+   1100
+  ],
+  [
+   "200/10",
+   20
+  ],
+  [
+   "1100-400+100",
+   800
+  ],
+  [
+   "800/80",
+   10
+  ],
+  [
+   "200*0.06",
+   12
+  ],
+  [
+   "12*0.25",
+   3
+  ],
+  [
+   "3/0.06",
+   50
+  ],
+  [
+   "60-9",
+   51
+  ],
+  [
+   "60/100",
+   0.6
+  ],
+  [
+   "51/80",
+   0.6375
+  ],
+  [
+   "10/0.64",
+   15.625
+  ],
+  [
+   "200/12",
+   16.67
+  ],
+  [
+   "800/(100-200/12)",
+   9.6
+  ],
+  [
+   "1110/1000*100-100",
+   11
+  ],
+  [
+   "910/800*100-100",
+   13.75
+  ],
+  [
+   "100+900",
+   1000
+  ],
+  [
+   "1100*0.9",
+   990
+  ]
+ ]
+}

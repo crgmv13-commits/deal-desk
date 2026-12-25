@@ -1,0 +1,733 @@
+{
+ "id": "ib-ev-004",
+ "title": "Why add noncontrolling interest?",
+ "question": "Why do we add noncontrolling interest when going from equity value to enterprise value? A parent's shares are worth $900, it has no debt or cash, and it owns 75% of a subsidiary. The group reports $120 of EBITDA, of which the subsidiary makes $40. The outside 25% is worth $80. Show the right and the wrong multiple.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Match the slices",
+    "sub": "Why add the outsiders' share?",
+    "tags": [
+     "Own 75%",
+     "EBITDA $120",
+     "Outside 25%: $80"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "Why do we add noncontrolling interest to get enterprise value?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "A parent owns 75% of a subsidiary. Show the right and wrong multiple.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mismatch",
+   "scene": {
+    "type": "compare",
+    "heading": "Two different slices",
+    "cards": [
+     {
+      "id": "e",
+      "title": "EBITDA reported",
+      "big": "100%",
+      "sub": "All of the subsidiary"
+     },
+     {
+      "id": "s",
+      "title": "Share price",
+      "big": "75%",
+      "sub": "Only the parent's part"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "A ratio needs both to match"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Accounting rules say: if you control a company, report all of it.",
+     "show": [
+      "e",
+      "s"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "So the group's EBITDA includes 100% of the subsidiary.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "But the parent's shareholders own only 75% of it, and the share price reflects that.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "Divide one by the other without fixing this, and you compare different things.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Wrong",
+   "scene": {
+    "type": "formula",
+    "heading": "Leaving it out",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "EV = $900"
+     },
+     {
+      "id": "f2",
+      "text": "$900 ÷ $120 = 7.5 times",
+      "big": true
+     },
+     {
+      "id": "f3",
+      "text": "Too low: EBITDA includes others' share",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "First the wrong way. Take equity of $900 as enterprise value.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Divide by all $120 of EBITDA: 7.5 times.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "The company looks cheap, only because part of the value is missing.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Right",
+   "scene": {
+    "type": "formula",
+    "heading": "Adding it back",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "EV = $900 + $80 = $980"
+     },
+     {
+      "id": "f2",
+      "text": "$980 ÷ $120 = 8.17 times",
+      "big": true
+     },
+     {
+      "id": "f3",
+      "text": "Value and EBITDA now cover 100%",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now add the outsiders' 25%, worth $80.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "$980 divided by $120 is about 8.2 times.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Both sides of the ratio now describe the whole business.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Other way",
+   "scene": {
+    "type": "table",
+    "heading": "Or strip out their share instead",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Group EBITDA",
+       "$120"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "− Outsiders' 25% of $40",
+       "−$10"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Parent's share of EBITDA",
+       "$110"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "$900 ÷ $110",
+       "8.18×"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "You could also go the other way, and remove their share of EBITDA."
+    },
+    {
+     "say": "25% of $40 is $10, leaving $110.",
+     "show": [
+      "b",
+      "c"
+     ],
+     "focus": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "$900 divided by $110 is about 8.2 times, close to the other method.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "The usual practice is to add to enterprise value, since it is easier to find."
+    }
+   ]
+  },
+  {
+   "chapter": "Market",
+   "scene": {
+    "type": "points",
+    "heading": "Which number to add",
+    "items": [
+     [
+      "r1",
+      "Book value",
+      "Easy, on the balance sheet, often stale."
+     ],
+     [
+      "r2",
+      "Market value",
+      "Better, if the subsidiary is listed."
+     ],
+     [
+      "r3",
+      "Estimate",
+      "Apply a peer multiple."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "What number should you add?"
+    },
+    {
+     "say": "The balance sheet figure is easy, but it is historical cost and can be far from value.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "If the subsidiary's shares trade, use their market value.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Otherwise estimate it with a multiple.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Peers",
+   "scene": {
+    "type": "points",
+    "heading": "Why peers need the same treatment",
+    "items": [
+     [
+      "r1",
+      "Some own 100%",
+      "No adjustment needed."
+     ],
+     [
+      "r2",
+      "Some own 75%",
+      "Add the outside share."
+     ],
+     [
+      "r3",
+      "Compare like with like",
+      "Or the ranking is wrong."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "This matters most when you compare companies."
+    },
+    {
+     "say": "A peer that owns its subsidiaries fully needs no adjustment.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "One that owns 75% needs the outsiders added.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Forget it, and the second company looks cheaper than the first for no real reason.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Subtracting it",
+      "It is added."
+     ],
+     [
+      "m2",
+      "Confusing with minority stakes you own",
+      "Those are subtracted."
+     ],
+     [
+      "m3",
+      "Using it with net income",
+      "Match to EV measures."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, add it. Do not subtract it.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, stakes you own in others work the opposite way.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, for price to earnings, use the parent's net income and price instead.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Why",
+      "EBITDA includes 100%."
+     ],
+     [
+      "a2",
+      "Fix",
+      "Add the outside claim."
+     ],
+     [
+      "a3",
+      "Numbers",
+      "7.5× is wrong; 8.2× is right."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Because consolidated EBITDA includes all of the subsidiary.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Enterprise value must include the outside owners' claim to match.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Here, 7.5 times understates it. The right figure is about 8.2 times.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Because consolidated EBITDA includes 100% of a controlled subsidiary**, while the parent's equity value reflects only its share. Adding the noncontrolling interest makes enterprise value cover 100% too.",
+    "**Wrong:** $900 ÷ $120 = 7.5×. **Right:** ($900 + $80) ÷ $120 = **8.17×**. The alternative, $900 ÷ ($120 − $10), gives about 8.18×."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine pricing a restaurant chain where one large branch is co-owned with a partner. The till reports every meal sold, partner's share included. If you price only your own stake and divide by the whole till, the chain looks like a bargain that does not exist.",
+    "A valuation multiple is a fraction. It only means something if the top and bottom describe the same slice of the same business. This one idea explains most of the enterprise value bridge.",
+    "Noncontrolling interest is a claim by other owners on part of the business, so it sits with debt and preferred stock among the claims you add.",
+    "Interviewers ask it to separate people who memorized a formula from people who understand it."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Noncontrolling interest",
+     "The share of a consolidated subsidiary owned by outsiders."
+    ],
+    [
+     "Consolidation",
+     "Reporting all of a controlled company."
+    ],
+    [
+     "Enterprise value",
+     "Value of the operations to all capital providers."
+    ],
+    [
+     "EBITDA",
+     "Earnings before interest, taxes, depreciation and amortization."
+    ],
+    [
+     "Multiple",
+     "Value divided by a performance measure."
+    ],
+    [
+     "Book value",
+     "The amount recorded in the accounts."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Check whether subsidiaries are fully consolidated** but not fully owned.",
+    "2. **Find the noncontrolling interest** on the balance sheet.",
+    "3. **Improve the estimate** with market value or a multiple.",
+    "4. **Add it** to enterprise value.",
+    "5. **Keep peers consistent.**",
+    "6. **Sense check** the size against the subsidiary's profit."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Valuing the outside stake from a multiple. Subsidiary EBITDA $40, peers at 8×, no debt.",
+    "| Step | Value |",
+    "| Subsidiary value: 8 × $40 | $320 |",
+    "| Outside 25% | $80 |",
+    "| Parent EV: $900 + $80 | $980 |",
+    "If the book figure were $50, using it would give $950 and 7.9×."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Saying it is added because it is like debt** without explaining the EBITDA match.",
+    "- **Adding 100% of the subsidiary's value.** Only the outside share.",
+    "- **Ignoring the subsidiary's own debt,** which should be in consolidated debt.",
+    "- **Using book value without a warning** when it is far from market."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "One sentence, then the example.",
+    "\"Consolidated EBITDA includes 100% of subsidiaries we control, but equity value only reflects our ownership, so we add the noncontrolling interest to make EV consistent. Here that moves the multiple from a misleading 7.5 times to about 8.2 times.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you explain this to a client in one line?",
+     "We count all of the subsidiary's profit, so we have to count all of its value, including the part that belongs to your partners."
+    ],
+    [
+     "Where do you find the figure?",
+     "On the balance sheet, inside equity, labeled noncontrolling interests, with the share of profit shown at the bottom of the income statement."
+    ],
+    [
+     "Where does preferred stock fit in the same logic?",
+     "Preferred holders also have a claim ahead of common shareholders on the business whose EBITDA you are using, so it is added too."
+    ],
+    [
+     "What if you use EV/Revenue?",
+     "Same logic: consolidated revenue includes 100%, so add it."
+    ],
+    [
+     "What about price to earnings?",
+     "Use the parent's share price and net income attributable to the parent. No adjustment needed, since both are the parent's slice."
+    ],
+    [
+     "The parent buys the remaining 25% for $80 with cash. What happens to EV?",
+     "Cash falls $80, raising net debt, and the noncontrolling interest disappears. EV is unchanged in the basic view; equity value is $900."
+    ],
+    [
+     "What if the parent borrows instead?",
+     "Debt rises $80 and the outside claim disappears: again EV unchanged."
+    ],
+    [
+     "How would you treat a large subsidiary that is growing much faster?",
+     "Value the outside stake at its own multiple, or do a sum of the parts."
+    ],
+    [
+     "Is it always a small item?",
+     "Often, but for some groups with big listed subsidiaries it can be very large."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You and your cousin share a lemonade stand: you own **3 slices of 4**.",
+  "Your notebook counts **all** the lemonade sold.",
+  "To say what the **whole** stand is worth, add your cousin's slice to yours.",
+  "Otherwise you'd compare all the lemonade with only part of the stand."
+ ],
+ "deeper": [
+  {
+   "title": "Subsidiary debt",
+   "body": [
+    "The sub has $60 of debt, which appears in consolidated debt at 100%.",
+    "If the sub's operations are worth $320, its equity is $260, and the outside 25% is **$65**, not $80. Add $60 debt and $65 to reach EV correctly."
+   ]
+  },
+  {
+   "title": "Different multiples",
+   "body": [
+    "Parent business EBITDA $80 at 7×, subsidiary $40 at 12×: $560 + $480 = **$1,040** of enterprise value.",
+    "A single blended 8.7× on $120 matches it, but only by construction."
+   ]
+  },
+  {
+   "title": "Listed subsidiaries",
+   "body": [
+    "Sometimes the parent's stake in a listed sub is worth more than the parent's whole market value.",
+    "Then the market is implying a negative value for everything else, a puzzle investors study for possible mispricing, taxes or structural discounts."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "900/120",
+   7.5
+  ],
+  [
+   "900+80",
+   980
+  ],
+  [
+   "980/120",
+   8.17
+  ],
+  [
+   "0.25*40",
+   10
+  ],
+  [
+   "120-10",
+   110
+  ],
+  [
+   "900/110",
+   8.18
+  ],
+  [
+   "8*40",
+   320
+  ],
+  [
+   "0.25*320",
+   80
+  ],
+  [
+   "900+50",
+   950
+  ],
+  [
+   "950/120",
+   7.92
+  ],
+  [
+   "320-60",
+   260
+  ],
+  [
+   "0.25*260",
+   65
+  ],
+  [
+   "80*7",
+   560
+  ],
+  [
+   "40*12",
+   480
+  ],
+  [
+   "560+480",
+   1040
+  ],
+  [
+   "1040/120",
+   8.67
+  ]
+ ]
+}

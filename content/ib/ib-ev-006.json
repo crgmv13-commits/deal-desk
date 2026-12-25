@@ -1,0 +1,741 @@
+{
+ "id": "ib-ev-006",
+ "title": "Can enterprise value be negative?",
+ "question": "Can a company have a negative enterprise value? Work through one with a market value of $80, debt of $10 and cash of $150. Is it a free lunch?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Below zero",
+    "sub": "Can enterprise value be negative?",
+    "tags": [
+     "Equity $80",
+     "Debt $10",
+     "Cash $150"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Can a company have a negative enterprise value?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Shares worth $80, debt of $10 and cash of $150. Is it a free lunch?",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Math",
+   "scene": {
+    "type": "formula",
+    "heading": "Yes, the math allows it",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "EV = equity + debt − cash"
+     },
+     {
+      "id": "f2",
+      "text": "$80 + $10 − $150"
+     },
+     {
+      "id": "f3",
+      "text": "EV = −$60",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Enterprise value is equity, plus debt, minus cash.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "$80 plus $10 minus $150.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "That is minus $60.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Meaning",
+   "scene": {
+    "type": "compare",
+    "heading": "What it seems to say",
+    "cards": [
+     {
+      "id": "a",
+      "title": "You pay",
+      "big": "$90",
+      "sub": "Buy all shares, repay debt"
+     },
+     {
+      "id": "b",
+      "title": "You receive",
+      "big": "$150",
+      "sub": "The cash in the bank"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "An apparent $60 gain, on paper"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "On paper, you could buy all the shares for $80 and repay the $10 of debt.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Then you take the $150 of cash.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "You appear to make $60, and get the business for free.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Catch",
+   "scene": {
+    "type": "points",
+    "heading": "Why the gap usually exists",
+    "items": [
+     [
+      "r1",
+      "Burning cash",
+      "Losses will use up the money."
+     ],
+     [
+      "r2",
+      "Hidden claims",
+      "Lawsuits, leases, promises."
+     ],
+     [
+      "r3",
+      "Trapped cash",
+      "Not free to use."
+     ],
+     [
+      "r4",
+      "No control",
+      "Small holders can't force it out."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "So why does nobody do that? Because the market usually has reasons."
+    },
+    {
+     "say": "The business may be losing money, and will burn through the cash.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "There may be obligations that are not in the debt figure.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "The cash may be tied up, or needed to operate.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "And a small shareholder cannot force management to hand it over.",
+     "show": [
+      "r4"
+     ],
+     "focus": [
+      "r4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Burn",
+   "scene": {
+    "type": "table",
+    "heading": "A company burning $40 a year",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Today",
+       "$150"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Year 1",
+       "$110"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Year 2",
+       "$70"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Year 3",
+       "$30"
+      ]
+     }
+    ],
+    "head": [
+     "Year",
+     "Cash left"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Less than the $90 needed to buy it"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Suppose it loses $40 of cash a year.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "After one year, $110 is left.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "After two years, $70, which is already less than you paid.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "The bargain was an illusion.",
+     "show": [
+      "d",
+      "n"
+     ],
+     "focus": [
+      "d",
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Where",
+   "scene": {
+    "type": "points",
+    "heading": "Where you might see it",
+    "items": [
+     [
+      "r1",
+      "Early biotech",
+      "Research spending, no sales."
+     ],
+     [
+      "r2",
+      "Broken business models",
+      "Sales falling."
+     ],
+     [
+      "r3",
+      "Neglected small firms",
+      "Few investors watching."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "You see this in a few places."
+    },
+    {
+     "say": "Young drug developers with big cash piles and years of spending ahead.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Companies whose business is shrinking.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And occasionally small, overlooked firms, which can be real opportunities.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Test",
+   "scene": {
+    "type": "points",
+    "heading": "Checks before buying",
+    "items": [
+     [
+      "c1",
+      "Is the cash still there?",
+      "Look at the latest report."
+     ],
+     [
+      "c2",
+      "Is it free to use?",
+      "Restrictions and contracts."
+     ],
+     [
+      "c3",
+      "Who decides?",
+      "Voting control matters."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "If you meet one, run three checks."
+    },
+    {
+     "say": "Is the cash still there, or is the report months old?",
+     "show": [
+      "c1"
+     ],
+     "focus": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Is it free to use, or promised elsewhere?",
+     "show": [
+      "c2"
+     ],
+     "focus": [
+      "c2"
+     ]
+    },
+    {
+     "say": "And who controls the company? Without a say, you cannot get the money out.",
+     "show": [
+      "c3"
+     ],
+     "focus": [
+      "c3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying it is impossible",
+      "It happens."
+     ],
+     [
+      "m2",
+      "Calling it free money",
+      "Ask why."
+     ],
+     [
+      "m3",
+      "Using EV multiples anyway",
+      "They stop making sense."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not say it cannot happen.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not call it free money. Ask what the market fears.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, a multiple with a negative enterprise value means little.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Yes",
+      "Cash can exceed equity plus debt."
+     ],
+     [
+      "a2",
+      "Example",
+      "$80 + $10 − $150 = −$60."
+     ],
+     [
+      "a3",
+      "Why",
+      "Burn, claims, trapped cash, control."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Yes. It happens when cash is larger than equity value plus debt.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here it is minus $60.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Usually the market expects the cash to be spent, or it cannot be reached.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Yes.** EV = $80 + $10 − $150 = **−$60**.",
+    "**Not a free lunch, usually:** the market expects the company to burn the cash, fears obligations not captured in debt, doubts the cash is accessible, or knows outside shareholders cannot force a payout."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Picture a shop for sale with a safe full of money inside, priced lower than the money. Before celebrating, a sensible buyer asks what the shop owes that is not on the list, how quickly it is losing money, and whether the safe can be opened.",
+    "A negative enterprise value means the market values the operating business below zero: investors expect it to destroy some of the money it has.",
+    "It is a good test of thinking, because the formula gives a strange answer and the job is to explain what it is telling you.",
+    "Equity value of a listed company cannot be negative, but enterprise value can, because cash is subtracted."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Enterprise value",
+     "Equity plus debt and other claims, less cash."
+    ],
+    [
+     "Cash burn",
+     "The rate at which a company uses cash."
+    ],
+    [
+     "Runway",
+     "How long the cash lasts."
+    ],
+    [
+     "Liquidation value",
+     "What could be recovered by closing and selling."
+    ],
+    [
+     "Activist investor",
+     "A shareholder who pushes for change."
+    ],
+    [
+     "Trapped cash",
+     "Cash that cannot be freely used."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Compute it** and check the inputs, especially the date of the cash figure.",
+    "2. **Ask how fast cash is being used.**",
+    "3. **Look for other claims:** leases, lawsuits, preferred stock, commitments.",
+    "4. **Check whether the cash is free** to distribute.",
+    "5. **Consider who controls the company.**",
+    "6. **Compare with liquidation value** after costs."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Liquidating the example company today, after one year of burn and costs.",
+    "| Item | Amount |",
+    "| Cash | $150 |",
+    "| One year of losses | −$40 |",
+    "| Closing costs and contracts | −$35 |",
+    "| Debt | −$10 |",
+    "| Left for shareholders | $65 |",
+    "Less than the $80 market value: the price was not cheap after all."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using an old balance sheet.** The cash may already be gone.",
+    "- **Ignoring other claims.**",
+    "- **Assuming liquidation is free and quick.**",
+    "- **Computing EV/EBITDA with two negatives** and treating the positive result as normal."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Yes, show it, explain it.",
+    "\"Yes. If cash exceeds equity value plus debt, EV is negative, for example $80 plus $10 minus $150, so minus $60. It usually means the market expects the business to burn that cash, or there are claims or restrictions that make it unavailable. I'd check burn rate, hidden liabilities and control before calling it cheap.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What would make you think it is a real bargain?",
+     "A business that is near break-even, cash that is verified and unrestricted, no large hidden obligations, and a realistic path to returning money to shareholders."
+    ],
+    [
+     "How would negative enterprise value affect a comparable companies analysis?",
+     "Such a company would be left out of EV multiples, with a note, since the ratio would distort the median."
+    ],
+    [
+     "Can equity value be negative for a public company?",
+     "Market equity can't, since a share price can't go below zero. Book equity can."
+    ],
+    [
+     "How would you value such a company?",
+     "Estimate the cash it will use, what the business might eventually earn, and what would be left in a wind-down."
+    ],
+    [
+     "Why don't activists always step in?",
+     "Control can be hard to get, especially if insiders hold many votes, and closing a business takes time and money."
+    ],
+    [
+     "Is it more common in weak markets?",
+     "It tends to appear more when investors avoid risk and share prices of loss-making firms fall."
+    ],
+    [
+     "What if the debt were $100 instead?",
+     "EV would be $80 + $100 − $150 = $30, positive."
+    ],
+    [
+     "How does a dividend of all spare cash change it?",
+     "Cash and equity value fall together; EV stays about the same in theory, but returning cash can remove the fear of waste and raise the value."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A **wallet** on sale for **$8** has **$15** inside.",
+  "Sounds like free money! But wait.",
+  "What if the wallet comes with a **promise to spend $4 every month** that you can't cancel?",
+  "Then it isn't such a bargain."
+ ],
+ "deeper": [
+  {
+   "title": "Probability view",
+   "body": [
+    "Suppose a drug trial has a 20% chance of success, worth $400, and the company will spend $100 of its $150 on it.",
+    "Expected value: 20% × $400 = $80, plus $50 leftover cash, minus $10 debt = **$120**. Then $80 market value looks low, if you believe the odds."
+   ]
+  },
+  {
+   "title": "Cost of waiting",
+   "body": [
+    "A company with $150 of cash, no burn, and management that will neither invest nor pay out.",
+    "If you expect to get the $150 only in five years, at a 12% required return it is worth about **$85** today."
+   ]
+  },
+  {
+   "title": "Screening",
+   "body": [
+    "Investors sometimes screen for negative enterprise value. Most hits have a reason.",
+    "The work is in separating the few with cash that is real, available and not being burned."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "80+10-150",
+   -60
+  ],
+  [
+   "80+10",
+   90
+  ],
+  [
+   "150-90",
+   60
+  ],
+  [
+   "150-40",
+   110
+  ],
+  [
+   "110-40",
+   70
+  ],
+  [
+   "70-40",
+   30
+  ],
+  [
+   "150-40-35-10",
+   65
+  ],
+  [
+   "80+100-150",
+   30
+  ],
+  [
+   "0.2*400",
+   80
+  ],
+  [
+   "150-100",
+   50
+  ],
+  [
+   "80+50-10",
+   120
+  ],
+  [
+   "150/1.12**5",
+   85.11
+  ]
+ ]
+}

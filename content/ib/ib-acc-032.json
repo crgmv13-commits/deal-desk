@@ -1,0 +1,909 @@
+{
+ "id": "ib-acc-032",
+ "title": "Buy with debt, use it, sell it",
+ "question": "A company borrows $100 at 10% to buy equipment, depreciated over 10 years. After one year it sells the equipment for $80 and repays the loan. Walk me through day one, year one, and the sale, with a 25% tax rate.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "The full life story",
+    "sub": "Buy with debt, use, then sell",
+    "tags": [
+     "Borrow $100",
+     "10%",
+     "Sell for $80"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "A company borrows $100 at 10% and buys equipment with a ten-year life.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "After a year it sells it for $80 and repays the loan. Walk through all three moments.",
+     "show": [
+      "sub",
+      "tag3"
+     ],
+     "focus": [
+      "sub",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Day one",
+   "scene": {
+    "type": "table",
+    "heading": "Day one",
+    "rows": [
+     {
+      "id": "is",
+      "cells": [
+       "Net income",
+       "$0"
+      ]
+     },
+     {
+      "id": "i",
+      "cells": [
+       "Investing",
+       "−$100"
+      ]
+     },
+     {
+      "id": "f",
+      "cells": [
+       "Financing",
+       "+$100"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Cash",
+       "$0"
+      ]
+     },
+     {
+      "id": "p",
+      "cells": [
+       "Equipment",
+       "+$100"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Debt",
+       "+$100"
+      ]
+     }
+    ],
+    "head": [
+     "Line",
+     "Change"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Day one. No income statement effect.",
+     "show": [
+      "is"
+     ],
+     "focus": [
+      "is"
+     ]
+    },
+    {
+     "say": "Cash comes in from the loan and goes straight out for the equipment.",
+     "show": [
+      "i",
+      "f",
+      "c"
+     ],
+     "focus": [
+      "i",
+      "f",
+      "c"
+     ]
+    },
+    {
+     "say": "The balance sheet gains $100 of equipment and $100 of debt.",
+     "show": [
+      "p",
+      "d"
+     ],
+     "focus": [
+      "p",
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Year one",
+   "scene": {
+    "type": "table",
+    "heading": "Year one (changes)",
+    "rows": [
+     {
+      "id": "x",
+      "cells": [
+       "Depreciation + interest",
+       "−$20"
+      ]
+     },
+     {
+      "id": "ni",
+      "cells": [
+       "Net income",
+       "−$15"
+      ]
+     },
+     {
+      "id": "a",
+      "cells": [
+       "Add back depreciation",
+       "+$10"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Cash",
+       "−$5"
+      ]
+     },
+     {
+      "id": "p",
+      "cells": [
+       "Equipment",
+       "−$10"
+      ]
+     },
+     {
+      "id": "re",
+      "cells": [
+       "Retained earnings",
+       "−$15"
+      ]
+     }
+    ],
+    "head": [
+     "Line",
+     "Change"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Year one has $10 of depreciation and $10 of interest.",
+     "show": [
+      "x"
+     ],
+     "focus": [
+      "x"
+     ]
+    },
+    {
+     "say": "After tax, net income is down $15.",
+     "show": [
+      "ni"
+     ],
+     "focus": [
+      "ni"
+     ]
+    },
+    {
+     "say": "Add back depreciation, and cash is down $5.",
+     "show": [
+      "a",
+      "c"
+     ],
+     "focus": [
+      "a",
+      "c"
+     ]
+    },
+    {
+     "say": "Equipment is now carried at $90, and retained earnings are down $15.",
+     "show": [
+      "p",
+      "re"
+     ],
+     "focus": [
+      "p",
+      "re"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The sale",
+   "scene": {
+    "type": "formula",
+    "heading": "Compare price with book value",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Book value = $100 − $10 = $90"
+     },
+     {
+      "id": "f2",
+      "text": "Sale price = $80"
+     },
+     {
+      "id": "f3",
+      "text": "Loss = $10",
+      "big": true
+     },
+     {
+      "id": "f4",
+      "text": "Tax saved: $2.50",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now the sale. The equipment is on the books at $90.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "It sells for $80.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "That is a $10 loss, which saves $2.50 of tax.",
+     "show": [
+      "f3",
+      "f4"
+     ],
+     "focus": [
+      "f3",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Statements",
+   "scene": {
+    "type": "statements",
+    "blocks": [
+     {
+      "name": "Income statement",
+      "rows": [
+       [
+        "l",
+        "Loss on sale",
+        "$0"
+       ],
+       [
+        "ni",
+        "Net income (after tax)",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Cash flow statement",
+      "rows": [
+       [
+        "add",
+        "Net loss, add back $10",
+        "$0"
+       ],
+       [
+        "inv",
+        "Sale proceeds",
+        "$0"
+       ],
+       [
+        "fin",
+        "Repay loan",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Balance sheet: what changed",
+      "rows": [
+       [
+        "cash",
+        "Cash",
+        "$0"
+       ],
+       [
+        "ppe",
+        "Equipment",
+        "$0"
+       ],
+       [
+        "debt",
+        "Debt",
+        "$0"
+       ],
+       [
+        "re",
+        "Retained earnings",
+        "$0"
+       ]
+      ]
+     }
+    ],
+    "check": "chk"
+   },
+   "steps": [
+    {
+     "say": "Income statement: a $10 loss, and net income is down $7.50.",
+     "show": [
+      "l",
+      "ni"
+     ],
+     "focus": [
+      "l",
+      "ni"
+     ],
+     "set": {
+      "l": "−$10",
+      "ni": "−$7.50"
+     }
+    },
+    {
+     "say": "Cash flow: minus $7.50 plus the $10 loss gives $2.50 from operations.",
+     "show": [
+      "add"
+     ],
+     "focus": [
+      "add"
+     ],
+     "set": {
+      "add": "+$2.50"
+     }
+    },
+    {
+     "say": "Investing brings in $80, and financing pays out $100.",
+     "show": [
+      "inv",
+      "fin"
+     ],
+     "focus": [
+      "inv",
+      "fin"
+     ],
+     "set": {
+      "inv": "+$80",
+      "fin": "−$100"
+     }
+    },
+    {
+     "say": "Cash falls $17.50. Equipment goes down $90 and debt $100.",
+     "show": [
+      "cash",
+      "ppe",
+      "debt"
+     ],
+     "focus": [
+      "cash",
+      "ppe",
+      "debt"
+     ],
+     "set": {
+      "cash": "−$17.50",
+      "ppe": "−$90",
+      "debt": "−$100"
+     }
+    },
+    {
+     "say": "Retained earnings are down $7.50, and it balances.",
+     "show": [
+      "re",
+      "chk"
+     ],
+     "focus": [
+      "re",
+      "chk"
+     ],
+     "set": {
+      "re": "−$7.50",
+      "chk": "Assets −$107.50 = Liabilities −$100 + Equity −$7.50 ✓"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Total",
+   "scene": {
+    "type": "table",
+    "heading": "From start to finish",
+    "rows": [
+     {
+      "id": "ni",
+      "cells": [
+       "Net income",
+       "−$22.50"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Cash",
+       "−$22.50"
+      ]
+     },
+     {
+      "id": "o",
+      "cells": [
+       "Equipment and debt left",
+       "$0"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Total"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now add everything up."
+    },
+    {
+     "say": "Net income over the story is minus $22.50.",
+     "show": [
+      "ni"
+     ],
+     "focus": [
+      "ni"
+     ]
+    },
+    {
+     "say": "Cash is also minus $22.50. Nothing else is left on the books.",
+     "show": [
+      "c",
+      "o"
+     ],
+     "focus": [
+      "c",
+      "o"
+     ]
+    },
+    {
+     "say": "A good check: when it is all over, profit and cash match."
+    }
+   ]
+  },
+  {
+   "chapter": "Gain",
+   "scene": {
+    "type": "compare",
+    "heading": "If it had sold for $95",
+    "cards": [
+     {
+      "id": "l",
+      "title": "Sold for $80",
+      "big": "−$10",
+      "sub": "Loss"
+     },
+     {
+      "id": "g",
+      "title": "Sold for $95",
+      "big": "+$5",
+      "sub": "Gain"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Always compare with book value of $90"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A quick twist. What if it sold for $95 instead?",
+     "show": [
+      "l",
+      "g"
+     ]
+    },
+    {
+     "say": "At $80, there was a loss of $10.",
+     "show": [
+      "l"
+     ],
+     "focus": [
+      "l"
+     ]
+    },
+    {
+     "say": "At $95, there is a gain of $5, because the books show only $90.",
+     "show": [
+      "g"
+     ],
+     "focus": [
+      "g"
+     ]
+    },
+    {
+     "say": "A gain is taxed, and is taken back out of operating cash, just as a loss is added back.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Forgetting the book value moved",
+      "It is $90, not $100."
+     ],
+     [
+      "m2",
+      "Netting loan and sale",
+      "Show both."
+     ],
+     [
+      "m3",
+      "Skipping the add-back",
+      "The loss is non-cash."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, the loss is measured against $90, after depreciation.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, show the sale in investing and the repayment in financing.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, add back the loss in operating cash flow.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Day one",
+      "PP&E and debt +$100."
+     ],
+     [
+      "a2",
+      "Year one",
+      "NI −$15, cash −$5."
+     ],
+     [
+      "a3",
+      "Sale",
+      "NI −$7.50, cash −$17.50."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Day one adds $100 of equipment and debt, with no net cash.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "In year one net income is down $15 and cash down $5.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "The sale loses $7.50 after tax and uses $17.50 of cash after repaying the loan.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Day one:** PP&E +$100, debt +$100; investing −$100, financing +$100.",
+    "**Year one:** depreciation $10 and interest $10; net income −$15; cash −$5; PP&E −$10; retained earnings −$15.",
+    "**Sale:** loss $10, net income −$7.50; operating +$2.50, investing +$80, financing −$100; cash −$17.50; PP&E −$90; debt −$100; retained earnings −$7.50.",
+    "**Total:** net income and cash each −$22.50."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "This question strings together capital spending, financing, depreciation, interest, disposal and repayment. It is a favorite because a single slip early on shows up later.",
+    "The discipline that gets you through is simple: handle one moment at a time, keep track of book value, and check the balance sheet after each step.",
+    "The closing total is your own proof. Once an asset is gone and the loan repaid, everything that happened must show up equally in profit and in cash."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Capital expenditure",
+     "Spending on long-lived assets."
+    ],
+    [
+     "Depreciation",
+     "Spreading the asset's cost."
+    ],
+    [
+     "Book value",
+     "Cost less depreciation to date."
+    ],
+    [
+     "Loss on sale",
+     "Proceeds below book value."
+    ],
+    [
+     "Proceeds",
+     "Cash received from the sale."
+    ],
+    [
+     "Repayment",
+     "Returning the principal of a loan."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Record the purchase and loan.**",
+    "2. **Charge depreciation and interest** for the year.",
+    "3. **Update book value:** $90.",
+    "4. **Compare with the price** for a gain or loss.",
+    "5. **Tax it.**",
+    "6. **Place cash flows** in the right sections.",
+    "7. **Remove** asset and debt, then check the balance sheet and the grand total."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "| | Day one | Year one | Sale | Total |",
+    "| Net income | $0 | −$15 | −$7.50 | −$22.50 |",
+    "| Cash | $0 | −$5 | −$17.50 | −$22.50 |",
+    "| Equipment | +$100 | −$10 | −$90 | $0 |",
+    "| Debt | +$100 | $0 | −$100 | $0 |",
+    "Interest is assumed paid in cash at year end."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Measuring the loss from $100.**",
+    "- **Putting the $80 on the income statement.**",
+    "- **Forgetting the tax saved on the loss.**",
+    "- **Leaving debt on the balance sheet after repayment.**",
+    "- **Not stating whether you give changes or balances.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Three moments, then the check.",
+    "\"On day one assets and debt rise $100. In year one net income is down $15 after depreciation and interest, and cash down $5. On the sale there's a $10 loss, so net income is down $7.50; with $80 of proceeds and $100 repaid, cash is down $17.50. In total both profit and cash are down $22.50.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How does the loss affect free cash flow?",
+     "The loss itself is non-cash. What counts is the $80 of proceeds, usually shown separately from recurring free cash flow, and the tax it saves."
+    ],
+    [
+     "Walk me through only the cash flow statement for the sale.",
+     "Net loss of $7.50, add back the $10 loss to get $2.50 of operating cash, $80 of proceeds in investing, $100 of repayment in financing, for a $17.50 decrease."
+    ],
+    [
+     "Which figure would a lender care about most?",
+     "Whether the sale proceeds cover the loan. Here they don't: the company has to find an extra $20 of its own to repay it."
+    ],
+    [
+     "Sell it for $95 instead. What changes?",
+     "A $5 gain, $3.75 after tax. Operating cash is $3.75 − $5 = −$1.25, investing +$95, financing −$100, so cash is −$6.25 for the sale step."
+    ],
+    [
+     "What price makes the sale step have no income effect?",
+     "$90, the book value."
+    ],
+    [
+     "Why is the total cost $22.50?",
+     "$20 of value lost on the equipment plus $10 of interest, less 25% tax: $30 × 75% = $22.50."
+    ],
+    [
+     "Does EBITDA see any of this?",
+     "No. Depreciation, interest and the loss on sale all sit outside EBITDA."
+    ],
+    [
+     "If the loan charged a 2% early repayment fee?",
+     "A further $2 loss, $1.50 after tax; financing shows −$102."
+    ],
+    [
+     "What does the year look like for unlevered free cash flow?",
+     "Ignore the loan and interest: the business paid $100 and got $80 back, plus the tax saving on depreciation and the loss."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You borrow **$10** from Dad to buy a **skateboard**, and pay him **$1** for the year.",
+  "A year later it's scratched, and you sell it for **$8**. You give Dad his $10.",
+  "You're out the **$2** you lost on the board and the **$1** fee.",
+  "Money and notebook agree once the story is over."
+ ],
+ "deeper": [
+  {
+   "title": "Cash versus unlevered",
+   "body": [
+    "Unlevered, year one cash is depreciation's tax saving $2.50, and the sale step brings $80 + $2.50 tax saving on the loss.",
+    "Total −$100 + $2.50 + $82.50 = **−$15**, which is the $20 of value lost after tax. The other $7.50 is interest after tax."
+   ]
+  },
+  {
+   "title": "Tax basis differs",
+   "body": [
+    "If tax depreciation had been $20, the tax value would be $80 and there would be **no tax loss** on sale.",
+    "Cash tax in year one would be lower and a deferred tax liability of $2.50 would appear, reversing on the sale."
+   ]
+  },
+  {
+   "title": "Was it worth it?",
+   "body": [
+    "For the purchase to make sense, the equipment must earn more than its yearly cost of about $30 before tax ($20 value loss plus $10 interest).",
+    "If it brings in $40 of extra pre-tax cash, the gain after tax is ($40 − $30) × 75% = **$7.50**."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100-10",
+   90
+  ],
+  [
+   "20*0.75",
+   15
+  ],
+  [
+   "-15+10",
+   -5
+  ],
+  [
+   "90-80",
+   10
+  ],
+  [
+   "10*0.75",
+   7.5
+  ],
+  [
+   "-7.5+10",
+   2.5
+  ],
+  [
+   "2.5+80-100",
+   -17.5
+  ],
+  [
+   "90+17.5",
+   107.5
+  ],
+  [
+   "15+7.5",
+   22.5
+  ],
+  [
+   "5+17.5",
+   22.5
+  ],
+  [
+   "95-90",
+   5
+  ],
+  [
+   "5*0.75",
+   3.75
+  ],
+  [
+   "3.75-5+95-100",
+   -6.25
+  ],
+  [
+   "30*0.75",
+   22.5
+  ],
+  [
+   "2*0.75",
+   1.5
+  ],
+  [
+   "-100+2.5+82.5",
+   -15
+  ],
+  [
+   "20*0.75",
+   15
+  ],
+  [
+   "(40-30)*0.75",
+   7.5
+  ]
+ ]
+}

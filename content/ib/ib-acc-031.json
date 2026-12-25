@@ -1,0 +1,880 @@
+{
+ "id": "ib-acc-031",
+ "title": "Buy inventory, then sell it",
+ "question": "A company buys $50 of inventory for cash, then later sells all of it for $80 in cash. Walk me through the three statements at each step and in total, using a 25% tax rate. Then redo the purchase as if it were on credit.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Buy, then sell",
+    "sub": "Two steps, three statements",
+    "tags": [
+     "Buy $50",
+     "Sell $80",
+     "25% tax"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "A company buys $50 of inventory for cash, then sells it all for $80 cash.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "Walk me through each step and then the total. Tax is 25%.",
+     "show": [
+      "sub",
+      "tag3"
+     ],
+     "focus": [
+      "sub",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "money",
+      "label": "Cash buys goods",
+      "sub": "$50 out"
+     },
+     {
+      "arrow": "a1",
+      "label": "goods wait"
+     },
+     {
+      "node": "b",
+      "icon": "building",
+      "label": "Inventory",
+      "sub": "An asset, not a cost"
+     },
+     {
+      "arrow": "a2",
+      "label": "then sold"
+     },
+     {
+      "node": "c",
+      "icon": "check",
+      "label": "Cash comes back",
+      "sub": "$80 in"
+     }
+    ],
+    "heading": "Money goes round"
+   },
+   "steps": [
+    {
+     "say": "This is the basic cycle of any shop."
+    },
+    {
+     "say": "Cash turns into goods.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "The goods sit as inventory, which is an asset and not yet an expense.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "Only when they are sold does the cost reach the income statement.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Buy",
+   "scene": {
+    "type": "table",
+    "heading": "Step one: buy for cash",
+    "rows": [
+     {
+      "id": "is",
+      "cells": [
+       "Net income",
+       "$0"
+      ]
+     },
+     {
+      "id": "cf",
+      "cells": [
+       "Operating cash (inventory up)",
+       "−$50"
+      ]
+     },
+     {
+      "id": "cash",
+      "cells": [
+       "Cash",
+       "−$50"
+      ]
+     },
+     {
+      "id": "inv",
+      "cells": [
+       "Inventory",
+       "+$50"
+      ]
+     }
+    ],
+    "head": [
+     "Line",
+     "Change"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "One asset swapped for another"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Step one. Nothing on the income statement.",
+     "show": [
+      "is"
+     ],
+     "focus": [
+      "is"
+     ]
+    },
+    {
+     "say": "Inventory went up, so operating cash flow is down $50.",
+     "show": [
+      "cf"
+     ],
+     "focus": [
+      "cf"
+     ]
+    },
+    {
+     "say": "On the balance sheet, cash falls $50 and inventory rises $50.",
+     "show": [
+      "cash",
+      "inv"
+     ],
+     "focus": [
+      "cash",
+      "inv"
+     ]
+    },
+    {
+     "say": "Total assets have not changed.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Sell",
+   "scene": {
+    "type": "statements",
+    "blocks": [
+     {
+      "name": "Income statement",
+      "rows": [
+       [
+        "r",
+        "Revenue",
+        "$0"
+       ],
+       [
+        "c",
+        "Cost of goods sold",
+        "$0"
+       ],
+       [
+        "ni",
+        "Net income (after tax)",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Cash flow statement",
+      "rows": [
+       [
+        "cni",
+        "Net income",
+        "$0"
+       ],
+       [
+        "di",
+        "Inventory falls",
+        "$0"
+       ],
+       [
+        "cc",
+        "Change in cash",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Balance sheet: what changed",
+      "rows": [
+       [
+        "cash",
+        "Cash",
+        "$0"
+       ],
+       [
+        "inv",
+        "Inventory",
+        "$0"
+       ],
+       [
+        "re",
+        "Retained earnings",
+        "$0"
+       ]
+      ]
+     }
+    ],
+    "check": "chk"
+   },
+   "steps": [
+    {
+     "say": "Step two. Revenue is $80 and the cost of the goods is $50.",
+     "show": [
+      "r",
+      "c"
+     ],
+     "focus": [
+      "r",
+      "c"
+     ],
+     "set": {
+      "r": "+$80",
+      "c": "−$50"
+     }
+    },
+    {
+     "say": "Profit before tax is $30. Tax is $7.50, so net income is $22.50.",
+     "show": [
+      "ni"
+     ],
+     "focus": [
+      "ni"
+     ],
+     "set": {
+      "ni": "+$22.50"
+     }
+    },
+    {
+     "say": "Cash flow: start with $22.50, and add back the $50 drop in inventory.",
+     "show": [
+      "cni",
+      "di"
+     ],
+     "focus": [
+      "cni",
+      "di"
+     ],
+     "set": {
+      "cni": "+$22.50",
+      "di": "+$50"
+     }
+    },
+    {
+     "say": "Cash rises $72.50.",
+     "show": [
+      "cc"
+     ],
+     "focus": [
+      "cc"
+     ],
+     "set": {
+      "cc": "+$72.50"
+     }
+    },
+    {
+     "say": "Balance sheet: cash up $72.50, inventory down $50, retained earnings up $22.50.",
+     "show": [
+      "cash",
+      "inv",
+      "re",
+      "chk"
+     ],
+     "focus": [
+      "cash",
+      "inv",
+      "re",
+      "chk"
+     ],
+     "set": {
+      "cash": "+$72.50",
+      "inv": "−$50",
+      "re": "+$22.50",
+      "chk": "Assets +$22.50 = Equity +$22.50 ✓"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Total",
+   "scene": {
+    "type": "table",
+    "heading": "Both steps together",
+    "rows": [
+     {
+      "id": "ni",
+      "cells": [
+       "Net income",
+       "+$22.50"
+      ]
+     },
+     {
+      "id": "inv",
+      "cells": [
+       "Inventory",
+       "$0"
+      ]
+     },
+     {
+      "id": "cash",
+      "cells": [
+       "Cash",
+       "+$22.50"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Total"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Add the two steps."
+    },
+    {
+     "say": "Net income is up $22.50, and inventory is back to zero.",
+     "show": [
+      "ni",
+      "inv"
+     ],
+     "focus": [
+      "ni",
+      "inv"
+     ]
+    },
+    {
+     "say": "Cash is up $22.50 as well: $80 received, less $50 paid, less $7.50 tax.",
+     "show": [
+      "cash"
+     ],
+     "focus": [
+      "cash"
+     ]
+    },
+    {
+     "say": "Once the cycle is finished, profit and cash agree."
+    }
+   ]
+  },
+  {
+   "chapter": "Credit",
+   "scene": {
+    "type": "compare",
+    "heading": "Buy on credit instead",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Paid cash",
+      "big": "−$50",
+      "sub": "Cash at purchase"
+     },
+     {
+      "id": "b",
+      "title": "On credit",
+      "big": "$0",
+      "sub": "Cash at purchase"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Payable of $50 until paid"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now suppose the goods were bought on credit.",
+     "show": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "At purchase, no cash moves. Inventory and accounts payable both rise $50.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "The supplier is financing your stock until you pay.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "If you collect from customers before paying, you never put in your own cash."
+    }
+   ]
+  },
+  {
+   "chapter": "Half",
+   "scene": {
+    "type": "table",
+    "heading": "If only half is sold, for $40",
+    "rows": [
+     {
+      "id": "r",
+      "cells": [
+       "Revenue",
+       "$40"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Cost of goods sold",
+       "−$25"
+      ]
+     },
+     {
+      "id": "ni",
+      "cells": [
+       "Net income",
+       "$11.25"
+      ]
+     },
+     {
+      "id": "i",
+      "cells": [
+       "Inventory left",
+       "$25"
+      ]
+     }
+    ],
+    "head": [
+     "Line",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "A common twist. What if only half the goods are sold, for $40?"
+    },
+    {
+     "say": "Only half the cost, $25, becomes an expense.",
+     "show": [
+      "r",
+      "c"
+     ],
+     "focus": [
+      "r",
+      "c"
+     ]
+    },
+    {
+     "say": "Net income is $11.25 after tax.",
+     "show": [
+      "ni"
+     ],
+     "focus": [
+      "ni"
+     ]
+    },
+    {
+     "say": "The other $25 stays on the balance sheet until it is sold.",
+     "show": [
+      "i"
+     ],
+     "focus": [
+      "i"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Expensing inventory when bought",
+      "It waits for the sale."
+     ],
+     [
+      "m2",
+      "Forgetting to remove inventory",
+      "Cost of goods sold."
+     ],
+     [
+      "m3",
+      "Mixing step and total",
+      "Say which."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, buying inventory is not an expense.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, at the sale, remove the inventory as cost of goods sold.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, make clear whether you mean one step or both.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Buy",
+      "Cash −$50, inventory +$50."
+     ],
+     [
+      "a2",
+      "Sell",
+      "NI +$22.50, cash +$72.50."
+     ],
+     [
+      "a3",
+      "Total",
+      "Cash and equity +$22.50."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Buying has no income effect. Cash falls $50 and inventory rises $50.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Selling adds $22.50 of net income and $72.50 of cash.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "In total, cash and equity are both up $22.50.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Purchase:** no income effect; operating cash −$50; cash −$50, inventory +$50.",
+    "**Sale:** revenue $80, cost $50, tax $7.50, net income $22.50; operating cash +$72.50 (net income plus the $50 inventory release); inventory −$50; retained earnings +$22.50.",
+    "**Total:** cash +$22.50, retained earnings +$22.50.",
+    "**On credit:** the purchase raises inventory and payables with no cash; paying later cuts both cash and payables by $50."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Picture a market stall. In the morning the owner spends cash on fruit. All day the fruit sits on the table. By evening it has turned back into cash, with a bit extra. The three statements are simply a careful diary of that day.",
+    "Almost every company that makes or sells things goes through this cycle again and again. Cash leaves, goods wait, and cash returns with a margin.",
+    "The waiting is what ties up money. A shop that sells quickly and pays suppliers slowly needs little of its own cash; a slow seller needs a lot.",
+    "Interviewers like to see each step handled separately before the total."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Inventory",
+     "Goods held for sale, recorded at cost."
+    ],
+    [
+     "Cost of goods sold",
+     "The cost of the goods that were sold."
+    ],
+    [
+     "Gross profit",
+     "Revenue less cost of goods sold."
+    ],
+    [
+     "Accounts payable",
+     "Money owed to suppliers."
+    ],
+    [
+     "Operating cash flow",
+     "Cash from the everyday business."
+    ],
+    [
+     "Working capital",
+     "Cash tied up in operations."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Purchase:** asset swap, cash to inventory.",
+    "2. **Cash flow:** an increase in inventory is subtracted.",
+    "3. **Sale:** record revenue and move the cost out of inventory.",
+    "4. **Tax** the $30 profit.",
+    "5. **Cash flow:** add back the fall in inventory to net income.",
+    "6. **Balance:** assets +$22.50 equals equity +$22.50.",
+    "7. **Sum the steps** to check: −$50 + $72.50 = $22.50."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "| | Buy | Sell | Total |",
+    "| Net income | $0 | $22.50 | $22.50 |",
+    "| Change in inventory | +$50 | −$50 | $0 |",
+    "| Change in cash | −$50 | +$72.50 | +$22.50 |",
+    "| Change in equity | $0 | +$22.50 | +$22.50 |",
+    "On credit, the middle rows differ until the supplier is paid, but the totals are the same."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Recording profit at purchase.**",
+    "- **Adding $80 to cash and ignoring the tax.**",
+    "- **Subtracting cost of goods sold again on the cash flow statement.** It is handled by the inventory change.",
+    "- **Calling inventory an investing item.** It is operating.",
+    "- **Forgetting that tax is assumed paid at once.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Step, step, total.",
+    "\"Buying is just cash for inventory, with operating cash down $50. Selling gives $22.50 of net income, plus $50 back from inventory, so cash rises $72.50. Net across both, cash and retained earnings are up $22.50.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Which single check proves the two steps are right?",
+     "When the cycle is over, the change in cash must equal the change in retained earnings, here $22.50, with inventory back where it started."
+    ],
+    [
+     "What would a rising inventory balance over several years suggest?",
+     "Either the company is growing, or goods are not selling. Compare inventory growth with sales growth to tell which."
+    ],
+    [
+     "Only half the goods are sold, for $40. What happens?",
+     "Revenue $40, cost $25, tax $3.75, net income $11.25. Cash from the sale step is $11.25 + $25 = $36.25, and $25 of inventory remains."
+    ],
+    [
+     "The goods are sold on credit. What changes at the sale?",
+     "Net income is the same, but receivables rise $80, so cash for that step is −$7.50 (the tax) until collected."
+    ],
+    [
+     "The goods are damaged before sale and written off. What happens?",
+     "A $50 expense, $12.50 tax saving, net income −$37.50; add back $50, so cash is up $12.50 at that step, and inventory falls to zero."
+    ],
+    [
+     "How does this affect working capital?",
+     "It rises $50 at purchase and falls $50 at sale."
+    ],
+    [
+     "What is the gross margin?",
+     "$30 on $80, or 37.5%."
+    ],
+    [
+     "And if the company pays the supplier after being paid?",
+     "It uses the customer's money to pay, so it needs no cash of its own for that cycle."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You buy **lemons for $5**, make lemonade, and sell it for **$8**.",
+  "When you buy lemons, you're not poorer. You swapped **coins for lemons**.",
+  "When you sell, you find out you made **$3**.",
+  "Pay a little tax, and the rest is yours."
+ ],
+ "deeper": [
+  {
+   "title": "Turnover",
+   "body": [
+    "A shop buys $50 of stock and sells it in 30 days, 12 times a year.",
+    "Profit per cycle $22.50 after tax on $50 invested is 45%; over 12 cycles that is $270 a year from the same $50, if demand holds. Speed matters as much as margin."
+   ]
+  },
+  {
+   "title": "Overheads",
+   "body": [
+    "Add $10 of rent per cycle. Pre-tax profit is $20, tax $5, net income $15, and cash rises $65 at the sale step.",
+    "Fixed costs don't go into inventory for a retailer; they are expensed when incurred."
+   ]
+  },
+  {
+   "title": "Manufacturer",
+   "body": [
+    "A factory also adds labor and factory overhead into inventory.",
+    "So wages paid to make unsold goods are not yet an expense: they sit on the balance sheet. Building stock can therefore flatter profit, one reason to watch inventory growth."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "80-50",
+   30
+  ],
+  [
+   "30*0.25",
+   7.5
+  ],
+  [
+   "30-7.5",
+   22.5
+  ],
+  [
+   "22.5+50",
+   72.5
+  ],
+  [
+   "72.5-50",
+   22.5
+  ],
+  [
+   "40-25",
+   15
+  ],
+  [
+   "15*0.25",
+   3.75
+  ],
+  [
+   "15-3.75",
+   11.25
+  ],
+  [
+   "11.25+25",
+   36.25
+  ],
+  [
+   "50*0.75",
+   37.5
+  ],
+  [
+   "30/80*100",
+   37.5
+  ],
+  [
+   "22.5/50*100",
+   45
+  ],
+  [
+   "22.5*12",
+   270
+  ],
+  [
+   "30-10",
+   20
+  ],
+  [
+   "20*0.75",
+   15
+  ],
+  [
+   "15+50",
+   65
+  ]
+ ]
+}

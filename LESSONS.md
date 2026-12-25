@@ -81,16 +81,16 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [x] 28 A owning 30% of another company (equity method)
 - [x] 29 A owning 80% of a company (noncontrolling interest)
 - [x] 30 B getting free cash flow from the statements
-- [ ] 31 A buying inventory, then selling it, step by step
-- [ ] 32 A buying equipment with debt, using it, then selling it
+- [x] 31 A buying inventory, then selling it, step by step
+- [x] 32 A buying equipment with debt, using it, then selling it
 
 ### Equity & enterprise value (key ev)
 - [x] 1 B what each measures (house with a mortgage)
 - [x] 2 B walking from equity value to enterprise value
 - [x] 3 B why cash is subtracted
-- [ ] 4 A why noncontrolling interest is added
-- [ ] 5 A borrowing to buy back shares: effect on both values
-- [ ] 6 A can enterprise value be negative
+- [x] 4 A why noncontrolling interest is added
+- [x] 5 A borrowing to buy back shares: effect on both values
+- [x] 6 A can enterprise value be negative
 - [ ] 7 A counting diluted shares (treasury stock method)
 - [ ] 8 B which multiples go with which value
 - [ ] 9 A preferred stock and convertibles in the bridge
