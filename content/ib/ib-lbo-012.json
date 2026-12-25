@@ -1,0 +1,1023 @@
+{
+ "id": "ib-lbo-012",
+ "title": "Management rollover",
+ "question": "What is a management rollover and why does a fund want it? Management owns 10% of a company bought for $500 million of equity value, and rolls $30 million of its $50 million into the new deal, which has $200 million of total equity. What do they own, and what is it worth if the exit equity is $500 million?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Skin in the game",
+    "sub": "Managers reinvest",
+    "tags": [
+     "Own 10%",
+     "Roll $30M",
+     "New equity $200M"
+    ],
+    "icon": "person"
+   },
+   "steps": [
+    {
+     "say": "What is a management rollover, and why does a fund want one?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Managers own 10% and will receive $50 million, but put $30 back in.",
+     "show": [
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "The new company has $200 million of equity.",
+     "show": [
+      "tag3"
+     ],
+     "focus": [
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Idea",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "person",
+      "label": "Managers own 10%",
+      "sub": "Worth $50M at sale"
+     },
+     {
+      "arrow": "a1",
+      "label": "take"
+     },
+     {
+      "node": "b",
+      "icon": "money",
+      "label": "$20M in cash",
+      "sub": "Some reward now"
+     },
+     {
+      "arrow": "a2",
+      "label": "and reinvest"
+     },
+     {
+      "node": "c",
+      "icon": "building",
+      "label": "$30M in new company",
+      "sub": "Stay aligned"
+     }
+    ],
+    "heading": "Cash out, or stay in"
+   },
+   "steps": [
+    {
+     "say": "At the sale, their shares are worth $50 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "They take $20 in cash",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "and reinvest $30 in the new company.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Own",
+   "scene": {
+    "type": "formula",
+    "heading": "What they own",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "$30M ÷ $200M"
+     },
+     {
+      "id": "f2",
+      "text": "= 15%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "$30 million of $200 million of equity is 15%.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "Their share rises from 10% to 15%."
+    }
+   ]
+  },
+  {
+   "chapter": "Fund",
+   "scene": {
+    "type": "table",
+    "heading": "Who puts in the new equity",
+    "rows": [
+     {
+      "id": "m",
+      "cells": [
+       "Management rollover",
+       "$30",
+       "15%"
+      ]
+     },
+     {
+      "id": "f",
+      "cells": [
+       "Fund",
+       "$170",
+       "85%"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Total",
+       "$200",
+       "100%"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "$ millions",
+     "Share"
+    ]
+   },
+   "steps": [
+    {
+     "say": "The fund provides the other $170 million.",
+     "show": [
+      "m",
+      "f"
+     ],
+     "focus": [
+      "f"
+     ]
+    },
+    {
+     "say": "So the fund owns 85%.",
+     "show": [
+      "f",
+      "t"
+     ],
+     "focus": [
+      "f",
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Exit",
+   "scene": {
+    "type": "formula",
+    "heading": "At exit",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Exit equity = $500M"
+     },
+     {
+      "id": "f2",
+      "text": "Management: 15% × $500 = $75M"
+     },
+     {
+      "id": "f3",
+      "text": "2.5× on $30M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Say the company's equity is worth $500 million at sale.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Management's 15% is $75 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "That is 2.5 times their $30.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "points",
+    "heading": "Why funds want it",
+    "items": [
+     [
+      "r1",
+      "Alignment",
+      "They win when the fund wins."
+     ],
+     [
+      "r2",
+      "Retention",
+      "Reason to stay."
+     ],
+     [
+      "r3",
+      "Confidence",
+      "They believe."
+     ],
+     [
+      "r4",
+      "Less cash",
+      "Fund puts in less."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Funds like rollover for four reasons."
+    },
+    {
+     "say": "It aligns interests,",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "helps keep managers,",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "shows they believe in the plan,",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "and reduces the cash the fund must find.",
+     "show": [
+      "r4"
+     ],
+     "focus": [
+      "r4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Risk",
+   "scene": {
+    "type": "compare",
+    "heading": "Two sides",
+    "cards": [
+     {
+      "id": "g",
+      "title": "If it works",
+      "big": "2.5×",
+      "sub": "Big reward"
+     },
+     {
+      "id": "b",
+      "title": "If it fails",
+      "big": "Lose $30M",
+      "sub": "Personal risk"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Skin in the game"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "It has two sides.",
+     "show": [
+      "g",
+      "b"
+     ]
+    },
+    {
+     "say": "If it works, they multiply their money.",
+     "show": [
+      "g"
+     ],
+     "focus": [
+      "g"
+     ]
+    },
+    {
+     "say": "If it fails, they lose it.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "That is what skin in the game means.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Extra",
+   "scene": {
+    "type": "table",
+    "heading": "Often an option pool too",
+    "rows": [
+     {
+      "id": "o",
+      "cells": [
+       "Management options",
+       "often around 10%"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Share of exit gain"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Funds often add an option pool."
+    },
+    {
+     "say": "Managers then get a share of the gain above the investment, often around 10%.",
+     "show": [
+      "o"
+     ],
+     "focus": [
+      "o"
+     ]
+    },
+    {
+     "say": "This varies by deal."
+    }
+   ]
+  },
+  {
+   "chapter": "Math",
+   "scene": {
+    "type": "table",
+    "heading": "With a 10% pool on the gain",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Gain: $500 − $200",
+       "$300"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Pool 10%",
+       "$30"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Management total",
+       "$100.5"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "$ millions"
+    ]
+   },
+   "steps": [
+    {
+     "say": "For example, the gain is $300.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "A 10% pool is $30.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "If the pool comes off first, management gets $30 plus 15% of the remaining $470, about $100.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Fail",
+   "scene": {
+    "type": "table",
+    "heading": "If it goes badly: exit $150M",
+    "rows": [
+     {
+      "id": "m",
+      "cells": [
+       "Management 15%",
+       "$22.5"
+      ]
+     },
+     {
+      "id": "i",
+      "cells": [
+       "They put in",
+       "$30"
+      ]
+     },
+     {
+      "id": "r",
+      "cells": [
+       "Result",
+       "0.75×"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "$ millions"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now the bad case: the company is worth only $150 million."
+    },
+    {
+     "say": "Their 15% is $22.5,",
+     "show": [
+      "m"
+     ],
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "against $30 put in,",
+     "show": [
+      "i"
+     ],
+     "focus": [
+      "i"
+     ]
+    },
+    {
+     "say": "so they lose a quarter of it.",
+     "show": [
+      "r"
+     ],
+     "focus": [
+      "r"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Terms",
+   "scene": {
+    "type": "points",
+    "heading": "Fine print",
+    "items": [
+     [
+      "r1",
+      "Vesting",
+      "Earned over time."
+     ],
+     [
+      "r2",
+      "Leaver rules",
+      "What happens if they quit."
+     ],
+     [
+      "r3",
+      "Tax",
+      "Get advice."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "The fine print matters."
+    },
+    {
+     "say": "Some awards vest over time,",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "leaver rules say what a departing manager keeps,",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "and tax needs specialist advice.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Forgetting new ownership math",
+      "Use new equity."
+     ],
+     [
+      "m2",
+      "Ignoring the risk to managers",
+      "Their money is at risk."
+     ],
+     [
+      "m3",
+      "Double counting the pool",
+      "State the order."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, ownership is rollover divided by the new total equity.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, their money is at risk too.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, say how the option pool is calculated.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "What",
+      "Reinvest part of the proceeds."
+     ],
+     [
+      "a2",
+      "Numbers",
+      "15%, $75M."
+     ],
+     [
+      "a3",
+      "Why",
+      "Alignment."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "A rollover is managers reinvesting part of their sale money.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here they own 15%, worth $75 million at exit.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "It aligns them with the fund.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**A rollover** is existing owners, often managers, reinvesting part of their sale proceeds. **$30M of $200M = 15%.** At $500M exit equity their stake is **$75M**, 2.5×. Funds want alignment, retention and less cash to invest."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "If you sell your shop but keep a share, you will still care how it does. A fund wants managers to feel that way.",
+    "The interviewer wants the arithmetic of ownership and the reason it matters.",
+    "Funds rely on managers to deliver the plan. Asking them to keep money in the business links their reward to success.",
+    "It also signals that they believe the forecast, which can reassure lenders and buyers.",
+    "Interviewers may add an option pool; show how it changes the split."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Rollover",
+     "Reinvesting sale proceeds in the new company."
+    ],
+    [
+     "Equity",
+     "Ownership."
+    ],
+    [
+     "Option pool",
+     "Shares or rights set aside for managers."
+    ],
+    [
+     "Vesting",
+     "Earning rights over time."
+    ],
+    [
+     "Alignment",
+     "Shared incentives."
+    ],
+    [
+     "Sweet equity",
+     "Cheaper equity for managers, in some markets."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Find proceeds** to managers.",
+    "2. **Set rollover amount.**",
+    "3. **Divide by new equity** for ownership.",
+    "4. **Add any option pool.**",
+    "5. **Compute exit value** for each party.",
+    "6. **Check returns** for both."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Returns by party at $500M, no pool.",
+    "| | Invested | Gets | Multiple |",
+    "| Management | $30M | $75M | 2.5× |",
+    "| Fund | $170M | $425M | 2.5× |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using old share percentages** for the new company.",
+    "- **Forgetting tax on the cash portion.**",
+    "- **Ignoring vesting and leaver rules.**",
+    "- **Assuming the pool is free for the fund.** It dilutes the fund.",
+    "- **Leaving out rollover from sources.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Define, calculate, reason.",
+    "\"A rollover means managers reinvest part of their sale proceeds. Rolling $30 into $200 of equity gives 15%, worth $75 if exit equity is $500. Funds value the alignment and retention, and it lowers their own cash need.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is the one-line answer?",
+     "Rollover keeps managers invested so they win only if the fund wins."
+    ],
+    [
+     "How would you check the ownership math?",
+     "The percentages of all equity holders must add to one hundred."
+    ],
+    [
+     "What would a lender think of a large rollover?",
+     "It adds equity and shows confidence, both helpful."
+    ],
+    [
+     "Does the pool affect management incentives?",
+     "Yes, it rewards growth above the price paid."
+    ],
+    [
+     "What if the company is sold early?",
+     "Vesting terms decide what managers receive."
+    ],
+    [
+     "How does vesting affect a departing manager?",
+     "Unvested awards are usually lost and the rest is handled by the leaver rules."
+    ],
+    [
+     "Would a manager roll over all proceeds?",
+     "Rarely; they usually take some cash to reduce personal risk."
+    ],
+    [
+     "Why does the fund want managers to lose money too?",
+     "It discourages careless risk and aligns effort."
+    ],
+    [
+     "How does the pool affect the fund's return?",
+     "It lowers the fund's share of the gain."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Managers put some of their sale money back in."
+    ],
+    [
+     "Why not pay them more salary?",
+     "Ownership ties reward to the result, which salary does not."
+    ],
+    [
+     "Who else may roll over?",
+     "Founders, family owners and some existing investors."
+    ],
+    [
+     "How is the amount negotiated?",
+     "Based on how much the fund wants them invested and what managers can accept."
+    ],
+    [
+     "Does rollover change the price?",
+     "It changes who funds it, not the headline value."
+    ],
+    [
+     "What if managers refuse?",
+     "The fund puts in more and may worry about commitment."
+    ],
+    [
+     "Why might managers agree?",
+     "They share in the next upside and keep a role."
+    ],
+    [
+     "Can rollover defer tax?",
+     "Sometimes, if structured properly; advice is needed."
+    ],
+    [
+     "What if the business fails?",
+     "The rollover can be lost."
+    ],
+    [
+     "How does the option pool differ?",
+     "It gives rights to the gain, without an upfront investment in many cases."
+    ],
+    [
+     "Do founders roll too?",
+     "Often, when they keep running the company."
+    ],
+    [
+     "How does it appear in sources and uses?",
+     "As a source of equity."
+    ],
+    [
+     "What are good and bad leaver rules?",
+     "Terms that set what a departing manager keeps, depending on why they leave."
+    ],
+    [
+     "Why does the fund want 15% and not 40%?",
+     "It wants control while still giving managers a meaningful stake."
+    ],
+    [
+     "What is dilution here?",
+     "The pool reduces other owners' share of the gain."
+    ],
+    [
+     "How do IRRs compare?",
+     "Without a pool, both get the same multiple and IRR."
+    ],
+    [
+     "How would lenders view rollover?",
+     "Positively, as more equity below them."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You sell your stand but keep **some money in** the new one.",
+  "If the new stand does well, you **earn more**.",
+  "If it fails, you **lose that money**.",
+  "That makes you work hard."
+ ],
+ "deeper": [
+  {
+   "title": "Pool on gain",
+   "body": [
+    "Pool 10% of the $300M gain = $30M. Remaining $470M split 15/85: management $70.5M plus $30M = **$100.5M**.",
+    "Fund gets $399.5M, 2.35×."
+   ]
+  },
+  {
+   "title": "Downside",
+   "body": [
+    "If exit equity is $150M, management gets $22.5M of its $30M back: 0.75×."
+   ]
+  },
+  {
+   "title": "Before and after",
+   "body": [
+    "Pre-deal 10% was worth $50M; after $20M cash they have $30M at risk, a new 15% stake."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "0.1*500",
+   50
+  ],
+  [
+   "50-30",
+   20
+  ],
+  [
+   "30/200*100",
+   15
+  ],
+  [
+   "200-30",
+   170
+  ],
+  [
+   "170/200*100",
+   85
+  ],
+  [
+   "0.15*500",
+   75
+  ],
+  [
+   "75/30",
+   2.5
+  ],
+  [
+   "0.85*500",
+   425
+  ],
+  [
+   "425/170",
+   2.5
+  ],
+  [
+   "500-200",
+   300
+  ],
+  [
+   "0.1*300",
+   30
+  ],
+  [
+   "30+0.15*470",
+   100.5
+  ],
+  [
+   "500-100.5",
+   399.5
+  ],
+  [
+   "399.5/170",
+   2.35
+  ],
+  [
+   "0.15*150",
+   22.5
+  ],
+  [
+   "22.5/30",
+   0.75
+  ]
+ ]
+}

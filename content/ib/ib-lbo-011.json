@@ -1,0 +1,1015 @@
+{
+ "id": "ib-lbo-011",
+ "title": "Cash sweeps",
+ "question": "What is a cash sweep? A company has $500 million of debt at 8% and produces $100 million a year of cash before interest. Show the debt balance for three years if all leftover cash repays it, ignoring tax.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Sweep it",
+    "sub": "Every spare dollar repays debt",
+    "tags": [
+     "Debt $500M",
+     "Rate 8%",
+     "Cash $100M"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "What is a cash sweep?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "A company owes $500 million at 8% and produces $100 million a year before interest.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    },
+    {
+     "say": "Show the debt over three years."
+    }
+   ]
+  },
+  {
+   "chapter": "Idea",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "money",
+      "label": "Cash produced",
+      "sub": "$100M"
+     },
+     {
+      "arrow": "a1",
+      "label": "pays"
+     },
+     {
+      "node": "b",
+      "icon": "building",
+      "label": "Interest first",
+      "sub": "Then required repayment"
+     },
+     {
+      "arrow": "a2",
+      "label": "the rest"
+     },
+     {
+      "node": "c",
+      "icon": "check",
+      "label": "Sweep",
+      "sub": "Extra repayment"
+     }
+    ],
+    "heading": "Where the cash goes"
+   },
+   "steps": [
+    {
+     "say": "The company first pays interest and required repayments.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "Then the leftover cash goes to repay more debt.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    },
+    {
+     "say": "That is the cash sweep.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Y1",
+   "scene": {
+    "type": "formula",
+    "heading": "Year one",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Interest = 8% × $500 = $40"
+     },
+     {
+      "id": "f2",
+      "text": "Leftover = $100 − $40 = $60"
+     },
+     {
+      "id": "f3",
+      "text": "Debt = $440",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Year one interest is $40 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "That leaves $60.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Debt falls to $440.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Y2",
+   "scene": {
+    "type": "formula",
+    "heading": "Year two",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Interest = 8% × $440 = $35.2"
+     },
+     {
+      "id": "f2",
+      "text": "Leftover = $64.8"
+     },
+     {
+      "id": "f3",
+      "text": "Debt = $375.2",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Year two interest is lower, $35.2 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "So the leftover rises to $64.8.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Debt falls to $375.2.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Y3",
+   "scene": {
+    "type": "formula",
+    "heading": "Year three",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Interest = 8% × $375.2 = $30.0"
+     },
+     {
+      "id": "f2",
+      "text": "Leftover = $70.0"
+     },
+     {
+      "id": "f3",
+      "text": "Debt = $305.2",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Year three interest is about $30 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "The leftover is $70.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Debt is about $305.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Table",
+   "scene": {
+    "type": "table",
+    "heading": "Three years, $ millions",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "1",
+       "$40.0",
+       "$60.0",
+       "$440.0"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "2",
+       "$35.2",
+       "$64.8",
+       "$375.2"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "3",
+       "$30.0",
+       "$70.0",
+       "$305.2"
+      ]
+     }
+    ],
+    "head": [
+     "Year",
+     "Interest",
+     "Repaid",
+     "Debt end"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Notice the pattern."
+    },
+    {
+     "say": "Interest falls,",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "repayments grow,",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "and debt shrinks faster each year.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "points",
+    "heading": "Why lenders and owners like it",
+    "items": [
+     [
+      "r1",
+      "Lenders",
+      "Get repaid early."
+     ],
+     [
+      "r2",
+      "Owners",
+      "Lower interest, more equity."
+     ],
+     [
+      "r3",
+      "Trade off",
+      "Less cash for other uses."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Lenders like it because they are repaid sooner.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Owners benefit from falling interest and rising equity.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "But less cash is left for investment or dividends.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Partial",
+   "scene": {
+    "type": "table",
+    "heading": "A 50% sweep",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "1",
+       "$470"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "2",
+       "$438.8"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "3",
+       "$406.4"
+      ]
+     }
+    ],
+    "head": [
+     "Year",
+     "Debt end"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Some loans sweep only part, say half."
+    },
+    {
+     "say": "Then debt falls more slowly,",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "reaching about $406 after three years instead of $305.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Model",
+   "scene": {
+    "type": "points",
+    "heading": "In a model",
+    "items": [
+     [
+      "r1",
+      "Circularity",
+      "Interest depends on debt."
+     ],
+     [
+      "r2",
+      "Order",
+      "Senior first."
+     ],
+     [
+      "r3",
+      "Floor",
+      "Keep minimum cash."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "In a model, three details matter."
+    },
+    {
+     "say": "Interest depends on debt, which depends on cash, a loop.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Senior debt is usually swept first.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And a minimum cash balance is kept back.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "More",
+   "scene": {
+    "type": "table",
+    "heading": "Years four and five",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "4",
+       "$75.6",
+       "$229.6"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "5",
+       "$81.6",
+       "$148.0"
+      ]
+     }
+    ],
+    "head": [
+     "Year",
+     "Repaid",
+     "Debt end"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Carry on two more years."
+    },
+    {
+     "say": "Year four repays $75.6, leaving about $230.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Year five repays $81.6, leaving $148.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Each year the sweep gets bigger."
+    }
+   ]
+  },
+  {
+   "chapter": "Equity",
+   "scene": {
+    "type": "formula",
+    "heading": "What it does to equity",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Debt after 3 years: $305 vs $500"
+     },
+     {
+      "id": "f2",
+      "text": "$195 more for owners",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why care?"
+    },
+    {
+     "say": "After three years debt is $305 instead of $500,",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "so owners have about $195 million more value at the same sale price.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Sweeping before interest",
+      "Interest first."
+     ],
+     [
+      "m2",
+      "Forgetting the falling interest",
+      "It compounds."
+     ],
+     [
+      "m3",
+      "Sweeping all cash",
+      "Keep a floor."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, interest is paid before the sweep.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, interest falls as debt falls.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, keep a minimum cash balance.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Define",
+      "Spare cash repays debt."
+     ],
+     [
+      "a2",
+      "Numbers",
+      "440, 375, 305."
+     ],
+     [
+      "a3",
+      "Why",
+      "Interest falls, equity rises."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "A sweep uses leftover cash to repay debt early.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Debt falls to 440, 375 and 305.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "That lowers interest and raises equity value.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**A cash sweep** uses cash left after interest and required payments to repay debt early. **Here:** debt $500 → **$440** → **$375.2** → **$305.2**, while interest falls from $40 to $30."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of paying off a credit card with every spare dollar. The balance falls, the interest falls, and each month more of your payment goes to the balance.",
+    "Interviewers like the sweep because it shows you can follow a loop step by step.",
+    "Paying down debt is one of a buyout's sources of return. A sweep automates it, and because interest falls with the balance, the effect builds.",
+    "It protects lenders and increases the owners' share, at the price of flexibility.",
+    "Models with sweeps have a loop between interest and debt, which interviewers like to mention."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Cash sweep",
+     "Using excess cash to repay debt."
+    ],
+    [
+     "Mandatory amortization",
+     "Required repayments."
+    ],
+    [
+     "Optional prepayment",
+     "Extra repayment allowed."
+    ],
+    [
+     "Circularity",
+     "Two values that depend on each other."
+    ],
+    [
+     "Minimum cash",
+     "Cash kept for operations."
+    ],
+    [
+     "Excess cash flow",
+     "Cash left after required items."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Start with cash flow before debt service.**",
+    "2. **Pay interest.**",
+    "3. **Pay required amortization.**",
+    "4. **Keep minimum cash.**",
+    "5. **Sweep the rest**, senior first.",
+    "6. **Update the balance** and interest next year."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "With interest on the average balance (needs iteration): year-one debt about $437.5, a bit lower than on the opening balance.",
+    "| | Opening basis | Average basis |",
+    "| Interest year 1 | $40 | ≈ $37.5 |",
+    "| Debt end | $440 | ≈ $437.5 |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Ignoring taxes** in real models; interest saves tax.",
+    "- **Sweeping debt that cannot be prepaid.**",
+    "- **Forgetting required payments.**",
+    "- **Using ending debt for interest without iteration.**",
+    "- **Assuming cash flow is constant.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Define, walk, note.",
+    "\"A sweep applies excess cash to debt. With $100 of cash and 8% interest, I pay $40 interest and $60 principal in year one, leaving $440; then $64.8, then about $70. Debt falls faster as interest declines.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is the one-line answer?",
+     "A sweep sends spare cash to lenders, so debt and interest fall each year."
+    ],
+    [
+     "How would you check your schedule?",
+     "Opening debt less repayment must equal closing debt, and interest must use the right balance."
+    ],
+    [
+     "Why is the balance sheet important here?",
+     "Debt repaid reduces liabilities and cash, and the sheet must still balance."
+    ],
+    [
+     "Why do models keep a minimum cash balance?",
+     "The business needs cash to pay bills, so not every dollar can be swept."
+    ],
+    [
+     "What if a dividend is planned?",
+     "It comes after debt tests and reduces what can be swept."
+    ],
+    [
+     "How is a revolver treated?",
+     "It is drawn when cash is short and repaid first when cash returns."
+    ],
+    [
+     "What is the effect of rising rates?",
+     "Interest takes more cash, slowing repayment."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Use spare cash to repay debt early."
+    ],
+    [
+     "What is mandatory repayment?",
+     "The part the loan requires each year regardless of spare cash."
+    ],
+    [
+     "Why does the sweep build up over time?",
+     "Lower debt means lower interest, so more cash is left to repay."
+    ],
+    [
+     "What if there is no spare cash?",
+     "No sweep happens, and required payments must still be met."
+    ],
+    [
+     "How does it affect leverage?",
+     "It falls faster."
+    ],
+    [
+     "What does the company give up?",
+     "Cash that could fund growth."
+    ],
+    [
+     "Why do some loans require a sweep?",
+     "So lenders are repaid sooner when the business does well."
+    ],
+    [
+     "How does it affect returns?",
+     "Lower debt at exit raises equity value."
+    ],
+    [
+     "Which debt is repaid first?",
+     "Usually the senior debt that allows early repayment."
+    ],
+    [
+     "What if notes cannot be prepaid?",
+     "The sweep goes to loans; spare cash may accumulate."
+    ],
+    [
+     "What is the circularity?",
+     "Interest depends on debt, and debt depends on cash after interest."
+    ],
+    [
+     "How do models handle it?",
+     "Use the opening balance or enable iteration."
+    ],
+    [
+     "How does tax change the numbers?",
+     "Interest saves tax, so a little more cash is available."
+    ],
+    [
+     "Would an owner prefer a sweep?",
+     "Sometimes not, if the cash could earn more elsewhere."
+    ],
+    [
+     "What happens if cash flow is negative?",
+     "The revolver may be drawn instead."
+    ],
+    [
+     "How long to repay it all?",
+     "With this cash and no growth, about five to seven years."
+    ],
+    [
+     "What is a sweep percentage?",
+     "The share of excess cash that must go to repayment."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You owe **$500** and pay **$100** a year.",
+  "First you pay the **fee** for borrowing, then **everything else** goes to the debt.",
+  "Each year the fee is **smaller**.",
+  "So the debt shrinks faster."
+ ],
+ "deeper": [
+  {
+   "title": "Full schedule",
+   "body": [
+    "Year 4: interest $24.4, repaid $75.6, debt $229.6. Year 5: interest $18.4, repaid $81.6, debt $148.",
+    "The debt is nearly gone after about six to seven years."
+   ]
+  },
+  {
+   "title": "Tax",
+   "body": [
+    "At 25% tax, interest of $40 costs $30 after tax, so repayment can be $70 in year one.",
+    "Model the tax effect."
+   ]
+  },
+  {
+   "title": "Value",
+   "body": [
+    "With debt at $305 instead of $500 after three years, equity is $195 higher for the same exit value."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "500*0.08",
+   40
+  ],
+  [
+   "100-40",
+   60
+  ],
+  [
+   "500-60",
+   440
+  ],
+  [
+   "440*0.08",
+   35.2
+  ],
+  [
+   "100-35.2",
+   64.8
+  ],
+  [
+   "440-64.8",
+   375.2
+  ],
+  [
+   "375.2*0.08",
+   30.02
+  ],
+  [
+   "100-30.02",
+   69.98
+  ],
+  [
+   "375.2-69.98",
+   305.22
+  ],
+  [
+   "500-30",
+   470
+  ],
+  [
+   "470-(100-470*0.08)*0.5",
+   438.8
+  ],
+  [
+   "438.8-(100-438.8*0.08)*0.5",
+   406.35
+  ],
+  [
+   "305.22*0.08",
+   24.42
+  ],
+  [
+   "305.22-(100-24.42)",
+   229.64
+  ],
+  [
+   "229.64*0.08",
+   18.37
+  ],
+  [
+   "229.64-(100-18.37)",
+   148.01
+  ],
+  [
+   "500-305",
+   195
+  ],
+  [
+   "100-30",
+   70
+  ],
+  [
+   "(500+437.5)/2*0.08",
+   37.5
+  ]
+ ]
+}

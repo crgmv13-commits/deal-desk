@@ -1,0 +1,925 @@
+{
+ "id": "ib-lbo-010",
+ "title": "How the exit multiple changes IRR",
+ "question": "A fund invests $400 million of equity. At exit, EBITDA is $150 million and debt is $400 million after five years. Show the multiple and IRR at exit multiples of 7, 9, 10 and 11 times. Why does the exit multiple matter so much?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "The sale price",
+    "sub": "How much does the exit multiple matter?",
+    "tags": [
+     "Equity $400M",
+     "EBITDA $150M",
+     "Debt $400M"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "A fund puts in $400 million and sells after five years.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1"
+     ]
+    },
+    {
+     "say": "At exit, profit is $150 million and debt $400 million.",
+     "show": [
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag2",
+      "tag3"
+     ]
+    },
+    {
+     "say": "How do the returns change with the exit multiple?",
+     "show": [
+      "sub"
+     ],
+     "focus": [
+      "sub"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "formula",
+    "heading": "The arithmetic",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Exit equity = multiple × EBITDA − debt"
+     },
+     {
+      "id": "f2",
+      "text": "Each turn = $150M of value"
+     },
+     {
+      "id": "f3",
+      "text": "All of it goes to equity",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Exit equity is the multiple times profit, less debt.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Each extra turn of the multiple is worth $150 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Because debt is fixed, every dollar of it goes to the owners.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Table",
+   "scene": {
+    "type": "table",
+    "heading": "The returns, $ millions",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "7×",
+       "$650",
+       "1.63×",
+       "10.2%"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "9×",
+       "$950",
+       "2.38×",
+       "18.9%"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "10×",
+       "$1,100",
+       "2.75×",
+       "22.4%"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "11×",
+       "$1,250",
+       "3.13×",
+       "25.6%"
+      ]
+     }
+    ],
+    "head": [
+     "Exit",
+     "Equity",
+     "Multiple",
+     "IRR"
+    ]
+   },
+   "steps": [
+    {
+     "say": "At 7 times, equity is $650 and the return about 10%.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At 9 times, $950 and 19%.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "At 10, $1,100 and 22%.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "At 11, $1,250 and 26%.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Turn",
+   "scene": {
+    "type": "bars",
+    "heading": "Each turn moves the return",
+    "bars": [
+     {
+      "id": "a",
+      "label": "7×",
+      "value": 10.2,
+      "text": "10.2%"
+     },
+     {
+      "id": "b",
+      "label": "9×",
+      "value": 18.9,
+      "text": "18.9%"
+     },
+     {
+      "id": "c",
+      "label": "10×",
+      "value": 22.4,
+      "text": "22.4%"
+     },
+     {
+      "id": "d",
+      "label": "11×",
+      "value": 25.6,
+      "text": "25.6%"
+     }
+    ],
+    "max": 30
+   },
+   "steps": [
+    {
+     "say": "From 7 to 11 times, the return climbs from 10 to 26%.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Steadily,",
+     "show": [
+      "b",
+      "c"
+     ],
+     "focus": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "with each turn worth a few points.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Fix",
+   "scene": {
+    "type": "points",
+    "heading": "Keep it honest",
+    "items": [
+     [
+      "r1",
+      "Assume entry or lower",
+      "Don't rely on expansion."
+     ],
+     [
+      "r2",
+      "Show a range",
+      "Sensitivity."
+     ],
+     [
+      "r3",
+      "Check the market",
+      "Multiples move with rates."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "So be careful about the exit assumption."
+    },
+    {
+     "say": "A cautious model uses the entry multiple or lower.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Show a range of outcomes.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And remember that multiples move with interest rates and moods.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Entry",
+   "scene": {
+    "type": "table",
+    "heading": "Exit EBITDA versus multiple",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "$150M × 9×",
+       "$950M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "$165M × 9×",
+       "$1,085M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "$150M × 10×",
+       "$1,100M"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Equity"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Compare two ways to improve.",
+     "show": [
+      "a"
+     ]
+    },
+    {
+     "say": "10% more profit at 9 times gives $1,085,",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "close to one extra turn, $1,100.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Profit growth is in your control; the multiple is not."
+    }
+   ]
+  },
+  {
+   "chapter": "Break",
+   "scene": {
+    "type": "formula",
+    "heading": "What exit gets 20%?",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Need equity = $400M × 1.2^5 = $995M"
+     },
+     {
+      "id": "f2",
+      "text": "(M × 150) − 400 = 995"
+     },
+     {
+      "id": "f3",
+      "text": "M ≈ 9.3×",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Work backward. What exit multiple earns 20%?"
+    },
+    {
+     "say": "You need about $995 million of equity.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "So the multiple must be about 9.3 times.",
+     "show": [
+      "f2",
+      "f3"
+     ],
+     "focus": [
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Downside",
+   "scene": {
+    "type": "formula",
+    "heading": "If it falls to 6×",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "6 × $150 − $400 = $500"
+     },
+     {
+      "id": "f2",
+      "text": "1.25×, about 4.6% a year",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "And a bad case: an exit at 6 times."
+    },
+    {
+     "say": "Equity is $500, just 1.25 times, under 5% a year.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Rates",
+   "scene": {
+    "type": "compare",
+    "heading": "When rates rise",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Peers at 10×",
+      "big": "22.4%",
+      "sub": "IRR"
+     },
+     {
+      "id": "b",
+      "title": "Peers at 8×",
+      "big": "14.9%",
+      "sub": "IRR"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "A market move, not your mistake"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Multiples move with markets.",
+     "show": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "If buyers paid 10 times, the return is 22%.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "If rising rates push them to 8, it is only 15%.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Same company, different market.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Assuming expansion",
+      "Not controllable."
+     ],
+     [
+      "m2",
+      "Ignoring debt",
+      "Equity is what's left."
+     ],
+     [
+      "m3",
+      "One number only",
+      "Show a table."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not count on a higher multiple.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, take off the debt before computing the return.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, show a range, not a point.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Point",
+      "Each turn is $150M."
+     ],
+     [
+      "a2",
+      "Numbers",
+      "7×: 10%; 11×: 26%."
+     ],
+     [
+      "a3",
+      "Advice",
+      "Be conservative."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Each extra turn is worth $150 million to equity.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Returns run from about 10% to 26%.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "I assume an exit no higher than entry.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Equity at exit** = multiple × $150M − $400M. At 7×, 9×, 10×, 11×: equity $650M, $950M, $1,100M, $1,250M; IRR **10.2%, 18.9%, 22.4%, 25.6%**.",
+    "Each turn is worth $150M, all to equity, which is why the exit multiple has such power."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Picture buying a rental house planning to sell it in five years. The rent you collect and the loan you pay down are in your hands. The price the next buyer pays per dollar of rent depends on the mood of the market.",
+    "That is why a careful investor does not build a plan that needs a better mood.",
+    "The exit multiple is the single assumption the fund controls least and it moves returns a lot. That makes it the one to question.",
+    "A plan that only works with a higher multiple is a bet on markets, not on the business.",
+    "Interviewers like you to work forward and backward: from multiple to return and from target return to multiple."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Exit multiple",
+     "Enterprise value ÷ EBITDA at sale."
+    ],
+    [
+     "Exit equity",
+     "Sale value less net debt."
+    ],
+    [
+     "MOIC",
+     "Money multiple."
+    ],
+    [
+     "IRR",
+     "Yearly compound return."
+    ],
+    [
+     "Multiple expansion",
+     "Selling above the entry multiple."
+    ],
+    [
+     "Sensitivity",
+     "Results under different assumptions."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Compute sale value** for each multiple.",
+    "2. **Subtract net debt.**",
+    "3. **Divide by equity.**",
+    "4. **Take the fifth root** for IRR.",
+    "5. **Solve backward** for target returns.",
+    "6. **Stress the downside.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Two-way grid: exit multiple and EBITDA.",
+    "| | 9× | 10× |",
+    "| $140M | $860M | $1,000M |",
+    "| $150M | $950M | $1,100M |",
+    "| $160M | $1,040M | $1,200M |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Assuming the multiple rises.**",
+    "- **Using today's market peak.**",
+    "- **Forgetting to subtract debt.**",
+    "- **Rounding IRR too far without saying.**",
+    "- **Ignoring interest rates.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Mechanics, range, caution.",
+    "\"Each turn of multiple is $150 million of equity here, so returns range from about 10% at 7 times to 26% at 11. I'd assume the exit is at or below entry and test what multiple I need for my target return.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is the one-line answer?",
+     "The exit multiple matters because every turn adds a full year of profit to the owners, and nobody controls it."
+    ],
+    [
+     "What is the danger of anchoring on today's multiple?",
+     "It may be unusually high or low, which skews the exit."
+    ],
+    [
+     "How would you present the result?",
+     "A base case at the entry multiple with upside and downside."
+    ],
+    [
+     "If the exit is at 12 times, what happens?",
+     "Equity is $1,400M, 3.5 times and about 28%."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Every extra turn of the sale multiple adds profit times one, all of it to the owners."
+    ],
+    [
+     "Does a bigger company get a higher multiple?",
+     "Often, for reasons of stability, though not always."
+    ],
+    [
+     "What would you show a client?",
+     "A grid of returns by exit multiple and profit."
+    ],
+    [
+     "How does leverage change this sensitivity?",
+     "More debt means equity is smaller, so each turn moves returns more in percentage terms."
+    ],
+    [
+     "Why compare entry and exit multiples?",
+     "It tells you how much of the return depends on the market."
+    ],
+    [
+     "Could the exit be by stock market listing?",
+     "Yes; the public market then sets the multiple."
+    ],
+    [
+     "Why does the exit multiple matter more than EBITDA growth?",
+     "It multiplies the whole of EBITDA, not just the growth."
+    ],
+    [
+     "How do interest rates affect exit multiples?",
+     "Higher rates generally push multiples down, though not precisely."
+    ],
+    [
+     "What is a reasonable assumption?",
+     "Entry multiple or a little lower, unless there is a clear reason."
+    ],
+    [
+     "What can justify a higher exit multiple?",
+     "Faster growth, better quality, more scale or a different kind of buyer."
+    ],
+    [
+     "How do you solve for required multiple?",
+     "Multiply invested equity by the return factor, add debt, divide by EBITDA."
+    ],
+    [
+     "If debt were $200 at exit?",
+     "Equity rises by $200 at each multiple."
+    ],
+    [
+     "Which is more controllable: debt paydown or multiple?",
+     "Debt paydown."
+    ],
+    [
+     "Why test a 6× case?",
+     "To see whether capital is at risk."
+    ],
+    [
+     "What is the breakeven multiple?",
+     "$800M ÷ $150M = 5.3×, where equity returns the $400M."
+    ],
+    [
+     "How does the hold period change IRR?",
+     "Longer holds reduce IRR for the same multiple."
+    ],
+    [
+     "What would you tell an investor?",
+     "The return range and which assumption drives it."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You buy a stand and plan to sell it later.",
+  "How much someone pays per dollar of profit is the **multiple**.",
+  "If buyers pay **more per dollar**, you win; if **less**, you lose.",
+  "You can't control their mood, so don't count on it."
+ ],
+ "deeper": [
+  {
+   "title": "Breakeven",
+   "body": [
+    "Money back needs equity of $400: (M × 150) − 400 = 400, so M = **5.3×**.",
+    "Below that the fund loses money."
+   ]
+  },
+  {
+   "title": "Longer hold",
+   "body": [
+    "The 2.75× outcome over 7 years is about **15.5%**, against 22.4% over 5."
+   ]
+  },
+  {
+   "title": "Rates",
+   "body": [
+    "If rising rates lower peers from 10× to 8×, IRR falls from 22.4% to **14.9%**.",
+    "Run this as a scenario."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "7*150-400",
+   650
+  ],
+  [
+   "9*150-400",
+   950
+  ],
+  [
+   "10*150-400",
+   1100
+  ],
+  [
+   "11*150-400",
+   1250
+  ],
+  [
+   "(650/400)**0.2*100-100",
+   10.2
+  ],
+  [
+   "(950/400)**0.2*100-100",
+   18.89
+  ],
+  [
+   "(1100/400)**0.2*100-100",
+   22.42
+  ],
+  [
+   "(1250/400)**0.2*100-100",
+   25.59
+  ],
+  [
+   "165*9-400",
+   1085
+  ],
+  [
+   "400*1.2**5",
+   995.33
+  ],
+  [
+   "(995.33+400)/150",
+   9.3
+  ],
+  [
+   "6*150-400",
+   500
+  ],
+  [
+   "(500/400)**0.2*100-100",
+   4.56
+  ],
+  [
+   "140*9-400",
+   860
+  ],
+  [
+   "140*10-400",
+   1000
+  ],
+  [
+   "160*9-400",
+   1040
+  ],
+  [
+   "160*10-400",
+   1200
+  ],
+  [
+   "800/150",
+   5.33
+  ],
+  [
+   "(2.75**(1/7)-1)*100",
+   15.55
+  ],
+  [
+   "8*150-400",
+   800
+  ],
+  [
+   "(2**0.2-1)*100",
+   14.87
+  ]
+ ]
+}

@@ -1,0 +1,986 @@
+{
+ "id": "ib-lbo-014",
+ "title": "Debt covenants",
+ "question": "What are debt covenants? A loan requires debt to EBITDA of no more than 5 times and EBITDA to interest of at least 2 times. The company has $450 million of debt, $40 million of interest and $100 million of EBITDA. How far can EBITDA fall?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "The lender's rules",
+    "sub": "What covenants require",
+    "tags": [
+     "Max 5× debt",
+     "Min 2× cover",
+     "EBITDA $100M"
+    ],
+    "icon": "tower"
+   },
+   "steps": [
+    {
+     "say": "What are debt covenants?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "A loan allows up to 5 times debt to profit and requires 2 times interest cover.",
+     "show": [
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "How far can profit of $100 million fall?",
+     "show": [
+      "tag3"
+     ],
+     "focus": [
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What",
+   "scene": {
+    "type": "points",
+    "heading": "Two kinds of promise",
+    "items": [
+     [
+      "r1",
+      "Affirmative",
+      "Things to do, such as report."
+     ],
+     [
+      "r2",
+      "Negative",
+      "Things not to do without consent."
+     ],
+     [
+      "r3",
+      "Financial",
+      "Ratios to meet."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Covenants are promises in loan agreements."
+    },
+    {
+     "say": "Some require actions, like sending accounts.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Others forbid actions, like paying big dividends.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Financial ones require ratios.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Now",
+   "scene": {
+    "type": "table",
+    "heading": "Today",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Debt ÷ EBITDA",
+       "4.5×",
+       "max 5×"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "EBITDA ÷ interest",
+       "2.5×",
+       "min 2×"
+      ]
+     }
+    ],
+    "head": [
+     "Test",
+     "Value",
+     "Limit"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Today debt to profit is $450 over $100: 4.5 times.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Profit to interest is $100 over $40: 2.5 times.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Both pass."
+    }
+   ]
+  },
+  {
+   "chapter": "Lev",
+   "scene": {
+    "type": "formula",
+    "heading": "Leverage limit",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "$450 ÷ EBITDA ≤ 5"
+     },
+     {
+      "id": "f2",
+      "text": "EBITDA ≥ $90M"
+     },
+     {
+      "id": "f3",
+      "text": "Cushion: 10%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "For leverage, profit must be at least $450 over 5, or $90 million.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "So profit can fall only 10%.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Cov",
+   "scene": {
+    "type": "formula",
+    "heading": "Coverage limit",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "EBITDA ≥ 2 × $40 = $80M"
+     },
+     {
+      "id": "f2",
+      "text": "Cushion: 20%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "For coverage, profit must be at least $80 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "A 20% cushion.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "So leverage binds first."
+    }
+   ]
+  },
+  {
+   "chapter": "Breach",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "cross",
+      "label": "Covenant broken",
+      "sub": "Technical default"
+     },
+     {
+      "arrow": "a1",
+      "label": "lender can"
+     },
+     {
+      "node": "b",
+      "icon": "money",
+      "label": "Demand fees or repayment",
+      "sub": "Or renegotiate"
+     },
+     {
+      "arrow": "a2",
+      "label": "owners may"
+     },
+     {
+      "node": "c",
+      "icon": "check",
+      "label": "Cure or renegotiate",
+      "sub": "Add equity"
+     }
+    ],
+    "heading": "If you breach"
+   },
+   "steps": [
+    {
+     "say": "A breach is a default,",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "even if payments are on time.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "The lender may charge fees, demand repayment or renegotiate.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Owners may add equity to cure it, if the loan allows.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Cure",
+   "scene": {
+    "type": "table",
+    "heading": "An equity cure",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "EBITDA drops to",
+       "$85"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Max debt at 5×",
+       "$425"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Equity to add",
+       "$25"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "$ millions"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Suppose profit falls to $85.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At 5 times, debt may be only $425.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "So owners need $25 million to repay the excess.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Kinds",
+   "scene": {
+    "type": "compare",
+    "heading": "Maintenance or incurrence",
+    "cards": [
+     {
+      "id": "m",
+      "title": "Maintenance",
+      "big": "Tested every quarter",
+      "sub": "Bank loans"
+     },
+     {
+      "id": "i",
+      "title": "Incurrence",
+      "big": "Tested on action",
+      "sub": "Many bonds"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Loans without tests are called covenant lite"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Some tests run every quarter.",
+     "show": [
+      "m",
+      "i"
+     ],
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "Others apply only when the company acts.",
+     "show": [
+      "i"
+     ],
+     "focus": [
+      "i"
+     ]
+    },
+    {
+     "say": "Loans without regular tests are called covenant lite.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "points",
+    "heading": "Why lenders use them",
+    "items": [
+     [
+      "r1",
+      "Early warning",
+      "Act before it's too late."
+     ],
+     [
+      "r2",
+      "Control",
+      "Limit risky choices."
+     ],
+     [
+      "r3",
+      "Price",
+      "Stricter terms, lower rate."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Covenants give lenders an early warning,",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "some control over risky choices,",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "and can mean a lower rate for the borrower.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Step",
+   "scene": {
+    "type": "table",
+    "heading": "Limits that tighten",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "1",
+       "5.0×",
+       "$90M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "3",
+       "4.0×",
+       "$112.5M"
+      ]
+     }
+    ],
+    "head": [
+     "Year",
+     "Max",
+     "EBITDA needed"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Many loans tighten the limit over time."
+    },
+    {
+     "say": "In year one, profit of $90 is enough.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "By year three at 4 times, you need $112.5,",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "unless you have repaid debt."
+    }
+   ]
+  },
+  {
+   "chapter": "Pay",
+   "scene": {
+    "type": "formula",
+    "heading": "Paying down debt buys room",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Repay $50M: debt $400M"
+     },
+     {
+      "id": "f2",
+      "text": "Needed EBITDA = $80M at 5×"
+     },
+     {
+      "id": "f3",
+      "text": "Cushion doubles to 20%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Repaying debt helps."
+    },
+    {
+     "say": "Pay off $50 million and debt is $400.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "The minimum profit falls to $80,",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "so the cushion grows to 20%.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Thinking payment default only",
+      "Covenant breach too."
+     ],
+     [
+      "m2",
+      "Using reported EBITDA",
+      "Check the definition."
+     ],
+     [
+      "m3",
+      "Ignoring headroom",
+      "Know the cushion."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, a ratio breach is also a default.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, the loan's definition of profit may include adjustments.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, track the cushion, not just pass or fail.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Define",
+      "Promises in loans."
+     ],
+     [
+      "a2",
+      "Numbers",
+      "EBITDA can fall 10%."
+     ],
+     [
+      "a3",
+      "Breach",
+      "Default, then talks."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Covenants are promises the borrower makes, including ratio tests.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here leverage binds: profit can fall 10% to $90 million.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "A breach is a default and usually leads to talks or an equity cure.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Covenants** are promises in debt agreements, some financial. **Leverage** 4.5× vs 5× max; **coverage** 2.5× vs 2× min. **EBITDA can fall to $90M** (10%) before the leverage test fails; coverage only fails below $80M."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of a rental agreement that says your earnings must stay twice the rent. Miss it and the landlord can act even if you paid on time.",
+    "Interviewers want the calculation of room to spare, and what happens if you run out.",
+    "Lenders want to notice trouble early. Covenants give them a trigger before payments are missed.",
+    "For owners, they limit freedom and require a cushion.",
+    "Interviewers ask you to compute headroom."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Covenant",
+     "A promise in a loan."
+    ],
+    [
+     "Leverage test",
+     "Debt ÷ EBITDA limit."
+    ],
+    [
+     "Coverage test",
+     "EBITDA ÷ interest minimum."
+    ],
+    [
+     "Headroom",
+     "Room before breaching."
+    ],
+    [
+     "Equity cure",
+     "Owners adding money to fix a breach."
+    ],
+    [
+     "Covenant lite",
+     "Loans with few or no regular tests."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Read the definitions.**",
+    "2. **Compute ratios.**",
+    "3. **Solve for the breaking point.**",
+    "4. **Compare cushions.**",
+    "5. **Test forecasts.**",
+    "6. **Plan cures.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Stepping limits: a loan may require 5× in year one and 4× by year three.",
+    "| Year | Limit | Needed EBITDA at $450 debt |",
+    "| 1 | 5.0× | $90M |",
+    "| 3 | 4.0× | $112.5M |",
+    "If debt isn't repaid, the company must grow."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Ignoring that limits tighten over time.**",
+    "- **Using wrong EBITDA definition.**",
+    "- **Forgetting the covenant can bind before cash runs out.**",
+    "- **Assuming every loan has tests.**",
+    "- **Mixing leverage and coverage.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Define, compute, respond.",
+    "\"They're promises in the debt agreement. At 450 of debt and 100 of EBITDA, leverage is 4.5 against a 5 maximum, so EBITDA can fall to 90, a 10% cushion. Coverage has more room. A breach is a default, usually handled by negotiation or an equity cure.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is the one-line answer?",
+     "Covenants are promises that let lenders act before payments are missed."
+    ],
+    [
+     "How would you check headroom quickly?",
+     "Find the profit level at which each ratio hits its limit."
+    ],
+    [
+     "What happens to the share price of a public borrower after a breach?",
+     "It often falls because of the added risk."
+    ],
+    [
+     "Why might equity be added rather than debt refinanced?",
+     "Refinancing may be unavailable or costly when profit is falling."
+    ],
+    [
+     "Is a ratio test the only kind?",
+     "No. Some loans also limit capital spending or require minimum cash."
+    ],
+    [
+     "What is the difference between a waiver and an amendment?",
+     "A waiver forgives a specific breach; an amendment changes the terms."
+    ],
+    [
+     "How early should a company talk to lenders?",
+     "Well before a likely breach, when it has more options."
+    ],
+    [
+     "Do covenants affect the price paid by a buyer?",
+     "Indirectly, through how much can be borrowed and on what terms."
+    ],
+    [
+     "Can a company have no covenants?",
+     "Covenant lite loans have few maintenance tests but still have other restrictions."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Rules in the loan that the borrower must keep."
+    ],
+    [
+     "Who sets the limits?",
+     "Lenders, in negotiation with the borrower."
+    ],
+    [
+     "What is a waiver?",
+     "A lender's agreement to overlook a breach, usually for a fee."
+    ],
+    [
+     "Why compute headroom, not just pass or fail?",
+     "It shows how much bad news the company can take."
+    ],
+    [
+     "How would higher rates affect coverage?",
+     "Interest rises, coverage falls and breaches become likelier."
+    ],
+    [
+     "What if EBITDA includes add-backs?",
+     "The covenant may allow them, raising headroom."
+    ],
+    [
+     "Why do leverage tests often step down?",
+     "Lenders expect debt to be repaid and profits to grow."
+    ],
+    [
+     "What happens after a breach?",
+     "Usually negotiation: waiver, fee, higher rate or repayment."
+    ],
+    [
+     "Why are many loans covenant lite?",
+     "Competition among lenders, mostly for stronger borrowers."
+    ],
+    [
+     "What is an incurrence covenant?",
+     "A test only when the company takes an action, such as new debt."
+    ],
+    [
+     "How would you stress test?",
+     "Cut EBITDA and see when tests fail."
+    ],
+    [
+     "Which test binds here?",
+     "Leverage."
+    ],
+    [
+     "How can a company avoid a breach?",
+     "Repay debt, raise equity or agree an amendment early."
+    ],
+    [
+     "Do bonds have covenants?",
+     "Yes, often incurrence-based."
+    ],
+    [
+     "Why does the EBITDA definition matter?",
+     "Add-backs can raise covenant EBITDA and headroom."
+    ],
+    [
+     "Can a covenant limit capital spending?",
+     "Some do."
+    ],
+    [
+     "What is cross default?",
+     "A default on one debt triggering default on another."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Your aunt lends you money with **rules**.",
+  "\"Your stand must earn at least **twice** the interest, or I can call the money back.\"",
+  "If sales drop, you may **break the rule** even while paying.",
+  "So keep a cushion."
+ ],
+ "deeper": [
+  {
+   "title": "Headroom",
+   "body": [
+    "Leverage headroom is (5 − 4.5) ÷ 5 = 10%, or $10M of EBITDA.",
+    "Coverage headroom is $20M."
+   ]
+  },
+  {
+   "title": "Both tests",
+   "body": [
+    "If interest rose to $60M, coverage would require $120M: a breach today.",
+    "Floating rates can break covenants without any change in the business."
+   ]
+  },
+  {
+   "title": "Paydown",
+   "body": [
+    "Repaying $50M of debt lowers the leverage minimum EBITDA to $80M, giving 20% headroom."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "450/100",
+   4.5
+  ],
+  [
+   "100/40",
+   2.5
+  ],
+  [
+   "450/5",
+   90
+  ],
+  [
+   "2*40",
+   80
+  ],
+  [
+   "5*85",
+   425
+  ],
+  [
+   "450-425",
+   25
+  ],
+  [
+   "450/4",
+   112.5
+  ],
+  [
+   "(5-4.5)/5*100",
+   10
+  ],
+  [
+   "2*60",
+   120
+  ],
+  [
+   "(450-50)/5",
+   80
+  ]
+ ]
+}

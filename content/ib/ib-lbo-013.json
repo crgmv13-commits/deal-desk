@@ -1,0 +1,945 @@
+{
+ "id": "ib-lbo-013",
+ "title": "Dividend recapitalizations",
+ "question": "What is a dividend recapitalization? A fund invests $300 million. Without a recap, exit equity in year five is $740 million. With a recap, it borrows to pay a $150 million dividend in year two, and exit equity is $560 million. Compare the money multiple and IRR.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Borrow to pay yourself",
+    "sub": "The dividend recap",
+    "tags": [
+     "Invest $300M",
+     "Dividend $150M",
+     "Year 2"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "What is a dividend recapitalization?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "A fund invests $300 million, and in year two the company borrows to pay it $150 million.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    },
+    {
+     "say": "Compare the returns."
+    }
+   ]
+  },
+  {
+   "chapter": "Idea",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "building",
+      "label": "Company borrows",
+      "sub": "New debt"
+     },
+     {
+      "arrow": "a1",
+      "label": "pays"
+     },
+     {
+      "node": "b",
+      "icon": "money",
+      "label": "Dividend to owners",
+      "sub": "$150M"
+     },
+     {
+      "arrow": "a2",
+      "label": "but"
+     },
+     {
+      "node": "c",
+      "icon": "cross",
+      "label": "Company owes more",
+      "sub": "Higher risk"
+     }
+    ],
+    "heading": "Money out early"
+   },
+   "steps": [
+    {
+     "say": "The company takes on new debt",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "and pays a dividend to its owners.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "The owners get cash early, and the company owes more.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Plain",
+   "scene": {
+    "type": "formula",
+    "heading": "Without it",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Year 5: $740M"
+     },
+     {
+      "id": "f2",
+      "text": "Multiple = 2.47×"
+     },
+     {
+      "id": "f3",
+      "text": "IRR ≈ 19.8%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Without a recap, the fund gets $740 million in year five.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "That is 2.47 times, about 19.8% a year.",
+     "show": [
+      "f2",
+      "f3"
+     ],
+     "focus": [
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "With",
+   "scene": {
+    "type": "table",
+    "heading": "With the recap",
+    "rows": [
+     {
+      "id": "y2",
+      "cells": [
+       "Year 2 dividend",
+       "$150M"
+      ]
+     },
+     {
+      "id": "y5",
+      "cells": [
+       "Year 5 exit",
+       "$560M"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Total",
+       "$710M"
+      ]
+     }
+    ],
+    "head": [
+     "When",
+     "Cash to fund"
+    ]
+   },
+   "steps": [
+    {
+     "say": "With the recap, $150 million comes in year two,",
+     "show": [
+      "y2"
+     ],
+     "focus": [
+      "y2"
+     ]
+    },
+    {
+     "say": "and $560 in year five.",
+     "show": [
+      "y5"
+     ],
+     "focus": [
+      "y5"
+     ]
+    },
+    {
+     "say": "That is $710 in total.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Compare",
+   "scene": {
+    "type": "compare",
+    "heading": "Higher IRR, lower total",
+    "cards": [
+     {
+      "id": "n",
+      "title": "No recap",
+      "big": "19.8%",
+      "sub": "2.47×"
+     },
+     {
+      "id": "r",
+      "title": "Recap",
+      "big": "22.8%",
+      "sub": "2.37×"
+     }
+    ],
+    "lines": [
+     {
+      "id": "x",
+      "text": "IRR up, money multiple down"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The IRR with the recap rises to about 22.8%,",
+     "show": [
+      "n",
+      "r"
+     ],
+     "focus": [
+      "r"
+     ]
+    },
+    {
+     "say": "even though the money multiple falls to 2.37 times.",
+     "show": [
+      "r"
+     ],
+     "focus": [
+      "r"
+     ]
+    },
+    {
+     "say": "Without it, 19.8% and 2.47.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "formula",
+    "heading": "Why IRR rises",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Money back sooner"
+     },
+     {
+      "id": "f2",
+      "text": "Time value works for the fund"
+     },
+     {
+      "id": "f3",
+      "text": "But interest costs money",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The IRR rises because money comes back sooner.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "The total falls because the company pays interest on the new debt.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Uses",
+   "scene": {
+    "type": "points",
+    "heading": "Why funds do it",
+    "items": [
+     [
+      "r1",
+      "Return cash",
+      "To their investors."
+     ],
+     [
+      "r2",
+      "Lower risk",
+      "Some money is banked."
+     ],
+     [
+      "r3",
+      "Cheap debt",
+      "When lenders are generous."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Funds do it to return money to their investors,",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "to take some chips off the table,",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "and when debt is cheap and plentiful.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Risk",
+   "scene": {
+    "type": "points",
+    "heading": "The downside",
+    "items": [
+     [
+      "w1",
+      "More leverage",
+      "Less cushion."
+     ],
+     [
+      "w2",
+      "Ratings",
+      "May be downgraded."
+     ],
+     [
+      "w3",
+      "Criticism",
+      "Company weakened."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "But the company is now more fragile."
+    },
+    {
+     "say": "It has less room if things go wrong,",
+     "show": [
+      "w1"
+     ],
+     "focus": [
+      "w1"
+     ]
+    },
+    {
+     "say": "may be downgraded,",
+     "show": [
+      "w2"
+     ],
+     "focus": [
+      "w2"
+     ]
+    },
+    {
+     "say": "and critics say owners weaken the business.",
+     "show": [
+      "w3"
+     ],
+     "focus": [
+      "w3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Limits",
+   "scene": {
+    "type": "table",
+    "heading": "What limits it",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Lender covenants",
+       "Restrict dividends"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Solvency law",
+       "Cannot pay if insolvent"
+      ]
+     }
+    ],
+    "head": [
+     "Limit",
+     "Why"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Loan agreements often restrict dividends,",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "and the law bars paying one that leaves the company insolvent.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Cover",
+   "scene": {
+    "type": "formula",
+    "heading": "The strain on cash",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Extra $150M at 9% = $13.5M a year"
+     },
+     {
+      "id": "f2",
+      "text": "Coverage falls from 4.0× to 2.8×",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The new debt costs cash every year."
+    },
+    {
+     "say": "$150 million at 9% is $13.5 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "With $120 of profit and $30 of old interest, cover falls from 4 to 2.8 times.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Break",
+   "scene": {
+    "type": "formula",
+    "heading": "When is it worth it?",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Needed exit equity ≈ $482M"
+     },
+     {
+      "id": "f2",
+      "text": "Above that, IRR beats no recap",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Where does it stop paying off?"
+    },
+    {
+     "say": "If exit equity stays above about $482 million,",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "the recap still raises the IRR.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying it creates value",
+      "Moves cash."
+     ],
+     [
+      "m2",
+      "Looking only at IRR",
+      "Multiple falls."
+     ],
+     [
+      "m3",
+      "Ignoring solvency",
+      "Legal limits."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, a recap does not make the business better.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, check the money multiple too.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, a company must stay solvent.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Define",
+      "Borrow to pay a dividend."
+     ],
+     [
+      "a2",
+      "Numbers",
+      "IRR 19.8 → 22.8%."
+     ],
+     [
+      "a3",
+      "Caveat",
+      "More risk."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "The company borrows and pays a dividend to its owners.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "IRR rises to 22.8% while the multiple falls to 2.37.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "The company carries more debt and risk.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**A dividend recap** is new borrowing to pay owners a dividend. **Without:** $740M, **2.47×**, **19.8%**. **With:** $150M in year 2 plus $560M in year 5 = $710M, **2.37×**, **22.8%**. IRR rises, the multiple falls and risk increases."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine borrowing against your shop to take money home today. You have the cash, but the shop now owes more and earns less for you later.",
+    "Interviewers want you to say both what it does for the fund and what it costs the company.",
+    "A recap lets a fund take money out before selling. That helps its IRR and its investors' cash.",
+    "The company pays for it through interest and a thinner cushion.",
+    "Interviewers test whether you see the difference between IRR and multiple."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Recapitalization",
+     "Changing the mix of debt and equity."
+    ],
+    [
+     "Dividend",
+     "Cash paid to owners."
+    ],
+    [
+     "IRR",
+     "Yearly compound return."
+    ],
+    [
+     "MOIC",
+     "Money multiple."
+    ],
+    [
+     "Covenant",
+     "Loan restriction."
+    ],
+    [
+     "Solvency",
+     "Ability to pay debts."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Check debt capacity.**",
+    "2. **Borrow.**",
+    "3. **Pay the dividend.**",
+    "4. **Forecast extra interest.**",
+    "5. **Compute exit equity.**",
+    "6. **Recompute IRR with the earlier cash flow.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Cash flows: −$300 at year 0.",
+    "| Year | No recap | Recap |",
+    "| 2 | $0 | $150 |",
+    "| 5 | $740 | $560 |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Forgetting the dividend's timing in IRR.**",
+    "- **Ignoring extra interest.**",
+    "- **Claiming the multiple rises.**",
+    "- **Assuming lenders always allow it.**",
+    "- **Forgetting the company's risk.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Define, compare, caution.",
+    "\"The company borrows to pay its owners. Here it lifts IRR from about 20 to 23 percent because cash comes back early, but lowers the multiple and leaves the business more leveraged.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is the one-line answer?",
+     "A recap trades a lower total for cash sooner and a riskier company."
+    ],
+    [
+     "How would you test whether it is safe?",
+     "Check leverage and coverage after the new debt, and a downturn case."
+    ],
+    [
+     "Who benefits most?",
+     "The owners who receive the dividend."
+    ],
+    [
+     "Can it be done more than once?",
+     "Yes, if the business grows and lenders agree, though each round adds risk."
+    ],
+    [
+     "How would it change the sources of the deal?",
+     "It happens after the deal, so it appears in later cash flows rather than the original sources."
+    ],
+    [
+     "Does it affect taxes?",
+     "Extra interest lowers taxable profit, within limits."
+    ],
+    [
+     "What is the alternative?",
+     "Waiting for a sale, or selling part of the stake."
+    ],
+    [
+     "How is the dividend taxed?",
+     "It depends on the owners and structure; advice is needed."
+    ],
+    [
+     "What would a rating agency look at?",
+     "Higher debt relative to profit and thinner coverage."
+    ],
+    [
+     "Why might the fund prefer a recap over a sale?",
+     "It keeps the upside while returning some cash."
+    ],
+    [
+     "What if credit markets close?",
+     "The recap isn't possible, or costs much more."
+    ],
+    [
+     "How would you explain it in one line?",
+     "The company borrows to pay the owners early."
+    ],
+    [
+     "What is a sign that it is risky?",
+     "Thin coverage after the new debt."
+    ],
+    [
+     "Why is the multiple lower?",
+     "Interest paid on the extra debt reduces the total."
+    ],
+    [
+     "What could a lender do to stop it?",
+     "Covenants restricting dividends and new debt."
+    ],
+    [
+     "How do you show it in a model?",
+     "A new debt line, a dividend outflow and higher interest."
+    ],
+    [
+     "Does it change enterprise value?",
+     "Not in the basic view; it shifts value from future to present for owners."
+    ],
+    [
+     "Why does IRR rise but the multiple fall?",
+     "Earlier cash raises the rate, while interest reduces the total."
+    ],
+    [
+     "Who bears the risk?",
+     "The company and its lenders, and remaining equity."
+    ],
+    [
+     "How can lenders protect themselves?",
+     "Through covenants that limit dividends and new debt."
+    ],
+    [
+     "When is a recap attractive?",
+     "When the business is strong and credit is easy."
+    ],
+    [
+     "What if the company later struggles?",
+     "The extra debt can lead to distress; the dividend may even be challenged in court."
+    ],
+    [
+     "How does it affect the exit?",
+     "Higher debt lowers exit equity."
+    ],
+    [
+     "Is it the same as selling?",
+     "No, the fund keeps ownership."
+    ],
+    [
+     "What would you compute to justify it?",
+     "IRR, multiple, leverage and coverage after the recap."
+    ],
+    [
+     "Why might investors like it?",
+     "They receive cash earlier."
+    ],
+    [
+     "What is the breakeven exit equity?",
+     "Exit equity where IRR equals the no-recap case, about $482M here."
+    ],
+    [
+     "Can a public company do a recap?",
+     "Yes, often to return cash or deter takeovers."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Your stand **borrows** money and **gives it to you** today.",
+  "You get cash **sooner**, but the stand now **owes more**.",
+  "Later, you get **less** when you sell.",
+  "You're faster, but the stand is shakier."
+ ],
+ "deeper": [
+  {
+   "title": "Breakeven",
+   "body": [
+    "For IRR of 19.8% with $150 in year two: $300 = 150 ÷ 1.198² + X ÷ 1.198⁵, giving X ≈ **$482M**.",
+    "Exit equity above $482M makes the recap raise IRR."
+   ]
+  },
+  {
+   "title": "Coverage",
+   "body": [
+    "New $150M at 9% adds $13.5M of interest a year.",
+    "On $120M of EBITDA with old interest of $30M, coverage falls from 4.0× to 2.8×."
+   ]
+  },
+  {
+   "title": "Timing",
+   "body": [
+    "If the dividend were paid in year 4, IRR would gain less, since cash returns later."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "740/300",
+   2.47
+  ],
+  [
+   "((740/300)**0.2-1)*100",
+   19.8
+  ],
+  [
+   "150+560",
+   710
+  ],
+  [
+   "710/300",
+   2.37
+  ],
+  [
+   "150/1.228**2+560/1.228**5",
+   300
+  ],
+  [
+   "150*0.09",
+   13.5
+  ],
+  [
+   "120/30",
+   4
+  ],
+  [
+   "120/43.5",
+   2.759
+  ],
+  [
+   "(300-150/1.198**2)*1.198**5",
+   482.39
+  ]
+ ]
+}
