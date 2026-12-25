@@ -1,0 +1,800 @@
+{
+ "id": "ib-val-006",
+ "title": "Trailing versus forward multiples",
+ "question": "What is the difference between trailing and forward multiples? A company has an enterprise value of $1,000 million, last year's EBITDA of $100 million and next year's forecast of $125 million. Which multiple would you use?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Back or ahead?",
+    "sub": "Trailing versus forward",
+    "tags": [
+     "EV $1,000M",
+     "Past $100M",
+     "Next $125M"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "What is the difference between trailing and forward multiples?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Enterprise value is $1,000 million. Last year's EBITDA was $100 million, and next year's is forecast at $125 million.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Define",
+   "scene": {
+    "type": "compare",
+    "heading": "Which year's profit?",
+    "cards": [
+     {
+      "id": "t",
+      "title": "Trailing",
+      "big": "10×",
+      "sub": "Past results, real"
+     },
+     {
+      "id": "f",
+      "title": "Forward",
+      "big": "8×",
+      "sub": "Forecast, uncertain"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Same price, different profit"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A trailing multiple uses results already earned.",
+     "show": [
+      "t",
+      "f"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "A forward multiple uses a forecast.",
+     "show": [
+      "f"
+     ],
+     "focus": [
+      "f"
+     ]
+    },
+    {
+     "say": "$1,000 over $100 is 10 times. $1,000 over $125 is 8 times.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "formula",
+    "heading": "Growth explains the gap",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Forecast growth = 25%"
+     },
+     {
+      "id": "f2",
+      "text": "Forward = trailing ÷ (1 + growth)"
+     },
+     {
+      "id": "f3",
+      "text": "10× ÷ 1.25 = 8×",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The difference is growth. Profit is expected to rise 25%.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Forward multiple is roughly the trailing multiple divided by one plus growth.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "10 divided by 1.25 is 8.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Compare",
+   "scene": {
+    "type": "table",
+    "heading": "Two companies, same trailing multiple",
+    "rows": [
+     {
+      "id": "t",
+      "cells": [
+       "Trailing",
+       "10×",
+       "10×"
+      ]
+     },
+     {
+      "id": "g",
+      "cells": [
+       "Growth",
+       "25%",
+       "0%"
+      ]
+     },
+     {
+      "id": "f",
+      "cells": [
+       "Forward",
+       "8×",
+       "10×"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "A",
+     "B"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here are two companies on the same trailing multiple.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "One grows 25%, the other not at all.",
+     "show": [
+      "g"
+     ],
+     "focus": [
+      "g"
+     ]
+    },
+    {
+     "say": "On forward profit, the growing one is cheaper.",
+     "show": [
+      "f"
+     ],
+     "focus": [
+      "f"
+     ]
+    },
+    {
+     "say": "Trailing multiples would have hidden that."
+    }
+   ]
+  },
+  {
+   "chapter": "Choose",
+   "scene": {
+    "type": "points",
+    "heading": "Which to use",
+    "items": [
+     [
+      "r1",
+      "Forward",
+      "When growth or change is expected."
+     ],
+     [
+      "r2",
+      "Trailing",
+      "When forecasts are weak or unreliable."
+     ],
+     [
+      "r3",
+      "Show both",
+      "Explain the difference."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Which should you use?"
+    },
+    {
+     "say": "Forward multiples suit fast-changing companies.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Trailing multiples are safer when forecasts are doubtful.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Good practice is to show both.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Risks",
+   "scene": {
+    "type": "points",
+    "heading": "Watch the forecast",
+    "items": [
+     [
+      "r1",
+      "Optimism",
+      "Forecasts often run high."
+     ],
+     [
+      "r2",
+      "Different sources",
+      "Use the same provider for all peers."
+     ],
+     [
+      "r3",
+      "Timing",
+      "Fiscal years may not line up."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Forecasts have their own traps."
+    },
+    {
+     "say": "They can be too hopeful.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Use the same source for every company.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And line up fiscal years, since companies end them at different times.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Three",
+   "scene": {
+    "type": "table",
+    "heading": "Three years of profit",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Last year",
+       "$100M",
+       "10.0×"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Next year",
+       "$125M",
+       "8.0×"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Year after",
+       "$150M",
+       "6.7×"
+      ]
+     }
+    ],
+    "head": [
+     "Year",
+     "EBITDA",
+     "EV ÷ EBITDA"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Look at the multiple over time."
+    },
+    {
+     "say": "On last year, 10 times.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "On next year, 8 times.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "On the year after, about 6.7 times.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "It falls only because the profit is expected to rise. The price has not moved."
+    }
+   ]
+  },
+  {
+   "chapter": "Miss",
+   "scene": {
+    "type": "compare",
+    "heading": "If the forecast misses",
+    "cards": [
+     {
+      "id": "p",
+      "title": "Forecast $125M",
+      "big": "8×",
+      "sub": "Looks reasonable"
+     },
+     {
+      "id": "a",
+      "title": "Actual $105M",
+      "big": "9.5×",
+      "sub": "Really paid more"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Test the forecast"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The danger is a forecast that does not happen.",
+     "show": [
+      "p",
+      "a"
+     ]
+    },
+    {
+     "say": "At $125 million, you think you paid 8 times.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "If only $105 million arrives, you really paid 9.5 times.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "So always ask what must go right.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Mixing periods",
+      "Match peers."
+     ],
+     [
+      "m2",
+      "Trusting a forecast blindly",
+      "Test it."
+     ],
+     [
+      "m3",
+      "Calling forward always better",
+      "Depends."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, never compare one company's trailing with another's forward multiple.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not accept a forecast without questioning it.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, forward is not automatically better.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Define",
+      "Past versus forecast."
+     ],
+     [
+      "a2",
+      "Example",
+      "10× and 8×."
+     ],
+     [
+      "a3",
+      "Choose",
+      "Show both, lean forward for growth."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Trailing uses actual results; forward uses forecasts.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here they are 10 times and 8 times.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "I show both, and lean on forward when the business is changing.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Trailing multiples** divide value by actual past results (often the last twelve months). **Forward multiples** divide by forecasts for the next year or so.",
+    "**Here:** trailing EV/EBITDA = $1,000 ÷ $100 = **10×**; forward = $1,000 ÷ $125 = **8×**, reflecting 25% expected growth."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of buying a young fruit tree and an old one for the same price. Measured on last year's fruit they look equally expensive. Measured on next year's, the young tree is the better buy, if it really grows.",
+    "This is why bankers usually present both and let the client see the assumption.",
+    "A price looks to the future, so a forward multiple matches the price's viewpoint. But forecasts are opinions, while past results happened.",
+    "The choice is a trade-off between relevance and reliability. Showing both lets the reader see the growth being assumed and judge it.",
+    "Interviewers want to hear the relationship with growth, and the warning about matching periods."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "LTM",
+     "Last twelve months of actual results."
+    ],
+    [
+     "NTM",
+     "Next twelve months of forecasts."
+    ],
+    [
+     "Consensus",
+     "The average of analysts' forecasts."
+    ],
+    [
+     "Forward multiple",
+     "Value ÷ forecast measure."
+    ],
+    [
+     "Trailing multiple",
+     "Value ÷ actual measure."
+    ],
+    [
+     "Fiscal year",
+     "A company's twelve month reporting year."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Fix the value** at today's prices.",
+    "2. **Gather actual results** and clean one-offs.",
+    "3. **Gather forecasts** from a consistent source.",
+    "4. **Compute both** for every peer.",
+    "5. **Line up periods.**",
+    "6. **Interpret** differences through growth."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "| Year | EBITDA | EV/EBITDA |",
+    "| Last year | $100M | 10.0× |",
+    "| Next year | $125M | 8.0× |",
+    "| Year after | $150M | 6.7× |",
+    "The multiple falls as profit is expected to rise."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Comparing mismatched periods.**",
+    "- **Forgetting one-offs** in past results.",
+    "- **Taking forecasts from company guidance for one peer and analysts for another** without noting it.",
+    "- **Ignoring that a low forward multiple can mean the market doubts the forecast.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Define, compare, choose.",
+    "\"Trailing multiples use results already reported; forward ones use forecasts. Here 10 times trailing is 8 times forward, implying 25% growth. I'd show both and rely more on forward figures for fast-changing businesses, while checking whether the forecast is realistic.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is the one mistake that matters most?",
+     "Comparing a forward multiple for one company with a trailing multiple for another."
+    ],
+    [
+     "How does this apply to price to earnings?",
+     "The same way: price divided by last year's or next year's earnings per share."
+    ],
+    [
+     "How would you present both in a table?",
+     "Columns for last year, next year and the year after, with the median for the peer group under each, so the reader can see the trend."
+    ],
+    [
+     "What happens to the multiple if the forecast is raised?",
+     "It falls, with the price unchanged, although in practice the price usually rises on good news."
+    ],
+    [
+     "How would you pick between peers that report different forecasts?",
+     "Use one consensus source for all, and note any company with very few analysts covering it."
+    ],
+    [
+     "Which multiple would you use for a company about to lose a big contract?",
+     "A forward multiple that reflects the loss, since the past overstates what a buyer will get."
+    ],
+    [
+     "What if the forecast is for a loss?",
+     "The forward multiple is meaningless; use revenue or a later year and explain."
+    ],
+    [
+     "Why might trailing multiples be preferred in a legal dispute?",
+     "Actual results are facts, while forecasts are opinions that can be argued over."
+    ],
+    [
+     "What does it mean if forward is higher than trailing?",
+     "Profit is expected to fall."
+    ],
+    [
+     "Which do precedent transactions usually use?",
+     "Trailing figures at the time of announcement, sometimes with forward ones too."
+    ],
+    [
+     "Why is a very low forward P/E not always a bargain?",
+     "The market may believe the earnings forecast is too high."
+    ],
+    [
+     "How is LTM computed?",
+     "Last full year plus the latest year-to-date period, minus the same period a year earlier."
+    ],
+    [
+     "Who provides forecasts?",
+     "Analysts and the company's own guidance; a consensus averages many analysts."
+    ],
+    [
+     "What if growth is uneven?",
+     "Show more than one forward year."
+    ],
+    [
+     "A peer at 12× trailing and 9× forward: what growth?",
+     "About 33%, since 12 ÷ 9 = 1.33."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A lemonade stand costs **$100**.",
+  "**Last summer** it made $10: that's **10** summers to pay back.",
+  "**Next summer** you expect $12.50: that's **8** summers.",
+  "The second number depends on your guess being right."
+ ],
+ "deeper": [
+  {
+   "title": "When a forecast is bold",
+   "body": [
+    "Forward multiple 8× needs $125M. If the real result is $105M, the multiple was really **9.5×**.",
+    "Always ask what has to go right for the forecast."
+   ]
+  },
+  {
+   "title": "Growth adjusted thinking",
+   "body": [
+    "Company A: 8× forward with 25% growth. Company C: 7× with 2% growth.",
+    "Per point of growth, A is cheaper, but growth quality and risk matter, so this is only a starting point."
+   ]
+  },
+  {
+   "title": "Cycles",
+   "body": [
+    "A steelmaker's trailing multiple at the top of a cycle looks low because profit is high.",
+    "Using an average over a full cycle avoids calling it cheap just before profit falls. Average $80M gives **12.5×**, not 8×."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "1000/100",
+   10
+  ],
+  [
+   "1000/125",
+   8
+  ],
+  [
+   "125/100*100-100",
+   25
+  ],
+  [
+   "10/1.25",
+   8
+  ],
+  [
+   "1000/150",
+   6.67
+  ],
+  [
+   "1000/105",
+   9.52
+  ],
+  [
+   "12/9",
+   1.333
+  ],
+  [
+   "1000/80",
+   12.5
+  ]
+ ]
+}

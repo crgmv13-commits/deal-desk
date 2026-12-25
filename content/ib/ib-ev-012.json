@@ -1,0 +1,864 @@
+{
+ "id": "ib-ev-012",
+ "title": "What a dividend does to both values",
+ "question": "A company with a $1,000 equity value, $200 of debt and $150 of cash pays a $50 dividend. What happens to equity value, enterprise value and the share price if there are 100 shares? What if it borrows the $50 instead of using cash?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Cash to the owners",
+    "sub": "What does a dividend change?",
+    "tags": [
+     "Equity $1,000",
+     "Debt $200",
+     "Cash $150"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "A company pays a $50 dividend. It has 100 shares.",
+     "show": [
+      "kicker",
+      "heading",
+      "sub",
+      "tag1"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub",
+      "tag1"
+     ]
+    },
+    {
+     "say": "What happens to equity value, enterprise value and the share price?",
+     "show": [
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "building",
+      "label": "Company holds cash",
+      "sub": "Part of equity's worth"
+     },
+     {
+      "arrow": "a1",
+      "label": "pays it out"
+     },
+     {
+      "node": "b",
+      "icon": "person",
+      "label": "Shareholders receive it",
+      "sub": "In their own pockets"
+     },
+     {
+      "arrow": "a2",
+      "label": "so"
+     },
+     {
+      "node": "c",
+      "icon": "check",
+      "label": "Company is worth less",
+      "sub": "By about the same amount"
+     }
+    ],
+    "heading": "Money changes pockets"
+   },
+   "steps": [
+    {
+     "say": "A dividend moves cash from the company to its owners.",
+     "show": [
+      "a",
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "The company has less, and the owners have more.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    },
+    {
+     "say": "The business itself does not change at all."
+    }
+   ]
+  },
+  {
+   "chapter": "Before",
+   "scene": {
+    "type": "formula",
+    "heading": "Before the dividend",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "EV = $1,000 + $200 − $150"
+     },
+     {
+      "id": "f2",
+      "text": "EV = $1,050",
+      "big": true
+     },
+     {
+      "id": "f3",
+      "text": "Share price = $1,000 ÷ 100 = $10",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Start by computing enterprise value."
+    },
+    {
+     "say": "Equity of $1,000, plus debt of $200, less cash of $150.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "That gives $1,050. The share price is $10.",
+     "show": [
+      "f2",
+      "f3"
+     ],
+     "focus": [
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "After",
+   "scene": {
+    "type": "table",
+    "heading": "Paid from cash",
+    "rows": [
+     {
+      "id": "c",
+      "cells": [
+       "Cash",
+       "$150",
+       "$100"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Equity value",
+       "$1,000",
+       "$950"
+      ]
+     },
+     {
+      "id": "ev",
+      "cells": [
+       "Enterprise value",
+       "$1,050",
+       "$1,050"
+      ]
+     },
+     {
+      "id": "p",
+      "cells": [
+       "Share price",
+       "$10.00",
+       "$9.50"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Before",
+     "After"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Cash falls to $100.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Equity value should fall by the $50 paid, to $950.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "Enterprise value stays at $1,050, since $950 plus $200 minus $100 is still $1,050.",
+     "show": [
+      "ev"
+     ],
+     "focus": [
+      "ev"
+     ]
+    },
+    {
+     "say": "The share price falls by about 50 cents, to $9.50.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Borrow",
+   "scene": {
+    "type": "table",
+    "heading": "Paid with new debt",
+    "rows": [
+     {
+      "id": "d",
+      "cells": [
+       "Debt",
+       "$200",
+       "$250"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Cash",
+       "$150",
+       "$150"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Equity value",
+       "$1,000",
+       "$950"
+      ]
+     },
+     {
+      "id": "ev",
+      "cells": [
+       "Enterprise value",
+       "$1,050",
+       "$1,050"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Before",
+     "After"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now suppose the company borrows the $50 instead."
+    },
+    {
+     "say": "Debt rises to $250, and cash is unchanged.",
+     "show": [
+      "d",
+      "c"
+     ],
+     "focus": [
+      "d",
+      "c"
+     ]
+    },
+    {
+     "say": "Equity still falls to $950.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "Enterprise value is $950 plus $250 minus $150, still $1,050.",
+     "show": [
+      "ev"
+     ],
+     "focus": [
+      "ev"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Holder",
+   "scene": {
+    "type": "table",
+    "heading": "One share owner",
+    "rows": [
+     {
+      "id": "s",
+      "cells": [
+       "Share",
+       "$10.00",
+       "$9.50"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Cash in pocket",
+       "$0",
+       "$0.50"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Total",
+       "$10.00",
+       "$10.00"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Before",
+     "After"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Did the owner gain? Look at one share."
+    },
+    {
+     "say": "It is now worth $9.50, plus 50 cents of cash.",
+     "show": [
+      "s",
+      "c"
+     ],
+     "focus": [
+      "s",
+      "c"
+     ]
+    },
+    {
+     "say": "The total is still $10.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "In the simple case, a dividend creates no value by itself."
+    }
+   ]
+  },
+  {
+   "chapter": "Reality",
+   "scene": {
+    "type": "points",
+    "heading": "Why real prices can differ",
+    "items": [
+     [
+      "r1",
+      "Signals",
+      "A raise may suggest confidence."
+     ],
+     [
+      "r2",
+      "Taxes",
+      "Investors may be taxed on it."
+     ],
+     [
+      "r3",
+      "Discipline",
+      "Less spare cash to waste."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "In the real market, three things can move the price differently."
+    },
+    {
+     "say": "A new or bigger dividend can signal confidence.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Taxes on dividends may matter to some investors.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And paying out cash can stop it being spent poorly.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Return",
+   "scene": {
+    "type": "compare",
+    "heading": "Dividend or buyback?",
+    "cards": [
+     {
+      "id": "d",
+      "title": "Dividend",
+      "big": "Price falls",
+      "sub": "Same number of shares"
+     },
+     {
+      "id": "b",
+      "title": "Buyback",
+      "big": "Price steady",
+      "sub": "Fewer shares"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Both cut equity value by $50"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Interviewers often follow with a buyback.",
+     "show": [
+      "d",
+      "b"
+     ]
+    },
+    {
+     "say": "A dividend keeps the share count the same, so the price per share falls.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "A buyback removes shares, so in theory the price per share holds.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Either way, equity value falls by $50 and enterprise value is unchanged.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying enterprise value falls",
+      "Operations unchanged."
+     ],
+     [
+      "m2",
+      "Saying holders gain $50",
+      "Price drops."
+     ],
+     [
+      "m3",
+      "Ignoring how it is funded",
+      "Cash or debt."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, enterprise value does not fall.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not say owners are $50 richer.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, say whether it was funded with cash or debt.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Equity",
+      "Down $50."
+     ],
+     [
+      "a2",
+      "EV",
+      "Unchanged."
+     ],
+     [
+      "a3",
+      "Price",
+      "$10 to about $9.50."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Equity value falls by about $50.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Enterprise value is unchanged, because operations are the same.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "The share price drops by about 50 cents a share.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Equity value** falls by $50 to $950 and the **share price** by about $0.50 to $9.50. **Enterprise value** stays at $1,050, whether the dividend is paid from cash (cash −$50) or with new debt (debt +$50)."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "A dividend is a transfer, not an earning. It reshuffles who holds the money. The operating business, which enterprise value measures, is untouched.",
+    "The clean result assumes no taxes, no costs and no new information. Real prices move for those reasons too, so interviewers may push you on what could differ.",
+    "The exercise is also a test of the bridge: if you can show equity, debt and cash moving while enterprise value holds still, you understand how they relate."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Dividend",
+     "Cash paid to shareholders."
+    ],
+    [
+     "Equity value",
+     "Market value of the shareholders' stake."
+    ],
+    [
+     "Enterprise value",
+     "Value of the operations to all capital providers."
+    ],
+    [
+     "Ex-dividend date",
+     "From this day, a new buyer does not receive the dividend."
+    ],
+    [
+     "Dividend recapitalization",
+     "Borrowing to pay a dividend."
+    ],
+    [
+     "Signaling",
+     "Information an action conveys about managers' views."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Compute starting enterprise value.**",
+    "2. **Adjust cash or debt** for the payment.",
+    "3. **Hold enterprise value constant,** since operations are unchanged.",
+    "4. **Solve for equity:** EV − debt + cash.",
+    "5. **Divide by the share count** for the price.",
+    "6. **Check the owner's total:** share plus cash.",
+    "7. **Mention frictions** separately."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "A much larger dividend: $150 from cash, so cash goes to zero.",
+    "| | Value |",
+    "| Equity | $850 |",
+    "| Debt | $200 |",
+    "| Cash | $0 |",
+    "| EV | $1,050 |",
+    "| Price | $8.50 |",
+    "The owner holds an $8.50 share and $1.50 of cash, still $10."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Treating the dividend as an expense** of the business.",
+    "- **Changing enterprise value.**",
+    "- **Forgetting the share count** is unchanged by a dividend.",
+    "- **Claiming the price must fall by exactly the dividend** on the day. Other news moves prices too."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "State each value and why.",
+    "\"Equity value drops by the $50, about 50 cents a share, because the company has less value left for shareholders. Enterprise value is unchanged since the operations haven't changed. If it borrows to pay, debt goes up instead of cash going down, with the same result. In reality, taxes and signaling can move things.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "When would a company cut its dividend?",
+     "When cash is tight or a better use for the money appears. Markets often react badly, so boards are cautious."
+    ],
+    [
+     "What is the dividend yield in this example?",
+     "$0.50 on a $10 share is 5%, if it is the whole year's payment."
+    ],
+    [
+     "How would you explain the result to a client?",
+     "You have not gained or lost by the payment itself; some of your investment has simply turned into cash."
+    ],
+    [
+     "What would you say if asked about enterprise value in one line?",
+     "It doesn't change, because the business produces the same cash before and after the payment."
+    ],
+    [
+     "How might lenders react to a debt-funded dividend?",
+     "Poorly: debt rises without any new assets or earnings, so they may demand a higher rate or block it through loan terms."
+    ],
+    [
+     "Does a dividend change the diluted share count?",
+     "No, although some option plans adjust exercise prices for large special dividends."
+    ],
+    [
+     "How is a buyback different?",
+     "It also cuts equity by the amount paid, but reduces shares, so price per share is roughly unchanged."
+    ],
+    [
+     "What happens to the P/E ratio?",
+     "Price falls and, if the cash was earning little, earnings barely change, so P/E falls slightly."
+    ],
+    [
+     "Why might a share not fall by the full amount?",
+     "Market moves the same day, taxes and new information all matter."
+    ],
+    [
+     "Does a dividend change the income statement?",
+     "No. It reduces retained earnings directly."
+    ],
+    [
+     "What does a dividend recap do to credit quality?",
+     "More debt and less equity raise risk, which can lower the credit rating."
+    ],
+    [
+     "Would you rather receive a dividend or have the company reinvest?",
+     "Reinvest if it can earn more than shareholders could elsewhere at the same risk; otherwise pay it out."
+    ],
+    [
+     "If the dividend is $2 on a $10 share, what happens in theory?",
+     "The price should drop to about $8, and you hold $2 in cash."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Your piggy bank holds **$15**, inside a lemonade stand worth $100 overall.",
+  "You take **$5** out to keep.",
+  "The stand is now worth **$5 less**, and your pocket has **$5 more**.",
+  "The lemonade business is just as good as before."
+ ],
+ "deeper": [
+  {
+   "title": "Special dividends",
+   "body": [
+    "A one-off $300 payment on $1,000 of equity borrowed entirely raises debt from $200 to $500.",
+    "Equity is $700. A 10% fall in enterprise value from $1,050 to $945 would then cut equity by $105, **15%**, against 10.5% before."
+   ]
+  },
+  {
+   "title": "Tax angle",
+   "body": [
+    "Suppose an investor pays 20% tax on dividends. A $0.50 dividend gives $0.40 after tax.",
+    "If the price still drops $0.50, the investor is $0.10 worse off, one reason some investors prefer buybacks."
+   ]
+  },
+  {
+   "title": "Signals",
+   "body": [
+    "A company lifting its yearly payment from $2 to $2.40 is committing to more cash each year.",
+    "A yield on a $40 price rises from 5% to 6%. Markets often read it as confidence, but it isn't proof."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "1000+200-150",
+   1050
+  ],
+  [
+   "150-50",
+   100
+  ],
+  [
+   "1000-50",
+   950
+  ],
+  [
+   "950+200-100",
+   1050
+  ],
+  [
+   "950/100",
+   9.5
+  ],
+  [
+   "950+250-150",
+   1050
+  ],
+  [
+   "9.5+0.5",
+   10
+  ],
+  [
+   "1000-150",
+   850
+  ],
+  [
+   "850+200",
+   1050
+  ],
+  [
+   "850/100",
+   8.5
+  ],
+  [
+   "700+500-150",
+   1050
+  ],
+  [
+   "945-500+150",
+   595
+  ],
+  [
+   "(700-595)/700*100",
+   15
+  ],
+  [
+   "(1000-895)/1000*100",
+   10.5
+  ],
+  [
+   "0.5*0.8",
+   0.4
+  ],
+  [
+   "2/40*100",
+   5
+  ],
+  [
+   "2.4/40*100",
+   6
+  ]
+ ]
+}

@@ -1,0 +1,772 @@
+{
+ "id": "ib-val-007",
+ "title": "Calendarizing different fiscal years",
+ "question": "Your company's year ends in December, but a peer's ends in June. The peer earned $120 million in the year to June 2025 and $160 million in the year to June 2026. How do you put it on a calendar 2025 basis, and why does it matter?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Different year ends",
+    "sub": "Put peers on the same calendar",
+    "tags": [
+     "June year end",
+     "$120M then $160M",
+     "Want: calendar 2025"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "A peer's year ends in June, but yours ends in December.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1"
+     ]
+    },
+    {
+     "say": "How do you put the peer on a calendar 2025 basis?",
+     "show": [
+      "sub",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "sub",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Problem",
+   "scene": {
+    "type": "table",
+    "heading": "The time windows don't match",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Your 2025",
+       "Jan to Dec 2025"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Peer year to June 2025",
+       "Jul 2024 to Jun 2025"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Peer year to June 2026",
+       "Jul 2025 to Jun 2026"
+      ]
+     }
+    ],
+    "head": [
+     "Period",
+     "Covers"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Your 2025 runs from January to December.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "The peer's year to June 2025 starts in mid 2024.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Its next year runs into mid 2026.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Comparing them directly mixes different economic conditions."
+    }
+   ]
+  },
+  {
+   "chapter": "Method",
+   "scene": {
+    "type": "cells",
+    "heading": "Calendar 2025 is half of each year",
+    "cells": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "counters": [
+     {
+      "id": "a",
+      "label": "From year to June 2025",
+      "value": "6 months"
+     },
+     {
+      "id": "b",
+      "label": "From year to June 2026",
+      "value": "6 months"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Calendar 2025 takes six months from each of the peer's years."
+    },
+    {
+     "say": "January to June come from the year ending June 2025.",
+     "focus": [
+      "a"
+     ],
+     "fill": 6
+    },
+    {
+     "say": "July to December come from the year ending June 2026.",
+     "focus": [
+      "b"
+     ],
+     "fill": 12
+    }
+   ]
+  },
+  {
+   "chapter": "Math",
+   "scene": {
+    "type": "formula",
+    "heading": "Blend the two years",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "50% × $120M + 50% × $160M"
+     },
+     {
+      "id": "f2",
+      "text": "$60M + $80M"
+     },
+     {
+      "id": "f3",
+      "text": "Calendar 2025 = $140M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "So take half of each year.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "$60 million plus $80 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Calendar 2025 is $140 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Impact",
+   "scene": {
+    "type": "table",
+    "heading": "Effect on the multiple, EV $1,400M",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Year to Jun 2025: $120M",
+       "11.7×"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Year to Jun 2026: $160M",
+       "8.8×"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Calendar 2025: $140M",
+       "10.0×"
+      ]
+     }
+    ],
+    "head": [
+     "Basis",
+     "Multiple"
+    ]
+   },
+   "steps": [
+    {
+     "say": "It matters. With enterprise value of $1,400 million:"
+    },
+    {
+     "say": "Using the older year gives 11.7 times.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Using the newer year gives 8.8 times.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "On a matching calendar basis, it is 10 times.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Other ends",
+   "scene": {
+    "type": "formula",
+    "heading": "A March year end",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Calendar 2025 = 3 months + 9 months"
+     },
+     {
+      "id": "f2",
+      "text": "25% of year to Mar 2025 + 75% of year to Mar 2026"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The same idea works for any year end."
+    },
+    {
+     "say": "For a March year end, calendar 2025 is three months of one year and nine of the next.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "So the weights are 25% and 75%.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Quarters",
+   "scene": {
+    "type": "table",
+    "heading": "With quarterly data",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Jan to Mar",
+       "$30M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Apr to Jun",
+       "$34M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Jul to Sep",
+       "$36M"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Oct to Dec",
+       "$40M"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Calendar 2025",
+       "$140M"
+      ]
+     }
+    ],
+    "head": [
+     "Quarter of 2025",
+     "Profit"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Better still, use quarterly reports if you have them."
+    },
+    {
+     "say": "Add the four quarters that fall in 2025.",
+     "show": [
+      "a",
+      "b",
+      "c",
+      "d"
+     ],
+     "focus": [
+      "a",
+      "b",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "say": "Here they total $140 million, with no assumption about an even spread.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "This matters for seasonal businesses, such as toys or holiday retail."
+    }
+   ]
+  },
+  {
+   "chapter": "Balance",
+   "scene": {
+    "type": "points",
+    "heading": "What does not change",
+    "items": [
+     [
+      "r1",
+      "Enterprise value",
+      "Measured today."
+     ],
+     [
+      "r2",
+      "Debt and cash",
+      "Latest balance sheet."
+     ],
+     [
+      "r3",
+      "Only flows",
+      "Profit and revenue are restated."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Only measures over a period are restated."
+    },
+    {
+     "say": "Enterprise value is measured at today's date.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Debt and cash come from the latest balance sheet.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Revenue and profit are the figures you calendarize.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Mixing fiscal years",
+      "Always align."
+     ],
+     [
+      "m2",
+      "Using the wrong weights",
+      "Count the months."
+     ],
+     [
+      "m3",
+      "Assuming even seasons",
+      "Use quarters if seasonal."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not line up mismatched years.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, count the months carefully.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, seasonal businesses need quarterly data.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Why",
+      "Same time window."
+     ],
+     [
+      "a2",
+      "Method",
+      "Weight by months."
+     ],
+     [
+      "a3",
+      "Result",
+      "$140M and 10×."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "So that all companies reflect the same economic period.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "I weight the fiscal years by the months in each.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Here, calendar 2025 is $140 million and the multiple is 10 times.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Calendarize by weighting fiscal years by months:** calendar 2025 = 6/12 × $120M + 6/12 × $160M = **$140M**.",
+    "**Why:** peers must be measured over the same period, or differences in timing look like differences in value. On $1,400M the multiple is 10× rather than 11.7× or 8.8×."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Picture two farms that both count a harvest year, but one starts in spring and one in autumn. A drought in one summer falls in different years for each. Lining up the months means both farms are judged on the same weather.",
+    "Companies choose their own year ends. A retailer might end in January, a school supplier in June. Comparing them raw is like comparing one runner's 2024 time with another's 2025.",
+    "Calendarizing aligns everyone to the same months so that the economy, prices and seasons are shared.",
+    "If quarterly data exists, adding the right four quarters is more accurate than weighting whole years."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Fiscal year",
+     "A company's twelve month reporting period."
+    ],
+    [
+     "Calendar year",
+     "January to December."
+    ],
+    [
+     "Calendarization",
+     "Restating results to a common period."
+    ],
+    [
+     "Quarter",
+     "A three month reporting period."
+    ],
+    [
+     "Seasonality",
+     "Regular patterns within a year."
+    ],
+    [
+     "Weighting",
+     "Counting each part in proportion."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Note each peer's year end.**",
+    "2. **Choose the target period,** usually the calendar year.",
+    "3. **Count months** from each fiscal year.",
+    "4. **Weight and add,** or add quarters.",
+    "5. **Do the same for forecasts.**",
+    "6. **Label clearly** in the table."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "A year ending September: calendar 2025 = 9 months of the year to Sep 2025 and 3 months of the year to Sep 2026.",
+    "| Fiscal year | EBITDA | Weight | Contribution |",
+    "| To Sep 2025 | $200M | 75% | $150M |",
+    "| To Sep 2026 | $240M | 25% | $60M |",
+    "| Calendar 2025 | | | $210M |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using 50% for every year end.**",
+    "- **Ignoring seasonality,** for example a toy maker that earns most in December.",
+    "- **Calendarizing earnings but not debt or cash.** Balance sheet figures use the latest date.",
+    "- **Using forecasts from different dates.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Explain the why, then the weights.",
+    "\"Different year ends mean different economic periods, so I calendarize, weighting fiscal years by the months that fall in the calendar year, or summing quarters. A June year-end peer's calendar 2025 is half of each of two years, giving $140 million and a 10 times multiple.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Why do bankers bother with such detail?",
+     "A few months of difference can move a multiple enough to change a recommendation, especially in cyclical or fast-growing industries."
+    ],
+    [
+     "What is the calendarized figure if both years are $150M?",
+     "$150M, since any weighting of two equal numbers gives the same number."
+    ],
+    [
+     "Which direction is the error if you skip this for a fast grower?",
+     "Using the older year understates current profit, so the multiple looks higher than it should."
+    ],
+    [
+     "What if a company changed its fiscal year?",
+     "There is often a short transition period. Use quarterly data to build a full comparable year and note it."
+    ],
+    [
+     "How precise is the weighting method?",
+     "Good enough for steady businesses, less for seasonal or fast growing ones."
+    ],
+    [
+     "Would you calendarize forward P/E too?",
+     "Yes, earnings per share forecasts should be restated to the same years before comparing."
+    ],
+    [
+     "What if the peer hasn't reported the second half yet?",
+     "Use a forecast for that part and label it."
+    ],
+    [
+     "How would you calendarize a toy company?",
+     "Add actual quarters rather than weight years, because most profit comes late in the year."
+    ],
+    [
+     "Does the enterprise value change?",
+     "No. It is measured at one date; only the profit period changes."
+    ],
+    [
+     "Do you need this for precedent transactions?",
+     "Usually you use the last twelve months at announcement, which already aligns each deal to its date."
+    ],
+    [
+     "A January year end retailer: weights for calendar 2025?",
+     "About 1/12 of the year ending January 2025 and 11/12 of the year ending January 2026."
+    ],
+    [
+     "Why not just change your own company's year?",
+     "You can't; you compare by restating the numbers."
+    ],
+    [
+     "Does it matter if growth is zero?",
+     "Not for the profit level, but it still matters for comparing economic conditions."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Your **school year** ends in June, but your friend counts **January to December**.",
+  "To compare what you each saved in 2025, take **half** of your two school years.",
+  "$120 and $160 school years give **$140** for 2025.",
+  "Now you're comparing the same months."
+ ],
+ "deeper": [
+  {
+   "title": "Quarterly method",
+   "body": [
+    "Peer quarters: Jan–Mar $30M, Apr–Jun $34M, Jul–Sep $36M, Oct–Dec $40M.",
+    "Calendar 2025 = **$140M**, exactly, without assuming an even spread."
+   ]
+  },
+  {
+   "title": "Seasonal error",
+   "body": [
+    "If 40% of profit lands in one quarter, weighting whole years can misplace much of it.",
+    "A toy maker with $100M of annual profit earns $40M in the last quarter; splitting years evenly would put some of that in the wrong year."
+   ]
+  },
+  {
+   "title": "Forecasts",
+   "body": [
+    "For forward multiples, calendarize forecast years the same way.",
+    "Using June 2026 and June 2027 forecasts of $160M and $180M gives calendar 2026 of **$170M**."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "0.5*120+0.5*160",
+   140
+  ],
+  [
+   "1400/120",
+   11.67
+  ],
+  [
+   "1400/160",
+   8.75
+  ],
+  [
+   "1400/140",
+   10
+  ],
+  [
+   "0.75*200+0.25*240",
+   210
+  ],
+  [
+   "30+34+36+40",
+   140
+  ],
+  [
+   "0.5*160+0.5*180",
+   170
+  ]
+ ]
+}

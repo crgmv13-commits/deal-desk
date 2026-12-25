@@ -96,17 +96,17 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [x] 9 A preferred stock and convertibles in the bridge
 - [x] 10 A stakes in other companies in the bridge
 - [x] 11 A leases and pensions as debt-like items
-- [ ] 12 B what a dividend does to both values
+- [x] 12 B what a dividend does to both values
 
 ### Comps & precedents (key val)
 - [x] 1 B the main valuation methods and when to use each
 - [x] 2 B choosing comparable companies
 - [x] 3 B building a comparable companies analysis
 - [x] 4 B building a precedent transactions analysis
-- [ ] 5 B why deal multiples are usually higher than trading multiples
-- [ ] 6 B trailing vs. forward multiples
-- [ ] 7 A calendarizing different fiscal years
-- [ ] 8 A calculating last twelve months from annual and quarterly reports
+- [x] 5 B why deal multiples are usually higher than trading multiples
+- [x] 6 B trailing vs. forward multiples
+- [x] 7 A calendarizing different fiscal years
+- [x] 8 A calculating last twelve months from annual and quarterly reports
 - [ ] 9 B median vs. average and outliers
 - [ ] 10 A why similar companies trade at different multiples
 - [ ] 11 B EV/EBITDA vs. EV/EBIT vs. P/E

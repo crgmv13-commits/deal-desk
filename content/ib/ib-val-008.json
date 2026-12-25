@@ -1,0 +1,845 @@
+{
+ "id": "ib-val-008",
+ "title": "Calculating last twelve months",
+ "question": "How do you calculate last twelve months figures? A company reported $400 million of revenue for 2025, $210 million in the first half of 2025 and $250 million in the first half of 2026. What is LTM revenue at June 2026?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Last twelve months",
+    "sub": "Build it from the reports",
+    "tags": [
+     "FY2025 $400M",
+     "H1 2025 $210M",
+     "H1 2026 $250M"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "How do you calculate last twelve months figures?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Full year 2025 revenue is $400 million. First halves are $210 and $250 million.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Formula",
+   "scene": {
+    "type": "formula",
+    "heading": "The roll forward",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "LTM = latest full year"
+     },
+     {
+      "id": "f2",
+      "text": "+ latest year-to-date"
+     },
+     {
+      "id": "f3",
+      "text": "− same period a year ago"
+     },
+     {
+      "id": "f4",
+      "text": "$400M + $250M − $210M = $440M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Start with the last full year.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Add the newest year-to-date period.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Subtract the same period from a year earlier.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "$400 plus $250 minus $210 gives $440 million.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Picture",
+   "scene": {
+    "type": "cells",
+    "heading": "July 2025 to June 2026",
+    "cells": [
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec",
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun"
+    ],
+    "counters": [
+     {
+      "id": "a",
+      "label": "Second half of 2025",
+      "value": "$190M"
+     },
+     {
+      "id": "b",
+      "label": "First half of 2026",
+      "value": "$250M"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "What you are really building is the most recent twelve months."
+    },
+    {
+     "say": "The second half of 2025 is the full year minus its first half: $190 million.",
+     "focus": [
+      "a"
+     ],
+     "fill": 6
+    },
+    {
+     "say": "Add the first half of 2026, $250 million.",
+     "focus": [
+      "b"
+     ],
+     "fill": 12
+    },
+    {
+     "say": "Together, $440 million."
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "compare",
+    "heading": "Why not use the annual report?",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Last full year",
+      "big": "$400M",
+      "sub": "Six months old"
+     },
+     {
+      "id": "b",
+      "title": "Last twelve months",
+      "big": "$440M",
+      "sub": "Current"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Fresher figures for fresher prices"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The annual report gets stale.",
+     "show": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "By June 2026, the 2025 figure is half a year old.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "The last twelve months figure reflects the current run rate.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Today's price should be matched with recent profit.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Where",
+   "scene": {
+    "type": "points",
+    "heading": "Where to find the pieces",
+    "items": [
+     [
+      "r1",
+      "Annual report",
+      "Form 10-K for US companies."
+     ],
+     [
+      "r2",
+      "Quarterly reports",
+      "Form 10-Q, showing year to date."
+     ],
+     [
+      "r3",
+      "Clean up",
+      "Remove one-off items in each piece."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "For US public companies, the annual report is the 10-K.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Quarterly reports, the 10-Qs, give year to date and the prior year comparison.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Adjust one-off items consistently in every piece.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Quarters",
+   "scene": {
+    "type": "table",
+    "heading": "From quarters instead",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Q3 2025",
+       "$92M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Q4 2025",
+       "$98M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Q1 2026",
+       "$120M"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Q2 2026",
+       "$130M"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Total",
+       "$440M"
+      ]
+     }
+    ],
+    "head": [
+     "Quarter",
+     "Revenue"
+    ]
+   },
+   "steps": [
+    {
+     "say": "You can also just add the last four quarters."
+    },
+    {
+     "say": "Here the third and fourth quarters of 2025,",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "plus the first two of 2026,",
+     "show": [
+      "c",
+      "d"
+     ],
+     "focus": [
+      "c",
+      "d"
+     ]
+    },
+    {
+     "say": "give the same $440 million.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Clean",
+   "scene": {
+    "type": "table",
+    "heading": "Adjusting each piece, EBITDA",
+    "rows": [
+     {
+      "id": "f",
+      "cells": [
+       "Full year 2025",
+       "$65M"
+      ]
+     },
+     {
+      "id": "n",
+      "cells": [
+       "+ First half 2026",
+       "$40M"
+      ]
+     },
+     {
+      "id": "o",
+      "cells": [
+       "− First half 2025",
+       "$33M"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "LTM adjusted EBITDA",
+       "$72M"
+      ]
+     }
+    ],
+    "head": [
+     "Piece",
+     "Adjusted"
+    ]
+   },
+   "steps": [
+    {
+     "say": "One-off items must be removed from every piece."
+    },
+    {
+     "say": "Suppose a $5 million charge hit the first half of 2025."
+    },
+    {
+     "say": "Adjusted, the full year is $65 million, and that half year is $33 million.",
+     "show": [
+      "f",
+      "o"
+     ],
+     "focus": [
+      "f",
+      "o"
+     ]
+    },
+    {
+     "say": "Add the new half of $40 million.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "Adjusted last twelve months is $72 million.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Run rate",
+   "scene": {
+    "type": "compare",
+    "heading": "Or annualize the last quarter?",
+    "cards": [
+     {
+      "id": "l",
+      "title": "Last twelve months",
+      "big": "$440M",
+      "sub": "All four quarters"
+     },
+     {
+      "id": "r",
+      "title": "Latest quarter × 4",
+      "big": "$520M",
+      "sub": "Run rate"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Say which you use"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A different shortcut is to multiply the last quarter by four.",
+     "show": [
+      "l",
+      "r"
+     ]
+    },
+    {
+     "say": "That gives a run rate of $520 million.",
+     "show": [
+      "r"
+     ],
+     "focus": [
+      "r"
+     ]
+    },
+    {
+     "say": "It is higher than the $440 million, because the business is growing or seasonal.",
+     "show": [
+      "l",
+      "n"
+     ],
+     "focus": [
+      "l",
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Adding year to date to the full year",
+      "Subtract the overlap."
+     ],
+     [
+      "m2",
+      "Subtracting the wrong period",
+      "Same months."
+     ],
+     [
+      "m3",
+      "Mixing balance sheet items",
+      "Use latest balance."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, you must subtract the old period or you double count.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, subtract the same months a year earlier.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, balance sheet items are not summed. Use the latest one.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Formula",
+      "FY + YTD − prior YTD."
+     ],
+     [
+      "a2",
+      "Numbers",
+      "$400 + $250 − $210 = $440M."
+     ],
+     [
+      "a3",
+      "Why",
+      "Current and comparable."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "LTM is the last full year plus the latest year to date, minus the same period last year.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here that gives $440 million.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "It gives current, comparable figures.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**LTM = latest full year + latest year-to-date − prior year-to-date** = $400M + $250M − $210M = **$440M**.",
+    "Equivalently, the second half of 2025 ($190M) plus the first half of 2026 ($250M)."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine a photo album of the last twelve months. The annual report is last year's album, and the quarterly reports are the newest pages. To have the latest year, you swap out the oldest pages for the newest ones.",
+    "It is a small calculation that appears in almost every comps table, so interviewers expect it to be automatic.",
+    "Markets price companies on the latest information, but annual reports arrive once a year. The last twelve months calculation gives a full year of results that ends at the latest reporting date.",
+    "Using a full twelve months also removes seasonality: you always have one of each season.",
+    "It applies to any flow measure: revenue, profit, cash flow. It does not apply to balances."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "LTM",
+     "Last twelve months, also called trailing twelve months."
+    ],
+    [
+     "Year-to-date",
+     "From the start of the fiscal year to the latest report."
+    ],
+    [
+     "10-K",
+     "The annual report US public companies file."
+    ],
+    [
+     "10-Q",
+     "The quarterly report."
+    ],
+    [
+     "Flow measure",
+     "An amount over a period, such as revenue."
+    ],
+    [
+     "Balance measure",
+     "An amount at one date, such as debt."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Take the latest annual figure.**",
+    "2. **Add the newest year-to-date** from the latest quarterly report.",
+    "3. **Subtract the prior year-to-date,** shown alongside it.",
+    "4. **Adjust** one-off items in each piece.",
+    "5. **Repeat** for each measure.",
+    "6. **Sanity check** against quarterly sums."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "EBITDA with a one-off charge.",
+    "| | Reported | One-off | Adjusted |",
+    "| FY2025 | $60M | +$5M | $65M |",
+    "| H1 2026 | $40M | $0 | $40M |",
+    "| H1 2025 | $28M | +$5M | $33M |",
+    "| LTM | | | $72M |",
+    "The one-off fell in the first half of 2025, so it cancels out of the LTM figure either way it is treated consistently."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Forgetting to subtract.**",
+    "- **Using quarterly rather than year-to-date columns** by mistake.",
+    "- **Adjusting one piece but not others.**",
+    "- **Adding balance sheets together.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Formula, numbers, reason.",
+    "\"I take the latest fiscal year, add the current year-to-date and subtract the prior year-to-date: $400 plus $250 minus $210 is $440 million. It gives the most recent full year, which lines up with today's market prices.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you explain LTM in one line?",
+     "The latest full year of results, rolled forward to the most recent report."
+    ],
+    [
+     "Why does it matter for seasonal firms?",
+     "It always contains one of each season, so no quarter is over or under counted."
+    ],
+    [
+     "Is LTM audited?",
+     "The annual figure is audited; interim figures are typically reviewed rather than audited, and the combined figure is your own calculation."
+    ],
+    [
+     "What if half-year figures are not available?",
+     "Use nine-month or quarterly figures in the same way, matching the periods exactly."
+    ],
+    [
+     "How do you get LTM EBITDA if it isn't reported?",
+     "Build it from operating income and add back depreciation and amortization for each piece."
+    ],
+    [
+     "Does LTM change when the next quarter is filed?",
+     "Yes. Each new report drops the oldest quarter and adds the newest."
+    ],
+    [
+     "What should you check before trusting it?",
+     "That all pieces use the same accounting policies and that restatements are applied consistently."
+    ],
+    [
+     "At year end, what is LTM?",
+     "Just the full year, since the latest reports cover it."
+    ],
+    [
+     "Which balance sheet goes with an LTM multiple?",
+     "The latest one, for debt and cash at the current date."
+    ],
+    [
+     "Why can LTM mislead?",
+     "If the business just changed, for example by buying or selling a unit, the past year doesn't reflect it. Pro forma adjustments help."
+    ],
+    [
+     "How would you handle an acquisition mid-period?",
+     "Add the acquired company's results for the months before closing to make a pro forma figure."
+    ],
+    [
+     "What is an annualized run rate?",
+     "A recent quarter times four. It is simpler but can be distorted by seasons."
+    ],
+    [
+     "Is Q4 reported separately?",
+     "Often not directly; you derive it as the full year minus the first nine months."
+    ],
+    [
+     "Here, what was growth in the half year?",
+     "$250M against $210M is about 19%."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You saved **$40** all of last year.",
+  "In the **first half** of this year you saved **$25**, compared with **$21** in the first half of last year.",
+  "Your last twelve months: $40 + $25 − $21 = **$44**.",
+  "It's the freshest full year you have."
+ ],
+ "deeper": [
+  {
+   "title": "Deriving the fourth quarter",
+   "body": [
+    "Full year $400M and nine months $302M give a fourth quarter of **$98M**.",
+    "Useful when building quarterly trends."
+   ]
+  },
+  {
+   "title": "Pro forma",
+   "body": [
+    "A $60M-revenue business bought on 1 April adds only April to June to reported results.",
+    "Adding its July 2025 to March 2026 sales, say $45M, gives a pro forma LTM of **$485M**."
+   ]
+  },
+  {
+   "title": "Growth and multiples",
+   "body": [
+    "EV $2,200M on LTM revenue of $440M is 5×.",
+    "On a run-rate of the last quarter × 4 = $520M it looks like **4.2×**. Say which one you are using."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "400+250-210",
+   440
+  ],
+  [
+   "400-210",
+   190
+  ],
+  [
+   "190+250",
+   440
+  ],
+  [
+   "92+98+120+130",
+   440
+  ],
+  [
+   "60+5",
+   65
+  ],
+  [
+   "28+5",
+   33
+  ],
+  [
+   "65+40-33",
+   72
+  ],
+  [
+   "(250-210)/210*100",
+   19.05
+  ],
+  [
+   "400-302",
+   98
+  ],
+  [
+   "440+45",
+   485
+  ],
+  [
+   "2200/440",
+   5
+  ],
+  [
+   "130*4",
+   520
+  ],
+  [
+   "2200/520",
+   4.23
+  ]
+ ]
+}

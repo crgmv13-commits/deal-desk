@@ -1,0 +1,718 @@
+{
+ "id": "ib-val-005",
+ "title": "Why deal multiples run higher",
+ "question": "Why are precedent transaction multiples usually higher than trading comparable multiples? A target trades at $20 and 8 times EBITDA. A buyer offers $26. What multiple is that if it has $100 million of EBITDA, 50 million shares and $200 million of net debt? When might the order flip?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Paying up",
+    "sub": "Why do buyers pay more?",
+    "tags": [
+     "Trades at $20",
+     "Offer $26",
+     "EBITDA $100M"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Why are deal multiples usually higher than trading multiples?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "A company trades at $20 and is offered $26. Let's see what that does.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Control",
+   "scene": {
+    "type": "points",
+    "heading": "What a buyer gets that you don't",
+    "items": [
+     [
+      "r1",
+      "Control",
+      "Decide strategy, management, cash."
+     ],
+     [
+      "r2",
+      "Synergies",
+      "Cost cuts and extra sales."
+     ],
+     [
+      "r3",
+      "Competition",
+      "Bidders push prices up."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "When you buy one share, you get a tiny say."
+    },
+    {
+     "say": "A buyer of the whole company gets control.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Often the buyer expects synergies, savings or extra sales from combining.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And if several buyers compete, the price climbs.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Trading",
+   "scene": {
+    "type": "formula",
+    "heading": "The trading multiple",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Equity: 50M × $20 = $1,000M"
+     },
+     {
+      "id": "f2",
+      "text": "+ Net debt $200M = $1,200M"
+     },
+     {
+      "id": "f3",
+      "text": "$1,200M ÷ $150M = 8×",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "First, the trading value. 50 million shares at $20 is $1,000 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Add $200 million of net debt: enterprise value of $1,200 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "With EBITDA of $150 million, that is 8 times.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Offer",
+   "scene": {
+    "type": "formula",
+    "heading": "The deal multiple",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Equity: 50M × $26 = $1,300M"
+     },
+     {
+      "id": "f2",
+      "text": "+ $200M = $1,500M"
+     },
+     {
+      "id": "f3",
+      "text": "$1,500M ÷ $150M = 10×",
+      "big": true
+     },
+     {
+      "id": "f4",
+      "text": "Premium: ($26 − $20) ÷ $20 = 30%",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "At $26, equity is $1,300 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Enterprise value is $1,500 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "That is 10 times EBITDA.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "The share premium is 30%, while the multiple rose from 8 to 10.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Synergy",
+   "scene": {
+    "type": "table",
+    "heading": "Is it still cheap for the buyer?",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Standalone EBITDA $150M",
+       "10.0×"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "With $30M savings: $180M",
+       "8.3×"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Multiple"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why would the buyer agree? Suppose it can save $30 million a year."
+    },
+    {
+     "say": "On standalone profit it paid 10 times.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Counting savings, EBITDA is $180 million, so it paid about 8.3 times.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "So the premium can make sense, if the savings really happen."
+    }
+   ]
+  },
+  {
+   "chapter": "Flip",
+   "scene": {
+    "type": "points",
+    "heading": "When deals can be lower",
+    "items": [
+     [
+      "r1",
+      "Old deals in weak markets",
+      "Cheap prices back then."
+     ],
+     [
+      "r2",
+      "Distressed sales",
+      "The seller had no choice."
+     ],
+     [
+      "r3",
+      "Hot stock market",
+      "Trading multiples shot up."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "It is not a law."
+    },
+    {
+     "say": "Deals made in a weak market can sit below today's trading levels.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "A forced sale can be cheap.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And if share prices have surged, peers may trade above old deal multiples.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Price it",
+   "scene": {
+    "type": "formula",
+    "heading": "What savings would justify it?",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Premium paid: $300M"
+     },
+     {
+      "id": "f2",
+      "text": "Needed: $300M × 10% ÷ 75%"
+     },
+     {
+      "id": "f3",
+      "text": "$40M of savings a year",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A strong answer tests the premium."
+    },
+    {
+     "say": "The buyer paid $300 million above the market value.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "At a 10% rate and 25% tax, savings must be about $40 million a year to earn it back.",
+     "show": [
+      "f2",
+      "f3"
+     ],
+     "focus": [
+      "f2",
+      "f3"
+     ]
+    },
+    {
+     "say": "If the plan only finds $30 million, the price is too high."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Adding a premium to precedents",
+      "Already included."
+     ],
+     [
+      "m2",
+      "Treating it as guaranteed",
+      "Conditions vary."
+     ],
+     [
+      "m3",
+      "Using a post-leak price",
+      "Use unaffected."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not add a premium on top of deal multiples.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not say deals are always higher.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, measure the premium from the price before rumors.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Reason",
+      "Control and synergies."
+     ],
+     [
+      "a2",
+      "Numbers",
+      "8× trading, 10× deal."
+     ],
+     [
+      "a3",
+      "Caveat",
+      "Can flip."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Buyers pay for control and hoped-for synergies, often with competition.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here, 8 times becomes 10 times at the offer.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "It can flip with old deals, distress or a hot market.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Because a takeover buys control and often synergies,** buyers pay a premium over the market price, so deal multiples are usually higher.",
+    "**Numbers:** trading EV = $1,000M + $200M = $1,200M, 8×. At $26, EV = $1,500M, **10×**, a 30% premium.",
+    "**It can flip** with old or distressed deals or a surge in share prices."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of buying a single brick compared with buying the whole house. Whoever buys the house chooses the paint, the tenants and when to sell, and will pay for that right.",
+    "A public share price is what a small, powerless holder pays. A whole company is a different product: the buyer can change managers, sell assets, merge operations and direct the cash.",
+    "Sellers know this and demand compensation. Buyers justify it with plans they believe they can execute.",
+    "A premium is not automatically wise: many acquisitions disappoint because the expected gains never arrive."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Trading comps",
+     "Multiples of similar public companies."
+    ],
+    [
+     "Precedent transactions",
+     "Multiples paid in past acquisitions."
+    ],
+    [
+     "Control premium",
+     "Extra paid above the unaffected share price."
+    ],
+    [
+     "Synergies",
+     "Gains from combining two companies."
+    ],
+    [
+     "Unaffected price",
+     "Price before news or rumor."
+    ],
+    [
+     "Winner's curse",
+     "The winning bidder may be the one who overestimated most."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Find the unaffected price.**",
+    "2. **Compute trading EV and multiple.**",
+    "3. **Compute offer EV** with the offer price.",
+    "4. **Compare** premiums and multiples.",
+    "5. **Separate** standalone from synergy value.",
+    "6. **Ask why this deal** had its price."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "| | Trading | Offer |",
+    "| Price | $20 | $26 |",
+    "| Equity | $1,000M | $1,300M |",
+    "| Enterprise value | $1,200M | $1,500M |",
+    "| EV/EBITDA | 8.0× | 10.0× |",
+    "A 30% price premium is a 25% increase in enterprise value, because debt does not change."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Confusing premium on equity with premium on EV.**",
+    "- **Using synergies the seller can't count on.**",
+    "- **Ignoring the timing of past deals.**",
+    "- **Assuming buyers are always rational.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Three reasons, one number, one caveat.",
+    "\"Acquirers pay for control and expected synergies, and competing bids can push the price up. In this case, a 30% premium takes the company from 8 to 10 times EBITDA. That isn't guaranteed: stale, distressed or boom-market comparisons can reverse the ranking.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is the lesson for a valuation of a company not for sale?",
+     "Use trading comps for what its shares are worth, and precedents only to show what a buyer might pay."
+    ],
+    [
+     "How does a competitive auction affect the multiple?",
+     "More bidders usually raise the price toward the most that the strongest bidder can justify."
+    ],
+    [
+     "Can a premium be negative?",
+     "Occasionally, when a company is in distress or the price had already run up on rumors."
+    ],
+    [
+     "How would you judge if a premium was wise?",
+     "Compare the present value of realistic synergies, after tax and costs, with the premium. If smaller, value is destroyed for the buyer."
+    ],
+    [
+     "Why might a seller accept a lower premium?",
+     "Certainty of closing, a quick all-cash deal or a partner it prefers can matter as much as price."
+    ],
+    [
+     "Are premiums measured from one day before?",
+     "Often from one day, one week or one month before the news, to strip out leaks."
+    ],
+    [
+     "How much premium is typical?",
+     "Premiums of roughly 20% to 40% are often cited, but it varies widely by period and deal, so check current data."
+    ],
+    [
+     "Who captures the synergies?",
+     "The split is negotiated. A competitive auction tends to pass more to the seller."
+    ],
+    [
+     "Would a financial buyer pay the same premium?",
+     "Often less, unless it can improve operations or borrow cheaply."
+    ],
+    [
+     "Why is EV up by less than the price?",
+     "Net debt is fixed: a 30% equity rise is 25% on enterprise value here."
+    ],
+    [
+     "How do you check if synergies justify the price?",
+     "Value them after tax and costs, discounted, and compare with the premium paid."
+    ],
+    [
+     "Here, is $300M of premium worth $30M a year?",
+     "After 25% tax, $22.5M a year at 10% forever is $225M, less than $300M, so only with higher savings or growth."
+    ],
+    [
+     "Would you use precedents to value a minority stake?",
+     "No. Trading comps fit better, since no control is being bought."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Buying **one slice** of a pizza costs **$2**.",
+  "Buying the **whole pizza** so nobody else gets a say costs a bit **more per slice**.",
+  "You pay extra to **decide** what goes on it.",
+  "Companies work the same way."
+ ],
+ "deeper": [
+  {
+   "title": "Value of synergies",
+   "body": [
+    "$30M of yearly savings, after 25% tax is $22.5M. At a 10% rate with no growth, that is **$225M** today.",
+    "With one-off costs of $40M, net value is **$185M**, well below the $300M premium."
+   ]
+  },
+  {
+   "title": "Break-even savings",
+   "body": [
+    "To justify $300M of premium at 10% after 25% tax: yearly savings = $300 × 10% ÷ 75% = **$40M**.",
+    "Then ask whether $40M is realistic given the two companies' costs."
+   ]
+  },
+  {
+   "title": "Stock buyers",
+   "body": [
+    "If the buyer pays in shares, the premium's value moves with the buyer's price.",
+    "Target holders also share in synergies and in the risk of failure, so the true premium can be smaller or larger than the headline."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "50*20",
+   1000
+  ],
+  [
+   "1000+200",
+   1200
+  ],
+  [
+   "1200/150",
+   8
+  ],
+  [
+   "50*26",
+   1300
+  ],
+  [
+   "1300+200",
+   1500
+  ],
+  [
+   "1500/150",
+   10
+  ],
+  [
+   "(26-20)/20*100",
+   30
+  ],
+  [
+   "1500/180",
+   8.33
+  ],
+  [
+   "(1500-1200)/1200*100",
+   25
+  ],
+  [
+   "30*0.75",
+   22.5
+  ],
+  [
+   "22.5/0.1",
+   225
+  ],
+  [
+   "225-40",
+   185
+  ],
+  [
+   "300*0.1/0.75",
+   40
+  ]
+ ]
+}
