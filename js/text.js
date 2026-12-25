@@ -99,7 +99,7 @@ export function toNarration(text) {
     .replace(/\$(\d{1,3}),000 million\b/g, '$$$1 billion')   // "$5,000 million" is "5 billion dollars"
     .replace(/\b10-([KQ])(s?)\b/g, (m, form, many) => `10 ${form}${many ? "'s" : ''}`)
     // "a $100 machine" is said "a 100 dollar machine"
-    .replace(/\b(a|an|the|each|one|A|An|The|Each|One) \$(\d[\d,]*)((?:\s(?:million|billion))?) (?=(?:machine|cost|outflow|drop|bike|loan|lawn|mower|purchase|bill|price|fee|payment|investment|dividend|bond|note|charge|gain|loss|increase|decrease|fall|rise|write-down|impairment|expense|sale|share|asset|company|building|house|business|deal|offer|premium|liability|refund|down payment)s?\b)/g,
+    .replace(/\b(a|an|the|each|one|your|their|its|that|this|another|every|A|An|The|Each|One|Your|Their|Its|That|This|Another|Every) \$(\d[\d,]*)((?:\s(?:million|billion))?) (?=(?:noncontrolling|option|account|stake|mortgage|electricity bill|asset|cash dividend|tax benefit|deferred tax|convertible|repayment|total|gap|reduction|advantage|machine|cost|outflow|drop|bike|loan|lawn|mower|purchase|bill|price|fee|payment|investment|dividend|bond|note|charge|gain|loss|increase|decrease|fall|rise|write-down|impairment|expense|sale|share|asset|company|building|house|business|deal|offer|premium|liability|refund|down payment)s?\b)/g,
       (m, art, num, unit) => `${art} ${num}${unit} dollar `)
     .replace(/([+−-])?\$(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d+))?(\s(?:thousand|million|billion|trillion))?/g, (m, sign, whole, dec, unit) => {
       const lead = sign === '+' ? 'plus ' : sign ? 'minus ' : '';
