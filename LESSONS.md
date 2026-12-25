@@ -179,7 +179,7 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [x] 12 A management rollover
 - [x] 13 A dividend recapitalizations
 - [x] 14 A debt covenants
-- [ ] 15 A the most a fund can pay for a target return
-- [ ] 16 A add-on acquisitions and multiple arbitrage
-- [ ] 17 A PIK interest
-- [ ] 18 B why strategic buyers can often outbid funds
+- [x] 15 A the most a fund can pay for a target return
+- [x] 16 A add-on acquisitions and multiple arbitrage
+- [x] 17 A PIK interest
+- [x] 18 B why strategic buyers can often outbid funds

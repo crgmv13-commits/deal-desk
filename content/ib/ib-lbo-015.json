@@ -1,0 +1,983 @@
+{
+ "id": "ib-lbo-015",
+ "title": "The most a fund can pay",
+ "question": "A fund wants a 25% return. It expects to sell in five years for 8 times $130 million of EBITDA, with $300 million of debt left. It can borrow $500 million today. What is the most it can pay, and how would a 20% target change the answer?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "The walk-away price",
+    "sub": "Work backward from the return",
+    "tags": [
+     "Target 25%",
+     "Exit 8× $130M",
+     "Debt $500M"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "A fund wants 25% a year. What is the most it can pay?",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1"
+     ]
+    },
+    {
+     "say": "It expects to sell for 8 times $130 million of profit, with $300 million of debt left.",
+     "show": [
+      "tag2",
+      "sub"
+     ],
+     "focus": [
+      "tag2",
+      "sub"
+     ]
+    },
+    {
+     "say": "And it can borrow $500 million today.",
+     "show": [
+      "tag3"
+     ],
+     "focus": [
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Back",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "money",
+      "label": "Exit equity",
+      "sub": "What the fund gets"
+     },
+     {
+      "arrow": "a1",
+      "label": "discounted at target"
+     },
+     {
+      "node": "b",
+      "icon": "building",
+      "label": "Maximum equity today",
+      "sub": "What it can invest"
+     },
+     {
+      "arrow": "a2",
+      "label": "plus debt"
+     },
+     {
+      "node": "c",
+      "icon": "check",
+      "label": "Maximum price",
+      "sub": "The walk-away number"
+     }
+    ],
+    "heading": "Work from the end"
+   },
+   "steps": [
+    {
+     "say": "Start at the end: what the fund will receive.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Shrink it by the target return to find how much it can invest today.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "Add the debt, and you have the highest price.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Exit",
+   "scene": {
+    "type": "formula",
+    "heading": "Step 1: exit equity",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Sale = 8 × $130 = $1,040M"
+     },
+     {
+      "id": "f2",
+      "text": "Less debt $300M"
+     },
+     {
+      "id": "f3",
+      "text": "Equity = $740M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The sale is 8 times $130, or $1,040.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Repay $300 of debt,",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "leaving $740 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Equity",
+   "scene": {
+    "type": "formula",
+    "heading": "Step 2: max equity today",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "$740M ÷ 1.25^5"
+     },
+     {
+      "id": "f2",
+      "text": "$740M ÷ 3.052"
+     },
+     {
+      "id": "f3",
+      "text": "≈ $242M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "At 25% a year over five years, money grows 3.05 times.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "So the fund can put in at most about $242 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Price",
+   "scene": {
+    "type": "formula",
+    "heading": "Step 3: max price",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Debt $500M + equity $242M"
+     },
+     {
+      "id": "f2",
+      "text": "≈ $742M",
+      "big": true
+     },
+     {
+      "id": "f3",
+      "text": "About 7.4 times $100M",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Add the $500 million of debt.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "The most it can pay is about $742 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "On today's profit of $100 million, that is 7.4 times.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Twenty",
+   "scene": {
+    "type": "table",
+    "heading": "Target return changes the price",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "25%",
+       "$242M",
+       "$742M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "20%",
+       "$297M",
+       "$797M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "15%",
+       "$368M",
+       "$868M"
+      ]
+     }
+    ],
+    "head": [
+     "Target",
+     "Max equity",
+     "Max price"
+    ]
+   },
+   "steps": [
+    {
+     "say": "A lower target lets it pay more."
+    },
+    {
+     "say": "At 25%, $742 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At 20%, about $797.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "At 15%, about $868.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Lever",
+   "scene": {
+    "type": "table",
+    "heading": "More debt changes the price",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "$500M",
+       "$742M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "$550M",
+       "$792M"
+      ]
+     }
+    ],
+    "head": [
+     "Debt",
+     "Max price"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Exit debt would also be higher"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "More debt raises the ceiling too."
+    },
+    {
+     "say": "But the extra $50 borrowed leaves more debt at exit.",
+     "show": [
+      "a",
+      "b",
+      "n"
+     ],
+     "focus": [
+      "a",
+      "b",
+      "n"
+     ]
+    },
+    {
+     "say": "Model that, or you overstate the price."
+    }
+   ]
+  },
+  {
+   "chapter": "Fees",
+   "scene": {
+    "type": "points",
+    "heading": "Don't forget",
+    "items": [
+     [
+      "r1",
+      "Fees",
+      "Reduce the price."
+     ],
+     [
+      "r2",
+      "Management pool",
+      "Takes some of the exit."
+     ],
+     [
+      "r3",
+      "Interest",
+      "Affects debt left."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Three things pull the answer down."
+    },
+    {
+     "say": "Fees are paid from the sources.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "An option pool takes part of the gain.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And higher interest leaves more debt at exit.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Fee",
+   "scene": {
+    "type": "formula",
+    "heading": "With $20M of fees",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Price = $742M − $20M"
+     },
+     {
+      "id": "f2",
+      "text": "≈ $722M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "With $20 million of fees, the price the fund can offer falls",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "to about $722 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Grid",
+   "scene": {
+    "type": "table",
+    "heading": "Exit multiple and target",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "7×",
+       "$700M",
+       "$745M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "8×",
+       "$742M",
+       "$797M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "9×",
+       "$785M",
+       "$850M"
+      ]
+     }
+    ],
+    "head": [
+     "Exit",
+     "At 25%",
+     "At 20%"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Put the two drivers in a grid."
+    },
+    {
+     "say": "At a 7 times exit, $700 to $745 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At 8 times, $742 to $797.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "At 9 times, $785 to $850.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "That is the range a bid should sit within."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Using today's debt at exit",
+      "Use exit debt."
+     ],
+     [
+      "m2",
+      "Forgetting fees",
+      "They reduce the price."
+     ],
+     [
+      "m3",
+      "One return",
+      "Show a range."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, use the debt that remains at exit.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, subtract fees.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, show the price at several target returns.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Method",
+      "Work backward."
+     ],
+     [
+      "a2",
+      "Number",
+      "About $742M."
+     ],
+     [
+      "a3",
+      "Range",
+      "20%: $797M."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I work back from the exit to today's maximum equity.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "At 25% the most is about $742 million.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "At 20% it could pay about $797 million.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Exit equity** $1,040M − $300M = $740M. **Max equity** = $740M ÷ 1.25^5 = **$242M**. **Max price** = $500M debt + $242M = **$742M** (7.4×). At 20%, about **$797M**."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of buying a house to resell. You first guess the resale price, then decide the most you can pay and still make your target profit. Anything above that is a mistake, however much you like the house.",
+    "Interviewers test whether you can reverse the usual calculation, which shows you understand why the returns come out as they do.",
+    "The answer depends on the exit assumption, so say how sure you are.",
+    "A fund's price is set by the return it needs. Working backward turns that requirement into a ceiling.",
+    "This is why buyout bids move with interest rates and lender appetite: they change what can be borrowed and what is left at exit.",
+    "Interviewers like the reverse calculation because it shows understanding."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Target return",
+     "The minimum IRR a fund requires."
+    ],
+    [
+     "Exit equity",
+     "Sale value less debt."
+    ],
+    [
+     "Maximum price",
+     "The highest price that still meets the target."
+    ],
+    [
+     "Entry multiple",
+     "Price ÷ EBITDA today."
+    ],
+    [
+     "Debt capacity",
+     "How much can be borrowed."
+    ],
+    [
+     "LBO valuation",
+     "A valuation from the buyer's return requirement."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Estimate exit EBITDA and multiple.**",
+    "2. **Subtract debt at exit.**",
+    "3. **Divide by (1 + target) to the power of years.**",
+    "4. **Add entry debt.**",
+    "5. **Subtract fees.**",
+    "6. **Sensitize** the return and exit."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Exit multiple and target together.",
+    "| Exit | At 25% | At 20% |",
+    "| 7× ($910M → $610M equity) | $700M | $745M |",
+    "| 8× | $742M | $797M |",
+    "| 9× | $785M | $850M |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Multiplying instead of dividing** by the return factor.",
+    "- **Using entry debt at exit.**",
+    "- **Ignoring fees.**",
+    "- **Using today's EBITDA for exit.**",
+    "- **Presenting one number as certain.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Backward, step by step.",
+    "\"I take exit value less remaining debt, $740 million, divide by 1.25 to the fifth to get about $242 million of equity, then add $500 of debt: about $742 million is the most to pay at a 25% target.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would a buyer use this in a negotiation?",
+     "It sets a walk-away price before emotions rise in an auction."
+    ],
+    [
+     "What assumption would you test first?",
+     "The exit multiple, then exit profit and the debt left."
+    ],
+    [
+     "Why can the ceiling move from month to month?",
+     "Lending terms and interest rates change what can be borrowed."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Start from what you expect at the end and discount by the return you need."
+    ],
+    [
+     "What is a floor in a sale process?",
+     "The price a financial buyer could justify, often used as a lower reference."
+    ],
+    [
+     "What if the target return is 30%?",
+     "The factor is 3.71, max equity about $200M, price about $700M."
+    ],
+    [
+     "Why subtract debt at exit?",
+     "Lenders are paid before the fund."
+    ],
+    [
+     "How do you treat cash left at exit?",
+     "It adds to equity."
+    ],
+    [
+     "What is the impact of a smaller debt package?",
+     "The fund must pay more equity for the same price, lowering returns."
+    ],
+    [
+     "What if the exit multiple is 7?",
+     "Sale $910M, equity $610M, max equity $200M, price $700M."
+    ],
+    [
+     "What if the hold is four years?",
+     "The return factor falls to 1.25^4 = 2.44, so max equity rises to $303M and price $803M."
+    ],
+    [
+     "How does a higher interest rate affect it?",
+     "More debt remains at exit, lowering exit equity and the price."
+    ],
+    [
+     "Why does a fund's model differ from a DCF?",
+     "It starts from required return and exit, not the company's cost of capital."
+    ],
+    [
+     "Which is usually higher, strategic or LBO value?",
+     "Often strategic, with synergies, though not always."
+    ],
+    [
+     "What if fees are $30M?",
+     "The price falls to about $712M."
+    ],
+    [
+     "How would the fund justify paying more?",
+     "Better growth, more debt, a higher exit or a lower target."
+    ],
+    [
+     "What is the risk of stretching?",
+     "If the plan misses, returns fall below target."
+    ],
+    [
+     "Is the max price the offer?",
+     "Not necessarily; the fund bids below it to leave margin."
+    ],
+    [
+     "How is this an LBO valuation?",
+     "It shows the price a financial buyer can justify, often a floor in a sale process."
+    ],
+    [
+     "What return corresponds to 3× in five years?",
+     "About 25%."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You want to **double your money**.",
+  "If you'll sell the stand for **$74** after paying your loan,",
+  "you can only put in about **$24** today.",
+  "Add the loan, and that's the most to pay."
+ ],
+ "deeper": [
+  {
+   "title": "Return factor",
+   "body": [
+    "1.25^5 = 3.052, 1.20^5 = 2.488, 1.15^5 = 2.011.",
+    "These turn a target into equity."
+   ]
+  },
+  {
+   "title": "Debt and exit",
+   "body": [
+    "Borrowing $550 but repaying the same $200 leaves $350 at exit: equity $690, max equity $226, price $776.",
+    "Higher than $742 but less than the naive $792."
+   ]
+  },
+  {
+   "title": "Sensitivity",
+   "body": [
+    "Exit 9× with 20%: $1,170 − $300 = $870 ÷ 2.488 = $350 + $500 = **$850M**."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "8*130",
+   1040
+  ],
+  [
+   "1040-300",
+   740
+  ],
+  [
+   "1.25**5",
+   3.0518
+  ],
+  [
+   "740/1.25**5",
+   242.48
+  ],
+  [
+   "500+242.48",
+   742.48
+  ],
+  [
+   "742.48/100",
+   7.42
+  ],
+  [
+   "740/1.2**5",
+   297.39
+  ],
+  [
+   "500+297.39",
+   797.39
+  ],
+  [
+   "740/1.15**5",
+   367.91
+  ],
+  [
+   "500+367.91",
+   867.91
+  ],
+  [
+   "742-20",
+   722
+  ],
+  [
+   "7*130-300",
+   610
+  ],
+  [
+   "610/1.25**5",
+   199.88
+  ],
+  [
+   "500+199.88",
+   699.88
+  ],
+  [
+   "610/1.2**5",
+   245.15
+  ],
+  [
+   "500+245.15",
+   745.15
+  ],
+  [
+   "9*130-300",
+   870
+  ],
+  [
+   "870/1.25**5",
+   285.08
+  ],
+  [
+   "500+285.08",
+   785.08
+  ],
+  [
+   "500+870/1.2**5",
+   849.63
+  ],
+  [
+   "1.25**4",
+   2.4414
+  ],
+  [
+   "740/1.25**4",
+   303.1
+  ],
+  [
+   "1040-350",
+   690
+  ],
+  [
+   "690/1.25**5",
+   226.1
+  ],
+  [
+   "550+226.1",
+   776.1
+  ],
+  [
+   "742-30",
+   712
+  ],
+  [
+   "1.15**5",
+   2.0114
+  ]
+ ]
+}

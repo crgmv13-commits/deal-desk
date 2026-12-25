@@ -125,6 +125,10 @@
     {"id": "ib-lbo-011", "file": "ib-lbo-011.json", "title": "Cash sweeps", "topic": "LBO", "level": "Advanced", "audio": "audio/ib-lbo-011.json"},
     {"id": "ib-lbo-012", "file": "ib-lbo-012.json", "title": "Management rollover", "topic": "LBO", "level": "Advanced", "audio": "audio/ib-lbo-012.json"},
     {"id": "ib-lbo-013", "file": "ib-lbo-013.json", "title": "Dividend recapitalizations", "topic": "LBO", "level": "Advanced", "audio": "audio/ib-lbo-013.json"},
-    {"id": "ib-lbo-014", "file": "ib-lbo-014.json", "title": "Debt covenants", "topic": "LBO", "level": "Advanced", "audio": "audio/ib-lbo-014.json"}
+    {"id": "ib-lbo-014", "file": "ib-lbo-014.json", "title": "Debt covenants", "topic": "LBO", "level": "Advanced", "audio": "audio/ib-lbo-014.json"},
+    {"id": "ib-lbo-015", "file": "ib-lbo-015.json", "title": "The most a fund can pay", "topic": "LBO", "level": "Advanced", "audio": "audio/ib-lbo-015.json"},
+    {"id": "ib-lbo-016", "file": "ib-lbo-016.json", "title": "Add-ons and multiple arbitrage", "topic": "LBO", "level": "Advanced", "audio": "audio/ib-lbo-016.json"},
+    {"id": "ib-lbo-017", "file": "ib-lbo-017.json", "title": "PIK interest", "topic": "LBO", "level": "Advanced", "audio": "audio/ib-lbo-017.json"},
+    {"id": "ib-lbo-018", "file": "ib-lbo-018.json", "title": "Why strategic buyers can outbid funds", "topic": "LBO", "level": "Basic", "audio": "audio/ib-lbo-018.json"}
   ]
 }

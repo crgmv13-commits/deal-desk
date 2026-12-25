@@ -1,0 +1,847 @@
+{
+ "id": "ib-lbo-018",
+ "title": "Why strategic buyers can outbid funds",
+ "question": "Why can a strategic buyer often pay more than a private equity fund? A target earns $100 million. A fund's return limits it to 8 times. A company can add $20 million of savings and accepts a 12% return. What can each justify?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Who wins the auction?",
+    "sub": "Strategic buyers versus funds",
+    "tags": [
+     "EBITDA $100M",
+     "Fund 8×",
+     "Savings $20M"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "Why can a strategic buyer often pay more than a fund?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "A target earns $100 million, and a fund's limit is 8 times.",
+     "show": [
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "A company can add $20 million of savings.",
+     "show": [
+      "tag3"
+     ],
+     "focus": [
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Fund",
+   "scene": {
+    "type": "formula",
+    "heading": "The fund's limit",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Return requirement sets the price"
+     },
+     {
+      "id": "f2",
+      "text": "$100M × 8 = $800M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A fund must earn a high return, often quoted near 20% or more.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "That limits it to about $800 million here.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Strategic",
+   "scene": {
+    "type": "formula",
+    "heading": "The company's limit",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Standalone $100M + savings $20M"
+     },
+     {
+      "id": "f2",
+      "text": "$120M × 8 = $960M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The company can add the savings.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "At the same 8 times, it could justify $960 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "points",
+    "heading": "Four reasons",
+    "items": [
+     [
+      "r1",
+      "Synergies",
+      "Extra profit."
+     ],
+     [
+      "r2",
+      "Lower return needed",
+      "Cheaper capital."
+     ],
+     [
+      "r3",
+      "No exit",
+      "Keeps it for good."
+     ],
+     [
+      "r4",
+      "Stock currency",
+      "Can pay in shares."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "There are four reasons.",
+     "show": [
+      "r4"
+     ]
+    },
+    {
+     "say": "Synergies add profit.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "A company may accept a lower return.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "It need not plan a sale.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Return",
+   "scene": {
+    "type": "table",
+    "heading": "The return needed matters",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Company",
+       "12%",
+       "$750M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Fund",
+       "20%",
+       "$450M"
+      ]
+     }
+    ],
+    "head": [
+     "Buyer",
+     "Required return",
+     "Value of $90M forever"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Simple example with no growth"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Required return drives price."
+    },
+    {
+     "say": "Say $90 million of cash a year, forever.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "At 12% that is worth $750 million,",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "at 20% only $450 million.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Fund",
+   "scene": {
+    "type": "points",
+    "heading": "When funds win",
+    "items": [
+     [
+      "f1",
+      "Already own a similar business",
+      "They have synergies."
+     ],
+     [
+      "f2",
+      "Cheap debt",
+      "Lowers cost."
+     ],
+     [
+      "f3",
+      "Strategic won't bid",
+      "Antitrust or focus."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "But funds can still win."
+    },
+    {
+     "say": "If they already own a similar firm,",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "if debt is very cheap,",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "or if companies can't bid, for example because of antitrust.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Risk",
+   "scene": {
+    "type": "compare",
+    "heading": "Higher price, higher risk",
+    "cards": [
+     {
+      "id": "s",
+      "title": "Strategic",
+      "big": "Overpay risk",
+      "sub": "If savings fail"
+     },
+     {
+      "id": "f",
+      "title": "Fund",
+      "big": "Leverage risk",
+      "sub": "If cash falls"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Both can overpay"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Each has its own risk.",
+     "show": [
+      "s",
+      "f"
+     ]
+    },
+    {
+     "say": "A company may overpay if savings fail.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "A fund may struggle if cash flow falls.",
+     "show": [
+      "f",
+      "n"
+     ],
+     "focus": [
+      "f",
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Half",
+   "scene": {
+    "type": "formula",
+    "heading": "How much premium to share",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Synergy value: $160M"
+     },
+     {
+      "id": "f2",
+      "text": "Win by bidding just above $800M"
+     },
+     {
+      "id": "f3",
+      "text": "e.g. $850M, keeping $110M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The company doesn't have to pay its whole limit."
+    },
+    {
+     "say": "Its extra value is $160 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "It only needs to beat $800, say $850, keeping the rest.",
+     "show": [
+      "f2",
+      "f3"
+     ],
+     "focus": [
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Price",
+   "scene": {
+    "type": "table",
+    "heading": "A winning bid",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Fund's limit",
+       "$800"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Company's limit",
+       "$960"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Winning bid",
+       "$850"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Company keeps",
+       "$110"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "$ millions"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is how an auction might end."
+    },
+    {
+     "say": "The fund can go to $800, the company to $960.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "The company bids $850 and wins,",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "keeping $110 of its $160 advantage.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying strategics always win",
+      "Not always."
+     ],
+     [
+      "m2",
+      "Ignoring synergy risk",
+      "Be realistic."
+     ],
+     [
+      "m3",
+      "Confusing price with value",
+      "Can overpay."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, strategic buyers don't always win.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not count synergies as certain.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, winning does not mean a good deal.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Why",
+      "Synergies and lower returns."
+     ],
+     [
+      "a2",
+      "Numbers",
+      "$960M vs $800M."
+     ],
+     [
+      "a3",
+      "Caveat",
+      "Funds can win."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Synergies and a lower required return let them pay more.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here that is up to $960 million against $800.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Funds win with cheap debt or their own synergies.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Strategic buyers can often pay more** because of synergies, a lower required return, no need to sell, and the option to pay in shares. **Here:** fund limit $800M; company up to $960M. Funds can still win with cheap debt or their own synergies."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Picture an auction where one bidder can use the item better than others. That bidder can afford to pay more, but only needs to pay just enough to win.",
+    "Interviewers want you to explain why the ceilings differ and why that does not mean strategics always win.",
+    "Keeping some of the advantage is what makes a deal good for the buyer.",
+    "The price a buyer can pay depends on what the business is worth to them. For a company that can combine it, the value is higher.",
+    "For a fund, the price is capped by the return it needs and the debt the business can carry.",
+    "Interviewers want the reasons and the exceptions."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Strategic buyer",
+     "A company buying for business reasons."
+    ],
+    [
+     "Financial sponsor",
+     "A private equity fund."
+    ],
+    [
+     "Synergies",
+     "Extra value from combining."
+    ],
+    [
+     "Required return",
+     "Minimum return expected."
+    ],
+    [
+     "Debt capacity",
+     "How much can be borrowed."
+    ],
+    [
+     "Auction",
+     "A sale with several bidders."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Estimate the standalone value.**",
+    "2. **Add synergies** for a strategic.",
+    "3. **Compute the fund's ceiling** from returns.",
+    "4. **Compare.**",
+    "5. **Consider certainty and risk.**",
+    "6. **Set a bid** that beats rivals without overpaying."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Synergy value at 12%: after-tax $15M a year forever = $125M; at 8× savings $20M = $160M. Both show why a company's ceiling is higher."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Ignoring antitrust** for a competitor buyer.",
+    "- **Paying the full synergy value away.**",
+    "- **Assuming funds cannot have synergies.**",
+    "- **Comparing without the same date.**",
+    "- **Forgetting stock as currency.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Reasons, numbers, exceptions.",
+    "\"A strategic can add synergies, usually requires a lower return and doesn't need to exit, so it can justify more, here up to $960 against a fund's $800. A fund can compete if it has cheap debt, a related portfolio company or less competition.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is the one-line answer?",
+     "Synergies, a lower required return and no need to sell let companies pay more."
+    ],
+    [
+     "How would you estimate the fund's ceiling?",
+     "Work back from its target return, exit value and debt."
+    ],
+    [
+     "Why might a company pay less than a fund?",
+     "It may see no fit, have little cash or face a high share price problem."
+    ],
+    [
+     "What should a company check before bidding?",
+     "That its savings are realistic and the price leaves it some gain."
+    ],
+    [
+     "How would you explain it in one line?",
+     "A company can use the business better and needs less return, so it can pay more."
+    ],
+    [
+     "Why does no exit matter?",
+     "The company does not need a future buyer to earn its return."
+    ],
+    [
+     "What if debt is cheap?",
+     "Funds can borrow more and pay more."
+    ],
+    [
+     "What is a fund's edge?",
+     "Focused ownership, incentives and experience."
+    ],
+    [
+     "Does paying in shares always help?",
+     "Only if the shares are highly valued and sellers accept them."
+    ],
+    [
+     "How should a seller choose?",
+     "On price, certainty, speed and fit."
+    ],
+    [
+     "Why does a lower required return raise price?",
+     "The same cash is worth more when discounted at a lower rate."
+    ],
+    [
+     "Can a fund get synergies?",
+     "Yes, through a company it already owns."
+    ],
+    [
+     "Why may a company refuse to bid?",
+     "Strategy, antitrust, debt limits or lack of fit."
+    ],
+    [
+     "How much of the synergy should a buyer pay?",
+     "Only as much as needed to win, keeping a margin."
+    ],
+    [
+     "Which gives a seller more certainty?",
+     "It depends; funds need financing, companies may need approvals."
+    ],
+    [
+     "What is the winner's curse?",
+     "The winner may be the one who overestimates most."
+    ],
+    [
+     "How do rising rates shift this?",
+     "They hit funds that borrow heavily more than cash-rich companies."
+    ],
+    [
+     "How does paying in shares help?",
+     "A company with a high share price can pay with less cash."
+    ],
+    [
+     "What should the seller do?",
+     "Invite both and run a competitive process."
+    ],
+    [
+     "Is the fund ever the better owner?",
+     "Sometimes, if it can improve operations more."
+    ],
+    [
+     "What if the strategic's savings fail?",
+     "The price paid above standalone value is lost."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A **neighbor with a bakery** can share his oven, so your stall is worth **more to him**.",
+  "A friend who just wants to **sell it later** must pay less to make money.",
+  "So the baker can bid higher.",
+  "But only if sharing really saves."
+ ],
+ "deeper": [
+  {
+   "title": "Value split",
+   "body": [
+    "If the fund bids $800M and the company's value is $960M, a winning bid of $850M keeps $110M of the $160M advantage.",
+    "Competition sets the split."
+   ]
+  },
+  {
+   "title": "Cost of capital",
+   "body": [
+    "At 12% a $90M cash flow is $750M; at 20%, $450M.",
+    "Funds rely on debt, which lowers their blended cost, narrowing the gap."
+   ]
+  },
+  {
+   "title": "Improvements",
+   "body": [
+    "A fund that cuts $8M of costs adds $64M at 8×, narrowing the difference."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100*8",
+   800
+  ],
+  [
+   "120*8",
+   960
+  ],
+  [
+   "90/0.12",
+   750
+  ],
+  [
+   "90/0.2",
+   450
+  ],
+  [
+   "960-800",
+   160
+  ],
+  [
+   "960-850",
+   110
+  ],
+  [
+   "15/0.12",
+   125
+  ],
+  [
+   "20*8",
+   160
+  ],
+  [
+   "8*8",
+   64
+  ]
+ ]
+}

@@ -1,0 +1,994 @@
+{
+ "id": "ib-lbo-017",
+ "title": "PIK interest",
+ "question": "What is PIK interest and why would a buyer use it? A $100 million note charges 12% PIK for five years. How much is owed at the end, what does it do to the three statements in year one at a 25% tax rate, and what are the risks?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Pay later",
+    "sub": "Interest paid with more debt",
+    "tags": [
+     "$100M note",
+     "12% PIK",
+     "5 years"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "What is PIK interest, and why use it?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "A $100 million note charges 12% paid in kind for five years.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What",
+   "scene": {
+    "type": "compare",
+    "heading": "Cash or in kind",
+    "cards": [
+     {
+      "id": "c",
+      "title": "Cash interest",
+      "big": "Paid now",
+      "sub": "Money leaves each year"
+     },
+     {
+      "id": "p",
+      "title": "PIK interest",
+      "big": "Added to debt",
+      "sub": "Nothing paid until the end"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "PIK stands for payment in kind"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "With normal interest, you pay cash each year.",
+     "show": [
+      "c",
+      "p"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "With PIK, the interest is added to the loan.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "PIK means payment in kind.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Grow",
+   "scene": {
+    "type": "table",
+    "heading": "The balance, $ millions",
+    "rows": [
+     {
+      "id": "y0",
+      "cells": [
+       "Start",
+       "$100.0"
+      ]
+     },
+     {
+      "id": "y1",
+      "cells": [
+       "1",
+       "$112.0"
+      ]
+     },
+     {
+      "id": "y3",
+      "cells": [
+       "3",
+       "$140.5"
+      ]
+     },
+     {
+      "id": "y5",
+      "cells": [
+       "5",
+       "$176.2"
+      ]
+     }
+    ],
+    "head": [
+     "Year",
+     "Owed"
+    ]
+   },
+   "steps": [
+    {
+     "say": "The balance compounds.",
+     "show": [
+      "y0"
+     ],
+     "focus": [
+      "y0"
+     ]
+    },
+    {
+     "say": "After one year, $112.",
+     "show": [
+      "y1"
+     ],
+     "focus": [
+      "y1"
+     ]
+    },
+    {
+     "say": "After three, about $140.",
+     "show": [
+      "y3"
+     ],
+     "focus": [
+      "y3"
+     ]
+    },
+    {
+     "say": "After five, about $176 million.",
+     "show": [
+      "y5"
+     ],
+     "focus": [
+      "y5"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Statements",
+   "scene": {
+    "type": "statements",
+    "blocks": [
+     {
+      "name": "Income statement",
+      "rows": [
+       [
+        "x",
+        "Interest expense",
+        "$0"
+       ],
+       [
+        "ni",
+        "Net income (after tax)",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Cash flow statement",
+      "rows": [
+       [
+        "cni",
+        "Net income",
+        "$0"
+       ],
+       [
+        "add",
+        "Add back PIK",
+        "$0"
+       ],
+       [
+        "cc",
+        "Change in cash",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Balance sheet: what changed",
+      "rows": [
+       [
+        "cash",
+        "Cash",
+        "$0"
+       ],
+       [
+        "debt",
+        "Debt",
+        "$0"
+       ],
+       [
+        "re",
+        "Retained earnings",
+        "$0"
+       ]
+      ]
+     }
+    ],
+    "check": "chk"
+   },
+   "steps": [
+    {
+     "say": "Year one: interest of $12, less $3 of tax, lowers net income by $9.",
+     "show": [
+      "x",
+      "ni"
+     ],
+     "focus": [
+      "x",
+      "ni"
+     ],
+     "set": {
+      "x": "−$12",
+      "ni": "−$9"
+     }
+    },
+    {
+     "say": "No cash is paid, so add back $12.",
+     "show": [
+      "cni",
+      "add"
+     ],
+     "focus": [
+      "cni",
+      "add"
+     ],
+     "set": {
+      "cni": "−$9",
+      "add": "+$12"
+     }
+    },
+    {
+     "say": "Cash is up $3, the tax saved.",
+     "show": [
+      "cc"
+     ],
+     "focus": [
+      "cc"
+     ],
+     "set": {
+      "cc": "+$3"
+     }
+    },
+    {
+     "say": "Balance sheet: cash up $3, debt up $12, retained earnings down $9.",
+     "show": [
+      "cash",
+      "debt",
+      "re",
+      "chk"
+     ],
+     "focus": [
+      "cash",
+      "debt",
+      "re",
+      "chk"
+     ],
+     "set": {
+      "cash": "+$3",
+      "debt": "+$12",
+      "re": "−$9",
+      "chk": "Assets +$3 = Liabilities +$12 + Equity −$9 ✓"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "points",
+    "heading": "Why use it",
+    "items": [
+     [
+      "r1",
+      "Saves cash",
+      "For the business early on."
+     ],
+     [
+      "r2",
+      "More leverage",
+      "Without cash interest."
+     ],
+     [
+      "r3",
+      "Bridge",
+      "Until cash flow grows."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why would anyone use it?"
+    },
+    {
+     "say": "It saves cash in the early years.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "It allows more borrowing without cash interest.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And bridges to a time of stronger cash flow.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Compare",
+   "scene": {
+    "type": "table",
+    "heading": "Cash pay versus PIK",
+    "rows": [
+     {
+      "id": "p",
+      "cells": [
+       "Cash paid over 5 years",
+       "$60",
+       "$0"
+      ]
+     },
+     {
+      "id": "o",
+      "cells": [
+       "Owed at the end",
+       "$100",
+       "$176.2"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Total paid",
+       "$160",
+       "$176.2"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Cash pay",
+     "PIK"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Compare with cash interest."
+    },
+    {
+     "say": "Cash pay costs $60 over five years and $100 at the end.",
+     "show": [
+      "p",
+      "o"
+     ],
+     "focus": [
+      "p",
+      "o"
+     ]
+    },
+    {
+     "say": "PIK costs nothing until the end, then $176.",
+     "show": [
+      "o"
+     ],
+     "focus": [
+      "o"
+     ]
+    },
+    {
+     "say": "PIK costs more overall.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Risk",
+   "scene": {
+    "type": "points",
+    "heading": "The risks",
+    "items": [
+     [
+      "w1",
+      "Compounding",
+      "Debt grows fast."
+     ],
+     [
+      "w2",
+      "Higher rate",
+      "Lenders charge more."
+     ],
+     [
+      "w3",
+      "Big bill",
+      "Must be refinanced."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "The risks are clear."
+    },
+    {
+     "say": "The balance compounds.",
+     "show": [
+      "w1"
+     ],
+     "focus": [
+      "w1"
+     ]
+    },
+    {
+     "say": "The rate is usually higher, since lenders wait.",
+     "show": [
+      "w2"
+     ],
+     "focus": [
+      "w2"
+     ]
+    },
+    {
+     "say": "And a large sum falls due at once.",
+     "show": [
+      "w3"
+     ],
+     "focus": [
+      "w3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Exit",
+   "scene": {
+    "type": "formula",
+    "heading": "Effect on exit equity",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Sale value $1,040M, other debt $300M"
+     },
+     {
+      "id": "f2",
+      "text": "Less PIK note $176M"
+     },
+     {
+      "id": "f3",
+      "text": "Equity ≈ $564M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "At exit, the PIK note reduces what owners get."
+    },
+    {
+     "say": "With a $1,040 sale and $300 of other debt,",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "minus $176 of PIK, equity is about $564.",
+     "show": [
+      "f2",
+      "f3"
+     ],
+     "focus": [
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Toggle",
+   "scene": {
+    "type": "compare",
+    "heading": "A choice each year",
+    "cards": [
+     {
+      "id": "c",
+      "title": "Pay cash",
+      "big": "$12",
+      "sub": "Debt stays $100"
+     },
+     {
+      "id": "p",
+      "title": "PIK it",
+      "big": "$0",
+      "sub": "Debt becomes $112"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Called a toggle"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Some notes let the borrower choose each year.",
+     "show": [
+      "c",
+      "p"
+     ]
+    },
+    {
+     "say": "Pay $12 in cash and the balance stays $100.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Or add it, and the balance becomes $112.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "That choice is called a toggle.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Thinking it is free",
+      "It grows."
+     ],
+     [
+      "m2",
+      "Showing cash interest",
+      "None paid."
+     ],
+     [
+      "m3",
+      "Forgetting the exit",
+      "Big repayment."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, PIK is not free; it compounds.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, in year one no cash is paid.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, the whole balance is due at exit.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Define",
+      "Interest added to the debt."
+     ],
+     [
+      "a2",
+      "Numbers",
+      "$176M after 5 years."
+     ],
+     [
+      "a3",
+      "Use",
+      "Saves cash, costs more."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "PIK interest is added to the loan rather than paid.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "A $100 million note at 12% grows to about $176 million.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "It saves cash early but costs more.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**PIK interest** is interest added to the principal instead of paid in cash. **$100M at 12%** grows to **$176.2M** in five years. **Year one:** NI −$9, add back $12, cash +$3, debt +$12, retained earnings −$9 (tax deductibility assumed)."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "It is like agreeing to pay interest later and having it added to the loan. It feels light now, but the balance keeps growing, and the bill at the end can be large.",
+    "Interviewers check the three statements because it combines a non-cash expense with a growing liability.",
+    "PIK is borrowing to pay the interest. It helps a company that needs its cash now, at the cost of a bigger bill later.",
+    "It usually carries a higher rate and sits low in the debt stack.",
+    "Interviewers want the three statements and a sense of the risk."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "PIK",
+     "Payment in kind: interest added to principal."
+    ],
+    [
+     "Cash-pay interest",
+     "Paid in money."
+    ],
+    [
+     "Compounding",
+     "Interest on interest."
+    ],
+    [
+     "Toggle note",
+     "Lets the borrower choose cash or PIK."
+    ],
+    [
+     "Bullet",
+     "All principal repaid at once."
+    ],
+    [
+     "Refinancing",
+     "Replacing debt with new debt."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Each year,** multiply the balance by the rate.",
+    "2. **Add it to debt.**",
+    "3. **Expense it** on the income statement.",
+    "4. **Add it back** on the cash flow statement.",
+    "5. **Track the balance to exit.**",
+    "6. **Repay or refinance.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Year by year.",
+    "| Year | Interest | Balance |",
+    "| 1 | $12.0 | $112.0 |",
+    "| 2 | $13.4 | $125.4 |",
+    "| 3 | $15.1 | $140.5 |",
+    "| 4 | $16.9 | $157.4 |",
+    "| 5 | $18.9 | $176.2 |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using simple interest.**",
+    "- **Showing cash outflow.**",
+    "- **Forgetting it reduces exit equity.**",
+    "- **Assuming the tax deduction without checking.** Some rules limit it.",
+    "- **Calling it equity.** It is debt."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Define, numbers, statements.",
+    "\"PIK interest is capitalized into the loan. At 12% on 100 it grows to about 176 in five years. In year one net income falls by 9 after tax, but since no cash is paid, cash rises 3 and debt 12.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you check whether the company can afford the final bill?",
+     "Compare the expected balance with exit value and cash flow, and stress a lower exit."
+    ],
+    [
+     "Why is compounding important here?",
+     "Each year's interest is charged on a bigger balance."
+    ],
+    [
+     "Is a toggle good for the borrower?",
+     "It gives flexibility, though choosing to add interest usually costs more."
+    ],
+    [
+     "How does it affect leverage ratios over time?",
+     "Debt rises unless profit grows faster, so leverage can climb."
+    ],
+    [
+     "What is the one-line answer?",
+     "Interest added to the loan: cash saved now, a bigger payment later."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Interest that is added to the loan instead of paid in cash."
+    ],
+    [
+     "What happens if the company cannot repay at the end?",
+     "It must refinance, sell assets or negotiate, and may default."
+    ],
+    [
+     "Why is it popular in booms?",
+     "Lenders are willing to wait for payment."
+    ],
+    [
+     "Does it affect EBITDA?",
+     "No, interest is below EBITDA."
+    ],
+    [
+     "Where is it on the balance sheet?",
+     "As part of debt, growing each year."
+    ],
+    [
+     "Is it cash flow friendly?",
+     "Yes in the short run, at a higher long run cost."
+    ],
+    [
+     "Why is PIK usually more expensive?",
+     "Lenders wait for their money and bear more risk."
+    ],
+    [
+     "How do the statements look in year two?",
+     "Interest is $13.4, about $10.1 after tax; add back $13.4; debt rises to $125.4."
+    ],
+    [
+     "What is a toggle?",
+     "An option to pay cash or add to the balance, sometimes at a higher rate if added."
+    ],
+    [
+     "How does it affect covenants?",
+     "Leverage rises as debt grows, though some tests exclude it."
+    ],
+    [
+     "Where does PIK sit in the stack?",
+     "Often junior, so it is paid after senior debt."
+    ],
+    [
+     "What happens at exit?",
+     "The full balance must be repaid, reducing equity."
+    ],
+    [
+     "Would a lender accept it easily?",
+     "In strong markets more often; in weak markets it is harder."
+    ],
+    [
+     "What is the effective cost after tax?",
+     "About 9% if deductible."
+    ],
+    [
+     "Why might a sponsor use it for a dividend?",
+     "To pay owners without adding cash interest, which is risky."
+    ],
+    [
+     "Is PIK the same as a zero-coupon bond?",
+     "Similar: no cash until the end."
+    ],
+    [
+     "What is the cash benefit over five years?",
+     "$60 of interest not paid, at the cost of a bigger final payment."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You borrow **$100** and say, \"I'll **add** the fee to what I owe.\"",
+  "Year one you owe **$112**.",
+  "Each year the fee is on the bigger amount.",
+  "At the end you owe **$176**."
+ ],
+ "deeper": [
+  {
+   "title": "Tax",
+   "body": [
+    "If deductible, $12 of PIK saves $3 of tax even without cash paid.",
+    "That is why cash is up $3 in year one."
+   ]
+  },
+  {
+   "title": "Higher rates",
+   "body": [
+    "At 15% the note grows to **$201M**.",
+    "Small rate changes matter when compounding."
+   ]
+  },
+  {
+   "title": "Exit risk",
+   "body": [
+    "If exit value falls to $700M with $300 other debt, PIK leaves $224M for equity instead of $400M without it."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100*1.12",
+   112
+  ],
+  [
+   "100*1.12**3",
+   140.49
+  ],
+  [
+   "100*1.12**5",
+   176.23
+  ],
+  [
+   "12*0.25",
+   3
+  ],
+  [
+   "12-3",
+   9
+  ],
+  [
+   "100*0.12*5",
+   60
+  ],
+  [
+   "100+60",
+   160
+  ],
+  [
+   "1040-300-176",
+   564
+  ],
+  [
+   "112*0.12",
+   13.44
+  ],
+  [
+   "125.44*0.12",
+   15.05
+  ],
+  [
+   "140.49*0.12",
+   16.86
+  ],
+  [
+   "157.35*0.12",
+   18.88
+  ],
+  [
+   "13.44*0.75",
+   10.08
+  ],
+  [
+   "12*0.75",
+   9
+  ],
+  [
+   "100*1.15**5",
+   201.14
+  ],
+  [
+   "700-300-176",
+   224
+  ]
+ ]
+}

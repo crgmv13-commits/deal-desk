@@ -1,0 +1,988 @@
+{
+ "id": "ib-lbo-016",
+ "title": "Add-ons and multiple arbitrage",
+ "question": "What is an add-on acquisition and multiple arbitrage? A platform earning $50 million was bought at 8 times. It buys a smaller firm earning $10 million at 5 times. What is the combined value if the market still pays 8 times, and what are the risks?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Buy and build",
+    "sub": "Add-ons and multiple arbitrage",
+    "tags": [
+     "Platform $50M at 8×",
+     "Add-on $10M at 5×"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "What is an add-on acquisition, and what is multiple arbitrage?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "A company earning $50 million was bought at 8 times.",
+     "show": [
+      "tag1"
+     ],
+     "focus": [
+      "tag1"
+     ]
+    },
+    {
+     "say": "It buys a smaller one earning $10 million at 5 times. What is it worth?",
+     "show": [
+      "tag2"
+     ],
+     "focus": [
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Terms",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "building",
+      "label": "Platform company",
+      "sub": "The base"
+     },
+     {
+      "arrow": "a1",
+      "label": "buys"
+     },
+     {
+      "node": "b",
+      "icon": "server",
+      "label": "Smaller add-on",
+      "sub": "Cheaper"
+     },
+     {
+      "arrow": "a2",
+      "label": "combined"
+     },
+     {
+      "node": "c",
+      "icon": "tower",
+      "label": "Bigger business",
+      "sub": "Valued higher"
+     }
+    ],
+    "heading": "Platform and add-ons"
+   },
+   "steps": [
+    {
+     "say": "The first company a fund buys is the platform.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Smaller companies it buys later are add-ons.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "Together they form a bigger business.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Math",
+   "scene": {
+    "type": "formula",
+    "heading": "The arithmetic",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Platform: $50M × 8 = $400M"
+     },
+     {
+      "id": "f2",
+      "text": "Add-on cost: $10M × 5 = $50M"
+     },
+     {
+      "id": "f3",
+      "text": "Combined: $60M × 8 = $480M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The platform is worth $400 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "The add-on costs $50 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "If the market still pays 8 times for the combined $60 million of profit, it is worth $480.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Gain",
+   "scene": {
+    "type": "formula",
+    "heading": "The arbitrage",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Value added: $480M − $400M = $80M"
+     },
+     {
+      "id": "f2",
+      "text": "Paid: $50M"
+     },
+     {
+      "id": "f3",
+      "text": "Created: $30M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The combined value rose $80 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "We paid $50.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "So $30 million appears from the gap in multiples.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Synergy",
+   "scene": {
+    "type": "table",
+    "heading": "With $2M of savings",
+    "rows": [
+     {
+      "id": "p",
+      "cells": [
+       "Combined EBITDA",
+       "$62"
+      ]
+     },
+     {
+      "id": "v",
+      "cells": [
+       "Value at 8×",
+       "$496"
+      ]
+     },
+     {
+      "id": "g",
+      "cells": [
+       "Gain over $450",
+       "$46"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "$ millions"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Savings add more."
+    },
+    {
+     "say": "With $2 million saved, profit is $62.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "At 8 times, $496, a $46 gain over the $450 spent.",
+     "show": [
+      "v",
+      "g"
+     ],
+     "focus": [
+      "v",
+      "g"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Exit",
+   "scene": {
+    "type": "table",
+    "heading": "A higher exit multiple",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "8×",
+       "$480M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "9×",
+       "$540M"
+      ]
+     }
+    ],
+    "head": [
+     "Exit multiple",
+     "Value of $60M"
+    ]
+   },
+   "steps": [
+    {
+     "say": "A bigger company may also earn a higher multiple."
+    },
+    {
+     "say": "At 9 times the same $60 million is worth $540.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "But it is not guaranteed."
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "points",
+    "heading": "Why small firms are cheaper",
+    "items": [
+     [
+      "r1",
+      "Fewer buyers",
+      "Less competition."
+     ],
+     [
+      "r2",
+      "Higher risk",
+      "Depends on a few people."
+     ],
+     [
+      "r3",
+      "Less polish",
+      "Weaker systems."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why are small firms cheaper?"
+    },
+    {
+     "say": "Fewer buyers want them,",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "they are riskier,",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "and less developed.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Risk",
+   "scene": {
+    "type": "points",
+    "heading": "The risks",
+    "items": [
+     [
+      "w1",
+      "Integration",
+      "Systems and culture."
+     ],
+     [
+      "w2",
+      "Overpaying",
+      "Prices rise."
+     ],
+     [
+      "w3",
+      "Debt",
+      "Funding the add-ons."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "The arbitrage is not free."
+    },
+    {
+     "say": "Integration can fail.",
+     "show": [
+      "w1"
+     ],
+     "focus": [
+      "w1"
+     ]
+    },
+    {
+     "say": "Add-on prices can rise as everyone tries it.",
+     "show": [
+      "w2"
+     ],
+     "focus": [
+      "w2"
+     ]
+    },
+    {
+     "say": "And debt to fund them adds risk.",
+     "show": [
+      "w3"
+     ],
+     "focus": [
+      "w3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Debt",
+   "scene": {
+    "type": "formula",
+    "heading": "Funding the add-on",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Borrow $50M at 9%: $4.5M a year"
+     },
+     {
+      "id": "f2",
+      "text": "Add-on profit $10M covers it",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Say the add-on is all borrowed, at 9%.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Interest of $4.5 million is well covered by its $10 million of profit.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Three",
+   "scene": {
+    "type": "table",
+    "heading": "Three add-ons",
+    "rows": [
+     {
+      "id": "p",
+      "cells": [
+       "Platform",
+       "$50M",
+       "$400M"
+      ]
+     },
+     {
+      "id": "a",
+      "cells": [
+       "3 add-ons at 5×",
+       "$30M",
+       "$150M"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Total",
+       "$80M",
+       "$550M"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "EBITDA",
+     "Cost"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Funds often buy several.",
+     "show": [
+      "p"
+     ]
+    },
+    {
+     "say": "Three add-ons of $10 million each at 5 times cost $150.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Profit is now $80 million for a total of $550.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "At 8 times that is $640, a $90 million gain."
+    }
+   ]
+  },
+  {
+   "chapter": "Fail",
+   "scene": {
+    "type": "formula",
+    "heading": "If the market pays 7×",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "$60M × 7 = $420M"
+     },
+     {
+      "id": "f2",
+      "text": "Spent $450M"
+     },
+     {
+      "id": "f3",
+      "text": "Value lost: $30M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now if the market pays only 7 times."
+    },
+    {
+     "say": "The combined $60 million is worth $420,",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "against $450 spent: a loss.",
+     "show": [
+      "f2",
+      "f3"
+     ],
+     "focus": [
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Assuming the multiple holds",
+      "Not guaranteed."
+     ],
+     [
+      "m2",
+      "Forgetting integration costs",
+      "They eat gains."
+     ],
+     [
+      "m3",
+      "Buying anything",
+      "Fit matters."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, the higher multiple is not guaranteed.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, subtract integration costs.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, add-ons must fit the platform.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Define",
+      "Buy small, add to platform."
+     ],
+     [
+      "a2",
+      "Numbers",
+      "$480M vs $450M."
+     ],
+     [
+      "a3",
+      "Risk",
+      "Integration and price."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Add-ons are smaller companies bought by a platform.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "At 8 times the combined value is $480 million against $450 spent.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "It depends on integration and on the multiple holding.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Add-on:** a smaller company bought by a platform. **Multiple arbitrage:** buying at a lower multiple than the combined business is valued at. **Here:** $400M + $50M spent, worth $480M at 8×: **$30M created**, more with synergies."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine a chain of small shops. Each one alone is worth little, but a bigger chain with shared buying and one manager may be worth much more per shop. That is the whole idea, provided the chain actually runs better.",
+    "Interviewers want to see the arithmetic and whether you treat the higher multiple as uncertain.",
+    "Small companies often sell for less than big ones. Combining them can raise the value of each dollar of profit.",
+    "It is a common strategy, but it only works if the combined business is truly better and integration succeeds.",
+    "Interviewers want the arithmetic and the honest risks."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Platform",
+     "The first, base company."
+    ],
+    [
+     "Add-on",
+     "A smaller acquisition added to it."
+    ],
+    [
+     "Multiple arbitrage",
+     "Gaining from differences in multiples."
+    ],
+    [
+     "Synergies",
+     "Savings or extra sales."
+    ],
+    [
+     "Integration",
+     "Combining operations."
+    ],
+    [
+     "Buy and build",
+     "A strategy of repeated add-ons."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Buy a platform.**",
+    "2. **Find fitting add-ons.**",
+    "3. **Pay a lower multiple.**",
+    "4. **Integrate and capture synergies.**",
+    "5. **Grow.**",
+    "6. **Exit** at the combined company's multiple."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Three add-ons of $10M at 5×.",
+    "| | EBITDA | Cost |",
+    "| Platform | $50M | $400M |",
+    "| 3 add-ons | $30M | $150M |",
+    "| Total | $80M | $550M |",
+    "Value at 8×: $640M; gain $90M."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Counting the gain before integration.**",
+    "- **Using the platform multiple without reason.**",
+    "- **Ignoring fees.**",
+    "- **Taking on too much debt.**",
+    "- **Ignoring antitrust** in concentrated niches."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Define, math, caveat.",
+    "\"An add-on is a smaller purchase bolted onto a platform. Buying at 5 times and being valued at 8 is multiple arbitrage: $50 million buys $10 million of profit that the market may value at $80. It depends on integration and the market holding.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What would you check before the first add-on?",
+     "That the platform has the management and systems to absorb it."
+    ],
+    [
+     "How do you fund many add-ons?",
+     "Cash flow, incremental debt under the loan terms and more equity."
+    ],
+    [
+     "How does it affect the exit story?",
+     "A larger company with a clear growth record attracts more buyers."
+    ],
+    [
+     "What is the risk if growth is only from buying?",
+     "Buyers may pay less for bought growth than for organic growth."
+    ],
+    [
+     "How long does integration take?",
+     "It varies; plan for months or more for systems and people."
+    ],
+    [
+     "What should the fund measure?",
+     "Actual savings, customer retention and profit of each add-on."
+    ],
+    [
+     "Could regulators object?",
+     "Yes, repeated buying in one niche can draw antitrust attention."
+    ],
+    [
+     "What is the one-line answer?",
+     "Buy small at lower multiples, combine well and hope the whole is worth more."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Buy small businesses cheaply and combine them into a bigger one that is valued higher."
+    ],
+    [
+     "Is it guaranteed value?",
+     "No. It needs integration and a market willing to pay the higher multiple."
+    ],
+    [
+     "What limits how many add-ons you can do?",
+     "Debt capacity, management time and antitrust."
+    ],
+    [
+     "Why might a lender support it?",
+     "Larger, diversified businesses can be safer borrowers."
+    ],
+    [
+     "What is the difference between synergy and arbitrage?",
+     "Synergy is real extra profit; arbitrage is valuing the same profit more highly."
+    ],
+    [
+     "What if add-ons are loss-making?",
+     "They cost money to fix and may not add value."
+    ],
+    [
+     "Why would the market pay 8× for the combination?",
+     "A bigger, more diversified and better run company is often valued higher."
+    ],
+    [
+     "What if the combined company only earns 7×?",
+     "$60M × 7 = $420M, below the $450M spent: value lost."
+    ],
+    [
+     "How does this affect IRR?",
+     "Extra value at exit raises returns if paid for sensibly."
+    ],
+    [
+     "What makes a good add-on?",
+     "Strategic fit, synergies, fair price and easy integration."
+    ],
+    [
+     "How is it funded?",
+     "Cash, extra debt or equity from the fund."
+    ],
+    [
+     "What are integration costs?",
+     "Systems, people and disruption."
+    ],
+    [
+     "Is it the same as roll-up?",
+     "A roll-up is many add-ons in a fragmented industry."
+    ],
+    [
+     "Why can prices for add-ons rise?",
+     "Many buyers pursue the same strategy."
+    ],
+    [
+     "What about culture?",
+     "Clashes can lose customers and staff."
+    ],
+    [
+     "Would a strategic buyer do this too?",
+     "Yes, many companies make bolt-on acquisitions."
+    ],
+    [
+     "How do you prove synergies?",
+     "With specific plans and past results."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A **big stand** and a **tiny stand**: buyers pay **$8** per dollar of profit for the big one and **$5** for the tiny one.",
+  "Join them, and the tiny one's profit may count at **$8**.",
+  "That's the trick.",
+  "But only if the two really work together."
+ ],
+ "deeper": [
+  {
+   "title": "Break-even multiple",
+   "body": [
+    "Spending $450M for $60M of profit breaks even at **7.5×**.",
+    "Below that, value is lost."
+   ]
+  },
+  {
+   "title": "Integration costs",
+   "body": [
+    "A $5M one-off cost cuts the $30M gain to $25M."
+   ]
+  },
+  {
+   "title": "Debt effect",
+   "body": [
+    "Debt of $50M for the add-on raises debt ÷ EBITDA only slightly since profit also rises, but check the covenant definitions."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "50*8",
+   400
+  ],
+  [
+   "10*5",
+   50
+  ],
+  [
+   "60*8",
+   480
+  ],
+  [
+   "480-400",
+   80
+  ],
+  [
+   "80-50",
+   30
+  ],
+  [
+   "62*8",
+   496
+  ],
+  [
+   "496-450",
+   46
+  ],
+  [
+   "60*9",
+   540
+  ],
+  [
+   "50*0.09",
+   4.5
+  ],
+  [
+   "3*50",
+   150
+  ],
+  [
+   "400+150",
+   550
+  ],
+  [
+   "80*8",
+   640
+  ],
+  [
+   "640-550",
+   90
+  ],
+  [
+   "60*7",
+   420
+  ],
+  [
+   "450/60",
+   7.5
+  ],
+  [
+   "30-5",
+   25
+  ]
+ ]
+}
