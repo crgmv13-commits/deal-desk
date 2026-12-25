@@ -1,0 +1,737 @@
+{
+ "id": "ib-acc-029",
+ "title": "Owning 80% of a company",
+ "question": "Your company owns 80% of a subsidiary that earns $50 of net income. How does it show on your three statements, what is the noncontrolling interest, and why do we add it to enterprise value?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Own 80%",
+    "sub": "Who gets the other 20%?",
+    "tags": [
+     "Own 80%",
+     "Sub earns $50"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "Your company owns 80% of a subsidiary that earns $50.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "How do your statements show it, and what is the noncontrolling interest?",
+     "show": [
+      "sub"
+     ],
+     "focus": [
+      "sub"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Control",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "building",
+      "label": "Parent owns 80%",
+      "sub": "It controls"
+     },
+     {
+      "arrow": "a1",
+      "label": "so it adds in"
+     },
+     {
+      "node": "b",
+      "icon": "tower",
+      "label": "100% of the subsidiary",
+      "sub": "Sales, costs, assets, debts"
+     },
+     {
+      "arrow": "a2",
+      "label": "then shows"
+     },
+     {
+      "node": "c",
+      "icon": "person",
+      "label": "The 20% owned by others",
+      "sub": "Noncontrolling interest"
+     }
+    ],
+    "heading": "Control means combine everything"
+   },
+   "steps": [
+    {
+     "say": "Because you control it, you combine the whole company with yours.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "You add 100% of its sales, costs, assets and debts, not 80%.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "Then you show separately the part that belongs to outsiders.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Income",
+   "scene": {
+    "type": "table",
+    "heading": "Bottom of your income statement",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Parent's own profit",
+       "$200"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "+ Subsidiary's profit, all of it",
+       "$50"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Consolidated net income",
+       "$250"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "− Belongs to others (20%)",
+       "−$10"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Net income to parent",
+       "$240"
+      ]
+     }
+    ],
+    "head": [
+     "Line",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Say your own business earns $200.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Add all $50 of the subsidiary. Consolidated net income is $250.",
+     "show": [
+      "b",
+      "c"
+     ],
+     "focus": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "Outsiders own 20% of $50, which is $10.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "So net income belonging to your shareholders is $240.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "Earnings per share use the $240."
+    }
+   ]
+  },
+  {
+   "chapter": "Cash",
+   "scene": {
+    "type": "points",
+    "heading": "Cash flow and balance sheet",
+    "items": [
+     [
+      "r1",
+      "Starts with $250",
+      "The full consolidated figure."
+     ],
+     [
+      "r2",
+      "All its cash is in",
+      "100% of cash and debt."
+     ],
+     [
+      "r3",
+      "A line in equity",
+      "Noncontrolling interest."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "The cash flow statement starts with the full $250, so no extra step is needed.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "The balance sheet includes all of the subsidiary's cash and debt.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And within equity, a separate line shows the outsiders' claim.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Roll",
+   "scene": {
+    "type": "formula",
+    "heading": "How that line moves",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Start + share of profit − dividends to them"
+     },
+     {
+      "id": "f2",
+      "text": "$100 + $10 − $4"
+     },
+     {
+      "id": "f3",
+      "text": "= $106",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "That line grows with their share of profit and shrinks with dividends paid to them.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Say it starts at $100, they earn $10, and they are paid $4.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "It ends at $106.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "EV",
+   "scene": {
+    "type": "compare",
+    "heading": "Why add it to enterprise value",
+    "cards": [
+     {
+      "id": "e",
+      "title": "EBITDA",
+      "big": "100%",
+      "sub": "Includes all of the subsidiary"
+     },
+     {
+      "id": "v",
+      "title": "Equity value",
+      "big": "80%",
+      "sub": "Share price reflects only your part"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Add the missing 20% to match"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is the reason interviewers want. Your EBITDA includes 100% of the subsidiary.",
+     "show": [
+      "e",
+      "v"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "But your share price reflects only your 80%.",
+     "show": [
+      "v"
+     ],
+     "focus": [
+      "v"
+     ]
+    },
+    {
+     "say": "So add the other 20% to enterprise value, to match the two.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Buy rest",
+   "scene": {
+    "type": "compare",
+    "heading": "Buy the other 20%",
+    "cards": [
+     {
+      "id": "b",
+      "title": "Before",
+      "big": "$10",
+      "sub": "Of profit goes to outsiders"
+     },
+     {
+      "id": "a",
+      "title": "After",
+      "big": "$0",
+      "sub": "All of it is yours"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "No new goodwill, since control is unchanged"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A follow-up you may hear: what if you buy the rest?",
+     "show": [
+      "b",
+      "a"
+     ]
+    },
+    {
+     "say": "Before, $10 of profit belongs to outsiders.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Afterwards, it is all yours, and the noncontrolling interest disappears.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Because you already controlled it, US rules record no new goodwill and no gain or loss.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Adding only 80%",
+      "Consolidate 100%."
+     ],
+     [
+      "m2",
+      "Using $250 for earnings per share",
+      "Use the parent's $240."
+     ],
+     [
+      "m3",
+      "Subtracting it from EV",
+      "It is added."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, you combine all of it, not just your share.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, earnings per share use only your shareholders' income.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, noncontrolling interest is added to enterprise value.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Consolidate",
+      "100% of the subsidiary."
+     ],
+     [
+      "a2",
+      "Split",
+      "$10 to outsiders; $240 to us."
+     ],
+     [
+      "a3",
+      "EV",
+      "Add it, to match EBITDA."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I consolidate all of its results and balance sheet.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Then I allocate $10 to the noncontrolling interest, leaving $240 for the parent.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "In enterprise value I add it, because EBITDA includes 100%.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Income statement:** 100% of the subsidiary's revenue and expenses are included; consolidated net income $250 is split into **$10** to noncontrolling interest and **$240** to the parent.",
+    "**Cash flow statement:** starts from consolidated net income; dividends to outsiders are a financing outflow.",
+    "**Balance sheet:** all assets and liabilities, with noncontrolling interest within equity.",
+    "**Enterprise value:** add it, so the value covers 100% of the EBITDA."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "If you run a shop and own most of it, you report all of its sales, because you make the decisions. But honesty requires saying that part of the profit is promised to your partner. That is what consolidation plus noncontrolling interest does.",
+    "The valuation point matters most in interviews: the numerator and denominator of a multiple must cover the same slice of business.",
+    "Control, not ownership percentage alone, decides consolidation. Once you control a company you direct all its assets, so you report all of them, and then acknowledge that some of the value belongs to others.",
+    "It was once called minority interest, and you will still hear that name."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Parent",
+     "The controlling company."
+    ],
+    [
+     "Subsidiary",
+     "The controlled company."
+    ],
+    [
+     "Consolidation",
+     "Combining statements line by line."
+    ],
+    [
+     "Noncontrolling interest",
+     "Equity in a subsidiary not owned by the parent."
+    ],
+    [
+     "Intercompany elimination",
+     "Removing sales and balances between parent and subsidiary."
+    ],
+    [
+     "Net income attributable to parent",
+     "The part belonging to the parent's shareholders."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Add** every line of the subsidiary.",
+    "2. **Eliminate** dealings between the two.",
+    "3. **Split** net income between owners.",
+    "4. **Split** equity: parent and noncontrolling.",
+    "5. **Record dividends** to outsiders as financing.",
+    "6. **Adjust valuation:** add the noncontrolling interest, preferably at market value."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "| | Parent | Sub (100%) | Consolidated |",
+    "| Revenue | $2,000 | $500 | $2,500 |",
+    "| EBITDA | $300 | $100 | $400 |",
+    "| Net income | $200 | $50 | $250 |",
+    "| To outsiders | | | $10 |",
+    "| To parent | | | $240 |",
+    "Assumes no sales between them."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Proportional consolidation,** which is not the US rule for control.",
+    "- **Adding back noncontrolling income** again on the cash flow statement.",
+    "- **Ignoring intercompany sales,** which would double count.",
+    "- **Using book value in the bridge** when the outside stake is worth much more."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Consolidate, split, bridge.",
+    "\"With 80% we consolidate 100%, then show the 20% as noncontrolling interest: $10 of the $50 comes out before net income to our shareholders, and it sits in equity on the balance sheet. We add it to enterprise value because EBITDA includes all of the subsidiary.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Would you expect this to change operating cash flow?",
+     "Consolidated operating cash flow includes 100% of the subsidiary's cash generation, even though part belongs to outsiders."
+    ],
+    [
+     "Is noncontrolling interest ever negative?",
+     "It can be, if losses allocated to the outside owners exceed their original share of equity."
+    ],
+    [
+     "What happens to cash flow if the sub pays $20 of dividends?",
+     "The parent's $16 stays inside the group, so it is removed. The $4 paid to outsiders is a financing outflow, and group cash falls $4."
+    ],
+    [
+     "Does the parent's share price include the outsiders' 20%?",
+     "No. Its shareholders own only the parent and its 80% of the sub."
+    ],
+    [
+     "What if you buy the other 20% for $150?",
+     "Cash falls $150 and noncontrolling interest is removed, with any difference in equity. Under US rules there is no gain or loss and no new goodwill, because control doesn't change."
+    ],
+    [
+     "Why not just subtract 20% of EBITDA instead?",
+     "You can, but the figure isn't always disclosed, so adding the interest to EV is the usual method."
+    ],
+    [
+     "Is it debt?",
+     "No. It is equity of other owners, but it is a claim ahead of the parent's shareholders, so it is treated like the other claims in the bridge."
+    ],
+    [
+     "How does it affect P/E?",
+     "Use net income to the parent and the parent's share price."
+    ],
+    [
+     "Where would you find its value?",
+     "The book amount is on the balance sheet. A market estimate can apply a multiple to the subsidiary and take 20%."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You **run** a lemonade stand and own **8 of its 10 slices**.",
+  "You count **all** the lemons and **all** the coins, because you're in charge.",
+  "Then you note: **\"2 slices of this belong to my cousin.\"**",
+  "That note is the noncontrolling interest."
+ ],
+ "deeper": [
+  {
+   "title": "Intercompany sales",
+   "body": [
+    "The sub sells $100 of goods to the parent, who has not yet sold them on. They cost the sub $60.",
+    "Consolidated revenue must remove the $100, and inventory must be cut by the $40 profit that hasn't been earned from outsiders."
+   ]
+  },
+  {
+   "title": "Losses",
+   "body": [
+    "If the sub loses $50, outsiders absorb $10 of it, and net income to the parent is reduced by $40.",
+    "This can continue even if their balance turns negative."
+   ]
+  },
+  {
+   "title": "Valuation gap",
+   "body": [
+    "The sub trades at 12 times its $50 earnings, worth $600; the 20% is worth **$120**.",
+    "If its book amount is $106, using book value understates enterprise value slightly. With a high-flying subsidiary the gap can be large."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "0.2*50",
+   10
+  ],
+  [
+   "200+50",
+   250
+  ],
+  [
+   "250-10",
+   240
+  ],
+  [
+   "100+10-4",
+   106
+  ],
+  [
+   "0.8*50",
+   40
+  ],
+  [
+   "2000+500",
+   2500
+  ],
+  [
+   "300+100",
+   400
+  ],
+  [
+   "100-60",
+   40
+  ],
+  [
+   "0.2*(12*50)",
+   120
+  ]
+ ]
+}

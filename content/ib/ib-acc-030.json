@@ -1,0 +1,838 @@
+{
+ "id": "ib-acc-030",
+ "title": "Free cash flow from the statements",
+ "question": "Using the financial statements, how would you work out free cash flow? Cash from operations is $120, capital spending is $40, interest paid is $20, net borrowing is $10 and the tax rate is 25%.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Find free cash flow",
+    "sub": "Straight from the statements",
+    "tags": [
+     "Operations $120",
+     "Capex $40",
+     "Interest $20"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "How would you get free cash flow from the financial statements?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Operating cash is $120, capital spending $40, interest $20, net borrowing $10 and tax 25%.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Idea",
+   "scene": {
+    "type": "points",
+    "heading": "What free means",
+    "items": [
+     [
+      "r1",
+      "Start: operating cash",
+      "What the business produced."
+     ],
+     [
+      "r2",
+      "Take out reinvestment",
+      "Capital spending."
+     ],
+     [
+      "r3",
+      "Left over",
+      "Free to pay lenders and owners."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Free cash flow is the cash left after keeping the business going."
+    },
+    {
+     "say": "Start with cash from operations.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Take away capital spending.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "What remains can repay debt, pay dividends or buy back shares.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Simple",
+   "scene": {
+    "type": "formula",
+    "heading": "The simple version",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Cash from operations − capex"
+     },
+     {
+      "id": "f2",
+      "text": "$120 − $40"
+     },
+     {
+      "id": "f3",
+      "text": "= $80",
+      "big": true
+     },
+     {
+      "id": "f4",
+      "text": "Both lines are on the cash flow statement",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The quick version needs just two lines.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "$120 minus $40.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "$80.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "Both come from the cash flow statement: operating and investing sections.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Two kinds",
+   "scene": {
+    "type": "table",
+    "heading": "Who is it for?",
+    "rows": [
+     {
+      "id": "u",
+      "cells": [
+       "Unlevered",
+       "$80 + $20 × 0.75",
+       "$95"
+      ]
+     },
+     {
+      "id": "s",
+      "cells": [
+       "After interest",
+       "$120 − $40",
+       "$80"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "To shareholders",
+       "$80 + $10",
+       "$90"
+      ]
+     }
+    ],
+    "head": [
+     "Version",
+     "Calculation",
+     "Value"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Interest was already deducted inside operating cash, so $80 is after interest.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "For unlevered cash flow, which serves all funders, add back interest after tax: $15.",
+     "show": [
+      "u"
+     ],
+     "focus": [
+      "u"
+     ]
+    },
+    {
+     "say": "That gives $95.",
+     "show": [
+      "u"
+     ],
+     "focus": [
+      "u"
+     ]
+    },
+    {
+     "say": "For cash available to shareholders, add net new borrowing of $10, giving $90.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Where",
+   "scene": {
+    "type": "points",
+    "heading": "Where to find each line",
+    "items": [
+     [
+      "w1",
+      "Operating cash",
+      "Cash flow statement."
+     ],
+     [
+      "w2",
+      "Capital spending",
+      "Investing section."
+     ],
+     [
+      "w3",
+      "Interest paid",
+      "Disclosed below or in notes."
+     ],
+     [
+      "w4",
+      "Net borrowing",
+      "Financing section."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Operating cash is the first subtotal on the cash flow statement.",
+     "show": [
+      "w1"
+     ],
+     "focus": [
+      "w1"
+     ]
+    },
+    {
+     "say": "Capital spending is in the investing section.",
+     "show": [
+      "w2"
+     ],
+     "focus": [
+      "w2"
+     ]
+    },
+    {
+     "say": "Cash interest paid is usually disclosed beside the statement or in the notes.",
+     "show": [
+      "w3"
+     ],
+     "focus": [
+      "w3"
+     ]
+    },
+    {
+     "say": "Borrowing and repayments are in financing.",
+     "show": [
+      "w4"
+     ],
+     "focus": [
+      "w4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Clean",
+   "scene": {
+    "type": "points",
+    "heading": "Clean it up",
+    "items": [
+     [
+      "c1",
+      "One-off items",
+      "Legal payments, asset sales."
+     ],
+     [
+      "c2",
+      "Working capital swings",
+      "Delayed bills."
+     ],
+     [
+      "c3",
+      "Stock pay",
+      "A real cost."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Before trusting the figure, clean it."
+    },
+    {
+     "say": "Remove one-off items.",
+     "show": [
+      "c1"
+     ],
+     "focus": [
+      "c1"
+     ]
+    },
+    {
+     "say": "Look for big working capital swings that will reverse.",
+     "show": [
+      "c2"
+     ],
+     "focus": [
+      "c2"
+     ]
+    },
+    {
+     "say": "And remember that stock-based pay was added back.",
+     "show": [
+      "c3"
+     ],
+     "focus": [
+      "c3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Build",
+   "scene": {
+    "type": "table",
+    "heading": "Where $120 came from",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Net income",
+       "$75"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "+ Depreciation",
+       "$35"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "+ Stock pay",
+       "$15"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "− Working capital",
+       "−$5"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Cash from operations",
+       "$120"
+      ]
+     }
+    ],
+    "head": [
+     "Line",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is how $120 of operating cash might be built."
+    },
+    {
+     "say": "Start with $75 of net income.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Add back $35 of depreciation and $15 of stock pay, which used no cash.",
+     "show": [
+      "b",
+      "c"
+     ],
+     "focus": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "Take off $5 tied up in working capital.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "That gives $120.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Yield",
+   "scene": {
+    "type": "formula",
+    "heading": "Is it cheap?",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Cash to shareholders $90"
+     },
+     {
+      "id": "f2",
+      "text": "Equity value $1,000"
+     },
+     {
+      "id": "f3",
+      "text": "Free cash flow yield 9%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Bankers often turn this into a yield."
+    },
+    {
+     "say": "Take the $90 available to shareholders.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Divide by an equity value of $1,000.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "That is a 9% yield, to compare with other investments of similar risk.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Subtracting all investing",
+      "Only capital spending."
+     ],
+     [
+      "m2",
+      "Adding pre-tax interest",
+      "Use after tax."
+     ],
+     [
+      "m3",
+      "Mixing the versions",
+      "Name yours."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, subtract capital spending, not every investing item.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, add back interest after tax.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, say which free cash flow you mean.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Simple",
+      "CFO − capex = $80."
+     ],
+     [
+      "a2",
+      "Unlevered",
+      "Add $15: $95."
+     ],
+     [
+      "a3",
+      "Equity",
+      "Add $10: $90."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Operating cash less capital spending is $80.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Adding back after-tax interest gives $95 unlevered.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Adding net borrowing gives $90 for shareholders.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Simple free cash flow:** $120 − $40 = **$80** (after interest, before new borrowing).",
+    "**Unlevered:** $80 + $20 × (1 − 25%) = **$95**.",
+    "**To equity:** $80 + $10 net borrowing = **$90**."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of a household budget: what you earn, minus what it takes to keep the house and car working, is what you can truly use. Companies are the same, and the statements give you every piece.",
+    "The interviewer wants a clear formula, knowledge of where each number lives, and the awareness that different users need different versions.",
+    "Investors often trust this figure more than profit, but it is only as good as the judgment used to clean it.",
+    "Free cash flow answers the owner's question: after running and maintaining the business, what is left? Profit can't answer it, because profit ignores investment and timing.",
+    "There is more than one version, and much confusion comes from not saying which."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Cash from operations",
+     "Cash from running the business, after interest and taxes under US rules."
+    ],
+    [
+     "Capital expenditures",
+     "Spending on property and equipment."
+    ],
+    [
+     "Unlevered free cash flow",
+     "Cash for all capital providers."
+    ],
+    [
+     "Levered free cash flow",
+     "Cash after payments to lenders."
+    ],
+    [
+     "Free cash flow to equity",
+     "Cash available to shareholders, including net borrowing."
+    ],
+    [
+     "Maintenance capex",
+     "Spending needed just to stay the same."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "0. **Decide who the cash is for,** all funders or only shareholders, before choosing a formula.",
+    "1. **Take operating cash flow.**",
+    "2. **Subtract capital spending.**",
+    "3. **For unlevered,** add after-tax interest paid (and remove after-tax interest income).",
+    "4. **For equity,** add borrowing and subtract repayments.",
+    "5. **Adjust** one-offs.",
+    "6. **Compare** over several years."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Building operating cash first, then free cash flow.",
+    "| Line | Amount |",
+    "| Net income | $75 |",
+    "| Depreciation | $35 |",
+    "| Stock pay | $15 |",
+    "| Working capital increase | −$5 |",
+    "| Cash from operations | $120 |",
+    "| Capital spending | −$40 |",
+    "| Free cash flow | $80 |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Ignoring stock-based pay,** which flatters cash from operations.",
+    "- **Calling EBITDA cash flow.**",
+    "- **Forgetting that US operating cash already includes interest.**",
+    "- **Subtracting acquisitions** without saying so.",
+    "- **Using a single unusual year.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Give the quick formula, then the variants.",
+    "\"The simplest free cash flow is operating cash less capex, $80 here. Under US rules that's after interest, so for unlevered I add back after-tax interest, giving $95. For equity I add net borrowing, giving $90.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "A company sells a building for $50. Is that free cash flow?",
+     "It is an investing inflow, but it is not repeatable, so I would leave it out of a normal free cash flow figure and mention it separately."
+    ],
+    [
+     "Why might a fast-growing firm look poor on this measure?",
+     "It spends heavily on equipment and working capital before the sales arrive."
+    ],
+    [
+     "Which version goes into a DCF?",
+     "Unlevered free cash flow, discounted at the weighted average cost of capital, to get enterprise value."
+    ],
+    [
+     "And which would a dividend investor look at?",
+     "Free cash flow to equity, because it shows what could be paid to shareholders after lenders."
+    ],
+    [
+     "What does a negative free cash flow mean?",
+     "The business is investing more than it produces. That can be healthy for a fast grower with good returns, or a warning if it persists without growth."
+    ],
+    [
+     "How would acquisitions be treated?",
+     "Usually kept separate from capital spending, but a company that grows mainly by buying others should be judged after those purchases too."
+    ],
+    [
+     "Where do lease payments fall?",
+     "Under US rules operating lease payments are already in operating cash flow; finance lease principal is in financing, so check before comparing."
+    ],
+    [
+     "Why is unlevered higher?",
+     "Because the interest payment has been added back."
+    ],
+    [
+     "Could free cash flow exceed net income?",
+     "Yes, when non-cash charges are large or working capital releases cash."
+    ],
+    [
+     "Why can low capex inflate it?",
+     "The company may be underinvesting, which hurts later."
+    ],
+    [
+     "What is free cash flow yield?",
+     "Free cash flow to equity divided by market value. With $90 on a $1,000 market value it is 9%."
+    ],
+    [
+     "How do international rules differ?",
+     "Interest paid may be classed as financing, so check before comparing."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Your stand brought in **$120** of coins from selling.",
+  "You had to spend **$40** on a new juicer to keep going.",
+  "The **$80** left is yours to use: pay back Mom, or keep it.",
+  "That's free cash flow."
+ ],
+ "deeper": [
+  {
+   "title": "From EBITDA",
+   "body": [
+    "EBITDA $150, cash taxes $25, working capital −$5, capex $40: unlevered = **$80**.",
+    "Always name each step so the interviewer can follow."
+   ]
+  },
+  {
+   "title": "Growth versus maintenance",
+   "body": [
+    "Of $40 capex, $25 keeps things running and $15 expands. Cash before growth is $95.",
+    "Companies don't always disclose this split, so it is often an estimate."
+   ]
+  },
+  {
+   "title": "Yield",
+   "body": [
+    "Equity value $1,000 and free cash flow to equity $90 is a 9% yield.",
+    "If the cash is expected to grow 3%, a rough return is 12%. Compare with the cost of equity before calling it cheap."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "120-40",
+   80
+  ],
+  [
+   "20*0.75",
+   15
+  ],
+  [
+   "80+15",
+   95
+  ],
+  [
+   "80+10",
+   90
+  ],
+  [
+   "75+35+15-5",
+   120
+  ],
+  [
+   "90/1000*100",
+   9
+  ],
+  [
+   "150-25-5-40",
+   80
+  ],
+  [
+   "80+15",
+   95
+  ],
+  [
+   "9+3",
+   12
+  ]
+ ]
+}

@@ -1,0 +1,796 @@
+{
+ "id": "ib-acc-027",
+ "title": "A convertible bond turns into shares",
+ "question": "A company has a $100 convertible bond on its books. Holders convert it into 5 new shares. Walk me through the three statements. What happens to earnings per share if net income was $50 on 45 shares and the bond paid 4% interest, with a 25% tax rate?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Debt becomes equity",
+    "sub": "A bond converts into shares",
+    "tags": [
+     "$100 bond",
+     "5 new shares",
+     "4% coupon"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "A $100 convertible bond is turned into 5 new shares. Walk me through the statements.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "Net income was $50 on 45 shares, the bond paid 4% and tax is 25%. What about earnings per share?",
+     "show": [
+      "sub",
+      "tag3"
+     ],
+     "focus": [
+      "sub",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "money",
+      "label": "Holder lends $100",
+      "sub": "Gets interest"
+     },
+     {
+      "arrow": "a1",
+      "label": "with the right to"
+     },
+     {
+      "node": "b",
+      "icon": "star",
+      "label": "Swap it for shares",
+      "sub": "At a fixed rate"
+     },
+     {
+      "arrow": "a2",
+      "label": "then"
+     },
+     {
+      "node": "c",
+      "icon": "person",
+      "label": "Becomes an owner",
+      "sub": "No repayment due"
+     }
+    ],
+    "heading": "A loan with an option"
+   },
+   "steps": [
+    {
+     "say": "A convertible bond is a loan that the lender can swap for shares.",
+     "show": [
+      "a",
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "They do so when the shares are worth more than getting the money back."
+    },
+    {
+     "say": "The lender turns into an owner.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Statements",
+   "scene": {
+    "type": "table",
+    "heading": "On conversion",
+    "rows": [
+     {
+      "id": "is",
+      "cells": [
+       "Net income",
+       "$0"
+      ]
+     },
+     {
+      "id": "cf",
+      "cells": [
+       "Cash flow",
+       "$0"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Debt",
+       "−$100"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Equity",
+       "+$100"
+      ]
+     }
+    ],
+    "head": [
+     "Line",
+     "Change"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Noted as a non-cash financing activity"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Nothing on the income statement. Converting on the agreed terms gives no gain or loss.",
+     "show": [
+      "is"
+     ],
+     "focus": [
+      "is"
+     ]
+    },
+    {
+     "say": "No cash moves, so nothing on the cash flow statement.",
+     "show": [
+      "cf"
+     ],
+     "focus": [
+      "cf"
+     ]
+    },
+    {
+     "say": "On the balance sheet, debt falls $100.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Equity rises $100. Assets do not change.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "The swap is disclosed as a non-cash financing activity.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "After",
+   "scene": {
+    "type": "formula",
+    "heading": "Going forward",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Interest saved = $100 × 4% = $4"
+     },
+     {
+      "id": "f2",
+      "text": "After tax: $3"
+     },
+     {
+      "id": "f3",
+      "text": "New net income = $53",
+      "big": true
+     },
+     {
+      "id": "f4",
+      "text": "Shares = 45 + 5 = 50",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "From then on, there is no interest to pay."
+    },
+    {
+     "say": "That is $4 a year saved, or $3 after tax.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "So net income becomes $53.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "And there are 50 shares instead of 45.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "EPS",
+   "scene": {
+    "type": "table",
+    "heading": "Earnings per share",
+    "rows": [
+     {
+      "id": "n",
+      "cells": [
+       "Net income",
+       "$50",
+       "$53"
+      ]
+     },
+     {
+      "id": "s",
+      "cells": [
+       "Shares",
+       "45",
+       "50"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Basic EPS",
+       "$1.11",
+       "$1.06"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Diluted EPS before",
+       "$1.06",
+       "—"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Before",
+     "After"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Basic earnings per share fall from $1.11 to $1.06.",
+     "show": [
+      "n",
+      "s",
+      "b"
+     ],
+     "focus": [
+      "n",
+      "s",
+      "b"
+     ]
+    },
+    {
+     "say": "But look at diluted earnings per share. It already counted these shares.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Under current US rules, convertibles are counted as if converted, so diluted EPS was already $1.06.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "points",
+    "heading": "In valuation",
+    "items": [
+     [
+      "r1",
+      "In the money",
+      "Treat as shares."
+     ],
+     [
+      "r2",
+      "Out of the money",
+      "Treat as debt."
+     ],
+     [
+      "r3",
+      "Never both",
+      "Avoid counting twice."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "In a valuation, ask whether the share price is above the conversion price."
+    },
+    {
+     "say": "If so, treat the bond as shares.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "If not, treat it as debt.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Never count it in both places.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "When",
+   "scene": {
+    "type": "table",
+    "heading": "When would holders convert?",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "$15",
+       "$75",
+       "Repayment"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "$20",
+       "$100",
+       "Either"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "$30",
+       "$150",
+       "Shares"
+      ]
+     }
+    ],
+    "head": [
+     "Share price",
+     "5 shares worth",
+     "Choose"
+    ]
+   },
+   "steps": [
+    {
+     "say": "When do holders convert? Compare the shares with the $100 repayment."
+    },
+    {
+     "say": "At $15, five shares are worth only $75, so they prefer their money back.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At $20 it makes no difference.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "At $30 the shares are worth $150, so they convert.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Showing a gain",
+      "No gain on agreed terms."
+     ],
+     [
+      "m2",
+      "Showing cash",
+      "None moves."
+     ],
+     [
+      "m3",
+      "Forgetting the interest saved",
+      "Add it back after tax."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, converting on the original terms makes no gain or loss.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, no cash changes hands.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, remember the interest goes away.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Statements",
+      "Debt −$100, equity +$100."
+     ],
+     [
+      "a2",
+      "Later",
+      "Saves $3 after tax."
+     ],
+     [
+      "a3",
+      "EPS",
+      "Basic down, diluted unchanged."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "No income or cash effect. Debt falls $100 and equity rises $100.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Afterwards the company saves $3 a year of after-tax interest.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Basic EPS falls, while diluted EPS already reflected the shares.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**At conversion:** no income statement or cash flow effect; debt −$100, equity +$100 (assuming the bond is carried at $100 and converts on its original terms).",
+    "**Afterwards:** interest of $4 ($3 after tax) disappears, and shares rise from 45 to 50.",
+    "**Basic EPS:** from $50 ÷ 45 = $1.11 to $53 ÷ 50 = **$1.06**. **Diluted EPS** was already $1.06, because it assumed conversion."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Investors read the notes on convertibles carefully, because a large one can change both the debt load and the share count at once.",
+    "The idea is easy to picture: you lend to a friend's business, and you keep the right to become a part owner instead of being repaid. If the business thrives you take the ownership; if it struggles you take your money.",
+    "On the statements the interesting part is how little happens at conversion, and how much was already visible in the diluted share count.",
+    "Convertibles let a company borrow at a lower rate, because lenders also get a chance to share in the upside. The price of that cheaper interest is possible dilution.",
+    "For shareholders, the real event often happens quietly, well before conversion, in the diluted figures."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Convertible bond",
+     "Debt that can be exchanged for shares."
+    ],
+    [
+     "Conversion ratio",
+     "Shares received per bond."
+    ],
+    [
+     "Conversion price",
+     "Face value divided by shares received."
+    ],
+    [
+     "In the money",
+     "Share price above conversion price."
+    ],
+    [
+     "Basic EPS",
+     "Uses shares actually outstanding."
+    ],
+    [
+     "Diluted EPS",
+     "Also counts shares that could be issued, if they would lower EPS."
+    ],
+    [
+     "If-converted method",
+     "Assume conversion: add back after-tax interest and add the shares."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "0. **Before anything, read the terms:** the coupon, the conversion ratio, when holders may convert and when the company can force it.",
+    "1. **Before conversion,** the bond is a liability and pays interest.",
+    "2. **At conversion,** move the carrying amount from debt to equity.",
+    "3. **No cash, no gain.**",
+    "4. **Afterwards,** interest stops and shares rise.",
+    "5. **Diluted EPS:** ($50 + $3) ÷ (45 + 5) = $1.06 even before conversion.",
+    "6. **Check for antidilution:** if conversion would raise EPS, it is left out."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Conversion price: $100 ÷ 5 = $20 a share.",
+    "| Share price | Value of 5 shares | Holder prefers |",
+    "| $15 | $75 | $100 repayment |",
+    "| $20 | $100 | Indifferent at maturity |",
+    "| $30 | $150 | Shares |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Recording a gain** equal to the share price rise.",
+    "- **Adding back pre-tax interest** to net income.",
+    "- **Counting the bond as debt and as shares at once.**",
+    "- **Applying older rules** that split the bond into debt and equity parts; US rules simplified this."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Statements, then per share.",
+    "\"On conversion debt drops and equity rises by the carrying amount, with no P&L or cash effect. Going forward we save the after-tax interest and the share count goes up. Diluted EPS already assumed conversion, so the main change is in basic EPS.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How is a convertible shown in a leverage ratio?",
+     "As debt while it is outstanding and likely to be repaid. If it is deep in the money, many analysts treat it as equity and say so."
+    ],
+    [
+     "If net income were negative, would the convertible be in diluted EPS?",
+     "No. Adding shares would make the loss per share smaller, which is antidilutive, so it is left out."
+    ],
+    [
+     "Why would a company issue one?",
+     "A lower coupon than straight debt and, if converted, equity sold at a higher price than today's."
+    ],
+    [
+     "The company pays cash to induce early conversion. What happens?",
+     "The extra value offered to induce conversion is generally recorded as an expense."
+    ],
+    [
+     "When would diluted EPS exclude it?",
+     "When including it would raise EPS: when the after-tax interest per extra share exceeds current EPS."
+    ],
+    [
+     "How does conversion affect enterprise value?",
+     "In the basic view it doesn't. Debt falls and equity value rises by the same amount."
+    ],
+    [
+     "What is the after-tax interest per extra share here?",
+     "$3 ÷ 5 = $0.60, below the $1.11 EPS, so it is dilutive."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You lend a friend **$10**. They say, \"You can take the $10 back, or **a slice of my lemonade stand**.\"",
+  "If the stand does great, you take the **slice**.",
+  "Then your friend no longer owes you anything, but the stand has **one more owner**.",
+  "No coins move when you swap."
+ ],
+ "deeper": [
+  {
+   "title": "Treasury of choices",
+   "body": [
+    "Convertible holders often wait, because keeping the bond gives protection plus upside.",
+    "A company may force conversion by calling the bond when the share price is well above $20, if the terms allow."
+   ]
+  },
+  {
+   "title": "Antidilution test",
+   "body": [
+    "A $100 bond paying 12% converts into 5 shares. After tax it costs $9, which is $1.80 per extra share.",
+    "Basic EPS is $1.11. Adding it back gives ($50 + $9) ÷ 50 = $1.18, which is **higher**, so it is excluded from diluted EPS."
+   ]
+  },
+  {
+   "title": "Net share settlement",
+   "body": [
+    "Some bonds repay the $100 in cash and give shares only for the excess value.",
+    "At a $30 share price the excess is $50, or 1.67 shares. The accounting for diluted EPS follows specific rules, so read the notes."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100*0.04",
+   4
+  ],
+  [
+   "4*0.75",
+   3
+  ],
+  [
+   "50+3",
+   53
+  ],
+  [
+   "45+5",
+   50
+  ],
+  [
+   "50/45",
+   1.11
+  ],
+  [
+   "53/50",
+   1.06
+  ],
+  [
+   "100/5",
+   20
+  ],
+  [
+   "5*15",
+   75
+  ],
+  [
+   "5*30",
+   150
+  ],
+  [
+   "3/5",
+   0.6
+  ],
+  [
+   "100*0.12*0.75",
+   9
+  ],
+  [
+   "9/5",
+   1.8
+  ],
+  [
+   "59/50",
+   1.18
+  ],
+  [
+   "50/30",
+   1.67
+  ]
+ ]
+}

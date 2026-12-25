@@ -76,11 +76,11 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [x] 23 A operating vs. finance leases
 - [x] 24 A repaying debt early at a price above face value
 - [x] 25 A allowance for customers who won't pay
-- [ ] 26 A FIFO vs. LIFO when prices rise
-- [ ] 27 A a convertible bond turning into shares
-- [ ] 28 A owning 30% of another company (equity method)
-- [ ] 29 A owning 80% of a company (noncontrolling interest)
-- [ ] 30 B getting free cash flow from the statements
+- [x] 26 A FIFO vs. LIFO when prices rise
+- [x] 27 A a convertible bond turning into shares
+- [x] 28 A owning 30% of another company (equity method)
+- [x] 29 A owning 80% of a company (noncontrolling interest)
+- [x] 30 B getting free cash flow from the statements
 - [ ] 31 A buying inventory, then selling it, step by step
 - [ ] 32 A buying equipment with debt, using it, then selling it
 

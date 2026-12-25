@@ -1,0 +1,755 @@
+{
+ "id": "ib-acc-026",
+ "title": "FIFO versus LIFO when prices rise",
+ "question": "A shop buys one unit for $10, then another for $14, and sells one for $20. Compare FIFO and LIFO for profit, inventory, tax and cash at a 25% tax rate. Which would a company pick when prices are rising, and why might it not?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "First in or last in?",
+    "sub": "Which unit did you sell?",
+    "tags": [
+     "Bought $10",
+     "Then $14",
+     "Sold for $20"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "A shop buys one unit for $10, later another for $14, and sells one for $20.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    },
+    {
+     "say": "Compare FIFO and LIFO for profit, inventory, tax and cash, with a 25% tax rate.",
+     "show": [
+      "sub"
+     ],
+     "focus": [
+      "sub"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Idea",
+   "scene": {
+    "type": "compare",
+    "heading": "Two assumptions about cost",
+    "cards": [
+     {
+      "id": "f",
+      "title": "FIFO",
+      "big": "$10",
+      "sub": "First in, first out"
+     },
+     {
+      "id": "l",
+      "title": "LIFO",
+      "big": "$14",
+      "sub": "Last in, first out"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Cost charged for the one sold"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The two methods are assumptions about which cost goes with the sale.",
+     "show": [
+      "f",
+      "l"
+     ]
+    },
+    {
+     "say": "FIFO assumes the oldest unit is sold first, so the cost is $10.",
+     "show": [
+      "f"
+     ],
+     "focus": [
+      "f"
+     ]
+    },
+    {
+     "say": "LIFO assumes the newest is sold first, so the cost is $14.",
+     "show": [
+      "l"
+     ],
+     "focus": [
+      "l"
+     ]
+    },
+    {
+     "say": "It need not match which box physically left the shelf.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Compare",
+   "scene": {
+    "type": "table",
+    "heading": "One sale at $20",
+    "rows": [
+     {
+      "id": "r",
+      "cells": [
+       "Revenue",
+       "$20",
+       "$20"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Cost of goods sold",
+       "$10",
+       "$14"
+      ]
+     },
+     {
+      "id": "p",
+      "cells": [
+       "Pre-tax profit",
+       "$10",
+       "$6"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Tax at 25%",
+       "$2.50",
+       "$1.50"
+      ]
+     },
+     {
+      "id": "n",
+      "cells": [
+       "Net income",
+       "$7.50",
+       "$4.50"
+      ]
+     },
+     {
+      "id": "i",
+      "cells": [
+       "Inventory left",
+       "$14",
+       "$10"
+      ]
+     },
+     {
+      "id": "k",
+      "cells": [
+       "Cash: $20 − $24 − tax",
+       "−$6.50",
+       "−$5.50"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "FIFO",
+     "LIFO"
+    ]
+   },
+   "steps": [
+    {
+     "say": "With FIFO, profit before tax is $10. With LIFO, it is $6.",
+     "show": [
+      "r",
+      "c",
+      "p"
+     ],
+     "focus": [
+      "r",
+      "c",
+      "p"
+     ]
+    },
+    {
+     "say": "So FIFO pays $2.50 of tax and LIFO pays $1.50.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "Net income is higher with FIFO.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "The unit left on the shelf is carried at $14 under FIFO, and $10 under LIFO.",
+     "show": [
+      "i"
+     ],
+     "focus": [
+      "i"
+     ]
+    },
+    {
+     "say": "But cash is better with LIFO, by exactly the $1 of tax saved.",
+     "show": [
+      "k"
+     ],
+     "focus": [
+      "k"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why LIFO",
+   "scene": {
+    "type": "points",
+    "heading": "When prices rise",
+    "items": [
+     [
+      "r1",
+      "Lower taxable profit",
+      "Less tax paid now."
+     ],
+     [
+      "r2",
+      "Lower reported profit",
+      "A downside for some managers."
+     ],
+     [
+      "r3",
+      "Old inventory values",
+      "The balance sheet can look stale."
+     ],
+     [
+      "r4",
+      "Conformity rule",
+      "Use it for tax, use it for the books."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "So with rising prices, why choose LIFO? Mainly to pay less tax now.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "The catch is that reported profit is lower.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Inventory on the balance sheet can also sit at old, low prices.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "And US tax law says if you use LIFO for tax, you must also use it in your financial reports.",
+     "show": [
+      "r4"
+     ],
+     "focus": [
+      "r4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Rules",
+   "scene": {
+    "type": "compare",
+    "heading": "Where it is allowed",
+    "cards": [
+     {
+      "id": "u",
+      "title": "US rules",
+      "big": "Allowed",
+      "sub": "FIFO, LIFO or average"
+     },
+     {
+      "id": "i",
+      "title": "International",
+      "big": "Banned",
+      "sub": "LIFO not permitted"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Analysts adjust using the LIFO reserve"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "LIFO is allowed under US accounting rules.",
+     "show": [
+      "u",
+      "i"
+     ],
+     "focus": [
+      "u"
+     ]
+    },
+    {
+     "say": "It is not permitted under international standards.",
+     "show": [
+      "i"
+     ],
+     "focus": [
+      "i"
+     ]
+    },
+    {
+     "say": "To compare companies, analysts use a disclosed figure called the LIFO reserve: the gap between the two.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Falling",
+   "scene": {
+    "type": "table",
+    "heading": "If prices fall instead",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Cost charged",
+       "$14",
+       "$10"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Profit on $20 sale",
+       "$6",
+       "$10"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "FIFO",
+     "LIFO"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Flip it. If the first unit cost $14 and the second $10, the answers swap.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Now FIFO shows less profit and less tax than LIFO.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying LIFO is higher profit",
+      "Not when prices rise."
+     ],
+     [
+      "m2",
+      "Forgetting the cash effect",
+      "Tax is real cash."
+     ],
+     [
+      "m3",
+      "Thinking goods move that way",
+      "It is a cost assumption."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, check which way prices are moving.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, the methods change cash through tax.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, it is only a rule for assigning cost.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Profit",
+      "FIFO higher when prices rise."
+     ],
+     [
+      "a2",
+      "Cash",
+      "LIFO saves tax."
+     ],
+     [
+      "a3",
+      "Choice",
+      "LIFO for tax, with a catch."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "With rising prices, FIFO shows higher profit and higher inventory.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "LIFO shows lower profit but pays less tax, so cash is higher.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "A company may choose LIFO for tax, but then it must report lower profit too.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**FIFO:** cost $10, profit $10, tax $2.50, net income $7.50, ending inventory $14.",
+    "**LIFO:** cost $14, profit $6, tax $1.50, net income $4.50, ending inventory $10.",
+    "**Cash:** LIFO is $1 better, because of the lower tax.",
+    "**With rising prices** a company may prefer LIFO for tax savings; it may avoid it because reported profit and inventory are lower, the US conformity rule links books to tax, and international standards forbid it."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of a petrol station that bought fuel cheaply last month and expensively this week. When a litre is sold, which cost should be matched against the price? The answer changes the profit it reports and the tax it pays, although the fuel in the tank is the same.",
+    "Interviewers use this to check that you can follow a change from the income statement to the balance sheet and on to cash.",
+    "Goods bought at different times cost different amounts, so accountants need a rule to decide which cost leaves with each sale. The rule changes reported profit, asset values and, through tax, cash.",
+    "The units themselves do not care. A shop can sell its oldest milk first and still use LIFO in its accounts."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "FIFO",
+     "First in, first out: oldest costs are charged first."
+    ],
+    [
+     "LIFO",
+     "Last in, first out: newest costs are charged first."
+    ],
+    [
+     "Weighted average",
+     "Charging the average cost of the units available."
+    ],
+    [
+     "Cost of goods sold",
+     "Cost assigned to units sold."
+    ],
+    [
+     "Ending inventory",
+     "Cost of units still on hand."
+    ],
+    [
+     "LIFO reserve",
+     "FIFO inventory value minus LIFO inventory value."
+    ],
+    [
+     "LIFO liquidation",
+     "Selling off old, cheap layers, which can inflate profit."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **List purchases** with their costs.",
+    "2. **Pick the cost** that leaves under each method.",
+    "3. **Compute profit and tax.**",
+    "4. **Value what remains** with the other cost.",
+    "5. **Track cash:** sales minus purchases minus tax.",
+    "6. **Check:** cost of goods sold + ending inventory = total purchases, $24."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Average cost for comparison: each unit costs $12.",
+    "| | FIFO | Average | LIFO |",
+    "| Cost of sale | $10 | $12 | $14 |",
+    "| Net income | $7.50 | $6.00 | $4.50 |",
+    "| Inventory | $14 | $12 | $10 |",
+    "| Tax | $2.50 | $2.00 | $1.50 |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Saying cash is unaffected.** Tax differs.",
+    "- **Mixing up which cost stays behind.**",
+    "- **Using LIFO for a company under international standards.**",
+    "- **Comparing margins across methods** without adjusting."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "State the direction of prices first.",
+    "\"If prices are rising, FIFO charges older, cheaper costs, so profit, inventory and tax are higher. LIFO charges newer costs, so profit and tax are lower and cash is higher. US rules allow LIFO but require consistency between tax and books; international standards don't allow it.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Does LIFO change a company's real economics?",
+     "Only through tax and through any contracts tied to reported profit. The goods, the prices and the customers are the same."
+    ],
+    [
+     "Walk me through the balance sheet difference in the example.",
+     "Under LIFO inventory is $4 lower and cash $1 higher, so assets are $3 lower. Retained earnings are $3 lower, matching the difference in net income."
+    ],
+    [
+     "What is a LIFO liquidation?",
+     "Selling more than you buy, so old low costs flow into cost of goods sold. Profit jumps and tax rises, although the business hasn't improved."
+    ],
+    [
+     "A company's LIFO reserve rises by $5. How would FIFO profit differ?",
+     "Pre-tax profit under FIFO would be $5 higher that year."
+    ],
+    [
+     "Which gives a better picture of current margins?",
+     "LIFO matches recent costs with recent prices, so its margin is closer to current economics, though its balance sheet is dated."
+    ],
+    [
+     "Which would you use to compare two companies?",
+     "Convert both to the same method, usually FIFO using the LIFO reserve, before comparing margins or returns."
+    ],
+    [
+     "How does the choice affect working capital?",
+     "FIFO shows a larger inventory balance when prices rise, but the real cash tied up is the same apart from tax."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You buy an **apple for 10 cents**, then another for **14 cents**. You sell one for **20**.",
+  "Did you sell the **old** apple or the **new** one? You get to choose a rule.",
+  "Old one first: you made **10**. New one first: you made **6**.",
+  "The tax collector takes less when you say you made 6."
+ ],
+ "deeper": [
+  {
+   "title": "Ten units",
+   "body": [
+    "Buy 100 units at $10 and 100 at $14; sell 120 at $20: revenue $2,400.",
+    "FIFO cost: $1,000 + 20 × $14 = **$1,280**. LIFO cost: $1,400 + 20 × $10 = **$1,600**.",
+    "Profit $1,120 against $800, and at 25% the tax gap is **$80**."
+   ]
+  },
+  {
+   "title": "Adjusting a company",
+   "body": [
+    "LIFO inventory $500, LIFO reserve $120: FIFO inventory would be **$620**.",
+    "With a 25% rate, the hidden tax on converting is $30, so adjusted equity rises by $90."
+   ]
+  },
+  {
+   "title": "Why managers hesitate",
+   "body": [
+    "A bonus or loan covenant tied to profit is easier to meet under FIFO.",
+    "Saving $1 of tax at the price of $3 of reported profit can look like a bad trade to a manager, though shareholders usually care about the cash."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "20-10",
+   10
+  ],
+  [
+   "20-14",
+   6
+  ],
+  [
+   "10*0.25",
+   2.5
+  ],
+  [
+   "6*0.25",
+   1.5
+  ],
+  [
+   "10-2.5",
+   7.5
+  ],
+  [
+   "6-1.5",
+   4.5
+  ],
+  [
+   "20-24-2.5",
+   -6.5
+  ],
+  [
+   "20-24-1.5",
+   -5.5
+  ],
+  [
+   "(10+14)/2",
+   12
+  ],
+  [
+   "20-12",
+   8
+  ],
+  [
+   "8*0.75",
+   6
+  ],
+  [
+   "120*20",
+   2400
+  ],
+  [
+   "1000+20*14",
+   1280
+  ],
+  [
+   "1400+20*10",
+   1600
+  ],
+  [
+   "2400-1280",
+   1120
+  ],
+  [
+   "2400-1600",
+   800
+  ],
+  [
+   "(1120-800)*0.25",
+   80
+  ],
+  [
+   "500+120",
+   620
+  ],
+  [
+   "120*0.25",
+   30
+  ],
+  [
+   "120-30",
+   90
+  ]
+ ]
+}

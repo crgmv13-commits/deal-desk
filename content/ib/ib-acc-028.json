@@ -1,0 +1,800 @@
+{
+ "id": "ib-acc-028",
+ "title": "Owning 30% of another company",
+ "question": "Your company owns 30% of another business and has significant influence over it. That business earns $100 and pays $40 of dividends. Walk me through your three statements. Ignore taxes. How does this affect enterprise value and EBITDA?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "A 30% stake",
+    "sub": "The equity method",
+    "tags": [
+     "Own 30%",
+     "It earns $100",
+     "Pays $40"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "You own 30% of another business. It earns $100 and pays $40 of dividends.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    },
+    {
+     "say": "Walk through your statements, ignoring tax. Then EBITDA and enterprise value.",
+     "show": [
+      "sub"
+     ],
+     "focus": [
+      "sub"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Which",
+   "scene": {
+    "type": "table",
+    "heading": "How much you own decides the method",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Under 20%",
+       "Fair value"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "20% to 50%",
+       "Equity method"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Over 50%",
+       "Consolidate"
+      ]
+     }
+    ],
+    "head": [
+     "Stake",
+     "Usual treatment"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Influence and control matter more than the number"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Accounting depends on how much say you have."
+    },
+    {
+     "say": "A small stake with no influence is usually carried at fair value.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "With significant influence, often 20% to 50%, you use the equity method.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "With control, usually more than half, you combine the whole company.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "The percentages are a guide, not a strict rule.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Income",
+   "scene": {
+    "type": "formula",
+    "heading": "Your share of the profit",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "30% × $100 = $30"
+     },
+     {
+      "id": "f2",
+      "text": "One line: equity in earnings +$30",
+      "big": true
+     },
+     {
+      "id": "f3",
+      "text": "None of its revenue appears",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "You pick up 30% of its profit, which is $30.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "It appears as one line, often called equity in earnings, below operating income.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Their revenue and costs do not show up on your statements.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Statements",
+   "scene": {
+    "type": "table",
+    "heading": "Your statements",
+    "rows": [
+     {
+      "id": "ni",
+      "cells": [
+       "Net income",
+       "+$30"
+      ]
+     },
+     {
+      "id": "un",
+      "cells": [
+       "Less: non-cash share of profit",
+       "−$30"
+      ]
+     },
+     {
+      "id": "dv",
+      "cells": [
+       "Add: dividends received",
+       "+$12"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Cash",
+       "+$12"
+      ]
+     },
+     {
+      "id": "inv",
+      "cells": [
+       "Investment on balance sheet",
+       "+$18"
+      ]
+     },
+     {
+      "id": "re",
+      "cells": [
+       "Retained earnings",
+       "+$30"
+      ]
+     }
+    ],
+    "head": [
+     "Line",
+     "Change"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Net income is up $30.",
+     "show": [
+      "ni"
+     ],
+     "focus": [
+      "ni"
+     ]
+    },
+    {
+     "say": "But that profit is not cash, so remove it on the cash flow statement.",
+     "show": [
+      "un"
+     ],
+     "focus": [
+      "un"
+     ]
+    },
+    {
+     "say": "Add the dividends you actually receive: 30% of $40 is $12.",
+     "show": [
+      "dv",
+      "c"
+     ],
+     "focus": [
+      "dv",
+      "c"
+     ]
+    },
+    {
+     "say": "The investment grows by your $30 share, less the $12 paid out, so $18.",
+     "show": [
+      "inv"
+     ],
+     "focus": [
+      "inv"
+     ]
+    },
+    {
+     "say": "Cash $12 plus investment $18 is $30, matching retained earnings.",
+     "show": [
+      "re"
+     ],
+     "focus": [
+      "re"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "EBITDA",
+   "scene": {
+    "type": "compare",
+    "heading": "Where it sits",
+    "cards": [
+     {
+      "id": "e",
+      "title": "EBITDA",
+      "big": "Excluded",
+      "sub": "Income is below operating profit"
+     },
+     {
+      "id": "v",
+      "title": "Enterprise value",
+      "big": "Subtract stake",
+      "sub": "Its value is not in EBITDA"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Keep the two consistent"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The share of profit is not part of your EBITDA.",
+     "show": [
+      "e",
+      "v"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "So when you compute enterprise value, subtract the value of the stake.",
+     "show": [
+      "v"
+     ],
+     "focus": [
+      "v"
+     ]
+    },
+    {
+     "say": "Otherwise you would count its value on top, with none of its earnings below.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Number",
+   "scene": {
+    "type": "table",
+    "heading": "An example bridge",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Equity value",
+       "$1,000"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "+ Debt − cash",
+       "+$200"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "− Value of 30% stake",
+       "−$150"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Enterprise value",
+       "$1,050"
+      ]
+     }
+    ],
+    "head": [
+     "Step",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Say your equity is worth $1,000, with net debt of $200.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "The stake is worth $150.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Enterprise value is $1,050.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Roll",
+   "scene": {
+    "type": "formula",
+    "heading": "The investment line over time",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Start $200 + share $30 − dividend $12"
+     },
+     {
+      "id": "f2",
+      "text": "= $218",
+      "big": true
+     },
+     {
+      "id": "f3",
+      "text": "A loss year reduces it",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Follow the investment on your balance sheet."
+    },
+    {
+     "say": "If it starts at $200, add your $30 share and take off the $12 received.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "It ends at $218.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "In a loss year your share of the loss pulls it down.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Adding 30% of revenue",
+      "Only profit, in one line."
+     ],
+     [
+      "m2",
+      "Treating dividends as income",
+      "They reduce the investment."
+     ],
+     [
+      "m3",
+      "Forgetting the cash adjustment",
+      "Profit is not cash."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, you do not add their revenue.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, the dividend is not income. It is a return of part of your investment.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, remove the share of profit and add the dividend.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Income",
+      "+$30, one line."
+     ],
+     [
+      "a2",
+      "Cash and balance",
+      "Cash +$12, investment +$18."
+     ],
+     [
+      "a3",
+      "Valuation",
+      "Exclude from EBITDA, subtract from EV."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I record $30 of equity income.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Cash rises by the $12 dividend and the investment rises by $18.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "It is outside EBITDA, so I subtract the stake's value in enterprise value.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Income statement:** equity in earnings +$30. **Cash flow statement:** net income +$30, remove the non-cash $30, add the $12 dividend, so cash +$12. **Balance sheet:** cash +$12, equity-method investment +$18, retained earnings +$30.",
+    "**EBITDA** does not include it. **Enterprise value** should therefore subtract the stake's value."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "The same company can own several such stakes, and together they may be a large part of its value even though they appear as one quiet line.",
+    "Picture owning a slice of a friend's bakery. You have a say in how it is run but cannot decide things alone. It would be wrong to list the bakery's ovens as yours, but it would also be wrong to ignore how it is doing. The equity method is the middle path.",
+    "The interviewer is looking for three things: the single income line, the cash adjustment for dividends, and the treatment in valuation.",
+    "Companies often own parts of other businesses through joint ventures or partnerships. The equity method shows your share of their results without pretending you control them.",
+    "Because it is one line, it can hide a lot: the investee may carry heavy debt that never appears on your balance sheet."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Equity method",
+     "Recording your share of an investee's profit and adjusting the investment."
+    ],
+    [
+     "Investee",
+     "The company you own part of."
+    ],
+    [
+     "Significant influence",
+     "The ability to affect its decisions without controlling them."
+    ],
+    [
+     "Equity in earnings",
+     "Your share of its profit."
+    ],
+    [
+     "Carrying amount",
+     "The investment's book value."
+    ],
+    [
+     "Fair value",
+     "Market value."
+    ],
+    [
+     "Consolidation",
+     "Combining a controlled company's statements with yours."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Start** with the investment at cost.",
+    "2. **Add** your share of profit.",
+    "3. **Subtract** dividends received.",
+    "4. **Cash flow:** remove the share of profit; add dividends.",
+    "5. **Check:** assets +$30, equity +$30.",
+    "6. **Value:** treat it as a separate non-operating asset."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Starting investment $200.",
+    "| Year | Share of profit | Dividends | Closing |",
+    "| 1 | +$30 | −$12 | $218 |",
+    "| 2 | +$30 | −$12 | $236 |",
+    "| Loss year | −$15 | $0 | $221 |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Forgetting that the investment can be written down** if its value has fallen and the decline is not temporary.",
+    "- **Consolidating a minority stake.**",
+    "- **Counting dividends as profit** on top of the share.",
+    "- **Including equity income in EBITDA.**",
+    "- **Using book value for the bridge** without saying so; market value is better when available."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "One line, cash adjustment, bridge.",
+    "\"Under the equity method I recognize my 30% share, $30, as one line below operating income. On the cash flow statement I back that out and add the $12 dividend. The investment grows $18. In enterprise value I subtract the stake, since EBITDA doesn't include it.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Would you expect cash flow to be higher or lower than net income here?",
+     "Lower, because $30 of profit brings in only $12 of dividends."
+    ],
+    [
+     "What is a joint venture?",
+     "A business controlled jointly by two or more owners. Under US rules a partner usually accounts for it with the equity method."
+    ],
+    [
+     "How does a dividend affect your income statement under this method?",
+     "It doesn't. Your share of profit was already recorded, so the dividend simply turns part of the investment into cash."
+    ],
+    [
+     "Where is the investment shown?",
+     "As a single non-current asset, often called investments in affiliates or equity-method investments."
+    ],
+    [
+     "How would a 15% stake with no influence be treated?",
+     "Generally at fair value, with changes in value through net income under US rules, and dividends recorded as income."
+    ],
+    [
+     "The investee loses $50. What happens to you?",
+     "You record −$15, reducing the investment. No cash moves unless you put money in."
+    ],
+    [
+     "Why subtract it when using EV/EBITDA?",
+     "To match: the multiple's numerator and denominator should cover the same business."
+    ],
+    [
+     "Should you include it in a sum of the parts?",
+     "Yes, value the stake separately and add it when going to equity value."
+    ],
+    [
+     "With taxes, what changes?",
+     "The company often records a deferred tax liability on undistributed profit, so net income rises by less than $30."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You and two friends own a **lemonade stand**. You own **3 of 10 slices**.",
+  "The stand earns **$10**. You write down **$3** as yours.",
+  "It hands out **$4**, and you get **$1.20** in coins.",
+  "The other $1.80 is still in the stand, making your slice worth more."
+ ],
+ "deeper": [
+  {
+   "title": "Buying the stake",
+   "body": [
+    "You pay $200 for 30% of a company with book equity of $400. Your share of book value is $120.",
+    "The extra $80 is tracked inside the investment (partly asset write-ups, partly goodwill) and may reduce your share of profit through extra amortization."
+   ]
+  },
+  {
+   "title": "Hidden debt",
+   "body": [
+    "The investee has $500 of debt. Your 30% share is $150, but your balance sheet shows none of it.",
+    "Analysts sometimes consolidate proportionally to see true leverage."
+   ]
+  },
+  {
+   "title": "Valuing it",
+   "body": [
+    "If the investee earns $100 and similar firms trade at 12 times earnings, 30% is worth about **$360**, far above a book value of $218.",
+    "Using book value in the bridge would understate the stake and overstate your enterprise value by $142."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "0.3*100",
+   30
+  ],
+  [
+   "0.3*40",
+   12
+  ],
+  [
+   "30-12",
+   18
+  ],
+  [
+   "12+18",
+   30
+  ],
+  [
+   "1000+200-150",
+   1050
+  ],
+  [
+   "200+30-12",
+   218
+  ],
+  [
+   "218+30-12",
+   236
+  ],
+  [
+   "236-15",
+   221
+  ],
+  [
+   "0.3*50",
+   15
+  ],
+  [
+   "0.3*400",
+   120
+  ],
+  [
+   "200-120",
+   80
+  ],
+  [
+   "0.3*500",
+   150
+  ],
+  [
+   "0.3*100*12",
+   360
+  ],
+  [
+   "360-218",
+   142
+  ]
+ ]
+}
