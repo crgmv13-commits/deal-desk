@@ -1,0 +1,790 @@
+{
+ "id": "ib-ev-010",
+ "title": "Stakes in other companies",
+ "question": "How do investments in other companies show up in the bridge from equity value to enterprise value? A company has equity value of $1,000, debt of $300, cash of $100, short-term securities of $50, a 30% stake worth $150 and a noncontrolling interest of $40.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Stakes and slices",
+    "sub": "What to add and what to subtract",
+    "tags": [
+     "Equity $1,000",
+     "Stake $150",
+     "NCI $40"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "How do stakes in other companies affect the bridge?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Here is a company with a 30% stake, some securities and a noncontrolling interest.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Rule",
+   "scene": {
+    "type": "compare",
+    "heading": "Is it inside your EBITDA?",
+    "cards": [
+     {
+      "id": "o",
+      "title": "You own a stake",
+      "big": "Subtract",
+      "sub": "Its profit is not in EBITDA"
+     },
+     {
+      "id": "m",
+      "title": "Others own a slice",
+      "big": "Add",
+      "sub": "Their part is in your EBITDA"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Match value to profit"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Ask whether the business's profit is inside your operating profit.",
+     "show": [
+      "o",
+      "m"
+     ]
+    },
+    {
+     "say": "A stake you hold in another company is not, so subtract its value.",
+     "show": [
+      "o"
+     ],
+     "focus": [
+      "o"
+     ]
+    },
+    {
+     "say": "A slice that outsiders own of your subsidiary is, so add it.",
+     "show": [
+      "m"
+     ],
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "Both rules keep value and profit matched.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Types",
+   "scene": {
+    "type": "table",
+    "heading": "Kinds of holdings",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Marketable securities",
+       "Subtract"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Equity-method stake",
+       "Subtract"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Majority subsidiary",
+       "Consolidated, add NCI"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Strategic small stake",
+       "Usually subtract"
+      ]
+     }
+    ],
+    "head": [
+     "Holding",
+     "Treatment"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Short-term securities are close to cash. Subtract them.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "A 20 to 50% stake is usually on the equity method. Subtract it.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "A company you control is fully consolidated, so add the outsiders' share.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Small long-term holdings are usually subtracted too, if they are not part of operations.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Bridge",
+   "scene": {
+    "type": "table",
+    "heading": "The calculation",
+    "rows": [
+     {
+      "id": "e",
+      "cells": [
+       "Equity value",
+       "$1,000"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "+ Debt",
+       "$300"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "− Cash and securities",
+       "−$150"
+      ]
+     },
+     {
+      "id": "s",
+      "cells": [
+       "− 30% stake",
+       "−$150"
+      ]
+     },
+     {
+      "id": "n",
+      "cells": [
+       "+ Noncontrolling interest",
+       "$40"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Enterprise value",
+       "$1,040"
+      ]
+     }
+    ],
+    "head": [
+     "Step",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Start with $1,000, and add $300 of debt.",
+     "show": [
+      "e",
+      "d"
+     ],
+     "focus": [
+      "e",
+      "d"
+     ]
+    },
+    {
+     "say": "Subtract $100 of cash and $50 of securities.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Subtract the $150 stake.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "Add the $40 noncontrolling interest.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "Enterprise value is $1,040.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "points",
+    "heading": "What value to use",
+    "items": [
+     [
+      "r1",
+      "Listed stake",
+      "Market price times shares held."
+     ],
+     [
+      "r2",
+      "Unlisted stake",
+      "Multiple or DCF of the business."
+     ],
+     [
+      "r3",
+      "Last resort",
+      "Book value, say so."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Which number? For a listed stake, use its market value.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "For a private one, estimate with a multiple or a cash flow model.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Book value is a last resort, and you should say when you use it.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Tax",
+   "scene": {
+    "type": "formula",
+    "heading": "A tax wrinkle",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Stake worth $150, cost $50"
+     },
+     {
+      "id": "f2",
+      "text": "Tax on sale: ($150 − $50) × 25% = $25"
+     },
+     {
+      "id": "f3",
+      "text": "After tax value $125",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "If selling the stake would trigger tax, some analysts use the after-tax value."
+    },
+    {
+     "say": "Say it cost $50 and is worth $150.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "A sale would cost $25 of tax.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "So it would net $125. Say whether you adjust.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Forget",
+   "scene": {
+    "type": "table",
+    "heading": "What if you get it wrong?",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Correct",
+       "$1,040",
+       "8.0×"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Forget the stake",
+       "$1,190",
+       "9.2×"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Forget the NCI",
+       "$1,000",
+       "7.7×"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "EV",
+     "Multiple"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why care so much? With $130 of EBITDA, the correct multiple is 8 times.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Forget to subtract the stake, and it looks like 9.2 times, too expensive.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Forget the noncontrolling interest, and it looks like 7.7 times, too cheap.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Adding stakes you own",
+      "Subtract them."
+     ],
+     [
+      "m2",
+      "Counting its profit and its value",
+      "Choose one."
+     ],
+     [
+      "m3",
+      "Using old book value",
+      "Prefer market value."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, stakes you own are subtracted.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not leave a stake's income in your profit while also subtracting it.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, book value can be far from what a stake is worth.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Rule",
+      "Match the profit measure."
+     ],
+     [
+      "a2",
+      "Numbers",
+      "EV = $1,040."
+     ],
+     [
+      "a3",
+      "Caveat",
+      "Market value and tax."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I subtract holdings not in EBITDA and add outsiders' share of what is.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here enterprise value is $1,040.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "I would use market values where possible and note tax if material.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Subtract** assets outside operations: cash, securities, minority stakes. **Add** noncontrolling interest.",
+    "**EV** = $1,000 + $300 − $100 − $50 − $150 + $40 = **$1,040**."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine valuing a bakery whose owner also holds part of a coffee shop next door. You would price the bakery using bakery profits, then treat the coffee shop share as a separate item of value. Mixing them in one multiple would give nonsense.",
+    "Enterprise value should describe exactly the operations that produce your profit measure. Holdings outside them are extra assets an owner could sell; outside claims on parts inside them are extra claims.",
+    "If you hold that idea, you can place any unusual item: ask what income it produces and whether that income is in EBITDA.",
+    "Interviewers often ask about both directions together."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Marketable securities",
+     "Investments that can be sold quickly."
+    ],
+    [
+     "Equity-method investment",
+     "A stake with significant influence, shown as one line."
+    ],
+    [
+     "Noncontrolling interest",
+     "Outsiders' share of a consolidated subsidiary."
+    ],
+    [
+     "Non-operating asset",
+     "An asset not used to produce operating profit."
+    ],
+    [
+     "Fair value",
+     "Market value."
+    ],
+    [
+     "Tax basis",
+     "The cost used to compute a taxable gain."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "0. **Start from the profit measure** you plan to use, and list what is inside it.",
+    "1. **Read the balance sheet and notes** for every investment.",
+    "2. **Ask if its income is in EBITDA.**",
+    "3. **If not, subtract its value.**",
+    "4. **If outsiders own part of consolidated operations, add it.**",
+    "5. **Use market or estimated values.**",
+    "6. **Consider tax and discounts.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Effect on the multiple with EBITDA of $130.",
+    "| | EV | EV/EBITDA |",
+    "| Correct | $1,040 | 8.0× |",
+    "| Forget the stake | $1,190 | 9.2× |",
+    "| Forget the NCI | $1,000 | 7.7× |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Treating all investments alike.**",
+    "- **Subtracting operating assets** such as inventory.",
+    "- **Forgetting that equity income sits in net income,** which matters for P/E.",
+    "- **Using different methods for different peers.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "The matching principle, then the bridge.",
+    "\"Anything whose earnings aren't in EBITDA, like minority stakes and securities, I subtract at market value; anything in EBITDA that belongs partly to others, I add through noncontrolling interest. Here that gives $1,040.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you explain the rule in one line?",
+     "Subtract what you own that your profit does not include, and add what others own that your profit does include."
+    ],
+    [
+     "How does a stake affect a comparable companies analysis?",
+     "Peers with large stakes need the same subtraction, or their multiples will look higher than they really are."
+    ],
+    [
+     "What is the effect on net debt?",
+     "None on net debt itself. The stake is a separate adjustment, though some analysts group cash-like investments with cash."
+    ],
+    [
+     "Can a stake be worth less than its book value?",
+     "Yes. If the business has fallen in value, use the lower market estimate; accounting may later require a write-down."
+    ],
+    [
+     "Do you ever include a stake's earnings in EBITDA instead?",
+     "Some analysts add a share of the investee's EBITDA and its debt, proportionally. It works if done for value and profit together, and if peers are treated the same way."
+    ],
+    [
+     "What if you cannot value an unlisted stake?",
+     "Use book value, label it clearly as a limitation, and test how much the answer changes if it were worth more or less."
+    ],
+    [
+     "What about price to earnings?",
+     "Net income includes your share of equity-method profit and excludes outsiders' share, so equity value already matches."
+    ],
+    [
+     "Why might a stake deserve a discount?",
+     "It may be hard to sell and carry no control."
+    ],
+    [
+     "What if the stake is a key supplier you depend on?",
+     "It may be operational; you might leave it and include its income consistently."
+    ],
+    [
+     "How do long-term investments in bonds count?",
+     "Usually subtract them as non-operating, if not needed in the business."
+    ],
+    [
+     "What if the stake is worth more than your own market value?",
+     "The market may be discounting it for tax or governance reasons, or mispricing it."
+    ],
+    [
+     "Where is the stake's value in a DCF?",
+     "Add it after computing enterprise value of operations, on the way to equity."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You own a **lemonade stand**, plus **3 slices of your friend's** cookie stall.",
+  "The stall's cookies aren't counted in your lemonade sales.",
+  "So when pricing just the lemonade business, **take out** the stall slices.",
+  "If your cousin owns part of your stand, **add** their part."
+ ],
+ "deeper": [
+  {
+   "title": "A large listed stake",
+   "body": [
+    "Equity $1,000, debt less cash $200, listed stake worth $700: operating EV = **$500**.",
+    "With EBITDA $100 that is 5×, against 12× if the stake were ignored. Conclusions flip."
+   ]
+  },
+  {
+   "title": "Discounts",
+   "body": [
+    "Holding companies often trade below the sum of their stakes.",
+    "If stakes total $1,000 and the market value is $800, the discount is **20%**, perhaps reflecting tax, costs and control."
+   ]
+  },
+  {
+   "title": "Equity income in forecasts",
+   "body": [
+    "In a DCF of operations, exclude equity income from EBIT, then add the stake's value separately.",
+    "Including both would count the same business twice."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "1000+300-100-50-150+40",
+   1040
+  ],
+  [
+   "1040/130",
+   8
+  ],
+  [
+   "1190/130",
+   9.15
+  ],
+  [
+   "1000/130",
+   7.69
+  ],
+  [
+   "(150-50)*0.25",
+   25
+  ],
+  [
+   "150-25",
+   125
+  ],
+  [
+   "1000+200-700",
+   500
+  ],
+  [
+   "500/100",
+   5
+  ],
+  [
+   "1200/100",
+   12
+  ],
+  [
+   "(1000-800)/1000*100",
+   20
+  ]
+ ]
+}

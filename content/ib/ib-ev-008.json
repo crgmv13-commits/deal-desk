@@ -1,0 +1,768 @@
+{
+ "id": "ib-ev-008",
+ "title": "Which multiples go with which value",
+ "question": "Which multiples should use enterprise value and which should use equity value? Explain the rule, and compute a company's multiples: equity value $700, debt $400, cash $100, revenue $500, EBITDA $125, EBIT $100, net income $50.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Match them up",
+    "sub": "Which value goes with which profit?",
+    "tags": [
+     "Equity $700",
+     "Debt $400",
+     "Cash $100"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Which multiples use enterprise value, and which use equity value?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Apply the rule to a company with $700 of equity, $400 of debt and $100 of cash.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Rule",
+   "scene": {
+    "type": "compare",
+    "heading": "Who gets paid from this number?",
+    "cards": [
+     {
+      "id": "e",
+      "title": "Before interest",
+      "big": "Enterprise value",
+      "sub": "Belongs to lenders and owners"
+     },
+     {
+      "id": "q",
+      "title": "After interest",
+      "big": "Equity value",
+      "sub": "Belongs to shareholders"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Top and bottom must cover the same people"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Ask one question: who is entitled to the number on the bottom?",
+     "show": [
+      "e",
+      "q"
+     ]
+    },
+    {
+     "say": "If it is earned before interest, it belongs to lenders and owners. Use enterprise value.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "If it is after interest, it belongs to shareholders. Use equity value.",
+     "show": [
+      "q"
+     ],
+     "focus": [
+      "q"
+     ]
+    },
+    {
+     "say": "Both halves of a ratio must describe the same people.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Lists",
+   "scene": {
+    "type": "table",
+    "heading": "Common pairs",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Revenue",
+       "Enterprise"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "EBITDA",
+       "Enterprise"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "EBIT",
+       "Enterprise"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Unlevered free cash flow",
+       "Enterprise"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Net income",
+       "Equity"
+      ]
+     },
+     {
+      "id": "f",
+      "cells": [
+       "Book value of equity",
+       "Equity"
+      ]
+     }
+    ],
+    "head": [
+     "Measure",
+     "Value to use"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Revenue, EBITDA and EBIT all come before interest.",
+     "show": [
+      "a",
+      "b",
+      "c"
+     ],
+     "focus": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "So does unlevered free cash flow.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Net income comes after interest, so it pairs with equity value.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "So does the book value of shareholders' equity.",
+     "show": [
+      "f"
+     ],
+     "focus": [
+      "f"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Compute",
+   "scene": {
+    "type": "table",
+    "heading": "Our company",
+    "rows": [
+     {
+      "id": "ev",
+      "cells": [
+       "Enterprise value",
+       "$1,000"
+      ]
+     },
+     {
+      "id": "a",
+      "cells": [
+       "EV ÷ Revenue",
+       "2.0×"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "EV ÷ EBITDA",
+       "8.0×"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "EV ÷ EBIT",
+       "10.0×"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Price ÷ Earnings",
+       "14.0×"
+      ]
+     }
+    ],
+    "head": [
+     "Multiple",
+     "Value"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Enterprise value is $700 plus $400 minus $100: $1,000.",
+     "show": [
+      "ev"
+     ],
+     "focus": [
+      "ev"
+     ]
+    },
+    {
+     "say": "Divide by revenue of $500: 2 times.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "By EBITDA of $125: 8 times.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "By EBIT of $100: 10 times.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "And equity of $700 over net income of $50 is a price to earnings of 14.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why not",
+   "scene": {
+    "type": "formula",
+    "heading": "A mismatched ratio",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Equity ÷ EBITDA = $700 ÷ $125 = 5.6×"
+     },
+     {
+      "id": "f2",
+      "text": "Add more debt: equity falls, EBITDA does not"
+     },
+     {
+      "id": "f3",
+      "text": "The ratio moves with financing, not quality",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "What goes wrong if you mix them? Equity over EBITDA gives 5.6 times.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Borrow more and pay it out, and equity falls while EBITDA stays.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "The ratio then looks cheaper only because of the debt.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Which",
+   "scene": {
+    "type": "points",
+    "heading": "Choosing among them",
+    "items": [
+     [
+      "r1",
+      "EV ÷ EBITDA",
+      "Most common across different debt levels."
+     ],
+     [
+      "r2",
+      "EV ÷ EBIT",
+      "When wear and investment differ."
+     ],
+     [
+      "r3",
+      "Price ÷ earnings",
+      "Familiar, affected by debt and tax."
+     ],
+     [
+      "r4",
+      "EV ÷ revenue",
+      "When profits are tiny or negative."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Which to use depends on the situation."
+    },
+    {
+     "say": "EBITDA multiples are popular because they ignore debt and depreciation.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "EBIT is better when some firms need far more equipment.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Price to earnings is familiar but mixes in debt and tax choices.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "Revenue multiples help when there is no profit yet.",
+     "show": [
+      "r4"
+     ],
+     "focus": [
+      "r4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "EV over net income",
+      "Mismatched."
+     ],
+     [
+      "m2",
+      "Equity over EBITDA",
+      "Mismatched too."
+     ],
+     [
+      "m3",
+      "Comparing across industries blindly",
+      "Norms differ."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, never divide enterprise value by net income.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not divide equity value by EBITDA either.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, a low multiple in one industry can be high in another.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Rule",
+      "Match who gets paid."
+     ],
+     [
+      "a2",
+      "EV",
+      "Revenue, EBITDA, EBIT."
+     ],
+     [
+      "a3",
+      "Equity",
+      "Net income and book value."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "The rule is to match the numerator and denominator to the same capital providers.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Enterprise value goes with revenue, EBITDA and EBIT.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Equity value goes with net income and book equity.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Enterprise value** pairs with measures before interest: revenue, EBITDA, EBIT, unlevered free cash flow. **Equity value** pairs with measures after interest: net income, book equity, levered free cash flow.",
+    "**The company:** EV = $1,000; EV/Revenue 2.0×, EV/EBITDA 8.0×, EV/EBIT 10.0×; P/E 14.0×."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of buying a house with a mortgage. Rent before paying the mortgage belongs to the whole house, lender and owner together. What is left after the mortgage payment belongs to the owner alone. Valuation multiples work the same way.",
+    "Getting this right in an interview shows that you understand what each line of an income statement means, not just the names of ratios.",
+    "A multiple answers: how much do you pay for each dollar of this measure? It only makes sense if the price and the measure belong to the same owners.",
+    "Once you internalize that, you can invent the correct pairing for any new measure, which is exactly what interviewers test with unusual ones such as users or square feet.",
+    "Operating measures that are unaffected by financing, like subscribers, go with enterprise value."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Multiple",
+     "A value divided by a performance measure."
+    ],
+    [
+     "EBITDA",
+     "Earnings before interest, taxes, depreciation and amortization."
+    ],
+    [
+     "EBIT",
+     "Earnings before interest and taxes."
+    ],
+    [
+     "P/E ratio",
+     "Share price ÷ earnings per share, or equity value ÷ net income."
+    ],
+    [
+     "Price to book",
+     "Equity value ÷ book equity."
+    ],
+    [
+     "Unlevered",
+     "Before the effects of debt."
+    ],
+    [
+     "Levered",
+     "After payments to lenders."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "0. **Read the income statement from top to bottom:** everything above the interest line is shared; everything below it belongs to shareholders.",
+    "1. **Identify the measure.**",
+    "2. **Ask whether interest has been deducted.**",
+    "3. **Choose the matching value.**",
+    "4. **Line up the time period.**",
+    "5. **Adjust one-off items.**",
+    "6. **Compare with peers** on the same basis."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Two companies with identical operations, different debt.",
+    "| | Low debt | High debt |",
+    "| EV | $1,000 | $1,000 |",
+    "| Debt less cash | $0 | $600 |",
+    "| Equity | $1,000 | $400 |",
+    "| EBITDA | $125 | $125 |",
+    "| EV/EBITDA | 8.0× | 8.0× |",
+    "| Net income | $75 | $40 |",
+    "| P/E | 13.3× | 10.0× |",
+    "EV/EBITDA is unaffected; P/E differs purely because of financing."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Mixing the two values** in a ratio.",
+    "- **Using forecast earnings with historical price** without labeling.",
+    "- **Comparing P/E across companies with very different debt.**",
+    "- **Forgetting noncontrolling interest** when using EV measures."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Rule, then lists.",
+    "\"If the denominator is before interest, like revenue, EBITDA or EBIT, I use enterprise value. If it's after interest, like net income or book equity, I use equity value. Both sides have to belong to the same capital providers.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "A peer trades at 8 times EBITDA but 25 times earnings. What might explain it?",
+     "Heavy depreciation or interest, a high tax rate or a one-off charge can shrink earnings relative to EBITDA. Check which."
+    ],
+    [
+     "Should you use median or mean multiples?",
+     "Usually the median, which is less affected by one unusual company, while showing the range as well."
+    ],
+    [
+     "Which multiple would you use for a young company with losses?",
+     "EV to revenue, or EV to an operating measure such as users, while being clear that neither says anything about when profit will come."
+    ],
+    [
+     "Why do analysts prefer forward multiples?",
+     "Price reflects the future, so next year's expected figure often compares companies better, though forecasts can be wrong."
+    ],
+    [
+     "What about EV over subscribers?",
+     "Fine: subscribers serve all capital providers."
+    ],
+    [
+     "Equity value over unlevered free cash flow?",
+     "Not consistent: unlevered cash belongs to lenders too."
+    ],
+    [
+     "Why might a bank be an exception?",
+     "For banks interest is part of operations, so equity multiples such as price to earnings and price to book are used."
+    ],
+    [
+     "Which multiple is least affected by accounting choices?",
+     "Revenue is less affected by expense policy, but ignores profitability."
+    ],
+    [
+     "If P/E is 14, what is the earnings yield?",
+     "1 ÷ 14, about 7.1%."
+    ],
+    [
+     "What does EV/EBITDA of 8 mean in plain words?",
+     "You pay $8 for each yearly dollar of operating profit before depreciation."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A **lemonade stand** is worth $100, and **$40** of that belongs to the lender.",
+  "Profit **before** paying the lender goes with the **whole $100**.",
+  "Profit **after** paying the lender goes with your **$60**.",
+  "Match the pizza to the people eating it."
+ ],
+ "deeper": [
+  {
+   "title": "P/E and debt",
+   "body": [
+    "Low-debt company: EV $1,000, net income $75, P/E 13.3×. Borrowing $600 to pay out costs $48 a year, $36 after tax... net income falls to **$39**, equity to $400, P/E about 10.3×.",
+    "P/E can fall or rise with leverage depending on how the cost of debt compares with the earnings yield."
+   ]
+  },
+  {
+   "title": "EBIT versus EBITDA",
+   "body": [
+    "Two firms with EV $1,000 and EBITDA $125: one has depreciation of $5, the other $45.",
+    "EV/EBITDA is 8× for both, but EV/EBIT is **8.3×** versus **12.5×**, reflecting one needs far more reinvestment."
+   ]
+  },
+  {
+   "title": "Sector measures",
+   "body": [
+    "Real estate often uses price to funds from operations, an equity measure. Telecoms have used EV per subscriber.",
+    "Whatever the measure, check which side of interest it falls on."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "700+400-100",
+   1000
+  ],
+  [
+   "1000/500",
+   2
+  ],
+  [
+   "1000/125",
+   8
+  ],
+  [
+   "1000/100",
+   10
+  ],
+  [
+   "700/50",
+   14
+  ],
+  [
+   "700/125",
+   5.6
+  ],
+  [
+   "1000/75",
+   13.33
+  ],
+  [
+   "400/40",
+   10
+  ],
+  [
+   "1/14*100",
+   7.14
+  ],
+  [
+   "600*0.08",
+   48
+  ],
+  [
+   "48*0.75",
+   36
+  ],
+  [
+   "75-36",
+   39
+  ],
+  [
+   "400/39",
+   10.26
+  ],
+  [
+   "1000/120",
+   8.33
+  ],
+  [
+   "1000/80",
+   12.5
+  ]
+ ]
+}

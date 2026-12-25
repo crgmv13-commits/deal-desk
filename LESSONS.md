@@ -91,11 +91,11 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [x] 4 A why noncontrolling interest is added
 - [x] 5 A borrowing to buy back shares: effect on both values
 - [x] 6 A can enterprise value be negative
-- [ ] 7 A counting diluted shares (treasury stock method)
-- [ ] 8 B which multiples go with which value
-- [ ] 9 A preferred stock and convertibles in the bridge
-- [ ] 10 A stakes in other companies in the bridge
-- [ ] 11 A leases and pensions as debt-like items
+- [x] 7 A counting diluted shares (treasury stock method)
+- [x] 8 B which multiples go with which value
+- [x] 9 A preferred stock and convertibles in the bridge
+- [x] 10 A stakes in other companies in the bridge
+- [x] 11 A leases and pensions as debt-like items
 - [ ] 12 B what a dividend does to both values
 
 ### Comps & precedents (key val)

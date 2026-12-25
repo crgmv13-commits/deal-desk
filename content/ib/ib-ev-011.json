@@ -1,0 +1,753 @@
+{
+ "id": "ib-ev-011",
+ "title": "Leases and pensions as debt-like items",
+ "question": "Which obligations besides borrowed money act like debt? A company has equity of $1,000, debt of $200, cash of $50, a pension shortfall of $100 and finance leases of $40. With a 25% tax rate, what is enterprise value, and what about its operating leases of $200?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Hidden debt",
+    "sub": "What else behaves like borrowing?",
+    "tags": [
+     "Pension gap $100",
+     "Finance leases $40",
+     "Operating $200"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "Besides loans, which obligations behave like debt?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "A company has a pension shortfall, finance leases and operating leases.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Test",
+   "scene": {
+    "type": "points",
+    "heading": "A debt-like test",
+    "items": [
+     [
+      "r1",
+      "A fixed promise",
+      "Must be paid in the future."
+     ],
+     [
+      "r2",
+      "Not in operating profit",
+      "Its cost is not already deducted."
+     ],
+     [
+      "r3",
+      "Would a buyer deduct it?",
+      "A practical check."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "An item is debt-like if it is a promise to pay in the future.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "And if its financing cost has not already been taken out of the profit you use.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "A practical check: would a buyer lower their price because of it?",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Pension",
+   "scene": {
+    "type": "formula",
+    "heading": "The pension gap",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Promises to retirees minus assets set aside"
+     },
+     {
+      "id": "f2",
+      "text": "Shortfall: $100"
+     },
+     {
+      "id": "f3",
+      "text": "Contributions are deductible: × (1 − 25%)"
+     },
+     {
+      "id": "f4",
+      "text": "Add $75",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A company with a pension plan may owe retirees more than it has set aside.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Here the gap is $100.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Paying it in is tax-deductible, so the real cost is smaller.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "Add $75 to enterprise value.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Leases",
+   "scene": {
+    "type": "compare",
+    "heading": "Two lease types",
+    "cards": [
+     {
+      "id": "f",
+      "title": "Finance lease $40",
+      "big": "Add",
+      "sub": "Charges sit below EBITDA"
+     },
+     {
+      "id": "o",
+      "title": "Operating $200",
+      "big": "Leave out",
+      "sub": "Rent already in EBITDA"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Consistent with the profit measure"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Finance leases are like loans, and their charges are below EBITDA.",
+     "show": [
+      "f",
+      "o"
+     ]
+    },
+    {
+     "say": "Add the $40.",
+     "show": [
+      "f"
+     ],
+     "focus": [
+      "f"
+     ]
+    },
+    {
+     "say": "Operating leases are different under US rules: rent is already deducted in EBITDA.",
+     "show": [
+      "o"
+     ],
+     "focus": [
+      "o"
+     ]
+    },
+    {
+     "say": "So leave the $200 out, when you use EBITDA.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Bridge",
+   "scene": {
+    "type": "table",
+    "heading": "The calculation",
+    "rows": [
+     {
+      "id": "e",
+      "cells": [
+       "Equity value",
+       "$1,000"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "+ Debt − cash",
+       "$150"
+      ]
+     },
+     {
+      "id": "p",
+      "cells": [
+       "+ Pension after tax",
+       "$75"
+      ]
+     },
+     {
+      "id": "l",
+      "cells": [
+       "+ Finance leases",
+       "$40"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Enterprise value",
+       "$1,265"
+      ]
+     }
+    ],
+    "head": [
+     "Step",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Start with $1,000.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "Add net debt of $150.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Add the pension at $75, and finance leases at $40.",
+     "show": [
+      "p",
+      "l"
+     ],
+     "focus": [
+      "p",
+      "l"
+     ]
+    },
+    {
+     "say": "Enterprise value is $1,265.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "EBITDAR",
+   "scene": {
+    "type": "formula",
+    "heading": "If you add operating leases",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "EV + $200 = $1,465"
+     },
+     {
+      "id": "f2",
+      "text": "EBITDA + rent = EBITDAR"
+     },
+     {
+      "id": "f3",
+      "text": "$1,465 ÷ (EBITDA + rent)",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Sometimes analysts add operating leases too, to compare renters with owners."
+    },
+    {
+     "say": "Then enterprise value becomes $1,465.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "But you must add the rent back to profit, giving EBITDAR.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Never do one without the other.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Impact",
+   "scene": {
+    "type": "compare",
+    "heading": "If you miss them",
+    "cards": [
+     {
+      "id": "r",
+      "title": "Included",
+      "big": "$1,000",
+      "sub": "Equity value from EV $1,265"
+     },
+     {
+      "id": "m",
+      "title": "Missed",
+      "big": "$1,115",
+      "sub": "Equity looks bigger"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Overstated by $115"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why does it matter? Suppose a multiple tells you enterprise value is $1,265.",
+     "show": [
+      "r",
+      "m"
+     ]
+    },
+    {
+     "say": "Include the pension and the leases, and equity is $1,000.",
+     "show": [
+      "r"
+     ],
+     "focus": [
+      "r"
+     ]
+    },
+    {
+     "say": "Leave them out, and you would say $1,115.",
+     "show": [
+      "m"
+     ],
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "That is $115 too high, and a buyer might overpay.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Adding operating leases with EBITDA",
+      "Double counts."
+     ],
+     [
+      "m2",
+      "Forgetting tax on pensions",
+      "Deductible payments."
+     ],
+     [
+      "m3",
+      "Treating every payable as debt",
+      "Trade bills are working capital."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not add operating leases if rent is still in your profit.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, consider the tax deduction on pension funding.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, ordinary supplier bills are not debt.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Items",
+      "Pension gap, finance leases."
+     ],
+     [
+      "a2",
+      "Value",
+      "EV = $1,265."
+     ],
+     [
+      "a3",
+      "Operating",
+      "Only with EBITDAR."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Underfunded pensions and finance leases are typical debt-like items.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here enterprise value is $1,265.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "I leave operating leases out unless I switch to a profit measure before rent.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Debt-like items** include underfunded pensions (often after tax), finance leases and similar promises. **EV** = $1,000 + $200 − $50 + $75 + $40 = **$1,265**.",
+    "**Operating leases** stay out when the profit measure already deducts rent (US GAAP EBITDA). Include them (EV $1,465) only with a pre-rent measure."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of buying a used car that comes with unpaid fines and a promise the seller made to lend it to a relative. Neither is a bank loan, yet both cost the new owner money, so you would knock them off the price.",
+    "This is why experienced analysts spend as much time on footnotes as on the face of the balance sheet.",
+    "Debt-like items are claims that will take cash from the business before shareholders see it. They are not always labeled debt, and analysts who miss them overvalue equity.",
+    "Deals often spend much negotiation on this list, because every dollar treated as debt reduces the price paid to the seller.",
+    "Consistency with the profit measure is the guiding rule."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Debt-like item",
+     "An obligation treated as debt in valuation."
+    ],
+    [
+     "Defined benefit pension",
+     "A plan promising set payments to retirees."
+    ],
+    [
+     "Underfunded",
+     "Plan assets are less than the obligation."
+    ],
+    [
+     "Finance lease",
+     "A lease that is in substance a purchase."
+    ],
+    [
+     "Operating lease",
+     "A lease with a single straight-line expense under US rules."
+    ],
+    [
+     "EBITDAR",
+     "EBITDA before rent."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Scan the notes** for pensions, leases, legal reserves, earnouts and deferred consideration.",
+    "2. **Apply the test** to each.",
+    "3. **Adjust for tax** where payments are deductible.",
+    "4. **Match** the profit measure.",
+    "5. **Treat peers the same way.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Effect on equity if EV is fixed at $1,265 from a multiple.",
+    "| Item | Included | Missed |",
+    "| Implied equity | $1,000 | $1,115 |",
+    "Missing the pension and leases overstates equity by $115, or 11.5%."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using gross pension obligation** without netting plan assets.",
+    "- **Adding both rent in profit and lease debt.**",
+    "- **Ignoring large one-off legal or environmental costs.**",
+    "- **Applying US treatment to a company under international rules.** There, lease charges sit below EBITDA, so lease debt is usually added."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Test, items, consistency.",
+    "\"I add obligations that act like borrowing: unfunded pensions after tax, finance leases and similar. Operating leases I keep out with EBITDA under US rules, or add them if I use EBITDAR. Consistency matters more than the label.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you explain debt-like items in one line?",
+     "Anything that will take cash before shareholders get theirs, and that is not already charged against the profit you are valuing."
+    ],
+    [
+     "Why do two analysts often disagree on enterprise value?",
+     "They draw the line on debt-like items differently. State your list so others can adjust it."
+    ],
+    [
+     "Would you treat a large pension surplus as cash?",
+     "Only with care. Surpluses are hard to take out, so most analysts do not add the full amount."
+    ],
+    [
+     "What happens to the multiple if debt-like items are missed for the target but not for peers?",
+     "The target looks cheaper than it is, which can lead a buyer to offer too much."
+    ],
+    [
+     "Why might environmental cleanup costs be included?",
+     "If they are probable and large, they are a future payment the business must make that produces no profit, much like debt."
+    ],
+    [
+     "How would a buyer treat unpaid taxes?",
+     "As debt-like, usually deducted from the price or covered by the seller's promise to pay."
+    ],
+    [
+     "Is deferred revenue debt-like?",
+     "It can be argued in a deal if the cost to deliver is real and not in working capital; usually it is treated as working capital."
+    ],
+    [
+     "Why adjust a pension for tax but not bank debt?",
+     "Repaying principal isn't deductible, while pension contributions generally are."
+    ],
+    [
+     "What about a defined contribution plan?",
+     "No shortfall arises, since the company only owes each year's contribution."
+    ],
+    [
+     "How do pension costs affect EBITDA?",
+     "The current service cost is an operating cost. Interest-like elements are generally shown outside operating profit."
+    ],
+    [
+     "Are accrued bonuses debt?",
+     "Normally working capital, though large unusual ones are often negotiated as debt-like."
+    ],
+    [
+     "How are legal claims handled?",
+     "Include a probable and estimable amount, after tax if deductible, or explain the risk."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You owe your friend **$10** you borrowed. That's **debt**.",
+  "You also **promised** your grandma **$5** next year, and you **rent-to-own** a bike for **$4**.",
+  "Those act like debt too: money you must hand over later.",
+  "Rent you pay each week as you go is already counted in your costs."
+ ],
+ "deeper": [
+  {
+   "title": "Discount rate effect",
+   "body": [
+    "Pension obligations are present values. A lower discount rate makes them bigger.",
+    "A $500 obligation with a duration of 12 years rises about **12%**, or $60, if rates fall one point, widening a $100 gap to $160."
+   ]
+  },
+  {
+   "title": "Comparing renter and owner",
+   "body": [
+    "Renter: EV $1,000, EBITDA $100 after rent $50, lease value $350. Owner: EV $1,350, EBITDA $150.",
+    "Renter EBITDA multiple 10×, owner 9×. On a lease-adjusted basis both are $1,350 ÷ $150 = **9×**."
+   ]
+  },
+  {
+   "title": "In a deal",
+   "body": [
+    "A seller argues deferred bonuses are working capital; the buyer says debt.",
+    "If they are $20, treating them as debt lowers the price by $20. Counting them in both places would charge the seller twice."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100*0.75",
+   75
+  ],
+  [
+   "1000+200-50+75+40",
+   1265
+  ],
+  [
+   "1265+200",
+   1465
+  ],
+  [
+   "1265-150",
+   1115
+  ],
+  [
+   "115/1000*100",
+   11.5
+  ],
+  [
+   "500*0.12",
+   60
+  ],
+  [
+   "100+60",
+   160
+  ],
+  [
+   "1000/100",
+   10
+  ],
+  [
+   "1000+350",
+   1350
+  ],
+  [
+   "1350/150",
+   9
+  ]
+ ]
+}

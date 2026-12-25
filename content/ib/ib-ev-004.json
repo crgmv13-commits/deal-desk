@@ -258,7 +258,10 @@
    },
    "steps": [
     {
-     "say": "You could also go the other way, and remove their share of EBITDA."
+     "say": "You could also go the other way, and remove their share of EBITDA.",
+     "show": [
+      "a"
+     ]
     },
     {
      "say": "25% of $40 is $10, leaving $110.",

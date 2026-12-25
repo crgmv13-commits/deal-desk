@@ -1,0 +1,743 @@
+{
+ "id": "ib-ev-007",
+ "title": "Counting diluted shares",
+ "question": "A company has 100 million shares at $20. It also has 10 million options with a $10 strike price, 5 million options with a $30 strike and 2 million restricted stock units. What is the diluted share count and equity value? What changes if the price rises to $40?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Count every share",
+    "sub": "The treasury stock method",
+    "tags": [
+     "100M shares",
+     "Price $20",
+     "Options and units"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "A company has 100 million shares at $20, plus options and restricted stock units.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "What is the diluted share count and equity value? And what if the price doubles?",
+     "show": [
+      "sub",
+      "tag3"
+     ],
+     "focus": [
+      "sub",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "points",
+    "heading": "Why basic shares are not enough",
+    "items": [
+     [
+      "r1",
+      "Options",
+      "Rights to buy shares at a set price."
+     ],
+     [
+      "r2",
+      "Restricted units",
+      "Promises to deliver shares."
+     ],
+     [
+      "r3",
+      "Convertibles",
+      "Debt or preferred that can swap into shares."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Basic shares are only those that exist today."
+    },
+    {
+     "say": "Options let holders buy more later at a fixed price.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Restricted stock units are shares promised to staff.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Convertible securities can turn into shares too.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "A buyer of the whole company must deal with all of them."
+    }
+   ]
+  },
+  {
+   "chapter": "Money",
+   "scene": {
+    "type": "formula",
+    "heading": "Treasury stock method",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Only in-the-money options count"
+     },
+     {
+      "id": "f2",
+      "text": "10M × $10 = $100M paid in"
+     },
+     {
+      "id": "f3",
+      "text": "$100M ÷ $20 = 5M shares bought back"
+     },
+     {
+      "id": "f4",
+      "text": "Net new shares: 10M − 5M = 5M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "First, an option only counts if it is in the money: the strike is below the share price.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "The 10 million options at $10 qualify. Holders would pay $100 million to exercise them.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "We assume the company uses that money to buy back shares at $20, which is 5 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "So the net increase is 5 million shares.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Total",
+   "scene": {
+    "type": "table",
+    "heading": "At a $20 price",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Basic shares",
+       "100M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Options at $10, net",
+       "+5M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Options at $30",
+       "0"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Restricted units",
+       "+2M"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Diluted shares",
+       "107M"
+      ]
+     }
+    ],
+    "head": [
+     "Source",
+     "Shares"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Equity value = 107M × $20 = $2,140M"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Start with 100 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Add 5 million net from the cheaper options.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "The $30 options are out of the money, so they add nothing.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Restricted units have no price to pay, so all 2 million count.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "That is 107 million shares, and an equity value of $2,140 million.",
+     "show": [
+      "t",
+      "n"
+     ],
+     "focus": [
+      "t",
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Price up",
+   "scene": {
+    "type": "table",
+    "heading": "At a $40 price",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Basic shares",
+       "100M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "$10 options: 10 − 2.5",
+       "+7.5M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "$30 options: 5 − 3.75",
+       "+1.25M"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Restricted units",
+       "+2M"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Diluted shares",
+       "110.75M"
+      ]
+     }
+    ],
+    "head": [
+     "Source",
+     "Shares"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Equity value = $4,430M"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now the price is $40, and both sets of options are in the money.",
+     "show": [
+      "a",
+      "d"
+     ]
+    },
+    {
+     "say": "For the $10 options, $100 million buys back 2.5 million, leaving 7.5 million new.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "For the $30 options, $150 million buys back 3.75 million, leaving 1.25 million new.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "The total is 110.75 million shares, and equity of $4,430 million.",
+     "show": [
+      "t",
+      "n"
+     ],
+     "focus": [
+      "t",
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Deals",
+   "scene": {
+    "type": "points",
+    "heading": "In a takeover",
+    "items": [
+     [
+      "r1",
+      "Use the offer price",
+      "Not the market price."
+     ],
+     [
+      "r2",
+      "Check vesting",
+      "Some awards speed up on a sale."
+     ],
+     [
+      "r3",
+      "Loop",
+      "Higher price means more shares."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "In a takeover, use the offer price, not the current price.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Check the plan documents, since some awards vest early when the company is sold.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And notice the loop: a higher price adds more shares, which raises the total cost.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Counting out of the money options",
+      "Strike above price."
+     ],
+     [
+      "m2",
+      "Forgetting the buyback",
+      "Exercise brings in cash."
+     ],
+     [
+      "m3",
+      "Netting units like options",
+      "Units have no strike."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, leave out options whose strike is above the price.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, subtract the shares bought back with the exercise money.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, restricted units count in full.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Method",
+      "Treasury stock method."
+     ],
+     [
+      "a2",
+      "Answer",
+      "107M shares, $2,140M."
+     ],
+     [
+      "a3",
+      "Price up",
+      "110.75M shares at $40."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I use the treasury stock method: add in the money options, less shares bought with the proceeds.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "At $20 there are 107 million diluted shares, worth $2,140 million.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "At $40 there are about 110.75 million.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**At $20:** only the $10 options are in the money. New shares = 10M − ($100M ÷ $20) = 5M. Add 2M restricted units: **107M** diluted shares, equity value **$2,140M**.",
+    "**At $40:** $10 options add 10M − 2.5M = 7.5M; $30 options add 5M − 3.75M = 1.25M; units 2M. **110.75M** shares, equity **$4,430M**."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine a pizza already cut into eight slices, with a few friends holding coupons for extra slices at a discount. To know how big your slice really is, you have to count the coupons that will be used, and remember that the money paid for them comes into the kitchen.",
+    "Equity value is price times every share a holder could reasonably claim. Leaving out options understates what a buyer would pay and overstates the value per share of existing holders.",
+    "The treasury stock method is a convention that assumes the company spends the exercise money buying back stock at today's price. It gives a sensible net count without guessing when holders will act.",
+    "Interviewers like to change the share price halfway through, so practice both directions."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Basic shares",
+     "Shares actually outstanding."
+    ],
+    [
+     "Diluted shares",
+     "Basic shares plus those that could be issued."
+    ],
+    [
+     "Strike price",
+     "The price an option holder pays for a share."
+    ],
+    [
+     "In the money",
+     "Share price above the strike."
+    ],
+    [
+     "Treasury stock method",
+     "Assume exercise, then buy back shares with the proceeds."
+    ],
+    [
+     "Restricted stock unit",
+     "A right to receive a share later, with no payment."
+    ],
+    [
+     "If-converted method",
+     "Treat convertible securities as already converted."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Take basic shares** from the latest filing.",
+    "2. **List options and units** with their strike prices.",
+    "3. **Keep the in-the-money options.**",
+    "4. **Compute proceeds** = number × strike.",
+    "5. **Shares repurchased** = proceeds ÷ current price.",
+    "6. **Add net shares,** plus units and converted securities.",
+    "7. **Multiply by price** for equity value."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Check the $30 options at different prices.",
+    "| Price | New shares from 5M options |",
+    "| $25 | 0 (out of the money) |",
+    "| $30 | 0 (at the money) |",
+    "| $40 | 1.25M |",
+    "| $60 | 2.5M |",
+    "The higher the price, the closer the net count gets to 5M."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using the strike price to buy back shares.** Use the current price.",
+    "- **Using an average strike** without noting that some options are out of the money.",
+    "- **Forgetting convertibles** and performance awards.",
+    "- **Mixing outstanding and exercisable options** without saying which you use."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Name the method, run the numbers.",
+    "\"I use the treasury stock method. At $20 the $10 options are in the money: 10 million exercise, raising $100 million that buys back 5 million, so 5 million net. The $30 options are excluded. With 2 million units, diluted shares are 107 million and equity value about $2.14 billion.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Where do you find the option and unit numbers?",
+     "In the notes to the financial statements, under stock-based compensation, usually with a table of outstanding awards and their weighted average exercise prices."
+    ],
+    [
+     "Why not simply add every option?",
+     "Options whose price is above the market price would not be used, and those that are used bring in cash. Adding all of them would overstate the dilution."
+    ],
+    [
+     "Why is it called the treasury stock method?",
+     "Because the repurchased shares would be held as treasury stock."
+    ],
+    [
+     "What if the price falls to $8?",
+     "No options are in the money; only the 2M units add, giving 102M shares and $816M."
+    ],
+    [
+     "Do you include unvested options?",
+     "In a takeover or a conservative analysis many include all outstanding in-the-money awards. For reported EPS specific rules apply. Say what you assume."
+    ],
+    [
+     "How does this differ from diluted EPS shares?",
+     "Accounting diluted EPS uses the average price over the period and excludes anything that would raise EPS."
+    ],
+    [
+     "A convertible can become 4M shares. How do you treat it?",
+     "If it is in the money, add the 4M shares and drop it from debt. Otherwise keep it as debt."
+    ],
+    [
+     "Why does a higher offer price raise the deal cost twice?",
+     "Each existing share costs more and more shares exist."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Your club has **10 members' tickets**. Some friends hold **coupons** to buy a ticket for **$1**, when a ticket is worth **$2**.",
+  "If 2 friends use coupons, the club gets $2 and can **buy back 1 ticket**.",
+  "So there's only **1 extra** ticket, not 2.",
+  "A coupon to buy for $3 is useless, so ignore it."
+ ],
+ "deeper": [
+  {
+   "title": "Solving the loop",
+   "body": [
+    "In a deal, the offer price sets the share count, which sets total value.",
+    "If a buyer has $2,000M for equity, with only the 10M $10 options and 100M shares, solve P × (110 − 100/P) = 2,000: 110P = 2,100, so P = **$19.09**."
+   ]
+  },
+  {
+   "title": "Weighted strikes",
+   "body": [
+    "Lumping 15M options with an average strike of $16.67 at a $20 price gives 15 − 250/20 = **2.5M**.",
+    "Doing them separately gave 5M. Grouping hides the out-of-the-money ones, so work tranche by tranche."
+   ]
+  },
+  {
+   "title": "Cash settled awards",
+   "body": [
+    "Some awards pay cash instead of shares. They add no shares but are a liability, treated as debt-like in the bridge.",
+    "Read the notes to see which is which."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "10*10",
+   100
+  ],
+  [
+   "100/20",
+   5
+  ],
+  [
+   "100+5+2",
+   107
+  ],
+  [
+   "107*20",
+   2140
+  ],
+  [
+   "100/40",
+   2.5
+  ],
+  [
+   "150/40",
+   3.75
+  ],
+  [
+   "100+7.5+1.25+2",
+   110.75
+  ],
+  [
+   "110.75*40",
+   4430
+  ],
+  [
+   "5-150/60",
+   2.5
+  ],
+  [
+   "102*8",
+   816
+  ],
+  [
+   "2100/110",
+   19.09
+  ],
+  [
+   "(10*10+5*30)/15",
+   16.67
+  ],
+  [
+   "15-250/20",
+   2.5
+  ]
+ ]
+}

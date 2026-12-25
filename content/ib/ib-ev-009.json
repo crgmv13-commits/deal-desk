@@ -1,0 +1,791 @@
+{
+ "id": "ib-ev-009",
+ "title": "Preferred stock and convertibles",
+ "question": "How do preferred stock and convertible bonds fit into the bridge? A company has 50 million shares, $60 million of preferred stock and a $100 million convertible bond with a $25 conversion price. Find enterprise value at share prices of $20 and $40, with no other debt or cash.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Debt or shares?",
+    "sub": "Preferred and convertibles",
+    "tags": [
+     "50M shares",
+     "Preferred $60M",
+     "Convertible $100M"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "How do preferred stock and convertible bonds fit into enterprise value?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Work it at a share price of $20, then at $40. The conversion price is $25.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Preferred",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "person",
+      "label": "Lenders",
+      "sub": "Paid first"
+     },
+     {
+      "arrow": "a1",
+      "label": "then"
+     },
+     {
+      "node": "b",
+      "icon": "star",
+      "label": "Preferred holders",
+      "sub": "Fixed dividend"
+     },
+     {
+      "arrow": "a2",
+      "label": "then"
+     },
+     {
+      "node": "c",
+      "icon": "building",
+      "label": "Common shareholders",
+      "sub": "Get what is left"
+     }
+    ],
+    "heading": "Preferred ranks first"
+   },
+   "steps": [
+    {
+     "say": "Preferred stock sits between debt and common shares.",
+     "show": [
+      "a",
+      "b",
+      "c"
+     ],
+     "focus": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "It usually has a fixed dividend and is paid before common shareholders.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "It is a claim that common holders do not own, so it is added.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Test",
+   "scene": {
+    "type": "compare",
+    "heading": "A convertible is one or the other",
+    "cards": [
+     {
+      "id": "d",
+      "title": "Price below $25",
+      "big": "Debt",
+      "sub": "Holders want their $100M back"
+     },
+     {
+      "id": "s",
+      "title": "Price above $25",
+      "big": "Shares",
+      "sub": "Holders convert"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Never count it both ways"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A convertible needs a test.",
+     "show": [
+      "d",
+      "s"
+     ]
+    },
+    {
+     "say": "If the share price is below the conversion price, holders prefer repayment. Treat it as debt.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "If the price is above, they convert. Treat it as shares.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "Never count it as both.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "At $20",
+   "scene": {
+    "type": "table",
+    "heading": "Share price $20",
+    "rows": [
+     {
+      "id": "e",
+      "cells": [
+       "Equity: 50M × $20",
+       "$1,000"
+      ]
+     },
+     {
+      "id": "p",
+      "cells": [
+       "+ Preferred",
+       "$60"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "+ Convertible as debt",
+       "$100"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Enterprise value",
+       "$1,160"
+      ]
+     }
+    ],
+    "head": [
+     "Step",
+     "$ millions"
+    ]
+   },
+   "steps": [
+    {
+     "say": "At $20, equity is 50 million times $20, or $1,000 million.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "Add preferred of $60 million.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "The convertible is out of the money, so add $100 million as debt.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Enterprise value is $1,160 million.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "At $40",
+   "scene": {
+    "type": "table",
+    "heading": "Share price $40",
+    "rows": [
+     {
+      "id": "e",
+      "cells": [
+       "Equity: 54M × $40",
+       "$2,160"
+      ]
+     },
+     {
+      "id": "p",
+      "cells": [
+       "+ Preferred",
+       "$60"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "+ Convertible as debt",
+       "$0"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Enterprise value",
+       "$2,220"
+      ]
+     }
+    ],
+    "head": [
+     "Step",
+     "$ millions"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "New shares: $100M ÷ $25 = 4M"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "At $40, holders convert $100 million at $25 each, creating 4 million shares.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "Shares are 54 million, so equity is $2,160 million.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "Nothing remains as debt, but preferred is still added.",
+     "show": [
+      "p",
+      "c"
+     ],
+     "focus": [
+      "p",
+      "c"
+     ]
+    },
+    {
+     "say": "Enterprise value is $2,220 million.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Watch",
+   "scene": {
+    "type": "points",
+    "heading": "Watch for",
+    "items": [
+     [
+      "r1",
+      "Convertible preferred",
+      "Apply the same conversion test."
+     ],
+     [
+      "r2",
+      "Redeemable preferred",
+      "Often behaves like debt."
+     ],
+     [
+      "r3",
+      "Capped calls",
+      "Hedges can reduce dilution."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Some preferred stock can also convert. Test it the same way.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Some must be bought back on a set date, so it behaves like debt.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And companies sometimes buy protection that limits dilution. Read the notes.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Break",
+   "scene": {
+    "type": "formula",
+    "heading": "Right at the conversion price",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "As debt: 50M × $25 + $100M + $60M"
+     },
+     {
+      "id": "f2",
+      "text": "As shares: 54M × $25 + $60M"
+     },
+     {
+      "id": "f3",
+      "text": "Both = $1,410M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is a neat check. What happens exactly at $25?"
+    },
+    {
+     "say": "Treat it as debt: $1,250 million of equity, plus the bond and preferred.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Treat it as shares: 54 million shares at $25, plus preferred.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Both give $1,410 million, so the test joins up smoothly.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Counting the convertible twice",
+      "Debt or shares."
+     ],
+     [
+      "m2",
+      "Using conversion price as market price",
+      "Test with the current price."
+     ],
+     [
+      "m3",
+      "Leaving preferred inside equity",
+      "It is separate."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not add the bond as debt and also count its shares.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, compare the conversion price with the current share price.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, preferred is added on top of common equity.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Preferred",
+      "A claim ahead of common; add it."
+     ],
+     [
+      "a2",
+      "Convertible",
+      "Debt or shares by price."
+     ],
+     [
+      "a3",
+      "Numbers",
+      "$1,160M at $20; $2,220M at $40."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Preferred ranks ahead of common, so I add it.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "A convertible is debt if out of the money, and shares if in the money.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "So enterprise value is $1,160 million at $20 and $2,220 million at $40.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Preferred** is added as a claim senior to common equity. A **convertible** is treated as debt when out of the money and as shares when in the money.",
+    "**At $20:** $1,000 + $60 + $100 = **$1,160M**. **At $40:** 54M × $40 = $2,160, + $60 = **$2,220M**."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of a friend who lends you money and may choose to take part of your business instead. Until they decide, you have to guess which they will choose, using the best information available: what the business is worth now.",
+    "The bridge sorts every claim on the business into common equity or everything else. Hybrids, which are part debt and part equity, need a judgment about how they will most likely end up.",
+    "The conversion test is the market's answer to what holders will do. It is a simplification: in reality a convertible has option value even when out of the money.",
+    "State your approach and be consistent across companies you compare."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Preferred stock",
+     "Shares with priority over common stock, often with a fixed dividend."
+    ],
+    [
+     "Convertible bond",
+     "Debt exchangeable for shares."
+    ],
+    [
+     "Conversion price",
+     "The share price at which conversion breaks even."
+    ],
+    [
+     "Liquidation preference",
+     "What preferred holders receive first if the company is sold or wound up."
+    ],
+    [
+     "Redeemable",
+     "Must or may be bought back."
+    ],
+    [
+     "Hybrid",
+     "A security with features of both debt and equity."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **List every security.**",
+    "2. **Preferred:** add at liquidation value or market value.",
+    "3. **Convertible:** compare price with conversion price.",
+    "4. **In the money:** add shares, remove the debt.",
+    "5. **Out of the money:** keep as debt.",
+    "6. **Recompute** if the price or offer changes."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Break-even: at exactly $25 both treatments give the same answer.",
+    "| | As debt | As shares |",
+    "| Equity at $25 | $1,250M | $1,350M |",
+    "| Convertible | $100M | $0 |",
+    "| Preferred | $60M | $60M |",
+    "| EV | $1,410M | $1,410M |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Assuming the accounting treatment decides the valuation treatment.** Judge the economics.",
+    "- **Ignoring preferred** because it is called stock.",
+    "- **Using accounting balances** that differ from the amount owed without comment.",
+    "- **Applying dilution but leaving the bond in debt.**",
+    "- **Forgetting that a takeover can trigger special terms.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Claim order, then the test.",
+    "\"Preferred is a claim ahead of common shareholders, so it goes in the bridge. For convertibles I check whether they're in the money: if not, they're debt; if so, I add the shares to the diluted count and leave them out of debt.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you treat a convertible that is very close to the conversion price?",
+     "State your assumption and show both results. The difference in enterprise value is small near the break-even point."
+    ],
+    [
+     "Why might holders not convert even when in the money?",
+     "Keeping the bond preserves downside protection and the coupon, so many wait until maturity or a call."
+    ],
+    [
+     "How does preferred affect earnings per share?",
+     "Preferred dividends are subtracted from net income before dividing by common shares."
+    ],
+    [
+     "Does the bridge use the face or market value of the bond?",
+     "Usually face value for a healthy company; market value if the debt trades well away from par, keeping in mind that a convertible's market price includes its option."
+    ],
+    [
+     "Why does P/E need preferred dividends removed?",
+     "Earnings available to common shareholders are net income less preferred dividends."
+    ],
+    [
+     "Is preferred ever treated as equity?",
+     "If it converts and is in the money, yes, as common shares."
+    ],
+    [
+     "What happens to EPS with a convertible in the money?",
+     "Add back after-tax interest and add the shares, if that lowers EPS."
+    ],
+    [
+     "The convertible settles in cash for the face and shares for the excess. Then?",
+     "Treat $100M as debt and add only the shares for the excess value: at $40, $60M ÷ $40 = 1.5M."
+    ],
+    [
+     "How would a buyer view it?",
+     "Change of control clauses may raise what holders receive, so read the terms."
+    ],
+    [
+     "Which value would you use for distressed preferred?",
+     "Market value, since the liquidation amount may not be recovered."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Your stand has **owners**, but one friend gets paid **first**: that's **preferred**.",
+  "Another lent you **$10** and may take **shares** instead.",
+  "If shares are worth **more** than $10, they take shares. If not, they want their $10.",
+  "Count them one way or the other, never both."
+ ],
+ "deeper": [
+  {
+   "title": "Option value",
+   "body": [
+    "Even below the conversion price, the holder may convert later, so the bond is worth more than plain debt.",
+    "Sophisticated analysis splits it into a bond and an option. Interviews usually accept the simple test."
+   ]
+  },
+  {
+   "title": "Net share settlement",
+   "body": [
+    "Face in cash, excess in shares: at $40, value is 4M × $40 = $160M; $100M cash and $60M in shares, **1.5M** shares.",
+    "Diluted shares become 51.5M and debt $100M: EV = $2,060 + $60 + $100 = **$2,220M**, the same total."
+   ]
+  },
+  {
+   "title": "Preferred in a buyout",
+   "body": [
+    "Venture-style preferred may get the larger of its money back or its share of the sale.",
+    "In a $100M sale, a $40M preference for 25% ownership takes $40M rather than $25M, leaving $60M for common."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "50*20",
+   1000
+  ],
+  [
+   "1000+60+100",
+   1160
+  ],
+  [
+   "100/25",
+   4
+  ],
+  [
+   "54*40",
+   2160
+  ],
+  [
+   "2160+60",
+   2220
+  ],
+  [
+   "50*25",
+   1250
+  ],
+  [
+   "54*25",
+   1350
+  ],
+  [
+   "1250+100+60",
+   1410
+  ],
+  [
+   "1350+60",
+   1410
+  ],
+  [
+   "4*40",
+   160
+  ],
+  [
+   "60/40",
+   1.5
+  ],
+  [
+   "51.5*40",
+   2060
+  ],
+  [
+   "2060+60+100",
+   2220
+  ],
+  [
+   "0.25*100",
+   25
+  ],
+  [
+   "100-40",
+   60
+  ]
+ ]
+}
