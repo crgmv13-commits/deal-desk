@@ -4,7 +4,8 @@ Read `PROGRESS.md` first: it holds the owner's requirements, status and next ste
 
 - The owner is a beginner: plain English, one step at a time when they need to act.
 - Never add personal information to any file, commit or page.
-- Never put the owner's PDF guide, or any of its text, in this repository or website.
+- Never put the owner's PDF guide, or any of its text, in this repository or website (the owner has said they don't have one).
+- Interview lessons: follow `LESSONS.md`. Daily news: follow `NEWS.md`.
 - Never invent facts. Every news story and fun fact needs a real source you checked, and every calculation goes in the lesson's `checks`.
 - After changing code or styles, run `node tools/stamp.mjs` (so browsers load the new files).
 - After changing narration, run `python3 tools/narrate.py`. Run `node tools/validate.mjs`, `node tests/smoke.mjs` and, for new or changed lessons, `node tests/lessons.mjs <ids>` before committing.

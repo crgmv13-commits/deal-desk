@@ -43,7 +43,8 @@ A mobile web app (iPhone) that replaces TikTok and teaches investment banking an
 - [x] Daily news: `NEWS.md` holds the instructions. Scheduled task "Deal Desk daily news" (id `trig_01KEY8YwBXTLBmYYGLbT9xt6`, weekdays 7:12 a.m. New York) wakes a dedicated session "Deal Desk news runner" (`session_018WKdCiVYo649XcsgdYQpvy`), which has this repository attached and can push (checked 2026-12-25). The owner has nothing to do. A first try with a new session per run could not push (no add_repo there), so that task is switched off. If the runner session gets very long (say monthly), start a new one with create_session (source_url = this repo) and point a new task at it.
 - [ ] Batches (after approval): batch 1 = 3 terms (debt vs equity, EBITDA, efficient markets) + 3 fun facts (Buttonwood, Panic of 1907, Black Monday). Totals so far: IB 1 of 120+, Terms 4 of 40, Fun Facts 3 of 25.
 - [x] First news stories (Dec 21-24, four) recovered from the first test run and published.
-- [ ] Ask the owner for the PDF guide next (before IB batches). **Waiting here.**
+- [x] Owner has **no guide** (2026-12-25): skip the import button; write the IB questions on the standard topics (syllabus of 120 in `LESSONS.md`).
+- [ ] IB lessons: a "Deal Desk lesson builder" session builds them from `LESSONS.md` (first 20 now, then 5 a day).
 - [ ] Home Screen icon: instructions sent; not yet confirmed.
 - [ ] Owner's PDF guide: **not received yet** (needed to match its style, build the reader and confirm the count).
 - [ ] Import button (pdf.js vendored into `vendor/`, IndexedDB, on-device only).
