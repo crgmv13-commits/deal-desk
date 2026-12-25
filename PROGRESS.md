@@ -48,17 +48,17 @@ A mobile web app (iPhone) that replaces TikTok and teaches investment banking an
 - [ ] Owner to import it on the iPhone, **from the Home Screen icon**, and confirm it shows 400. **Waiting here.**
 - [ ] Study extras for the 400 guide questions (Simpler, Go deeper, extra animation): private JSON packs sent to the owner in chat, never committed. Format: `{"type":"dealdesk-extras","version":1,"items":{"<key>":{"simpler":[...],"deeper":[3 x {"title","body":[...]}],"video":[chapters]}}}`; key = first 16 hex of SHA-256 of the question text (lowercased, whitespace collapsed; the app shows it in storage as `key`).
 - [x] IB lessons: **Built: 130 of 130** core technicals (2026-12-25), written in session `session_018WKdCjBGV6r6CnphoFjPhP` from `LESSONS.md`. The daily build task (`trig_01Ct8yiUX1Cu7wBihPEVUsVJ`) is switched off. Videos run about 2 to 3 minutes; most narrations are shorter than the 380-500 words `LESSONS.md` suggests (median about 320). US rules in the lessons were written from general knowledge; only the antitrust lesson (`ib-ma-018`) was checked online. Still to add: fit questions and the industry groups listed below.
-- [ ] More Terms and Fun Facts.
-- [ ] Home Screen icon: instructions sent; not yet confirmed.
-- [ ] IB library (target below), Terms (40), Fun Facts (25).
-- [ ] Add to Home Screen + joint testing. Note: iPhone keeps the Home Screen app's storage separate from Safari, so import the PDF **from the Home Screen icon**.
+- [x] Lesson QA (2026-12-25): maths and assumptions checked, all recordings checked with speech-to-text, awkward money phrasings fixed in `toNarration`. No lesson question is close in wording to the owner's guide.
+- [ ] More Terms (4 of 40) and Fun Facts (3 of 25), then lessons on fit questions and industry groups.
+- [ ] Home Screen icon (**in progress**, one step at a time): the owner opened the link in Safari (2026-12-25) and was told how to use Share, then Add to Home Screen. Waiting for them to confirm the icon.
+- [ ] Add to Home Screen + joint testing (sound, swiping, import). Note: iPhone keeps the Home Screen app's storage separate from Safari, so import the PDF **from the Home Screen icon**.
 
 ## Publishing
 This repository started empty, so its history holds only commits made with a generic author. Keep it that way: never add commits under a personal name or address, and never copy history from another repository into it. The owner switches on Pages once (Settings, Pages, branch `main`, folder `/ (root)`), because the GitHub Pages API is blocked by the session proxy. The site address is this repository's GitHub Pages address. The owner's private `Smarts` repo held an early copy and is no longer used.
 To check a deploy (github.io is not reachable from the session): `gh api repos/{owner}/{repo}/actions/runs` should show "pages build and deployment" succeeded for the pushed commit; `.../deployments` gives the site address.
 
 ## Questions still open
-- App name: keep "Deal Desk" or call it "Smarts"? Ask before the Home Screen step.
+- App name: the owner was told they can rename it (for example to "Smarts") while adding the icon.
 
 ## Plan told to the owner for imported questions
 For each imported question: a tailored animation, Simpler and Go deeper, delivered to the owner as a **private second file** they import on the phone. Nothing from the guide goes on the website or in this repo.
