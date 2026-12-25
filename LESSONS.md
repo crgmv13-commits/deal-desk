@@ -137,11 +137,11 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [x] 16 B sensitivity tables
 - [x] 17 A cost of capital for a private company
 - [x] 18 A target vs. current capital structure
-- [ ] 19 A what more debt does to WACC
-- [ ] 20 A cash taxes vs. book taxes
-- [ ] 21 A dividend discount model
-- [ ] 22 A stock-based pay in a DCF
-- [ ] 23 A valuing a company with negative cash flow
+- [x] 19 A what more debt does to WACC
+- [x] 20 A cash taxes vs. book taxes
+- [x] 21 A dividend discount model
+- [x] 22 A stock-based pay in a DCF
+- [x] 23 A valuing a company with negative cash flow
 - [ ] 24 B from enterprise value to a value per share
 
 ### M&A (key ma)

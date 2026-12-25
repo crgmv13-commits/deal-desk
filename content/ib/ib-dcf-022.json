@@ -1,0 +1,877 @@
+{
+ "id": "ib-dcf-022",
+ "title": "Stock-based pay in a DCF",
+ "question": "How should you treat stock-based compensation in a DCF? Unlevered free cash flow is $100 million including a $20 million add-back, the discount rate is 10% and there is no growth. There are 50 million shares.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Paid in stock",
+    "sub": "Add it back or not?",
+    "tags": [
+     "FCF $100M",
+     "Add-back $20M",
+     "50M shares"
+    ],
+    "icon": "person"
+   },
+   "steps": [
+    {
+     "say": "How should stock-based pay be treated in a DCF?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Free cash flow is $100 million, of which $20 million is the add-back.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "compare",
+    "heading": "Non-cash but real",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Cash view",
+      "big": "No money paid",
+      "sub": "So it was added back"
+     },
+     {
+      "id": "b",
+      "title": "Owner view",
+      "big": "New shares",
+      "sub": "Owners are diluted"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Both are true"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Stock pay uses no cash today.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "But it hands over a piece of the company.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Both facts are true, so you must count it somewhere.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Add",
+   "scene": {
+    "type": "formula",
+    "heading": "Option one: add it back",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Value = $100M ÷ 10%"
+     },
+     {
+      "id": "f2",
+      "text": "= $1,000M",
+      "big": true
+     },
+     {
+      "id": "f3",
+      "text": "Per share: $20",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "If you simply add it back,"
+    },
+    {
+     "say": "value is $100 million over 10%: $1,000 million.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "That is $20 a share.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Cost",
+   "scene": {
+    "type": "formula",
+    "heading": "Option two: treat as cash pay",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Cash flow = $100M − $20M = $80M"
+     },
+     {
+      "id": "f2",
+      "text": "Value = $800M",
+      "big": true
+     },
+     {
+      "id": "f3",
+      "text": "Per share: $16",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "If instead you treat it like a cash salary,"
+    },
+    {
+     "say": "cash flow is $80 million, and value $800 million.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "That is $16 a share.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Dilute",
+   "scene": {
+    "type": "table",
+    "heading": "Option three: add shares",
+    "rows": [
+     {
+      "id": "v",
+      "cells": [
+       "Value",
+       "$1,000M"
+      ]
+     },
+     {
+      "id": "s",
+      "cells": [
+       "Shares incl. future awards",
+       "60M"
+      ]
+     },
+     {
+      "id": "p",
+      "cells": [
+       "Per share",
+       "$16.67"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Value"
+    ]
+   },
+   "steps": [
+    {
+     "say": "A third route keeps the add-back, but counts future shares.",
+     "show": [
+      "v"
+     ],
+     "focus": [
+      "v"
+     ]
+    },
+    {
+     "say": "Suppose future awards add 10 million shares.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "Per share value becomes $16.67.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Double",
+   "scene": {
+    "type": "compare",
+    "heading": "Don't count twice",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Cost in cash flow",
+      "big": "Yes or",
+      "sub": "Extra shares"
+     },
+     {
+      "id": "b",
+      "title": "Both",
+      "big": "Wrong",
+      "sub": "Penalizes twice"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Count future awards once"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Choose one method for future awards.",
+     "show": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "Expense them in cash flow, or add shares.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Doing both counts them twice.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Existing options still belong in the share count.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Existing",
+   "scene": {
+    "type": "points",
+    "heading": "What about awards already made?",
+    "items": [
+     [
+      "r1",
+      "Outstanding options",
+      "Treasury stock method."
+     ],
+     [
+      "r2",
+      "Restricted units",
+      "Count in diluted shares."
+     ],
+     [
+      "r3",
+      "Not in cash flow",
+      "They are past pay."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Awards already granted are separate."
+    },
+    {
+     "say": "Include outstanding options through the treasury stock method.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Add restricted units to diluted shares.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "They relate to past work, not future cash flow.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Peers",
+   "scene": {
+    "type": "table",
+    "heading": "Effect on multiples, peers at 10×",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Including the add-back",
+       "$150M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Treating pay as cost",
+       "$130M"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "EBITDA"
+    ]
+   },
+   "steps": [
+    {
+     "say": "This affects multiples too."
+    },
+    {
+     "say": "One company may report $150 million, adding back stock pay.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Counting it as a cost gives $130 million.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Compare companies the same way."
+    }
+   ]
+  },
+  {
+   "chapter": "Say",
+   "scene": {
+    "type": "points",
+    "heading": "A balanced view",
+    "items": [
+     [
+      "r1",
+      "It is a real cost",
+      "Paid with ownership."
+     ],
+     [
+      "r2",
+      "Choose and state",
+      "One consistent method."
+     ],
+     [
+      "r3",
+      "Show the gap",
+      "Sensitivity."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "A balanced answer says three things."
+    },
+    {
+     "say": "It is a real cost.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "I choose one consistent method and say which.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And I show how much it matters.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Large",
+   "scene": {
+    "type": "table",
+    "heading": "When it is big",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Stock pay $20M",
+       "$20 vs $16"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Stock pay $40M",
+       "$20 vs $12"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Per share"
+    ]
+   },
+   "steps": [
+    {
+     "say": "The bigger the stock pay, the bigger the gap."
+    },
+    {
+     "say": "At $20 million, the difference is $4 a share.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At $40 million, it is $8 a share, a huge change.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "So it deserves attention in companies that pay heavily in shares."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Ignoring it",
+      "Overstates value."
+     ],
+     [
+      "m2",
+      "Counting it twice",
+      "Once only."
+     ],
+     [
+      "m3",
+      "Forgetting existing awards",
+      "Dilution counts."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not ignore it.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not count future awards twice.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, include the awards already outstanding.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "View",
+      "Real economic cost."
+     ],
+     [
+      "a2",
+      "Method",
+      "Expense or extra shares."
+     ],
+     [
+      "a3",
+      "Numbers",
+      "$20 vs $16."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Stock pay is a real cost even though it uses no cash.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "I either treat it as cash pay or model future dilution.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Here it changes value per share from $20 to $16.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Treat it as a real cost.** Either deduct it in cash flow ($80M → $800M, $16 a share) or keep the add-back and count future shares ($1,000M over 60M = $16.67). Simply adding it back ($20 a share) overstates value. Also include existing awards in the diluted share count."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine two bakeries. One pays bakers in cash, the other gives them a share in the bakery. The second keeps more cash, yet its original owners own less. If you value them as if the second were simply richer, you are fooling yourself.",
+    "It is a favorite question because it tests whether you can follow economics rather than accounting labels.",
+    "Paying staff in shares conserves cash, but the employees become owners, reducing the others' share. A valuation that ignores this treats pay as free.",
+    "The two honest methods give similar but not identical results, so state your choice.",
+    "In technology companies where stock pay is large, this judgment can move value by a fifth or more.",
+    "Interviewers want the reasoning and the consistency."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Stock-based compensation",
+     "Pay given in shares or options."
+    ],
+    [
+     "Add-back",
+     "Restoring a non-cash expense to cash flow."
+    ],
+    [
+     "Dilution",
+     "Each share owns less."
+    ],
+    [
+     "Treasury stock method",
+     "Count options net of shares bought with proceeds."
+    ],
+    [
+     "Diluted shares",
+     "Shares including potential new ones."
+    ],
+    [
+     "Run rate",
+     "The ongoing yearly level."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "0. **Find the amount in the cash flow statement** and the notes.",
+    "1. **Measure the yearly stock pay.**",
+    "2. **Decide:** expense it, or model new shares.",
+    "3. **Count existing awards** separately.",
+    "4. **Apply to terminal value** too.",
+    "5. **Match the treatment** in multiples.",
+    "6. **Show sensitivity.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Effect across views.",
+    "| Method | Value | Shares | Per share |",
+    "| Add-back only | $1,000M | 50M | $20.00 |",
+    "| Treat as cash | $800M | 50M | $16.00 |",
+    "| Model dilution | $1,000M | 60M | $16.67 |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Treating it as free.**",
+    "- **Deducting it and also adding future dilution.**",
+    "- **Ignoring it in the terminal value.**",
+    "- **Comparing adjusted and unadjusted EBITDA.**",
+    "- **Leaving out existing options.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Cost, method, consistency.",
+    "\"It's a genuine cost. I'd either subtract it as if it were cash or add the expected dilution, not both, and include existing awards in the diluted share count.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you explain your choice to an interviewer who disagrees?",
+     "Say the cost is real under either method, and show what each gives so they can see the difference."
+    ],
+    [
+     "Does it matter for a bank?",
+     "Less often, as stock pay is usually a smaller share of costs, but check."
+    ],
+    [
+     "How would you check the company's approach in its own reports?",
+     "Look at whether adjusted earnings add the pay back, and at the share count trend."
+    ],
+    [
+     "What is the warning sign?",
+     "A share count that keeps rising despite buybacks."
+    ],
+    [
+     "Should it be in terminal value?",
+     "Yes. A permanent cost cannot vanish after the forecast."
+    ],
+    [
+     "How would you explain it in one line?",
+     "It is pay, even without cash, so count it once."
+    ],
+    [
+     "Does it affect enterprise value?",
+     "It does if it is treated as a cost; if shown as extra shares, value per share changes instead."
+    ],
+    [
+     "Why might analysts disagree?",
+     "They differ on whether to expense or dilute, and on how much to assume."
+    ],
+    [
+     "Is it the same for options and restricted units?",
+     "The idea is the same, though options only count when in the money for existing ones."
+    ],
+    [
+     "Why do companies report adjusted EBITDA that adds it back?",
+     "It highlights cash-like earnings, but it leaves out a real cost."
+    ],
+    [
+     "Which method do you prefer?",
+     "Treating it as a cost is simpler and conservative; dilution modeling is detailed but assumption heavy."
+    ],
+    [
+     "Does it affect WACC?",
+     "Not directly."
+    ],
+    [
+     "How does it affect free cash flow yield?",
+     "The add-back raises the yield, which can look attractive."
+    ],
+    [
+     "What if the company buys back shares to offset?",
+     "Then the cash cost appears; count it."
+    ],
+    [
+     "Tax effect?",
+     "A deduction usually arises when awards vest or are exercised."
+    ],
+    [
+     "How large can it be?",
+     "In some technology firms, a large share of revenue; check the notes."
+    ],
+    [
+     "What would a buyer do?",
+     "Often replace it with cash pay after the deal, which is why they treat it as a cost."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You pay your helper with a **slice of your stand** instead of coins.",
+  "You keep your coins, but **own less**.",
+  "When valuing the stand, **don't pretend the help was free**.",
+  "Count it once."
+ ],
+ "deeper": [
+  {
+   "title": "Future awards",
+   "body": [
+    "Awards worth $20M a year forever at 10% are worth **$200M** today.",
+    "Deducting it matches treating it as cash: $1,000 − $200 = $800M."
+   ]
+  },
+  {
+   "title": "Why the two differ",
+   "body": [
+    "Deducting lowers value by the value of awards; dilution lowers per share value by the new shares.",
+    "They agree only if the new shares' value matches the awards' value, so results can differ."
+   ]
+  },
+  {
+   "title": "Growth phase",
+   "body": [
+    "A young firm paying 20% of revenue in stock may reduce it over time.",
+    "Model the path rather than a constant."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100/0.1",
+   1000
+  ],
+  [
+   "1000/50",
+   20
+  ],
+  [
+   "80/0.1",
+   800
+  ],
+  [
+   "800/50",
+   16
+  ],
+  [
+   "1000/60",
+   16.67
+  ],
+  [
+   "20/0.1",
+   200
+  ],
+  [
+   "1000-200",
+   800
+  ]
+ ]
+}

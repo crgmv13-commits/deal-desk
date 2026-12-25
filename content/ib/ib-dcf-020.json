@@ -1,0 +1,891 @@
+{
+ "id": "ib-dcf-020",
+ "title": "Cash taxes versus book taxes",
+ "question": "Should a DCF use cash taxes or book taxes? A company has EBIT of $100 million and a 25% book rate, but pays only $15 million in cash because of faster tax depreciation and old losses. How does this affect cash flow and value?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Which tax?",
+    "sub": "Cash paid versus book expense",
+    "tags": [
+     "EBIT $100M",
+     "Book 25%",
+     "Cash tax $15M"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Should a DCF use cash taxes or book taxes?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "EBIT is $100 million, the books show 25% tax, but only $15 million is paid.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Differ",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "building",
+      "label": "Faster tax depreciation",
+      "sub": "Deduct sooner"
+     },
+     {
+      "arrow": "a1",
+      "label": "and"
+     },
+     {
+      "node": "b",
+      "icon": "cross",
+      "label": "Old losses",
+      "sub": "Reduce taxable profit"
+     },
+     {
+      "arrow": "a2",
+      "label": "so"
+     },
+     {
+      "node": "c",
+      "icon": "money",
+      "label": "Cash tax is lower",
+      "sub": "For a while"
+     }
+    ],
+    "heading": "Why they differ"
+   },
+   "steps": [
+    {
+     "say": "Tax rules let some deductions come sooner than in the books.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "And losses from earlier years can reduce taxable profit.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "So the tax actually paid can be lower than the expense.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Compare",
+   "scene": {
+    "type": "table",
+    "heading": "Year one, $ millions",
+    "rows": [
+     {
+      "id": "e",
+      "cells": [
+       "EBIT",
+       "$100",
+       "$100"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Tax",
+       "$25",
+       "$15"
+      ]
+     },
+     {
+      "id": "n",
+      "cells": [
+       "After tax",
+       "$75",
+       "$85"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Book tax",
+     "Cash tax"
+    ]
+   },
+   "steps": [
+    {
+     "say": "With book tax, after-tax profit is $75 million.",
+     "show": [
+      "e",
+      "t"
+     ],
+     "focus": [
+      "e",
+      "t"
+     ]
+    },
+    {
+     "say": "With cash tax, it is $85 million.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "A DCF values cash, so use $15 million of tax in year one.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Timing",
+   "scene": {
+    "type": "compare",
+    "heading": "Temporary or permanent?",
+    "cards": [
+     {
+      "id": "t",
+      "title": "Temporary",
+      "big": "Reverses",
+      "sub": "Faster depreciation"
+     },
+     {
+      "id": "p",
+      "title": "Loss usage",
+      "big": "Runs out",
+      "sub": "Once losses are used"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Don't assume it lasts"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "But the advantage usually does not last.",
+     "show": [
+      "t",
+      "p"
+     ]
+    },
+    {
+     "say": "Faster depreciation reverses later, when tax depreciation is lower.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "Old losses get used up.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "So do not assume it goes on forever.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Path",
+   "scene": {
+    "type": "table",
+    "heading": "Cash tax path, $ millions",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "1",
+       "$15",
+       "$25"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "2",
+       "$20",
+       "$25"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "3",
+       "$28",
+       "$25"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "4+",
+       "$25",
+       "$25"
+      ]
+     }
+    ],
+    "head": [
+     "Year",
+     "Cash tax",
+     "Book"
+    ]
+   },
+   "steps": [
+    {
+     "say": "A realistic forecast has cash tax rising."
+    },
+    {
+     "say": "$15 million in year one, $20 in year two.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "Then above the book figure as timing reverses.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Then in line.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "formula",
+    "heading": "What it is worth",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Savings: $10M, $5M, then −$3M"
+     },
+     {
+      "id": "f2",
+      "text": "At 10%: $9.09M + $4.13M − $2.25M"
+     },
+     {
+      "id": "f3",
+      "text": "≈ $10.97M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The saving in today's money is modest.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "$10 million in year one, $5 million in year two, minus $3 million in year three.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "About $11 million at a 10% rate.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Terminal",
+   "scene": {
+    "type": "points",
+    "heading": "Terminal value rule",
+    "items": [
+     [
+      "r1",
+      "Use a normal rate",
+      "Near the statutory level."
+     ],
+     [
+      "r2",
+      "No permanent deferral",
+      "Unless justified."
+     ],
+     [
+      "r3",
+      "Value losses separately",
+      "If large."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "The terminal value matters most."
+    },
+    {
+     "say": "Use a normal tax rate there.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Do not assume deferral lasts unless there is good reason.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Large old losses can be valued on their own.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Rate",
+   "scene": {
+    "type": "table",
+    "heading": "Which rate?",
+    "rows": [
+     {
+      "id": "s",
+      "cells": [
+       "Statutory",
+       "Set by law"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Effective",
+       "Book expense ÷ pre-tax profit"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Cash",
+       "Tax paid ÷ pre-tax profit"
+      ]
+     }
+    ],
+    "head": [
+     "Rate",
+     "Meaning"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Three rates are often confused."
+    },
+    {
+     "say": "The statutory rate is set by law.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "The effective rate is the book expense over pre-tax profit.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "The cash rate is tax actually paid over pre-tax profit.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Find",
+   "scene": {
+    "type": "points",
+    "heading": "Where to find them",
+    "items": [
+     [
+      "r1",
+      "Cash flow statement",
+      "Or notes: taxes paid."
+     ],
+     [
+      "r2",
+      "Tax footnote",
+      "Deferred items."
+     ],
+     [
+      "r3",
+      "History",
+      "Several years."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Where do you find the numbers?"
+    },
+    {
+     "say": "Cash taxes paid are disclosed with the cash flow statement or notes.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "The tax footnote explains the deferred items.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Look at several years.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Using book tax blindly",
+      "Cash matters."
+     ],
+     [
+      "m2",
+      "Extending low cash tax forever",
+      "It reverses."
+     ],
+     [
+      "m3",
+      "Counting losses twice",
+      "Once."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not just copy the book expense.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not project a low rate forever.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, do not count the value of losses twice.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Rule",
+      "Use expected cash taxes."
+     ],
+     [
+      "a2",
+      "Path",
+      "Rises back to normal."
+     ],
+     [
+      "a3",
+      "Terminal",
+      "Normal rate."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "A DCF should use expected cash taxes.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "I model them moving back to the normal rate.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "In the terminal value I use a normal rate.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Use expected cash taxes,** because a DCF values cash. Here cash tax of $15M raises first-year cash flow by $10M against the book figure.",
+    "**Don't project it forever:** timing differences reverse and losses run out. Use a normal rate in the terminal value."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine two shops with the same profit, one of which may pay its tax later. The first keeps more money now, but that money is owed eventually. A careful buyer counts both the benefit and the later bill.",
+    "This is a frequent place where models overstate value, by assuming the low payment lasts forever.",
+    "Book tax is an accounting figure meant to match profit. Cash tax is what leaves the bank. The two can differ for years.",
+    "A company with a low cash rate today may pay more later. Modelers should forecast that path rather than assume the benefit is permanent.",
+    "The difference shows up on the balance sheet as deferred tax, which helps you see what is coming.",
+    "Interviewers are testing that you follow cash."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Book tax",
+     "Tax expense in the financial statements."
+    ],
+    [
+     "Cash tax",
+     "Tax actually paid."
+    ],
+    [
+     "Deferred tax liability",
+     "Tax expected later on timing differences."
+    ],
+    [
+     "Net operating loss",
+     "A tax loss that can offset later profit."
+    ],
+    [
+     "Statutory rate",
+     "The legal rate."
+    ],
+    [
+     "Effective rate",
+     "Book tax ÷ pre-tax profit."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Read the history** of cash and book taxes.",
+    "2. **Identify the reasons** for the gap.",
+    "3. **Forecast cash tax** year by year.",
+    "4. **Let temporary items reverse.**",
+    "5. **Use losses subject to their limits.**",
+    "6. **Set a normal terminal rate.**",
+    "7. **Test sensitivity.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Effect on value of using the low rate forever, at 10% with no growth.",
+    "| Tax each year | Value of tax paid |",
+    "| $15M | $150M |",
+    "| $25M | $250M |",
+    "| Gap | $100M |",
+    "Assuming $15M forever overstates value by $100M."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Letting the low rate continue into terminal value.**",
+    "- **Ignoring state and foreign taxes.**",
+    "- **Double counting deferred tax liability in the bridge** and in cash taxes.",
+    "- **Applying the rate to EBITDA.**",
+    "- **Forgetting limits on loss use.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Cash, path, terminal.",
+    "\"I'd forecast cash taxes, not the book expense. Low cash tax from faster depreciation or losses helps early years, but it reverses or runs out, so the terminal year uses a normal rate.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you defend your terminal rate?",
+     "It reflects what a mature company is likely to pay once temporary benefits are gone."
+    ],
+    [
+     "What happens to value if the normal rate rises by a point?",
+     "It falls, since every year's cash flow after tax is smaller."
+    ],
+    [
+     "Why is the deferred tax liability not always debt?",
+     "If the company keeps investing, the balance may not need to be paid for a long time."
+    ],
+    [
+     "How would you say it in one line?",
+     "Use the tax actually expected to be paid, and assume it returns to normal."
+    ],
+    [
+     "Where would a large loss appear?",
+     "As a deferred tax asset in the accounts and lower cash taxes in forecasts."
+    ],
+    [
+     "What would an analyst check first?",
+     "The difference between tax expense and tax paid over several years."
+    ],
+    [
+     "Is it ever right to use zero tax?",
+     "Only while losses or deductions fully shelter profit, and not forever."
+    ],
+    [
+     "What creates a deferred tax liability?",
+     "Deducting more for tax than in the books, early on."
+    ],
+    [
+     "Should a deferred tax liability be subtracted as debt?",
+     "Only if you expect to pay it in the near term and haven't modeled it in cash taxes."
+    ],
+    [
+     "Would you ever use the book rate?",
+     "If the difference is small or short-lived, as a simplification."
+    ],
+    [
+     "How do losses enter?",
+     "Either as lower cash taxes in the forecast or as a separate value, not both."
+    ],
+    [
+     "What about tax credits?",
+     "Include them when expected, noting if they expire."
+    ],
+    [
+     "Why might the cash rate exceed the statutory rate?",
+     "Reversing timing differences or items not deductible."
+    ],
+    [
+     "Does a change in tax law affect the model?",
+     "Yes. State the assumed rates and test alternatives."
+    ],
+    [
+     "Where does the EBIT rate come in?",
+     "NOPAT uses the tax on operating profit, without the interest saving."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You pay your **allowance tax**, but your parents let you **delay** part of it.",
+  "This year you hand over less.",
+  "But the **rest is coming later**.",
+  "So don't spend it all."
+ ],
+ "deeper": [
+  {
+   "title": "Loss valuation",
+   "body": [
+    "Losses of $100M at 25% save $25M, used over two years: $12.5 ÷ 1.1 + $12.5 ÷ 1.21 = **$21.69M**.",
+    "Add it once to enterprise value or include it in cash taxes, not both."
+   ]
+  },
+  {
+   "title": "Persistent deferral",
+   "body": [
+    "A steadily growing company may keep deferring as new assets replace old.",
+    "Some analysts then use a slightly lower long-run cash rate, with a reason."
+   ]
+  },
+  {
+   "title": "Sensitivity",
+   "body": [
+    "A one point change in the terminal rate on $150M of EBIT changes yearly cash by $1.5M.",
+    "At 7% net of growth that is about **$21M** of value."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100-25",
+   75
+  ],
+  [
+   "100-15",
+   85
+  ],
+  [
+   "10/1.1+5/1.21-3/1.331",
+   10.97
+  ],
+  [
+   "15/0.1",
+   150
+  ],
+  [
+   "25/0.1",
+   250
+  ],
+  [
+   "250-150",
+   100
+  ],
+  [
+   "12.5/1.1+12.5/1.21",
+   21.69
+  ],
+  [
+   "150*0.01",
+   1.5
+  ],
+  [
+   "1.5/0.07",
+   21.43
+  ]
+ ]
+}

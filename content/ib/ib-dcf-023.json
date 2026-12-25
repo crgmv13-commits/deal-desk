@@ -1,0 +1,935 @@
+{
+ "id": "ib-dcf-023",
+ "title": "Valuing a company with negative cash flow",
+ "question": "Can you use a DCF on a company with negative cash flow? Cash flows are −$50M, −$20M, $30M and $80M, then grow 4% forever. The discount rate is 15%. What is it worth, and what are the risks?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Losing cash now",
+    "sub": "Can a DCF still work?",
+    "tags": [
+     "−$50M, −$20M",
+     "$30M, $80M",
+     "Rate 15%"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Can you use a DCF when cash flows are negative?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Two years of losses, then positive cash, growing 4% forever, at 15%.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Yes",
+   "scene": {
+    "type": "points",
+    "heading": "Yes, with care",
+    "items": [
+     [
+      "r1",
+      "Forecast to steady state",
+      "Until cash turns positive."
+     ],
+     [
+      "r2",
+      "Negatives count",
+      "They reduce value."
+     ],
+     [
+      "r3",
+      "Higher rate",
+      "Reflects the risk."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Yes, if you can forecast when cash turns positive.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Negative years count against value.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And the discount rate should reflect the risk.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Discount",
+   "scene": {
+    "type": "table",
+    "heading": "Each year at 15%, $M",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "1",
+       "−$50",
+       "−$43.5"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "2",
+       "−$20",
+       "−$15.1"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "3",
+       "$30",
+       "$19.7"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "4",
+       "$80",
+       "$45.7"
+      ]
+     }
+    ],
+    "head": [
+     "Year",
+     "Cash",
+     "Today"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Discount each year."
+    },
+    {
+     "say": "Year one is minus $43.5 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Year two, minus $15.1 million.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Years three and four, plus $19.7 and $45.7 million.",
+     "show": [
+      "c",
+      "d"
+     ],
+     "focus": [
+      "c",
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Terminal",
+   "scene": {
+    "type": "formula",
+    "heading": "Terminal value",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "TV = $80M × 1.04 ÷ (15% − 4%)"
+     },
+     {
+      "id": "f2",
+      "text": "≈ $756M at year 4"
+     },
+     {
+      "id": "f3",
+      "text": "Today ≈ $432M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "After year four, cash grows 4% forever."
+    },
+    {
+     "say": "The terminal value is about $756 million.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "Discounted, about $432 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Total",
+   "scene": {
+    "type": "table",
+    "heading": "Add it up, $M",
+    "rows": [
+     {
+      "id": "n",
+      "cells": [
+       "Years 1 to 4",
+       "$6.9"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Terminal",
+       "$432.4"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Enterprise value",
+       "$439.3"
+      ]
+     }
+    ],
+    "head": [
+     "Part",
+     "Today"
+    ]
+   },
+   "steps": [
+    {
+     "say": "The four years add to only $6.9 million.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "The terminal value is $432 million.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "So enterprise value is about $439 million.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Funding",
+   "scene": {
+    "type": "formula",
+    "heading": "Cash needed to survive",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Losses: $50M + $20M = $70M"
+     },
+     {
+      "id": "f2",
+      "text": "Plus a safety buffer"
+     },
+     {
+      "id": "f3",
+      "text": "Can it raise it?",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Ask where the money for the losses comes from."
+    },
+    {
+     "say": "It needs at least $70 million to reach positive cash.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "If it cannot raise it, the value can be far lower.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Scenarios",
+   "scene": {
+    "type": "table",
+    "heading": "Weighted by odds",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Success",
+       "$700M",
+       "50%"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Modest",
+       "$200M",
+       "30%"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Failure",
+       "$0",
+       "20%"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Expected",
+       "$410M",
+       ""
+      ]
+     }
+    ],
+    "head": [
+     "Case",
+     "Value",
+     "Chance"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Scenarios help."
+    },
+    {
+     "say": "Success, a modest outcome, or failure.",
+     "show": [
+      "a",
+      "b",
+      "c"
+     ],
+     "focus": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "Weighted, about $410 million.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Rate",
+   "scene": {
+    "type": "table",
+    "heading": "Value by discount rate",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "12%",
+       "$673M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "15%",
+       "$439M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "20%",
+       "$251M"
+      ]
+     }
+    ],
+    "head": [
+     "Rate",
+     "Value"
+    ]
+   },
+   "steps": [
+    {
+     "say": "The discount rate matters enormously."
+    },
+    {
+     "say": "At 12%, about $673 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At 15%, $439.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "At 20%, only $251.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Other",
+   "scene": {
+    "type": "points",
+    "heading": "Cross-checks",
+    "items": [
+     [
+      "r1",
+      "Revenue multiples",
+      "Peers."
+     ],
+     [
+      "r2",
+      "Venture method",
+      "Exit value backward."
+     ],
+     [
+      "r3",
+      "Liquidation",
+      "If it fails."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Cross-check with other methods."
+    },
+    {
+     "say": "Peer revenue multiples,",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "a future sale value discounted back,",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "and what is left if it fails.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Dilution",
+   "scene": {
+    "type": "formula",
+    "heading": "Owners may own less",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Value of equity: $439M"
+     },
+     {
+      "id": "f2",
+      "text": "New money needed: $70M"
+     },
+     {
+      "id": "f3",
+      "text": "New investors' share: about 14%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Funding also affects existing owners.",
+     "show": [
+      "f1"
+     ]
+    },
+    {
+     "say": "If the company raises $70 million of new money,",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "new investors may take about 14% of the company.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "Existing owners keep a smaller slice of the same business."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Ignoring funding",
+      "Who pays the losses?"
+     ],
+     [
+      "m2",
+      "Too low a rate",
+      "High risk."
+     ],
+     [
+      "m3",
+      "Single forecast",
+      "Use scenarios."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not forget who funds the losses.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not use a low discount rate.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, do not rely on one forecast.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Yes",
+      "Forecast to positive cash."
+     ],
+     [
+      "a2",
+      "Number",
+      "About $439M."
+     ],
+     [
+      "a3",
+      "Risk",
+      "Funding and scenarios."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Yes, forecasting until cash turns positive.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here it is about $439 million, mostly from the terminal value.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "I would test scenarios and whether it can be funded.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Yes, if you can forecast to positive, stable cash.** The present values are −$43.5M, −$15.1M, $19.7M, $45.7M and a terminal value of $432.4M, so enterprise value ≈ **$439M**.",
+    "**Risks:** funding the losses, success probability, a very high terminal share and discount rate sensitivity."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Picture a young bakery that loses money while building ovens and finding customers. You would not call it worthless; you would ask how long until it earns, what it will earn, and who pays the bills in the meantime.",
+    "The uncertainty is large, so the honest answer is a range with the assumptions shown.",
+    "Interviewers often follow up on funding and the discount rate, so prepare both.",
+    "A DCF does not require positive cash today, only a credible path to it. The negative years reduce value, and the far future carries it.",
+    "Because almost all the value is distant, small changes in assumptions swing the answer widely.",
+    "Scenario analysis and a check on funding are essential, and dilution from new capital must be considered for existing owners.",
+    "Interviewers want you to say yes, with the caveats that show judgment."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Burn",
+     "Cash spent beyond what comes in."
+    ],
+    [
+     "Runway",
+     "How long cash lasts."
+    ],
+    [
+     "Terminal value",
+     "Value after the forecast."
+    ],
+    [
+     "Scenario analysis",
+     "Separate futures with probabilities."
+    ],
+    [
+     "Dilution",
+     "New shares reducing ownership."
+    ],
+    [
+     "Venture capital method",
+     "Discounting a future exit value at a high rate."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Forecast** until cash is positive and stable.",
+    "2. **Choose a rate** matching the risk.",
+    "3. **Compute terminal value** on a normal year.",
+    "4. **Discount all flows.**",
+    "5. **Test funding.**",
+    "6. **Run scenarios.**",
+    "7. **Cross-check** with multiples."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Effect of new shares on owners.",
+    "| | Value |",
+    "| Equity before funding | $439M |",
+    "| New money raised at this value | $70M |",
+    "| New investors' share | about 14% |",
+    "If the raise happens at a lower value, existing owners give up more."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Ignoring dilution.**",
+    "- **Using a mature company's rate.**",
+    "- **Assuming a smooth ramp.**",
+    "- **Presenting only the base case.**",
+    "- **Forgetting liquidation value in failure.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Yes, method, caveats.",
+    "\"Yes, I'd forecast to positive cash, discount at a rate that reflects the risk and use a terminal value on a normal year. Here it's about $440 million, almost all terminal, so I'd test scenarios and whether the losses can be funded.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What would you show the client first?",
+     "The scenarios and the date cash turns positive, then the funding needed."
+    ],
+    [
+     "How does a later break-even change value?",
+     "It adds more losses and pushes the profits further away, both of which lower value."
+    ],
+    [
+     "What is the most common error?",
+     "A forecast that turns profitable too quickly without the investment to support it."
+    ],
+    [
+     "Would a lender value it the same way?",
+     "A lender focuses on whether it can repay, and may refuse until cash flow is positive."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Value the whole future path, including the losses, and test whether it can be reached."
+    ],
+    [
+     "What could make the value negative?",
+     "If losses are large and the later cash is small or unlikely."
+    ],
+    [
+     "Why test the rate carefully?",
+     "Distant cash flows are very sensitive to it."
+    ],
+    [
+     "Why is the terminal value almost everything here?",
+     "The first four years add to only $6.9M. If they added to a negative figure, the terminal share would exceed 100%."
+    ],
+    [
+     "What if cash never turns positive?",
+     "Then a going-concern DCF makes little sense; consider liquidation."
+    ],
+    [
+     "How does the funding affect value?",
+     "The value of the business is the same in theory, but the existing owners' share depends on the price of new shares."
+    ],
+    [
+     "Which rate?",
+     "Often higher than for mature firms, reflecting risk, though be careful not to double count with scenarios."
+    ],
+    [
+     "What if losses last five years?",
+     "Value falls and risk rises; the forecast must be longer."
+    ],
+    [
+     "How would a venture investor do it?",
+     "Estimate an exit value and discount at a high target return."
+    ],
+    [
+     "Why scenarios instead of a single high rate?",
+     "They show which outcome drives the value."
+    ],
+    [
+     "What should you tell the client?",
+     "That the value is highly uncertain and depends on reaching profitability."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A **new stand** costs you money in the **first two summers**.",
+  "Later it **earns** every summer.",
+  "Count the early losses **against** its worth.",
+  "And make sure you can **pay** for them."
+ ],
+ "deeper": [
+  {
+   "title": "Equal odds",
+   "body": [
+    "If success is 50%, modest 30% and failure 20%: 0.5×700 + 0.3×200 + 0.2×0 = **$410M**.",
+    "Different weights give very different answers, so state them."
+   ]
+  },
+  {
+   "title": "Double counting risk",
+   "body": [
+    "Using a very high rate and also low success odds counts the same risk twice.",
+    "Choose one main tool."
+   ]
+  },
+  {
+   "title": "Break-even",
+   "body": [
+    "The two losses are worth $58.6M today. Years three and four together are worth $65.5M, barely covering them.",
+    "Almost all the value rests on what comes after year four."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "-50/1.15",
+   -43.48
+  ],
+  [
+   "-20/1.15**2",
+   -15.12
+  ],
+  [
+   "30/1.15**3",
+   19.73
+  ],
+  [
+   "80/1.15**4",
+   45.74
+  ],
+  [
+   "80*1.04/0.11",
+   756.36
+  ],
+  [
+   "756.36/1.15**4",
+   432.45
+  ],
+  [
+   "-43.48-15.12+19.73+45.74",
+   6.87
+  ],
+  [
+   "6.87+432.45",
+   439.32
+  ],
+  [
+   "0.5*700+0.3*200",
+   410
+  ],
+  [
+   "-50/1.12-20/1.12**2+30/1.12**3+80/1.12**4+80*1.04/0.08/1.12**4",
+   672.6
+  ],
+  [
+   "-50/1.2-20/1.2**2+30/1.2**3+80/1.2**4+80*1.04/0.16/1.2**4",
+   251.1
+  ],
+  [
+   "43.48+15.12",
+   58.6
+  ],
+  [
+   "19.73+45.74",
+   65.47
+  ]
+ ]
+}

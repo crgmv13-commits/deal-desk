@@ -1,0 +1,962 @@
+{
+ "id": "ib-dcf-019",
+ "title": "What more debt does to WACC",
+ "question": "A company adds more debt. What happens to its cost of equity, cost of debt and WACC? Use an unlevered beta of 0.9, a 4% risk-free rate, a 6% market premium and a 25% tax rate. Debt costs 6% at 30% debt to value and 10% at 60%.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Borrow more",
+    "sub": "What happens to the cost of capital?",
+    "tags": [
+     "Debt 0%, 30%, 60%",
+     "Unlevered beta 0.9"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "A company adds more debt. What happens to its costs of capital?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "We will compare no debt, 30% debt and 60% debt.",
+     "show": [
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "tag1",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Forces",
+   "scene": {
+    "type": "points",
+    "heading": "Three forces",
+    "items": [
+     [
+      "r1",
+      "Debt is cheaper",
+      "Lower rate, plus a tax saving."
+     ],
+     [
+      "r2",
+      "Equity gets riskier",
+      "Owners stand behind the lenders."
+     ],
+     [
+      "r3",
+      "Lenders charge more",
+      "Risk of default rises."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Three forces pull in different directions."
+    },
+    {
+     "say": "Debt is cheaper than equity, and interest saves tax.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "But more debt makes the shares riskier, so their cost rises.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And lenders charge more as default becomes likelier.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "None",
+   "scene": {
+    "type": "formula",
+    "heading": "No debt",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Cost of equity = 4% + 0.9 × 6%"
+     },
+     {
+      "id": "f2",
+      "text": "WACC = 9.4%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "With no debt, beta is 0.9."
+    },
+    {
+     "say": "Cost of equity is 4% plus 0.9 times 6%, which is 9.4%.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "So WACC is also 9.4%.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Thirty",
+   "scene": {
+    "type": "table",
+    "heading": "At 30% debt",
+    "rows": [
+     {
+      "id": "b",
+      "cells": [
+       "Relevered beta",
+       "1.19"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Cost of equity",
+       "11.1%"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "After-tax debt: 6% × 0.75",
+       "4.5%"
+      ]
+     },
+     {
+      "id": "w",
+      "cells": [
+       "WACC",
+       "9.14%"
+      ]
+     }
+    ],
+    "head": [
+     "Item",
+     "Value"
+    ]
+   },
+   "steps": [
+    {
+     "say": "At 30% debt, the beta rises to about 1.19.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Cost of equity goes to 11.1%.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "Debt after tax costs 4.5%.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Blended, WACC falls to about 9.14%.",
+     "show": [
+      "w"
+     ],
+     "focus": [
+      "w"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Sixty",
+   "scene": {
+    "type": "table",
+    "heading": "At 60% debt",
+    "rows": [
+     {
+      "id": "b",
+      "cells": [
+       "Relevered beta",
+       "1.91"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Cost of equity",
+       "15.5%"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "After-tax debt: 10% × 0.75",
+       "7.5%"
+      ]
+     },
+     {
+      "id": "w",
+      "cells": [
+       "WACC",
+       "10.69%"
+      ]
+     }
+    ],
+    "head": [
+     "Item",
+     "Value"
+    ]
+   },
+   "steps": [
+    {
+     "say": "At 60% debt, beta is about 1.91.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Cost of equity jumps to 15.5%.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "Lenders now want 10%, or 7.5% after tax.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "WACC rises to 10.69%.",
+     "show": [
+      "w"
+     ],
+     "focus": [
+      "w"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Shape",
+   "scene": {
+    "type": "bars",
+    "heading": "WACC at each debt level",
+    "bars": [
+     {
+      "id": "a",
+      "label": "0% debt",
+      "value": 9.4,
+      "text": "9.4%"
+     },
+     {
+      "id": "b",
+      "label": "30% debt",
+      "value": 9.14,
+      "text": "9.1%"
+     },
+     {
+      "id": "c",
+      "label": "60% debt",
+      "value": 10.69,
+      "text": "10.7%"
+     }
+    ],
+    "max": 12
+   },
+   "steps": [
+    {
+     "say": "So WACC first falls, then rises.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "It dips at moderate debt",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "and climbs when debt is heavy.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "This is the U shaped curve."
+    }
+   ]
+  },
+  {
+   "chapter": "Theory",
+   "scene": {
+    "type": "compare",
+    "heading": "Why not zero or all debt?",
+    "cards": [
+     {
+      "id": "t",
+      "title": "In theory",
+      "big": "No taxes, no costs",
+      "sub": "Mix does not matter"
+     },
+     {
+      "id": "r",
+      "title": "In reality",
+      "big": "Taxes and distress",
+      "sub": "A best range exists"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Modigliani and Miller, then frictions"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "In a world with no taxes and no distress, the mix would not matter.",
+     "show": [
+      "t",
+      "r"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "That idea is associated with Modigliani and Miller.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "Taxes and distress costs create a best range.",
+     "show": [
+      "r"
+     ],
+     "focus": [
+      "r"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "formula",
+    "heading": "Effect on value",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Cash $100M a year, no growth"
+     },
+     {
+      "id": "f2",
+      "text": "At 9.4%: $1,064M"
+     },
+     {
+      "id": "f3",
+      "text": "At 9.14%: $1,094M",
+      "big": true
+     },
+     {
+      "id": "f4",
+      "text": "At 10.69%: $935M",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "With $100 million of cash a year forever:",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "no debt gives $1,064 million,",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "30% debt about $1,094,",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "and 60% debt only $935.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Limits",
+   "scene": {
+    "type": "points",
+    "heading": "What the model misses",
+    "items": [
+     [
+      "r1",
+      "Lost customers",
+      "Worry about survival."
+     ],
+     [
+      "r2",
+      "Missed projects",
+      "No spare cash."
+     ],
+     [
+      "r3",
+      "Covenants",
+      "Lenders restrict choices."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Real costs of heavy debt go beyond the interest rate."
+    },
+    {
+     "say": "Customers and staff may leave.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Good projects get skipped.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And lenders impose restrictions.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Ratios",
+   "scene": {
+    "type": "table",
+    "heading": "How lenders judge the load",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Debt ÷ EBITDA",
+       "Years of profit owed"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Interest cover",
+       "Profit ÷ interest"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Covenants",
+       "Limits in the loan"
+      ]
+     }
+    ],
+    "head": [
+     "Measure",
+     "Meaning"
+    ]
+   },
+   "steps": [
+    {
+     "say": "How do lenders judge how much is too much?"
+    },
+    {
+     "say": "They look at debt compared with yearly profit.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "And how many times profit covers the interest.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Loan agreements often set limits on both.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying debt always lowers WACC",
+      "Only to a point."
+     ],
+     [
+      "m2",
+      "Holding cost of equity flat",
+      "It rises."
+     ],
+     [
+      "m3",
+      "Holding cost of debt flat",
+      "It rises too."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not say more debt always lowers WACC.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, the cost of equity rises with debt.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, so does the cost of borrowing.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Costs",
+      "Both rise with debt."
+     ],
+     [
+      "a2",
+      "WACC",
+      "Falls, then rises."
+     ],
+     [
+      "a3",
+      "Numbers",
+      "9.4%, 9.1%, 10.7%."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Cost of equity and cost of debt both rise as debt increases.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "WACC tends to fall at first, then rise.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Here it goes from 9.4% to about 9.1% and then 10.7%.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Cost of equity and cost of debt rise** as debt increases. **WACC** falls at first, because cheap deductible debt replaces equity, then rises as distress risk grows.",
+    "**Numbers:** 9.4% with no debt, about **9.14%** at 30%, and **10.69%** at 60%."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of a family business that borrows against itself. A little debt is cheap and useful. A lot of debt means every bad month threatens the business, and everyone who lends or invests wants more for the worry.",
+    "The question is a standard one because it tests the whole chain: beta, cost of equity, cost of debt, weights and the overall rate.",
+    "Debt is cheap because lenders are paid first. That same priority means shareholders face more risk, and lenders grow wary as the pile grows.",
+    "The frictionless theory says the mix is irrelevant. Taxes push toward more debt; the costs of financial distress push back.",
+    "The result is an optimal range rather than a precise point, and companies differ by how stable their cash flows are.",
+    "Interviewers want the direction of each cost and an explanation of the turn."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Leverage",
+     "Use of borrowed money."
+    ],
+    [
+     "Financial distress",
+     "Trouble meeting obligations."
+    ],
+    [
+     "Default",
+     "Failing to pay as agreed."
+    ],
+    [
+     "Tax shield",
+     "Tax saved through deductible interest."
+    ],
+    [
+     "Optimal capital structure",
+     "The mix that gives the lowest WACC."
+    ],
+    [
+     "Modigliani-Miller",
+     "Theory that, without frictions, the mix doesn't change value."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "0. **Keep the unlevered business risk fixed** while changing only the financing.",
+    "1. **Start** with the unlevered cost.",
+    "2. **Relever beta** at each debt level.",
+    "3. **Compute cost of equity.**",
+    "4. **Set cost of debt** for that level.",
+    "5. **Weight and add.**",
+    "6. **Compare** to find the lowest.",
+    "7. **Consider** unmodeled costs."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "All three side by side.",
+    "| Debt share | Beta | Cost of equity | After-tax debt | WACC |",
+    "| 0% | 0.90 | 9.4% | | 9.40% |",
+    "| 30% | 1.19 | 11.1% | 4.5% | 9.14% |",
+    "| 60% | 1.91 | 15.5% | 7.5% | 10.69% |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Ignoring rising borrowing rates.**",
+    "- **Using book values.**",
+    "- **Assuming the tax saving applies with no profit.**",
+    "- **Treating the lowest point as exact.**",
+    "- **Forgetting business stability.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Direction, reason, caveat.",
+    "\"Both costs go up as debt rises. WACC tends to fall at first because debt is cheaper and tax deductible, then rises as distress risk pushes up both. The best level depends on how steady the business is.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is one sign a company has too much debt?",
+     "Profit barely covers interest, so a small fall in sales would cause trouble."
+    ],
+    [
+     "Would you expect all companies to have the same best level?",
+     "No. Steady businesses can carry more, cyclical ones less."
+    ],
+    [
+     "How does this link to credit ratings?",
+     "More debt tends to lower the rating, which raises the borrowing cost."
+    ],
+    [
+     "What would you tell a client thinking of borrowing to pay a dividend?",
+     "Check the cash flows can carry it in a bad year, and what it does to the rating and flexibility."
+    ],
+    [
+     "How would you explain it in one line?",
+     "A little debt lowers the average cost of money; too much raises it."
+    ],
+    [
+     "Why can't we measure the optimum precisely?",
+     "Distress costs are hard to estimate and depend on circumstances."
+    ],
+    [
+     "What happens to beta?",
+     "It rises as debt grows, since owners' returns swing more."
+    ],
+    [
+     "Why does the debt cost rise?",
+     "Lenders face a greater chance of not being repaid."
+    ],
+    [
+     "Which industries can carry more debt?",
+     "Those with steady, predictable cash flows, such as utilities."
+    ],
+    [
+     "Why don't profitable tech firms borrow heavily?",
+     "Many prefer flexibility, and their value rests on uncertain future growth."
+    ],
+    [
+     "Does more debt raise EPS?",
+     "It can, but that is not the same as raising value."
+    ],
+    [
+     "What if tax rates fall?",
+     "The benefit of debt shrinks, moving the best point toward less."
+    ],
+    [
+     "What are distress costs?",
+     "Legal fees, lost customers and suppliers, forced asset sales and missed opportunities."
+    ],
+    [
+     "How would lenders measure too much debt?",
+     "Debt to EBITDA and interest coverage."
+    ],
+    [
+     "Can WACC be lower with debt even for a risky company?",
+     "Possibly little, as lenders charge more quickly."
+    ],
+    [
+     "What does the theory without taxes say?",
+     "WACC stays flat, since cheaper debt is offset by dearer equity."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A little borrowing is **cheaper** than asking your friends to share.",
+  "Borrow **too much** and everyone worries you won't pay.",
+  "Then both lenders and friends want **more**.",
+  "There's a sweet spot."
+ ],
+ "deeper": [
+  {
+   "title": "Checking no tax",
+   "body": [
+    "Without tax, unlevered 9.4%: at 30% debt, cost of equity rises so that WACC stays 9.4%.",
+    "With a 6% debt cost, cost of equity = 9.4% + (9.4% − 6%) × 3/7 = **10.86%**."
+   ]
+  },
+  {
+   "title": "Tax value",
+   "body": [
+    "Debt of $300M at 25% saves tax worth about **$75M** if permanent.",
+    "That is the gain that theory assigns before distress costs."
+   ]
+  },
+  {
+   "title": "A trade off",
+   "body": [
+    "Extra debt may add $75M of tax value but raise expected distress costs by $100M.",
+    "Then the company is better off with less."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "4+0.9*6",
+   9.4
+  ],
+  [
+   "0.9*(1+0.75*30/70)",
+   1.189
+  ],
+  [
+   "4+1.189*6",
+   11.13
+  ],
+  [
+   "6*0.75",
+   4.5
+  ],
+  [
+   "0.7*11.13+0.3*4.5",
+   9.14
+  ],
+  [
+   "0.9*(1+0.75*1.5)",
+   1.9125
+  ],
+  [
+   "4+1.9125*6",
+   15.475
+  ],
+  [
+   "10*0.75",
+   7.5
+  ],
+  [
+   "0.4*15.475+0.6*7.5",
+   10.69
+  ],
+  [
+   "100/0.094",
+   1063.83
+  ],
+  [
+   "100/0.0914",
+   1094.09
+  ],
+  [
+   "100/0.1069",
+   935.45
+  ],
+  [
+   "9.4+(9.4-6)*3/7",
+   10.857
+  ],
+  [
+   "300*0.25",
+   75
+  ]
+ ]
+}

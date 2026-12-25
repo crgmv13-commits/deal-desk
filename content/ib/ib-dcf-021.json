@@ -1,0 +1,934 @@
+{
+ "id": "ib-dcf-021",
+ "title": "The dividend discount model",
+ "question": "What is the dividend discount model and when would you use it? A company will pay a $2.00 dividend next year, growing 5% forever, and shareholders require 10%. What is a share worth? How would two growth stages change it?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Value the payouts",
+    "sub": "The dividend discount model",
+    "tags": [
+     "Dividend $2.00",
+     "Growth 5%",
+     "Required 10%"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "What is the dividend discount model?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Next year's dividend is $2.00, growth is 5% and shareholders want 10%.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Idea",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "person",
+      "label": "You own a share",
+      "sub": "Receive dividends"
+     },
+     {
+      "arrow": "a1",
+      "label": "discounted at"
+     },
+     {
+      "node": "b",
+      "icon": "money",
+      "label": "Cost of equity",
+      "sub": "Your required return"
+     },
+     {
+      "arrow": "a2",
+      "label": "gives"
+     },
+     {
+      "node": "c",
+      "icon": "check",
+      "label": "Share value",
+      "sub": "Today"
+     }
+    ],
+    "heading": "A share is its future payments"
+   },
+   "steps": [
+    {
+     "say": "A share gives its owner a stream of dividends.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Discount them at the return you require.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "The total is what the share is worth.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Gordon",
+   "scene": {
+    "type": "formula",
+    "heading": "Constant growth",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Value = next dividend ÷ (r − g)"
+     },
+     {
+      "id": "f2",
+      "text": "$2.00 ÷ (10% − 5%)"
+     },
+     {
+      "id": "f3",
+      "text": "= $40",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "With constant growth, the formula is simple.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "$2.00 divided by 10% minus 5%.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "$40 a share.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Stages",
+   "scene": {
+    "type": "table",
+    "heading": "Two stages: 15% growth for 2 years, then 5%",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "1",
+       "$2.00",
+       "$1.82"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "2",
+       "$2.30",
+       "$1.90"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Value at year 2 of the rest",
+       "$48.30",
+       "$39.92"
+      ]
+     }
+    ],
+    "head": [
+     "Year",
+     "Dividend",
+     "Today"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now suppose dividends grow faster first."
+    },
+    {
+     "say": "$2.00 next year, then $2.30.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "After that, 5% growth forever."
+    },
+    {
+     "say": "The value of all later payments at year two is $2.415 over 5%, or $48.30.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Total",
+   "scene": {
+    "type": "formula",
+    "heading": "Add them up",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "$1.82 + $1.90 + $39.92"
+     },
+     {
+      "id": "f2",
+      "text": "≈ $43.64",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Discount each part to today and add.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "About $43.64 a share.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "The faster early growth adds value."
+    }
+   ]
+  },
+  {
+   "chapter": "When",
+   "scene": {
+    "type": "points",
+    "heading": "When to use it",
+    "items": [
+     [
+      "r1",
+      "Banks and utilities",
+      "Steady payouts."
+     ],
+     [
+      "r2",
+      "Mature companies",
+      "Predictable dividends."
+     ],
+     [
+      "r3",
+      "Not for non-payers",
+      "Use cash flow instead."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "It works best for companies with steady payouts."
+    },
+    {
+     "say": "Banks and utilities are examples.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Mature firms with predictable dividends.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "For companies that pay nothing, use cash flow instead.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Sens",
+   "scene": {
+    "type": "table",
+    "heading": "Value by growth and required return",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "r = 9%",
+       "$40.00",
+       "$50.00",
+       "$66.67"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "r = 10%",
+       "$33.33",
+       "$40.00",
+       "$50.00"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "g = 4%",
+     "g = 5%",
+     "g = 6%"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Small changes matter here too."
+    },
+    {
+     "say": "At 9%, value runs from $40 to $67.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At 10%, from $33 to $50.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Implied",
+   "scene": {
+    "type": "formula",
+    "heading": "What does a price imply?",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Price $50: implied r = $2 ÷ $50 + 5%"
+     },
+     {
+      "id": "f2",
+      "text": "= 9%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "You can also run it backward."
+    },
+    {
+     "say": "If the share trades at $50, the implied return is the dividend yield plus growth.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "4% plus 5% is 9%.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Payout",
+   "scene": {
+    "type": "table",
+    "heading": "Growth needs reinvestment",
+    "rows": [
+     {
+      "id": "p",
+      "cells": [
+       "Payout ratio",
+       "60%"
+      ]
+     },
+     {
+      "id": "r",
+      "cells": [
+       "Return on equity",
+       "12.5%"
+      ]
+     },
+     {
+      "id": "g",
+      "cells": [
+       "Sustainable growth",
+       "5%"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Value"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Growth is tied to how much is kept."
+    },
+    {
+     "say": "If a company pays out 60% of earnings,",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "and earns 12.5% on equity,",
+     "show": [
+      "r"
+     ],
+     "focus": [
+      "r"
+     ]
+    },
+    {
+     "say": "it can grow about 5% a year by keeping 40%.",
+     "show": [
+      "g"
+     ],
+     "focus": [
+      "g"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Banks",
+   "scene": {
+    "type": "compare",
+    "heading": "Why banks fit",
+    "cards": [
+     {
+      "id": "b",
+      "title": "Bank",
+      "big": "Dividends",
+      "sub": "Capital rules limit payouts"
+     },
+     {
+      "id": "t",
+      "title": "Tech firm",
+      "big": "No dividend",
+      "sub": "Use cash flow"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Match the method to the business"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why is this popular for banks?",
+     "show": [
+      "b",
+      "t"
+     ]
+    },
+    {
+     "say": "Regulators limit what a bank can pay out, so dividends are a clear measure.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "A young tech firm paying nothing needs a cash flow method instead.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "Match the method to the business.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Using this year's dividend",
+      "Use next year's."
+     ],
+     [
+      "m2",
+      "Growth above the required return",
+      "Breaks."
+     ],
+     [
+      "m3",
+      "Ignoring buybacks",
+      "They return cash too."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, use next year's dividend.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, growth must be below the required return.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, companies also return cash by buybacks.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Formula",
+      "D1 ÷ (r − g)."
+     ],
+     [
+      "a2",
+      "Number",
+      "$40."
+     ],
+     [
+      "a3",
+      "Use",
+      "Steady payers."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Value equals next year's dividend over the required return minus growth.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here that is $40.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "I would use it for steady dividend payers, such as banks.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Dividend discount model:** a share's value is the present value of its future dividends. **Constant growth:** $2.00 ÷ (10% − 5%) = **$40**.",
+    "**Two stages:** dividends $2.00 and $2.30, then $2.415 growing 5%, give about **$43.64**."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of a fruit tree again. If you will only ever receive the fruit, then the fruit you will get is what the tree is worth to you. That is the logic: a shareholder without control receives only dividends and the eventual sale price, which itself depends on later dividends.",
+    "The model is simple, which makes its assumptions easy to see, and also easy to push around.",
+    "Dividends are the actual cash shareholders receive, so this model is the most direct view of value for a holder who cannot control the company.",
+    "It breaks down for companies that pay little or nothing, or whose payout policy differs widely from what they earn.",
+    "For banks and insurers, where enterprise cash flow is hard to define, it is widely used.",
+    "Interviewers may ask for the formula, its limits and how to handle changing growth."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Dividend discount model",
+     "Value equals discounted future dividends."
+    ],
+    [
+     "Gordon growth model",
+     "The constant growth version."
+    ],
+    [
+     "Cost of equity",
+     "Return shareholders require."
+    ],
+    [
+     "Payout ratio",
+     "Dividends ÷ earnings."
+    ],
+    [
+     "Sustainable growth",
+     "Return on equity × share of earnings kept."
+    ],
+    [
+     "Two-stage model",
+     "Separate faster early growth and steady later growth."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Forecast dividends** for the high-growth years.",
+    "2. **Find the value at the end** of the growth phase with the constant formula.",
+    "3. **Discount** every amount at the cost of equity.",
+    "4. **Add them.**",
+    "5. **Check** that growth fits reinvestment.",
+    "6. **Test sensitivities.**",
+    "7. **Compare** with the market price."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Two-stage detail.",
+    "| Year | Dividend | Discount | Value |",
+    "| 1 | $2.00 | 1.10 | $1.82 |",
+    "| 2 | $2.30 | 1.21 | $1.90 |",
+    "| Terminal at 2 | $48.30 | 1.21 | $39.92 |",
+    "| Total | | | $43.64 |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using D0 instead of D1.**",
+    "- **Discounting at WACC.**",
+    "- **Growth that can't be funded.**",
+    "- **Ignoring buybacks.**",
+    "- **Subtracting debt from the result.** It is already an equity value."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Define, compute, limits.",
+    "\"It values a share as the present value of its dividends. With a steady growth rate it's next year's dividend over cost of equity minus growth, here $40. I'd use it for stable payers, such as banks, and use stages if growth changes.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you treat special one-off dividends?",
+     "Leave them out of the growth stream and value them once, on their expected date."
+    ],
+    [
+     "What is the weakness of the two-stage version?",
+     "The fast growth period and its rate are guesses, and the jump to slow growth is abrupt."
+    ],
+    [
+     "Why might an interviewer prefer this to a DCF?",
+     "For a bank or insurer, it avoids defining operating cash flow."
+    ],
+    [
+     "What does the dividend yield tell you?",
+     "The share of the return you receive as cash now; growth supplies the rest."
+    ],
+    [
+     "How would you explain it in one line?",
+     "A share is worth all its future dividends, counted in today's money."
+    ],
+    [
+     "What return should you use?",
+     "The cost of equity for that company."
+    ],
+    [
+     "How would you check the growth assumption?",
+     "Compare with return on equity times the share of earnings kept."
+    ],
+    [
+     "What if the company is being acquired?",
+     "Use the offer price; the model values the business as it is."
+    ],
+    [
+     "Why use cost of equity?",
+     "Dividends go only to shareholders."
+    ],
+    [
+     "What if a company pays no dividend?",
+     "Forecast when it might, or use free cash flow to equity."
+    ],
+    [
+     "How do buybacks fit?",
+     "Add them to dividends for total payout."
+    ],
+    [
+     "What limits growth?",
+     "Return on equity times the share of earnings kept."
+    ],
+    [
+     "Why might the model give a low value for a good company?",
+     "It pays little now and reinvests; a cash flow model captures that better."
+    ],
+    [
+     "What happens when r equals g?",
+     "The formula breaks."
+    ],
+    [
+     "What share of value is in the terminal?",
+     "Usually most of it, as here, about 91%."
+    ],
+    [
+     "If the dividend is cut, what happens?",
+     "Value falls, and markets often read it as bad news."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A **lemon tree** pays you **$2** of lemons next year, growing a bit each year.",
+  "If you want **10 cents** per dollar, the tree is worth about **$40**.",
+  "A tree that grows **faster** at first is worth more.",
+  "Money later counts for less."
+ ],
+ "deeper": [
+  {
+   "title": "Sustainable growth",
+   "body": [
+    "Return on equity 12.5%, keep 40%: growth = **5%**.",
+    "Raising payout to 80% cuts growth to 2.5%; value with D1 $2.67 and r 10% falls to about $35.6."
+   ]
+  },
+  {
+   "title": "Free cash flow to equity",
+   "body": [
+    "If the company could pay $3 but pays $2, using potential cash gives $60.",
+    "The model is only as good as the payout assumption."
+   ]
+  },
+  {
+   "title": "Implied growth",
+   "body": [
+    "At $40 with D1 $2 and r 10%, implied growth is 5%. At $30, only **3.3%**.",
+    "Compare with what is realistic."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "2/(0.1-0.05)",
+   40
+  ],
+  [
+   "2*1.15",
+   2.3
+  ],
+  [
+   "2.3*1.05",
+   2.415
+  ],
+  [
+   "2.415/0.05",
+   48.3
+  ],
+  [
+   "2/1.1",
+   1.82
+  ],
+  [
+   "2.3/1.21",
+   1.9
+  ],
+  [
+   "48.3/1.21",
+   39.92
+  ],
+  [
+   "2/1.1+2.3/1.21+48.3/1.21",
+   43.64
+  ],
+  [
+   "2/0.04",
+   50
+  ],
+  [
+   "2/0.03",
+   66.67
+  ],
+  [
+   "2/0.06",
+   33.33
+  ],
+  [
+   "2/50+0.05",
+   0.09
+  ],
+  [
+   "0.125*0.4",
+   0.05
+  ],
+  [
+   "2/3*3",
+   2
+  ],
+  [
+   "39.92/43.64*100",
+   91.48
+  ],
+  [
+   "2/0.6*0.8",
+   2.667
+  ],
+  [
+   "2.667/(0.1-0.025)",
+   35.56
+  ],
+  [
+   "3/0.05",
+   60
+  ],
+  [
+   "10-2/30*100",
+   3.333
+  ]
+ ]
+}
