@@ -1,0 +1,714 @@
+{
+ "id": "ib-acc-021",
+ "title": "Tax losses carried forward",
+ "question": "A company loses $100 this year and expects to make $100 next year. With a 25% tax rate, what appears on the statements? How do US limits on using old losses change the answer?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "A loss you can use",
+    "sub": "What happens to a tax loss?",
+    "tags": [
+     "Lose $100",
+     "Then earn $100",
+     "25% tax"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "A company loses $100 this year, and expects to earn $100 next year.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "Tax is 25%. What shows up on the statements, this year and next?",
+     "show": [
+      "sub",
+      "tag3"
+     ],
+     "focus": [
+      "sub",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "cross",
+      "label": "Year 1: a $100 loss",
+      "sub": "No tax due"
+     },
+     {
+      "arrow": "a1",
+      "label": "carried forward"
+     },
+     {
+      "node": "b",
+      "icon": "star",
+      "label": "A future tax saving",
+      "sub": "An asset worth up to $25"
+     },
+     {
+      "arrow": "a2",
+      "label": "used in year 2"
+     },
+     {
+      "node": "c",
+      "icon": "check",
+      "label": "Lower tax bill",
+      "sub": "Cash stays in"
+     }
+    ],
+    "heading": "A loss can save tax later"
+   },
+   "steps": [
+    {
+     "say": "In a loss year, there is no tax to pay, but also no refund in this simple case.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "The loss can usually be saved up and used against profit in later years.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "When profit returns, it reduces the tax bill.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    },
+    {
+     "say": "The future saving is recorded as a deferred tax asset, if it is likely to be used."
+    }
+   ]
+  },
+  {
+   "chapter": "Year one",
+   "scene": {
+    "type": "statements",
+    "blocks": [
+     {
+      "name": "Income statement",
+      "rows": [
+       [
+        "p",
+        "Pre-tax loss",
+        "$0"
+       ],
+       [
+        "t",
+        "Tax benefit (25%)",
+        "$0"
+       ],
+       [
+        "ni",
+        "Net loss",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Cash flow statement",
+      "rows": [
+       [
+        "cni",
+        "Net loss",
+        "$0"
+       ],
+       [
+        "d",
+        "Less deferred tax benefit",
+        "$0"
+       ],
+       [
+        "cc",
+        "Cash effect of tax",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Balance sheet: what changed",
+      "rows": [
+       [
+        "dta",
+        "Deferred tax asset",
+        "$0"
+       ],
+       [
+        "re",
+        "Retained earnings",
+        "$0"
+       ]
+      ]
+     }
+    ],
+    "check": "chk"
+   },
+   "steps": [
+    {
+     "say": "Year one. The loss is $100. The books record a $25 tax benefit, so the net loss is $75.",
+     "show": [
+      "p",
+      "t",
+      "ni"
+     ],
+     "focus": [
+      "p",
+      "t",
+      "ni"
+     ],
+     "set": {
+      "p": "−$100",
+      "t": "+$25",
+      "ni": "−$75"
+     }
+    },
+    {
+     "say": "That benefit is not cash. So on the cash flow statement, it is taken back out.",
+     "show": [
+      "cni",
+      "d"
+     ],
+     "focus": [
+      "cni",
+      "d"
+     ],
+     "set": {
+      "cni": "−$75",
+      "d": "−$25"
+     }
+    },
+    {
+     "say": "The tax effect on cash is zero. The loss itself was the cash that left.",
+     "show": [
+      "cc"
+     ],
+     "focus": [
+      "cc"
+     ],
+     "set": {
+      "cc": "$0"
+     }
+    },
+    {
+     "say": "A deferred tax asset of $25 sits on the balance sheet.",
+     "show": [
+      "dta",
+      "re"
+     ],
+     "focus": [
+      "dta",
+      "re"
+     ],
+     "set": {
+      "dta": "+$25",
+      "re": "−$75"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Year two",
+   "scene": {
+    "type": "table",
+    "heading": "Year two, profit of $100",
+    "rows": [
+     {
+      "id": "p",
+      "cells": [
+       "Profit",
+       "$100",
+       "$100"
+      ]
+     },
+     {
+      "id": "u",
+      "cells": [
+       "Old loss used",
+       "$100",
+       "$80"
+      ]
+     },
+     {
+      "id": "x",
+      "cells": [
+       "Tax paid",
+       "$0",
+       "$5"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Tax expense on books",
+       "$25",
+       "$25"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Deferred tax asset left",
+       "$0",
+       "$5"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Full use",
+     "80% limit"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Year two, profit is $100. The books still show $25 of tax expense.",
+     "show": [
+      "p",
+      "e"
+     ],
+     "focus": [
+      "p",
+      "e"
+     ]
+    },
+    {
+     "say": "If the whole loss could be used, no tax is paid.",
+     "show": [
+      "u",
+      "x"
+     ],
+     "focus": [
+      "u",
+      "x"
+     ]
+    },
+    {
+     "say": "But for losses arising after 2017, US federal rules generally let them offset only 80% of taxable income.",
+     "show": [
+      "u"
+     ],
+     "focus": [
+      "u"
+     ]
+    },
+    {
+     "say": "So only $80 is used, $5 of tax is paid, and $20 of loss carries on.",
+     "show": [
+      "x",
+      "d"
+     ],
+     "focus": [
+      "x",
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Doubt",
+   "scene": {
+    "type": "points",
+    "heading": "When is the asset worth less?",
+    "items": [
+     [
+      "r1",
+      "No profits in sight",
+      "Record a valuation allowance."
+     ],
+     [
+      "r2",
+      "Change of ownership",
+      "US rules can cap yearly use."
+     ],
+     [
+      "r3",
+      "Lower tax rate",
+      "Each dollar of loss saves less."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "The asset is only worth something if there will be profits to use it against."
+    },
+    {
+     "say": "If that is unlikely, the company records a valuation allowance that reduces it, often to zero.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "In a takeover, US rules can limit how much of the old loss the buyer uses each year.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And if tax rates fall, the asset is worth less.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Expecting an instant refund",
+      "Usually it is carried forward."
+     ],
+     [
+      "m2",
+      "Assuming full use",
+      "Check the limit."
+     ],
+     [
+      "m3",
+      "Forgetting recoverability",
+      "Profits must appear."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not assume the government sends a check in the loss year.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not assume the whole loss can be used at once.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, always ask whether the company will ever have the profits to use it.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Year one",
+      "DTA +$25, net loss $75."
+     ],
+     [
+      "a2",
+      "Year two",
+      "Uses the asset; cash tax lower."
+     ],
+     [
+      "a3",
+      "Limits",
+      "80% of income; allowance if doubtful."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "In year one, the net loss is $75 and a $25 deferred tax asset is created.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "In year two the asset is used up and cash taxes are lower than book taxes.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Recent losses are limited to 80% of income, and doubtful assets get a valuation allowance.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Year one:** pre-tax loss $100, tax benefit $25, net loss $75. The benefit is non-cash. A **deferred tax asset of $25** appears.",
+    "**Year two (no limit):** book tax $25, cash tax $0, and the asset falls to zero.",
+    "**With the US 80% limit** (federal losses arising after 2017): $80 of the loss is used, cash tax is $5, and a $5 asset remains for the other $20 of loss.",
+    "**If future profit is doubtful,** a valuation allowance reduces the asset and increases the loss."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "A tax loss is a little like a voucher against future tax. It has value only if you later have a bill to use it on.",
+    "Buyers, lenders and investors care, because a large store of losses can raise future cash flow, but its value is often overstated if profits are uncertain or use is restricted."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Net operating loss (NOL)",
+     "A tax loss: deductions larger than taxable income."
+    ],
+    [
+     "Carryforward",
+     "Using a loss against taxable income in later years."
+    ],
+    [
+     "Carryback",
+     "Using a loss against earlier years for a refund; US federal law generally ended this for most businesses, with limited exceptions."
+    ],
+    [
+     "Deferred tax asset",
+     "A future tax saving recorded now."
+    ],
+    [
+     "Valuation allowance",
+     "A reduction when the saving is unlikely to be realized."
+    ],
+    [
+     "Ownership change limit",
+     "A US rule (Section 382) capping yearly use of old losses after ownership shifts significantly."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Measure the tax loss,** which can differ from the book loss.",
+    "2. **Record a deferred tax asset:** loss × tax rate.",
+    "3. **Test whether it will be used.** If not, record an allowance.",
+    "4. **In profitable years,** cash tax is lower than book tax.",
+    "5. **Apply the limits:** 80% of taxable income for recent US federal losses, plus any ownership change cap.",
+    "6. **Recompute** if tax rates change."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Losses of $300 and then profit of $100 a year, 80% limit, 25% tax.",
+    "| Year | Loss used | Loss left | Cash tax |",
+    "| 2 | $80 | $220 | $5 |",
+    "| 3 | $80 | $140 | $5 |",
+    "| 4 | $80 | $60 | $5 |",
+    "| 5 | $60 | $0 | $10 |",
+    "Without the limit, the first three profit years would have been tax-free."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Adding the tax benefit to cash** in the loss year.",
+    "- **Treating the asset as cash** in a valuation.",
+    "- **Ignoring state and foreign rules,** which differ.",
+    "- **Forgetting the allowance** when a company keeps losing money."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Year one, year two, then the caveats.",
+    "\"In the loss year we book a $25 deferred tax asset, so the net loss is $75, with no cash benefit yet. When profit returns we use it, so cash taxes are below book taxes. Under current US federal rules it can generally offset 80% of taxable income, and if we doubt future profits we'd take a valuation allowance.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Where does the deferred tax asset sit on the balance sheet?",
+     "Under US GAAP it is shown as non-current, net of any valuation allowance and offset against deferred tax liabilities in the same jurisdiction."
+    ],
+    [
+     "How would you value losses in a DCF?",
+     "Forecast the actual cash tax savings by year within the limits and discount them, or include them in free cash flow. Don't also add the book asset."
+    ],
+    [
+     "A company records a full valuation allowance of $25. What happens?",
+     "Tax expense rises $25, net income falls $25, the asset drops to zero, and cash is unaffected."
+    ],
+    [
+     "Later it becomes profitable and releases the allowance. Effect?",
+     "A one-off tax benefit boosts net income with no cash on that day. Analysts exclude it from recurring earnings."
+    ],
+    [
+     "Why would a buyer care about the ownership change limit?",
+     "It can delay the use of the losses, making them worth much less today than their face value times the rate."
+    ],
+    [
+     "Does a tax loss change EBITDA?",
+     "No. EBITDA is before taxes."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You lost **$10** on your lemonade stand this summer.",
+  "The tax collector says: \"Next summer, subtract that $10 before we count your earnings.\"",
+  "So the loss becomes a **coupon** worth $2.50 of tax.",
+  "But if you never run the stand again, the coupon is worth nothing."
+ ],
+ "deeper": [
+  {
+   "title": "Value today",
+   "body": [
+    "Losses of $100 will be used half next year and half the year after, at 25% tax, discounted at 10%.",
+    "Savings of $12.50 a year are worth $11.36 + $10.33 = **$21.69**, less than the $25 face."
+   ]
+  },
+  {
+   "title": "An ownership cap",
+   "body": [
+    "Suppose the yearly cap after a takeover is $10 of loss and the losses total $100.",
+    "Only $2.50 of tax is saved each year for ten years. At 10%, that is worth about **$15.36**."
+   ]
+  },
+  {
+   "title": "Book versus tax losses",
+   "body": [
+    "A company shows a book loss of $20 but has $30 of expenses that are not deductible.",
+    "Taxable income is **+$10**, so it pays tax of $2.50 despite reporting a loss. Always check which loss you are looking at."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100*0.25",
+   25
+  ],
+  [
+   "100-25",
+   75
+  ],
+  [
+   "100*0.8",
+   80
+  ],
+  [
+   "20*0.25",
+   5
+  ],
+  [
+   "300-80",
+   220
+  ],
+  [
+   "220-80",
+   140
+  ],
+  [
+   "140-80",
+   60
+  ],
+  [
+   "40*0.25",
+   10
+  ],
+  [
+   "12.5/1.1",
+   11.36
+  ],
+  [
+   "12.5/1.21",
+   10.33
+  ],
+  [
+   "11.36+10.33",
+   21.69
+  ],
+  [
+   "2.5*(1-1/1.1**10)/0.1",
+   15.36
+  ],
+  [
+   "30-20",
+   10
+  ],
+  [
+   "10*0.25",
+   2.5
+  ]
+ ]
+}

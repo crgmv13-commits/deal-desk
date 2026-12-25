@@ -298,7 +298,8 @@
     {
      "say": "With two, choose the income statement and the balance sheet, at the start and the end of the year.",
      "show": [
-      "a"
+      "a",
+      "b"
      ],
      "focus": [
       "a"
@@ -351,7 +352,8 @@
     {
      "say": "Here is a twist. Would a lender pick the same one?",
      "show": [
-      "a"
+      "a",
+      "b"
      ],
      "focus": [
       "a"

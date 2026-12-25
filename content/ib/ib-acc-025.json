@@ -1,0 +1,812 @@
+{
+ "id": "ib-acc-025",
+ "title": "Allowance for unpaid bills",
+ "question": "A company has $1,000 of receivables and expects 3% never to be paid. Walk me through the statements when it records the allowance, and then when a specific $10 account is written off. Use a 25% tax rate and assume tax is deducted only at write-off.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Expected bad debts",
+    "sub": "Some customers won't pay",
+    "tags": [
+     "$1,000 owed",
+     "Expect 3%",
+     "25% tax"
+    ],
+    "icon": "person"
+   },
+   "steps": [
+    {
+     "say": "A company is owed $1,000, and expects 3% will never be paid.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "Walk through recording it, and then writing off a $10 account. Tax is saved only at write-off.",
+     "show": [
+      "sub",
+      "tag3"
+     ],
+     "focus": [
+      "sub",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "formula",
+    "heading": "Show what you expect to collect",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Receivables $1,000"
+     },
+     {
+      "id": "f2",
+      "text": "Less allowance $30"
+     },
+     {
+      "id": "f3",
+      "text": "Net receivables $970",
+      "big": true
+     },
+     {
+      "id": "f4",
+      "text": "Estimated before anyone defaults",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "You do not wait to learn who will fail."
+    },
+    {
+     "say": "Of the $1,000 owed, you estimate $30 will not arrive.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "So the balance sheet shows $970.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "The $30 is called an allowance for credit losses, and it is recorded as an expense now.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Record",
+   "scene": {
+    "type": "statements",
+    "blocks": [
+     {
+      "name": "Income statement",
+      "rows": [
+       [
+        "x",
+        "Bad debt expense",
+        "$0"
+       ],
+       [
+        "ni",
+        "Net income (after tax)",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Cash flow statement",
+      "rows": [
+       [
+        "cni",
+        "Net income",
+        "$0"
+       ],
+       [
+        "a",
+        "Add back bad debt expense",
+        "$0"
+       ],
+       [
+        "d",
+        "Less deferred tax",
+        "$0"
+       ],
+       [
+        "cc",
+        "Change in cash",
+        "$0"
+       ]
+      ]
+     },
+     {
+      "name": "Balance sheet: what changed",
+      "rows": [
+       [
+        "ar",
+        "Net receivables",
+        "$0"
+       ],
+       [
+        "dta",
+        "Deferred tax asset",
+        "$0"
+       ],
+       [
+        "re",
+        "Retained earnings",
+        "$0"
+       ]
+      ]
+     }
+    ],
+    "check": "chk"
+   },
+   "steps": [
+    {
+     "say": "Recording it. Expense $30, a $7.50 tax benefit on the books, so net income falls $22.50.",
+     "show": [
+      "x",
+      "ni"
+     ],
+     "focus": [
+      "x",
+      "ni"
+     ],
+     "set": {
+      "x": "−$30",
+      "ni": "−$22.50"
+     }
+    },
+    {
+     "say": "No cash moves. Add back the $30, and take out the $7.50 benefit not yet received.",
+     "show": [
+      "cni",
+      "a",
+      "d"
+     ],
+     "focus": [
+      "cni",
+      "a",
+      "d"
+     ],
+     "set": {
+      "cni": "−$22.50",
+      "a": "+$30",
+      "d": "−$7.50"
+     }
+    },
+    {
+     "say": "Cash is unchanged.",
+     "show": [
+      "cc"
+     ],
+     "focus": [
+      "cc"
+     ],
+     "set": {
+      "cc": "$0"
+     }
+    },
+    {
+     "say": "Net receivables down $30, deferred tax asset up $7.50, retained earnings down $22.50.",
+     "show": [
+      "ar",
+      "dta",
+      "re"
+     ],
+     "focus": [
+      "ar",
+      "dta",
+      "re"
+     ],
+     "set": {
+      "ar": "−$30",
+      "dta": "+$7.50",
+      "re": "−$22.50"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Write-off",
+   "scene": {
+    "type": "table",
+    "heading": "Writing off $10",
+    "rows": [
+     {
+      "id": "is",
+      "cells": [
+       "Net income",
+       "$0"
+      ]
+     },
+     {
+      "id": "g",
+      "cells": [
+       "Gross receivables",
+       "−$10"
+      ]
+     },
+     {
+      "id": "al",
+      "cells": [
+       "Allowance",
+       "−$10"
+      ]
+     },
+     {
+      "id": "n",
+      "cells": [
+       "Net receivables",
+       "$0"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Cash (tax saved)",
+       "+$2.50"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Deferred tax asset",
+       "−$2.50"
+      ]
+     }
+    ],
+    "head": [
+     "Line",
+     "Change"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Later, one $10 account is confirmed lost."
+    },
+    {
+     "say": "It is removed from receivables and from the allowance.",
+     "show": [
+      "g",
+      "al"
+     ],
+     "focus": [
+      "g",
+      "al"
+     ]
+    },
+    {
+     "say": "Net receivables do not change, and there is no new expense.",
+     "show": [
+      "n",
+      "is"
+     ],
+     "focus": [
+      "n",
+      "is"
+     ]
+    },
+    {
+     "say": "Now the tax deduction is allowed, so $2.50 of tax is saved.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "The deferred tax asset falls by the same amount.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Watch",
+   "scene": {
+    "type": "points",
+    "heading": "What analysts watch",
+    "items": [
+     [
+      "r1",
+      "Allowance as a share",
+      "A falling share can flatter profit."
+     ],
+     [
+      "r2",
+      "Write-offs",
+      "Compare with what was set aside."
+     ],
+     [
+      "r3",
+      "Receivables growth",
+      "Faster than sales is a warning."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "The estimate takes judgment, so it gets watched."
+    },
+    {
+     "say": "Cutting the allowance percentage lifts profit without any more cash.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Write-offs that keep exceeding the allowance suggest it was too small.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Receivables growing faster than sales deserve a question.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Aging",
+   "scene": {
+    "type": "table",
+    "heading": "How the estimate is built",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Under 30 days",
+       "$700",
+       "$7"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "30 to 90 days",
+       "$250",
+       "$15"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Over 90 days",
+       "$50",
+       "$8"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Total",
+       "$1,000",
+       "$30"
+      ]
+     }
+    ],
+    "head": [
+     "Age",
+     "Owed",
+     "Set aside"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Where does 3% come from? Often from the age of the bills."
+    },
+    {
+     "say": "Recent bills are very likely to be paid, so only 1% is set aside.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Bills one to three months old carry more risk.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Very old bills carry the most.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Together they make $30.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Expensing again at write-off",
+      "Already counted."
+     ],
+     [
+      "m2",
+      "Showing cash out at record",
+      "Nothing is paid."
+     ],
+     [
+      "m3",
+      "Ignoring book and tax timing",
+      "Deferred tax appears."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, a write-off against the allowance is not a new expense.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, recording the allowance moves no cash.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, the books expense early, but tax follows the actual loss.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Record",
+      "NI −$22.50, cash $0."
+     ],
+     [
+      "a2",
+      "Balance",
+      "Net AR −$30, DTA +$7.50."
+     ],
+     [
+      "a3",
+      "Write-off",
+      "No expense; cash +$2.50."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Recording it lowers net income $22.50 with no cash effect.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Net receivables are down $30 and a $7.50 deferred tax asset appears.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Writing off $10 has no income effect, and the tax saving adds $2.50 of cash.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Recording the $30 allowance:** expense $30, deferred tax benefit $7.50, net income −$22.50; cash unchanged; net receivables −$30, deferred tax asset +$7.50, retained earnings −$22.50.",
+    "**Writing off $10:** gross receivables −$10 and allowance −$10, so net is unchanged; no expense. Because tax is now deductible, cash +$2.50 (lower tax paid) and deferred tax asset −$2.50."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "A shop that lets customers pay later knows from experience that a few never will. It would be misleading to show every IOU as good money. The allowance is the shop being honest in advance.",
+    "The estimate is one of the places where managers have judgment, which is why interviewers and analysts pay attention to it.",
+    "Selling on credit means some buyers will fail to pay. Good accounting recognizes that risk when the sale is made, not years later.",
+    "US rules now call for estimating expected credit losses over the life of the receivable, using history, current conditions and reasonable forecasts."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Allowance for credit losses",
+     "A reduction of receivables for amounts not expected to be collected."
+    ],
+    [
+     "Bad debt expense",
+     "The cost recorded when building the allowance."
+    ],
+    [
+     "Write-off",
+     "Removing a specific account judged uncollectible."
+    ],
+    [
+     "Gross and net receivables",
+     "Before and after the allowance."
+    ],
+    [
+     "Recovery",
+     "Collecting something previously written off."
+    ],
+    [
+     "Deferred tax asset",
+     "Future tax saving on a book expense not yet deductible."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Estimate** expected losses, often by age of the bills.",
+    "2. **Record** expense and allowance.",
+    "3. **Adjust** the allowance each period to the new estimate.",
+    "4. **Write off** specific accounts against it.",
+    "5. **Track tax:** deduction comes with the actual write-off.",
+    "6. **Record recoveries** by reversing the write-off and then receiving cash."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "An aging estimate, made up.",
+    "| Age | Amount | Loss rate | Allowance |",
+    "| Under 30 days | $700 | 1% | $7 |",
+    "| 30 to 90 days | $250 | 6% | $15 |",
+    "| Over 90 days | $50 | 16% | $8 |",
+    "| Total | $1,000 | 3% | $30 |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Thinking the allowance is a pile of cash.**",
+    "- **Reducing net receivables again at write-off.**",
+    "- **Forgetting the tax timing.**",
+    "- **Judging quality of earnings without looking at the allowance.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Two events, clearly separated.",
+    "\"Setting up the $30 allowance is an expense with no cash: net income down $22.50, net receivables down $30, and a $7.50 deferred tax asset. The later $10 write-off just uses up the allowance, so net receivables don't change; the tax deduction then saves $2.50 of cash.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Walk me through only the cash across both steps.",
+     "Recording the allowance moves no cash. The write-off moves no cash from customers, but the deduction saves $2.50 of tax, so cash is up $2.50 in total."
+    ],
+    [
+     "How does the allowance show up in a three-statement model?",
+     "Usually receivables are forecast net of the allowance, and expected bad debts sit inside operating expenses, so the net figure moves through working capital."
+    ],
+    [
+     "What is the difference between the direct write-off method and the allowance method?",
+     "The direct method records the expense only when an account fails, which mismatches timing. US GAAP generally requires the allowance method when losses are material, while tax generally uses actual write-offs."
+    ],
+    [
+     "A written-off customer pays $10 after all. What happens?",
+     "Reinstate the receivable and allowance, then record the cash. The allowance is higher, which may let the company record less expense later; the tax effect reverses."
+    ],
+    [
+     "The company lowers its loss rate from 3% to 2%. Effect on profit?",
+     "The allowance drops from $30 to $20, releasing $10 into pre-tax profit, $7.50 after tax, with no cash."
+    ],
+    [
+     "Is bad debt expense part of EBITDA?",
+     "Yes, it is normally an operating expense."
+    ],
+    [
+     "Which number goes into working capital?",
+     "Net receivables."
+    ],
+    [
+     "Why would a lender or buyer look at the aging?",
+     "Old balances are much less likely to be collected, so it shows whether the stated receivables are real."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Ten friends each owe you **$1**. You expect one may **never pay**.",
+  "So in your notebook you count on only **$9**.",
+  "Later you learn who it is, and cross that name out.",
+  "Your expected total doesn't change. You already planned for it."
+ ],
+ "deeper": [
+  {
+   "title": "Rolling the allowance",
+   "body": [
+    "Opening allowance $30, write-offs $10, and a new required balance of $36 at year end.",
+    "Expense needed = $36 − ($30 − $10) = **$16**."
+   ]
+  },
+  {
+   "title": "A sudden downturn",
+   "body": [
+    "If expected losses jump from 3% to 8% on $1,000, the allowance goes from $30 to $80.",
+    "Profit takes a $50 hit at once, $37.50 after tax, with no cash moving that day. Banks show this effect in a big way with loan losses."
+   ]
+  },
+  {
+   "title": "In a purchase",
+   "body": [
+    "A buyer pays for receivables at what will be collected.",
+    "If $1,000 is on the books net $970 but diligence finds only $930 collectible, the buyer should not count the extra $40 in working capital."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "1000*0.03",
+   30
+  ],
+  [
+   "1000-30",
+   970
+  ],
+  [
+   "30*0.25",
+   7.5
+  ],
+  [
+   "30-7.5",
+   22.5
+  ],
+  [
+   "10*0.25",
+   2.5
+  ],
+  [
+   "700*0.01",
+   7
+  ],
+  [
+   "250*0.06",
+   15
+  ],
+  [
+   "50*0.16",
+   8
+  ],
+  [
+   "7+15+8",
+   30
+  ],
+  [
+   "1000*0.02",
+   20
+  ],
+  [
+   "10*0.75",
+   7.5
+  ],
+  [
+   "36-(30-10)",
+   16
+  ],
+  [
+   "80-30",
+   50
+  ],
+  [
+   "50*0.75",
+   37.5
+  ],
+  [
+   "970-930",
+   40
+  ]
+ ]
+}

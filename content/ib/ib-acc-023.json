@@ -1,0 +1,770 @@
+{
+ "id": "ib-acc-023",
+ "title": "Operating versus finance leases",
+ "question": "How are operating leases and finance leases treated under US accounting rules? Compare a three-year lease with payments of $100 a year and a 10% rate, and say how it affects EBITDA and debt.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Two kinds of lease",
+    "sub": "Operating versus finance",
+    "tags": [
+     "$100 a year",
+     "3 years",
+     "10% rate"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "How are operating leases and finance leases treated under US rules?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Use a three-year lease, $100 paid at each year end, discounted at 10%.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Start",
+   "scene": {
+    "type": "formula",
+    "heading": "Both go on the balance sheet",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Present value of the payments"
+     },
+     {
+      "id": "f2",
+      "text": "$100 ÷ 1.1 + $100 ÷ 1.21 + $100 ÷ 1.331"
+     },
+     {
+      "id": "f3",
+      "text": "≈ $248.69",
+      "big": true
+     },
+     {
+      "id": "f4",
+      "text": "An asset and a liability",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Under current US rules, both kinds of lease appear on the balance sheet."
+    },
+    {
+     "say": "The company measures the present value of the payments it promises.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "That is about $249.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "It records a right-of-use asset and a lease liability.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Expense",
+   "scene": {
+    "type": "table",
+    "heading": "The income statement, year one",
+    "rows": [
+     {
+      "id": "o",
+      "cells": [
+       "Rent expense",
+       "$100",
+       "$0"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Amortization",
+       "$0",
+       "$82.90"
+      ]
+     },
+     {
+      "id": "i",
+      "cells": [
+       "Interest",
+       "$0",
+       "$24.87"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Total expense",
+       "$100",
+       "$107.77"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Operating",
+     "Finance"
+    ]
+   },
+   "steps": [
+    {
+     "say": "The difference shows up in expense."
+    },
+    {
+     "say": "An operating lease shows one straight-line cost of $100 a year.",
+     "show": [
+      "o"
+     ],
+     "focus": [
+      "o"
+     ]
+    },
+    {
+     "say": "A finance lease splits it: amortization of the asset, about $83,",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "plus interest on the liability, about $25.",
+     "show": [
+      "i"
+     ],
+     "focus": [
+      "i"
+     ]
+    },
+    {
+     "say": "So a finance lease costs more in the early years, about $108 here.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "EBITDA",
+   "scene": {
+    "type": "compare",
+    "heading": "Effect on EBITDA",
+    "cards": [
+     {
+      "id": "o",
+      "title": "Operating",
+      "big": "−$100",
+      "sub": "Rent is above EBITDA"
+     },
+     {
+      "id": "f",
+      "title": "Finance",
+      "big": "$0",
+      "sub": "Both charges are below it"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Same payment, different EBITDA"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is the point interviewers care about.",
+     "show": [
+      "o",
+      "f"
+     ]
+    },
+    {
+     "say": "Operating lease cost reduces EBITDA.",
+     "show": [
+      "o"
+     ],
+     "focus": [
+      "o"
+     ]
+    },
+    {
+     "say": "Finance lease cost does not, because amortization and interest sit below EBITDA.",
+     "show": [
+      "f"
+     ],
+     "focus": [
+      "f"
+     ]
+    },
+    {
+     "say": "The same $100 payment can give very different EBITDA.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Debt",
+   "scene": {
+    "type": "points",
+    "heading": "In enterprise value",
+    "items": [
+     [
+      "r1",
+      "Finance leases",
+      "Usually counted as debt."
+     ],
+     [
+      "r2",
+      "Operating leases",
+      "Usually left out with EV ÷ EBITDA."
+     ],
+     [
+      "r3",
+      "Stay consistent",
+      "Add them only if EBITDA excludes the rent."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "For enterprise value, finance lease liabilities are usually treated like debt.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Operating lease liabilities are usually left out, because rent already reduces EBITDA.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "If you add them, you must use a profit measure before rent.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Cash",
+   "scene": {
+    "type": "table",
+    "heading": "Year one cash flows",
+    "rows": [
+     {
+      "id": "o",
+      "cells": [
+       "Operating cash",
+       "−$100",
+       "−$24.87"
+      ]
+     },
+     {
+      "id": "f",
+      "cells": [
+       "Financing cash",
+       "$0",
+       "−$75.13"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Total",
+       "−$100",
+       "−$100"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Operating",
+     "Finance"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Cash flow differs too."
+    },
+    {
+     "say": "For an operating lease, the whole $100 payment is an operating outflow.",
+     "show": [
+      "o"
+     ],
+     "focus": [
+      "o"
+     ]
+    },
+    {
+     "say": "For a finance lease, only the interest, about $25, is operating.",
+     "show": [
+      "o"
+     ],
+     "focus": [
+      "o"
+     ]
+    },
+    {
+     "say": "The rest, about $75, is repayment of the liability, shown under financing.",
+     "show": [
+      "f"
+     ],
+     "focus": [
+      "f"
+     ]
+    },
+    {
+     "say": "Total cash is the same $100 either way.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "IFRS",
+   "scene": {
+    "type": "compare",
+    "heading": "US versus international",
+    "cards": [
+     {
+      "id": "u",
+      "title": "US rules",
+      "big": "Two types",
+      "sub": "Operating and finance"
+     },
+     {
+      "id": "i",
+      "title": "IFRS 16",
+      "big": "Nearly one",
+      "sub": "Most leases like finance"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Check which rules a company uses"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "One warning for comparisons.",
+     "show": [
+      "u",
+      "i"
+     ]
+    },
+    {
+     "say": "US rules keep two types of lease.",
+     "show": [
+      "u"
+     ],
+     "focus": [
+      "u"
+     ]
+    },
+    {
+     "say": "International rules treat almost every lease like a finance lease.",
+     "show": [
+      "i"
+     ],
+     "focus": [
+      "i"
+     ]
+    },
+    {
+     "say": "So EBITDA looks higher under international rules. Check which a company follows.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying operating leases are off balance sheet",
+      "Not under current rules."
+     ],
+     [
+      "m2",
+      "Mixing treatments in multiples",
+      "Stay consistent."
+     ],
+     [
+      "m3",
+      "Forgetting short leases",
+      "There is an exception."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, under current rules, operating leases are on the balance sheet too.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, never add the lease to EV while keeping rent inside EBITDA.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, leases of twelve months or less can be left off.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Balance sheet",
+      "Asset and liability for both."
+     ],
+     [
+      "a2",
+      "Income",
+      "Rent versus amortization plus interest."
+     ],
+     [
+      "a3",
+      "Valuation",
+      "Keep EV and EBITDA consistent."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Both create a right-of-use asset and a lease liability.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Operating leases show straight-line rent. Finance leases show amortization and interest.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Finance leases are usually debt. For operating leases, I keep the multiple consistent.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Both** record a right-of-use asset and lease liability at the present value of payments (about **$248.69** here).",
+    "**Operating lease:** one straight-line expense of $100 in operating costs; the whole payment is an operating cash flow; EBITDA is reduced.",
+    "**Finance lease:** amortization (about $82.90) plus interest (about $24.87), total $107.77 in year one; principal payments are financing cash flows; EBITDA is not reduced.",
+    "**In valuation,** treat finance leases as debt and keep operating leases consistent with the profit measure."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine two identical shop chains. One borrows to buy its stores, the other signs long leases. Economically both have committed to years of payments. Accounting now shows that on both balance sheets, but it still reports the cost differently depending on the type of lease.",
+    "Interviewers ask this because it connects all three statements with valuation.",
+    "A lease is a way to use something without buying it. A long lease looks a lot like borrowing to buy, so accounting now puts both on the balance sheet.",
+    "Companies that rent heavily, such as retailers and airlines, can look very different depending on how leases are treated, so analysts adjust before comparing."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Lessee",
+     "The company using the asset."
+    ],
+    [
+     "Right-of-use asset",
+     "The right to use the leased item."
+    ],
+    [
+     "Lease liability",
+     "Present value of the remaining payments."
+    ],
+    [
+     "Finance lease",
+     "A lease that in substance transfers ownership or most of the asset's use, under tests in ASC 842."
+    ],
+    [
+     "Operating lease",
+     "A lease that meets none of those tests."
+    ],
+    [
+     "EBITDAR",
+     "EBITDA before rent, used to compare companies that own with ones that lease."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Classify** using the tests: ownership transfer, a purchase option likely to be used, a term covering most of the asset's life, payments worth nearly all its value, or a specialized asset.",
+    "2. **Measure** the present value of the payments.",
+    "3. **Record** asset and liability.",
+    "4. **Operating:** expense straight-line.",
+    "5. **Finance:** interest on the balance plus amortization.",
+    "6. **Classify cash flows** accordingly."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Finance lease schedule for the example.",
+    "| Year | Opening liability | Interest | Payment | Closing |",
+    "| 1 | $248.69 | $24.87 | $100 | $173.55 |",
+    "| 2 | $173.55 | $17.36 | $100 | $90.91 |",
+    "| 3 | $90.91 | $9.09 | $100 | $0 |",
+    "Total interest $51.32 plus amortization $248.69 equals the $300 paid."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Applying the international rules by mistake.** Under IFRS 16, lessees treat nearly all leases like finance leases.",
+    "- **Using total payments** as the liability instead of present value.",
+    "- **Counting rent and also lease debt.**",
+    "- **Forgetting that both totals match** over the life of the lease."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Balance sheet, income statement, then valuation.",
+    "\"Under US GAAP both lease types go on the balance sheet. Operating leases show straight-line rent within operating costs; finance leases show amortization and interest, so EBITDA is higher and the expense is front-loaded. In valuation I treat finance leases as debt and keep operating leases consistent with whichever profit measure I use.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How does a lease affect return on assets?",
+     "The right-of-use asset enlarges total assets, so return on assets looks lower than if the lease had been left off."
+    ],
+    [
+     "How do they differ under international standards?",
+     "Under IFRS 16 a lessee generally accounts for all leases like finance leases, with limited exceptions, so EBITDA is higher than under US rules for the same operating lease."
+    ],
+    [
+     "A company sells its stores and leases them back. What happens to EBITDA?",
+     "If the new leases are operating, EBITDA falls by the rent, while the company gets cash. A sale at a multiple of rent may look attractive but raises fixed costs."
+    ],
+    [
+     "Why compare using EBITDAR?",
+     "It removes the difference between renting and owning, but then EV must include lease liabilities."
+    ],
+    [
+     "Which lease type has higher net income in year one?",
+     "The operating lease, since $100 is less than $107.77. Later years reverse."
+    ],
+    [
+     "What cash flow differences appear?",
+     "Operating: $100 in operating. Finance: about $25 interest in operating and $75 principal in financing, so operating cash flow looks higher."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You **rent a bike** for three summers at **$100** each.",
+  "You've promised to pay, so you write down that you **owe** it, and that you have the **right to ride**.",
+  "A plain rental counts as **$100 of rent** each summer.",
+  "A rent-to-own deal counts like **buying with a loan**: wear plus interest."
+ ],
+ "deeper": [
+  {
+   "title": "Comparing owners and renters",
+   "body": [
+    "Retailer A rents: EBITDA $100 after $50 rent. Retailer B owns its stores: EBITDA $150.",
+    "EV/EBITDA can't be compared directly. Using EBITDAR of $150 for both, and adding lease debt to A's EV, fixes it."
+   ]
+  },
+  {
+   "title": "Front loading",
+   "body": [
+    "Finance expense: year one $107.77, year two $100.25, year three $91.99 (about). Total $300.",
+    "The operating lease shows $100 every year."
+   ]
+  },
+  {
+   "title": "Rate sensitivity",
+   "body": [
+    "At 5% the three payments are worth $272.32; at 15%, $228.32.",
+    "A lower rate means a larger liability, so the assumed borrowing rate matters."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100/1.1+100/1.21+100/1.331",
+   248.69
+  ],
+  [
+   "248.69/3",
+   82.9
+  ],
+  [
+   "248.69*0.1",
+   24.87
+  ],
+  [
+   "82.9+24.87",
+   107.77
+  ],
+  [
+   "248.69+24.87-100",
+   173.56
+  ],
+  [
+   "173.55*0.1",
+   17.36
+  ],
+  [
+   "173.55+17.36-100",
+   90.91
+  ],
+  [
+   "90.91*0.1",
+   9.09
+  ],
+  [
+   "24.87+17.36+9.09",
+   51.32
+  ],
+  [
+   "100+50",
+   150
+  ],
+  [
+   "82.9+17.36",
+   100.26
+  ],
+  [
+   "82.9+9.09",
+   91.99
+  ],
+  [
+   "100/1.05+100/1.05**2+100/1.05**3",
+   272.32
+  ],
+  [
+   "100/1.15+100/1.15**2+100/1.15**3",
+   228.32
+  ]
+ ]
+}

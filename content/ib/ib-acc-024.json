@@ -1,0 +1,799 @@
+{
+ "id": "ib-acc-024",
+ "title": "Repaying debt early at a premium",
+ "question": "A company has $100 of debt on its books and repays it early at 105% of face value. Walk me through the three statements with a 25% tax rate, assuming the premium is deductible. Why would anyone pay extra?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Paying off early",
+    "sub": "Repay $100 of debt for $105",
+    "tags": [
+     "Price 105%",
+     "25% tax"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "A company repays $100 of debt early, at 105% of face value.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1"
+     ]
+    },
+    {
+     "say": "Walk me through the statements, and say why anyone would pay extra.",
+     "show": [
+      "sub",
+      "tag2"
+     ],
+     "focus": [
+      "sub",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Loss",
+   "scene": {
+    "type": "formula",
+    "heading": "The extra is a loss",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Cash paid = $100 × 105% = $105"
+     },
+     {
+      "id": "f2",
+      "text": "Book value of debt = $100"
+     },
+     {
+      "id": "f3",
+      "text": "Loss = $105 − $100 = $5",
+      "big": true
+     },
+     {
+      "id": "f4",
+      "text": "Tax saved: $1.25",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The company pays $105 to get rid of a debt carried at $100.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "The extra $5 is a loss on the income statement.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "Deducting it saves $1.25 of tax.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Statements",
+   "scene": {
+    "type": "table",
+    "heading": "The repayment",
+    "rows": [
+     {
+      "id": "is",
+      "cells": [
+       "Net income",
+       "−$3.75"
+      ]
+     },
+     {
+      "id": "add",
+      "cells": [
+       "Add back loss (operating)",
+       "+$5"
+      ]
+     },
+     {
+      "id": "o",
+      "cells": [
+       "Operating cash",
+       "+$1.25"
+      ]
+     },
+     {
+      "id": "f",
+      "cells": [
+       "Financing: repayment",
+       "−$105"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Total cash",
+       "−$103.75"
+      ]
+     }
+    ],
+    "head": [
+     "Line",
+     "Change"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Net income falls $3.75 after tax.",
+     "show": [
+      "is"
+     ],
+     "focus": [
+      "is"
+     ]
+    },
+    {
+     "say": "On the cash flow statement, add back the $5 loss in operating activities.",
+     "show": [
+      "add"
+     ],
+     "focus": [
+      "add"
+     ]
+    },
+    {
+     "say": "So operating cash is up $1.25, the tax saved.",
+     "show": [
+      "o"
+     ],
+     "focus": [
+      "o"
+     ]
+    },
+    {
+     "say": "The full $105 goes out under financing, including the premium.",
+     "show": [
+      "f"
+     ],
+     "focus": [
+      "f"
+     ]
+    },
+    {
+     "say": "In total, cash falls $103.75.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Balance",
+   "scene": {
+    "type": "table",
+    "heading": "Balance sheet",
+    "rows": [
+     {
+      "id": "cash",
+      "cells": [
+       "Cash",
+       "−$103.75"
+      ]
+     },
+     {
+      "id": "debt",
+      "cells": [
+       "Debt",
+       "−$100"
+      ]
+     },
+     {
+      "id": "re",
+      "cells": [
+       "Retained earnings",
+       "−$3.75"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Change"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Assets −$103.75 = Liabilities −$100 + Equity −$3.75"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "On the balance sheet, cash is down $103.75.",
+     "show": [
+      "cash"
+     ],
+     "focus": [
+      "cash"
+     ]
+    },
+    {
+     "say": "Debt is down $100, and retained earnings are down $3.75.",
+     "show": [
+      "debt",
+      "re"
+     ],
+     "focus": [
+      "debt",
+      "re"
+     ]
+    },
+    {
+     "say": "Both sides match.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "table",
+    "heading": "Is it worth it? Old debt 10%, new debt 6%",
+    "rows": [
+     {
+      "id": "o",
+      "cells": [
+       "Old interest",
+       "$10.00"
+      ]
+     },
+     {
+      "id": "n",
+      "cells": [
+       "New interest on $105",
+       "$6.30"
+      ]
+     },
+     {
+      "id": "s",
+      "cells": [
+       "Pre-tax saving",
+       "$3.70"
+      ]
+     },
+     {
+      "id": "p",
+      "cells": [
+       "Cost up front",
+       "$5.00"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Per year"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why pay extra? Often to refinance more cheaply."
+    },
+    {
+     "say": "Say the old debt costs 10%, so $10 a year.",
+     "show": [
+      "o"
+     ],
+     "focus": [
+      "o"
+     ]
+    },
+    {
+     "say": "Borrowing $105 at 6% costs $6.30 a year.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "That saves $3.70 a year, so the $5 premium is recovered in under two years.",
+     "show": [
+      "s",
+      "p"
+     ],
+     "focus": [
+      "s",
+      "p"
+     ]
+    },
+    {
+     "say": "It also removes limits in the old loan agreement."
+    }
+   ]
+  },
+  {
+   "chapter": "Payback",
+   "scene": {
+    "type": "formula",
+    "heading": "How fast is the premium recovered?",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "After tax saving: $3.70 × 75% = $2.78 a year"
+     },
+     {
+      "id": "f2",
+      "text": "After tax premium: $3.75"
+     },
+     {
+      "id": "f3",
+      "text": "Payback ≈ 1.35 years",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Compare after tax, to be precise."
+    },
+    {
+     "say": "The yearly saving after tax is about $2.78.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "The premium after tax is $3.75.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "So it pays for itself in about a year and four months.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "If the company expects to repay soon anyway, the premium may not be worth it."
+    }
+   ]
+  },
+  {
+   "chapter": "Discount",
+   "scene": {
+    "type": "compare",
+    "heading": "Buying below face value",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Pay $105",
+      "big": "−$5",
+      "sub": "Loss"
+     },
+     {
+      "id": "b",
+      "title": "Pay $90",
+      "big": "+$10",
+      "sub": "Gain"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Debt trading cheaply gives a gain"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is the opposite case.",
+     "show": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "Paying $105 for $100 of debt is a loss of $5.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "But if the debt trades at 90 and the company buys it back, it books a $10 gain.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Cheap debt can be good news for the income statement, and a sign that lenders are worried.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Putting the premium in operating cash",
+      "It is financing under US rules."
+     ],
+     [
+      "m2",
+      "Forgetting the loss",
+      "Price above book value."
+     ],
+     [
+      "m3",
+      "Using face value instead of book value",
+      "Carrying amount counts."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, under US rules, the premium paid is a financing outflow.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, paying above book value creates a loss.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, compare with the amount on the books, which may differ from face value.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Income",
+      "Loss $5, NI −$3.75."
+     ],
+     [
+      "a2",
+      "Cash",
+      "+$1.25 operating, −$105 financing."
+     ],
+     [
+      "a3",
+      "Balance",
+      "Debt −$100, equity −$3.75."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "A $5 loss lowers net income $3.75.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Operating cash is up $1.25, financing is down $105, so cash falls $103.75.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Debt falls $100 and retained earnings $3.75.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Income statement:** loss on extinguishment $5, tax saving $1.25, net income −$3.75.",
+    "**Cash flow statement:** operating: −$3.75 + $5 add-back = +$1.25; financing: −$105; net **−$103.75**.",
+    "**Balance sheet:** cash −$103.75, debt −$100, retained earnings −$3.75.",
+    "**Why pay a premium:** to refinance at a lower rate, to escape restrictive terms, to simplify before a sale, or to reduce risk."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of a mortgage with a fee for paying early. You pay the fee only if the new, cheaper mortgage saves more than it costs. Companies do the same sum, on a bigger scale, when rates fall.",
+    "The accounting shows the cost at once, so a smart decision can look like a bad quarter. A good candidate separates the two.",
+    "Lenders who expected years of interest often demand compensation for early repayment, written into the loan as a call premium or prepayment fee.",
+    "The accounting recognizes the whole cost at once, although the benefit, lower interest, arrives over years. That is why one bad-looking quarter can be a good decision."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Face value (par)",
+     "The amount that must be repaid at maturity."
+    ],
+    [
+     "Carrying amount",
+     "What the debt is recorded at, after unamortized discounts and fees."
+    ],
+    [
+     "Call premium",
+     "The extra over face value paid to redeem early."
+    ],
+    [
+     "Extinguishment",
+     "Removing a debt from the books."
+    ],
+    [
+     "Refinancing",
+     "Replacing old debt with new."
+    ],
+    [
+     "Covenant",
+     "A promise in a loan agreement that limits the borrower."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Compare the cash price with the carrying amount.**",
+    "2. **Record the difference** as a gain or loss.",
+    "3. **Apply tax** if deductible.",
+    "4. **Cash flow:** add back the loss in operating; show the whole repayment in financing.",
+    "5. **Remove the debt** and reduce equity by the after-tax loss.",
+    "6. **Judge the economics** separately from the one-off loss."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "The same $100 bond, different situations.",
+    "| Carrying amount | Price paid | Gain or loss |",
+    "| $100 | $105 | −$5 |",
+    "| $97 | $105 | −$8 |",
+    "| $100 | $90 | +$10 |",
+    "Buying back below carrying amount, when the debt trades at a discount, produces a gain."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Treating the premium as interest expense** going forward. It is recognized immediately.",
+    "- **Ignoring unamortized issuance costs,** which are also written off.",
+    "- **Judging the decision by the quarter's profit alone.**",
+    "- **Forgetting the new loan's fees** in the payback."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Accounting first, economics second.",
+    "\"Paying $105 for $100 of debt creates a $5 loss, $3.75 after tax. I add back the loss in operating cash and show $105 out in financing, so cash falls $103.75; debt falls $100 and equity $3.75. It can be worthwhile if the interest saved outweighs the premium.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Would you include the loss in adjusted earnings?",
+     "Most analysts exclude it, because it is a one-off cost of a financing decision, but they still count the cash paid when judging whether the decision was good."
+    ],
+    [
+     "What happens to unamortized issuance fees on the old debt?",
+     "They are written off as part of the loss, since the debt they relate to no longer exists. It is a non-cash amount."
+    ],
+    [
+     "How would a buyer in a takeover treat such a premium?",
+     "If the debt must be repaid at closing, the premium is an added cost of the deal and belongs in the uses of funds."
+    ],
+    [
+     "How long is the payback in the example after tax?",
+     "After-tax saving is $3.70 × 75% = $2.78 a year against an after-tax premium of $3.75, about 1.35 years."
+    ],
+    [
+     "The debt's market price is 90 and the company buys it back. Effect?",
+     "A $10 gain, $7.50 after tax assuming it is taxable, subtracted in operating cash. It may also signal that lenders doubt the company."
+    ],
+    [
+     "Does the loss affect EBITDA?",
+     "No. It is non-operating and is excluded."
+    ],
+    [
+     "How does refinancing affect enterprise value?",
+     "Little in the basic view. Net debt rises by the premium and fees, which slightly lowers equity value unless the savings are worth more."
+    ],
+    [
+     "Why would a loan forbid early repayment for a few years?",
+     "The lender wants a guaranteed period of interest. Such a period is called call protection."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You owe your uncle **$100**. He says, \"If you pay early, give me **$5 extra**.\"",
+  "You pay **$105** and the IOU is gone.",
+  "You feel $5 poorer today.",
+  "But if a new loan from your aunt is much cheaper, you come out ahead over time."
+ ],
+ "deeper": [
+  {
+   "title": "Discounted debt",
+   "body": [
+    "A bond with a face of $100 was issued at $95, and $2 of the discount has been recognized as interest, so it is carried at $97.",
+    "Redeeming at $105 gives a loss of **$8**."
+   ]
+  },
+  {
+   "title": "Net present value of refinancing",
+   "body": [
+    "After-tax saving $2.78 a year for five years, at a 4.5% after-tax rate, is worth about $12.20.",
+    "Against an after-tax premium of $3.75, the value is about **$8.45**, before new fees."
+   ]
+  },
+  {
+   "title": "A make-whole",
+   "body": [
+    "Some bonds require a \"make-whole\": the present value of remaining payments at a government rate plus a small spread.",
+    "For a 10% bond with two years left and a 4% discount rate, that is $10 ÷ 1.04 + $110 ÷ 1.0816 = **$111.32**, which can erase the benefit of refinancing."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100*1.05",
+   105
+  ],
+  [
+   "105-100",
+   5
+  ],
+  [
+   "5*0.25",
+   1.25
+  ],
+  [
+   "5-1.25",
+   3.75
+  ],
+  [
+   "5-3.75",
+   1.25
+  ],
+  [
+   "105-1.25",
+   103.75
+  ],
+  [
+   "105*0.06",
+   6.3
+  ],
+  [
+   "10-6.3",
+   3.7
+  ],
+  [
+   "105-97",
+   8
+  ],
+  [
+   "100-90",
+   10
+  ],
+  [
+   "10*0.75",
+   7.5
+  ],
+  [
+   "3.7*0.75",
+   2.775
+  ],
+  [
+   "3.75/2.775",
+   1.35
+  ],
+  [
+   "2.78*(1-1/1.045**5)/0.045",
+   12.2
+  ],
+  [
+   "12.2-3.75",
+   8.45
+  ],
+  [
+   "10/1.04+110/1.0816",
+   111.32
+  ]
+ ]
+}

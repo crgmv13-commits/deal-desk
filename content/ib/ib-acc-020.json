@@ -74,7 +74,11 @@
    },
    "steps": [
     {
-     "say": "Companies follow one set of rules for investors and another for the tax authority."
+     "say": "Companies follow one set of rules for investors and another for the tax authority.",
+     "show": [
+      "b",
+      "t"
+     ]
     },
     {
      "say": "On the books, depreciation is $20.",

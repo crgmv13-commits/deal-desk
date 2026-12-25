@@ -71,11 +71,11 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [x] 18 B working capital, and when negative is good
 - [x] 19 B paying a year of insurance in advance
 - [x] 20 A deferred tax liability from faster tax depreciation
-- [ ] 21 A tax losses carried forward
-- [ ] 22 A capitalizing vs. expensing a cost
-- [ ] 23 A operating vs. finance leases
-- [ ] 24 A repaying debt early at a price above face value
-- [ ] 25 A allowance for customers who won't pay
+- [x] 21 A tax losses carried forward
+- [x] 22 A capitalizing vs. expensing a cost
+- [x] 23 A operating vs. finance leases
+- [x] 24 A repaying debt early at a price above face value
+- [x] 25 A allowance for customers who won't pay
 - [ ] 26 A FIFO vs. LIFO when prices rise
 - [ ] 27 A a convertible bond turning into shares
 - [ ] 28 A owning 30% of another company (equity method)

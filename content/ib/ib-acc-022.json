@@ -1,0 +1,767 @@
+{
+ "id": "ib-acc-022",
+ "title": "Capitalize or expense?",
+ "question": "A company spends $100. Compare recording it as an expense with capitalizing it over 5 years. What happens to net income, cash flow and EBITDA in year one, and why would a company prefer one? Use a 25% tax rate and assume tax follows the books.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Capitalize or expense?",
+    "sub": "Same $100, two treatments",
+    "tags": [
+     "$100",
+     "5 years",
+     "25% tax"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "A company spends $100. Should it be an expense now, or an asset spread over years?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub",
+      "tag1"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub",
+      "tag1"
+     ]
+    },
+    {
+     "say": "Compare year one for profit, cash flow and EBITDA. Assume tax follows the books.",
+     "show": [
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Big picture",
+   "scene": {
+    "type": "compare",
+    "heading": "The dividing line",
+    "cards": [
+     {
+      "id": "e",
+      "title": "Expense",
+      "big": "Used up now",
+      "sub": "Wages, repairs, power"
+     },
+     {
+      "id": "c",
+      "title": "Capitalize",
+      "big": "Benefits later years",
+      "sub": "Machines, buildings"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The test is whether the spending benefits future periods.",
+     "show": [
+      "e",
+      "c"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "Routine costs are expensed right away.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "Spending that creates a lasting asset is capitalized, then depreciated.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "The accounting rules set the boundary, but there is some judgment in it."
+    }
+   ]
+  },
+  {
+   "chapter": "Year one",
+   "scene": {
+    "type": "table",
+    "heading": "Year one",
+    "rows": [
+     {
+      "id": "x",
+      "cells": [
+       "Cost in year one",
+       "$100",
+       "$20"
+      ]
+     },
+     {
+      "id": "ni",
+      "cells": [
+       "Net income",
+       "−$75",
+       "−$15"
+      ]
+     },
+     {
+      "id": "o",
+      "cells": [
+       "Operating cash",
+       "−$75",
+       "+$5"
+      ]
+     },
+     {
+      "id": "i",
+      "cells": [
+       "Investing cash",
+       "$0",
+       "−$100"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Total cash",
+       "−$75",
+       "−$95"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "EBITDA",
+       "−$100",
+       "$0"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Expense",
+     "Capitalize"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Expensing puts all $100 into year one. Capitalizing shows just $20 of depreciation.",
+     "show": [
+      "x"
+     ],
+     "focus": [
+      "x"
+     ]
+    },
+    {
+     "say": "Net income is down $75 if expensed, and only $15 if capitalized.",
+     "show": [
+      "ni"
+     ],
+     "focus": [
+      "ni"
+     ]
+    },
+    {
+     "say": "Operating cash looks much better when capitalized, because the $100 moves to investing.",
+     "show": [
+      "o",
+      "i"
+     ],
+     "focus": [
+      "o",
+      "i"
+     ]
+    },
+    {
+     "say": "Total cash is actually worse by $20, because less tax is saved now.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "And EBITDA takes no hit at all, since depreciation sits below it.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Over time",
+   "scene": {
+    "type": "table",
+    "heading": "Net income effect by year",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "1",
+       "−$75",
+       "−$15"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "2 to 5, each",
+       "$0",
+       "−$15"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Total",
+       "−$75",
+       "−$75"
+      ]
+     }
+    ],
+    "head": [
+     "Year",
+     "Expense",
+     "Capitalize"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Over the whole five years, the total profit effect is the same.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "Both add up to minus $75.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "Capitalizing only moves the cost into later years."
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "points",
+    "heading": "Why it matters to analysts",
+    "items": [
+     [
+      "r1",
+      "Flatters today",
+      "Higher profit, EBITDA and operating cash."
+     ],
+     [
+      "r2",
+      "Hides weakness",
+      "A warning if policy changes."
+     ],
+     [
+      "r3",
+      "Check capex",
+      "Look at cash after all investment."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "This is why analysts watch these choices."
+    },
+    {
+     "say": "Capitalizing makes today's profit, EBITDA and operating cash look stronger.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "A sudden change in policy can hide a weaker business.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Free cash flow, after all investment, is harder to flatter.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Year two",
+   "scene": {
+    "type": "table",
+    "heading": "Year two, capitalized case",
+    "rows": [
+     {
+      "id": "x",
+      "cells": [
+       "Depreciation",
+       "$20"
+      ]
+     },
+     {
+      "id": "ni",
+      "cells": [
+       "Net income",
+       "−$15"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Operating cash",
+       "+$5"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Change"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now look at year two of the capitalized case."
+    },
+    {
+     "say": "There is no new spending, but depreciation of $20 continues.",
+     "show": [
+      "x"
+     ],
+     "focus": [
+      "x"
+     ]
+    },
+    {
+     "say": "Net income is down $15.",
+     "show": [
+      "ni"
+     ],
+     "focus": [
+      "ni"
+     ]
+    },
+    {
+     "say": "Operating cash is up $5, the tax saved, since the money left in year one.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Compare",
+   "scene": {
+    "type": "formula",
+    "heading": "A fairer yardstick",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "EBITDA − capital spending"
+     },
+     {
+      "id": "f2",
+      "text": "Expensed: $100 − $0 = $100"
+     },
+     {
+      "id": "f3",
+      "text": "Capitalized: $200 − $100 = $100",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is a trick that removes the difference between the two policies."
+    },
+    {
+     "say": "Take EBITDA and subtract capital spending.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Start with $200 before the cost. Expensed, you get $100.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Capitalized, you also get $100. Now the two companies can be compared.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying it changes total profit",
+      "Only the timing."
+     ],
+     [
+      "m2",
+      "Saying capitalizing saves cash",
+      "Tax comes later."
+     ],
+     [
+      "m3",
+      "Ignoring EBITDA",
+      "Depreciation is below it."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, over the asset's life, total expense is the same.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, when tax follows the books, capitalizing costs cash now.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, mention that capitalizing lifts EBITDA.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Expense",
+      "Profit −$75 now."
+     ],
+     [
+      "a2",
+      "Capitalize",
+      "Profit −$15 a year."
+     ],
+     [
+      "a3",
+      "Why care",
+      "Look at free cash flow."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Expensing reduces net income $75 in year one.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Capitalizing spreads it, lowering profit $15 a year, and keeps it out of EBITDA.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "It can flatter results, so I check investment spending and free cash flow.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Expensed:** pre-tax cost $100, net income −$75, operating cash −$75, EBITDA −$100.",
+    "**Capitalized:** depreciation $20, net income −$15, operating cash +$5 (tax saved), investing cash −$100, total −$95, EBITDA unaffected.",
+    "**Over five years** both reduce net income by $75 and cash by $75 in total. Capitalizing delays the expense and the tax saving.",
+    "**Note:** for tax purposes a company may be allowed to deduct faster than it books; then cash and book results differ and deferred taxes appear."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Picture two shops that each spend the same money on a new system. One records it all this year and looks unprofitable. The other spreads it and looks healthy. Their bank accounts are identical. An analyst has to see through the presentation to the money.",
+    "The interviewer wants you to know the mechanics and to show a little suspicion: when profit rises because of a change in policy, nothing real has improved.",
+    "The choice changes the picture without changing the economics. That makes it one of the most common places where reported performance can be stretched.",
+    "Software development is a good example of judgment: some costs may be capitalized under US rules and others must be expensed, and companies differ."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Capitalize",
+     "Record spending as an asset."
+    ],
+    [
+     "Expense",
+     "Record spending as a cost of the current period."
+    ],
+    [
+     "Depreciation",
+     "Spreading a tangible asset's cost."
+    ],
+    [
+     "Amortization",
+     "Spreading an intangible asset's cost."
+    ],
+    [
+     "EBITDA",
+     "Earnings before interest, taxes, depreciation and amortization."
+    ],
+    [
+     "Capitalization policy",
+     "A company's rules for what counts as an asset."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Ask whether the spending creates future benefit** that can be measured.",
+    "2. **If not, expense it.**",
+    "3. **If so, record an asset** and choose a useful life.",
+    "4. **Charge depreciation** each year.",
+    "5. **Classify cash:** expense in operating, capital spending in investing.",
+    "6. **Compare companies** on a consistent basis."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Compare EBITDA of $200 before this $100 is considered.",
+    "| | Expense | Capitalize |",
+    "| EBITDA | $100 | $200 |",
+    "| EV at 10× EBITDA | $1,000 | $2,000 |",
+    "Applying one multiple to two policies would be badly wrong. Capital-heavy and expense-heavy companies need adjusting."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Thinking operating cash is unaffected.**",
+    "- **Forgetting the tax difference.**",
+    "- **Comparing EBITDA across different policies.**",
+    "- **Calling every capitalization dishonest.** It is required when the rules are met."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Contrast, then the analyst's view.",
+    "\"Expensing hits profit and operating cash immediately. Capitalizing puts an asset on the balance sheet, shows the outflow in investing and depreciates it, so near-term profit, EBITDA and operating cash look better, though lifetime totals are the same. I'd watch capex and free cash flow.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Which treatment do managers with bonus targets on earnings tend to favor?",
+     "Capitalizing, because it pushes cost into later years. Good pay plans and auditors are meant to limit that temptation."
+    ],
+    [
+     "How would you notice a company capitalizing aggressively?",
+     "Capital spending rising much faster than sales, assets growing while cash from the business stalls, or a change in accounting policy in the notes."
+    ],
+    [
+     "Does capitalizing affect net debt?",
+     "Not directly. It changes where the outflow appears, but the cash spent is the same apart from tax timing."
+    ],
+    [
+     "Is research spending capitalized in the US?",
+     "Research and development is generally expensed under US GAAP. There are exceptions, for example certain software development costs."
+    ],
+    [
+     "Walk me through year two for the capitalized case.",
+     "Depreciation $20, tax $5, net income −$15, add back $20, operating cash +$5."
+    ],
+    [
+     "How would capitalizing affect return on assets?",
+     "Profit is higher at first but the asset base is larger too; in later years the extra depreciation lowers profit. The effect varies over time."
+    ],
+    [
+     "Which would a company with a debt limit based on EBITDA prefer?",
+     "Capitalizing, since it keeps the cost out of EBITDA. Lenders often write definitions to prevent games."
+    ],
+    [
+     "How would you make two companies comparable?",
+     "Restate one to the other's policy, or compare EBITDA less capital spending."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You buy **$10 of crayons** and use them up today, and a **$10 backpack** you'll carry for five years.",
+  "The crayons are a **cost today**.",
+  "The backpack is **something you own**, using up $2 a year.",
+  "If you pretended the crayons were a backpack, you'd look richer today than you are."
+ ],
+ "deeper": [
+  {
+   "title": "EBITDA minus capex",
+   "body": [
+    "Expense case: EBITDA $100, capex $0, so **$100**. Capitalize case: EBITDA $200, capex $100, so **$100**.",
+    "This measure erases the policy difference."
+   ]
+  },
+  {
+   "title": "A steady spender",
+   "body": [
+    "Spend $100 every year, capitalized over five years. In year one the charge is $20; in year five it reaches **$100**.",
+    "A growing or new company shows the biggest profit flattering, because depreciation has not caught up."
+   ]
+  },
+  {
+   "title": "Writing off",
+   "body": [
+    "If the project is abandoned after year two, the remaining $60 is written off.",
+    "Net income falls $45 after tax in year three, showing that the cost was only delayed."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100/5",
+   20
+  ],
+  [
+   "100*0.75",
+   75
+  ],
+  [
+   "20*0.75",
+   15
+  ],
+  [
+   "-15+20",
+   5
+  ],
+  [
+   "5-100",
+   -95
+  ],
+  [
+   "15*5",
+   75
+  ],
+  [
+   "200-100",
+   100
+  ],
+  [
+   "10*100",
+   1000
+  ],
+  [
+   "10*200",
+   2000
+  ],
+  [
+   "20*5",
+   100
+  ],
+  [
+   "100-40",
+   60
+  ],
+  [
+   "60*0.75",
+   45
+  ]
+ ]
+}
