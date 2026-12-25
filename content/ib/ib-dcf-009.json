@@ -190,7 +190,7 @@
      "say": "That is a future figure, so discount it."
     },
     {
-     "say": "Divide by 1.09 five times.",
+     "say": "Discount that by 9% a year for five years.",
      "show": [
       "f1"
      ],

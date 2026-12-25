@@ -427,7 +427,7 @@
      ]
     },
     {
-     "say": "Two $110 expected payoffs can be worth $105.77 and $100.",
+     "say": "Both expect to pay $110, yet one can be worth $105.77 and the other $100.",
      "show": [
       "a2"
      ],
