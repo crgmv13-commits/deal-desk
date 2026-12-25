@@ -1,0 +1,834 @@
+{
+ "id": "ib-ma-014",
+ "title": "Fixed ratios, fixed values and collars",
+ "question": "In a stock deal, compare a fixed exchange ratio with a fixed value. The buyer offers 0.5 of its shares, priced at $40, for each target share. What happens if the buyer's share price falls to $32 or rises to $48? How would a collar help?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "The share price moves",
+    "sub": "Ratio, value or collar?",
+    "tags": [
+     "Ratio 0.5",
+     "Buyer $40",
+     "Falls to $32"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "In a stock deal, compare a fixed exchange ratio with a fixed value.",
+     "show": [
+      "kicker",
+      "heading"
+     ],
+     "focus": [
+      "kicker",
+      "heading"
+     ]
+    },
+    {
+     "say": "The buyer offers half a share, worth $40, for each target share.",
+     "show": [
+      "sub",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "sub",
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "What if its price falls to $32 or rises to $48?",
+     "show": [
+      "tag3"
+     ],
+     "focus": [
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Ratio",
+   "scene": {
+    "type": "table",
+    "heading": "Fixed exchange ratio 0.5",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "$32",
+       "$16"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "$40",
+       "$20"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "$48",
+       "$24"
+      ]
+     }
+    ],
+    "head": [
+     "Buyer price",
+     "Value per target share"
+    ]
+   },
+   "steps": [
+    {
+     "say": "With a fixed ratio, the seller always gets half a buyer share."
+    },
+    {
+     "say": "At $32 that is worth $16.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At $40, $20.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "At $48, $24.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "The target's holders carry the price risk."
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "table",
+    "heading": "Fixed value $20",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "$32",
+       "0.625"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "$40",
+       "0.500"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "$48",
+       "0.417"
+      ]
+     }
+    ],
+    "head": [
+     "Buyer price",
+     "Shares per target share"
+    ]
+   },
+   "steps": [
+    {
+     "say": "With a fixed value of $20, the number of shares moves."
+    },
+    {
+     "say": "At $32, the seller gets 0.625 shares.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At $40, half a share.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "At $48, about 0.417.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Now the buyer carries the risk of issuing more shares."
+    }
+   ]
+  },
+  {
+   "chapter": "Who",
+   "scene": {
+    "type": "compare",
+    "heading": "Who bears the risk?",
+    "cards": [
+     {
+      "id": "r",
+      "title": "Fixed ratio",
+      "big": "Seller",
+      "sub": "Value moves"
+     },
+     {
+      "id": "v",
+      "title": "Fixed value",
+      "big": "Buyer",
+      "sub": "Share count moves"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Each side prefers certainty"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "So the two structures put the risk on different sides.",
+     "show": [
+      "r",
+      "v"
+     ]
+    },
+    {
+     "say": "Fixed ratio: the seller.",
+     "show": [
+      "r"
+     ],
+     "focus": [
+      "r"
+     ]
+    },
+    {
+     "say": "Fixed value: the buyer.",
+     "show": [
+      "v",
+      "n"
+     ],
+     "focus": [
+      "v",
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Collar",
+   "scene": {
+    "type": "table",
+    "heading": "A collar: ratio 0.5 between $36 and $44",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "$32",
+       "$17.78"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "$36",
+       "$18.00"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "$40",
+       "$20.00"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "$44",
+       "$22.00"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "$48",
+       "$22.00"
+      ]
+     }
+    ],
+    "head": [
+     "Buyer price",
+     "Value per share"
+    ]
+   },
+   "steps": [
+    {
+     "say": "A collar mixes both."
+    },
+    {
+     "say": "Between $36 and $44, the ratio stays at 0.5.",
+     "show": [
+      "b",
+      "c",
+      "d"
+     ],
+     "focus": [
+      "b",
+      "c",
+      "d"
+     ]
+    },
+    {
+     "say": "Below $36, the value is held at $18, with more shares.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Above $44, it is capped at $22, with fewer shares.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Check",
+   "scene": {
+    "type": "formula",
+    "heading": "Check the low end",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "At $32 the ratio = $18 ÷ $32 = 0.5625"
+     },
+     {
+      "id": "f2",
+      "text": "0.5625 × $32 = $18",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "At $32, the ratio becomes $18 over $32, or about 0.5625.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "So the value stays at $18.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Above $44, the ratio falls so value stays at $22."
+    }
+   ]
+  },
+  {
+   "chapter": "Math",
+   "scene": {
+    "type": "table",
+    "heading": "Cost in new shares, 10M target shares",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "$32",
+       "0.625",
+       "6.25M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "$40",
+       "0.5",
+       "5M"
+      ]
+     }
+    ],
+    "head": [
+     "Buyer price",
+     "Ratio",
+     "New shares"
+    ]
+   },
+   "steps": [
+    {
+     "say": "This affects dilution."
+    },
+    {
+     "say": "In the fixed value case, at $32 the buyer issues 6.25 million shares,",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "against 5 million at $40.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "So a falling price makes the deal more dilutive."
+    }
+   ]
+  },
+  {
+   "chapter": "Low",
+   "scene": {
+    "type": "formula",
+    "heading": "A severe fall",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Buyer price drops to $20"
+     },
+     {
+      "id": "f2",
+      "text": "Fixed value: $20 ÷ $20 = 1 share each"
+     },
+     {
+      "id": "f3",
+      "text": "Dilution doubles",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now a severe case: the buyer's price halves to $20.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "With a fixed value, it must issue one full share per target share.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "That is twice the planned dilution.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Mixing up who bears risk",
+      "Ratio: seller."
+     ],
+     [
+      "m2",
+      "Forgetting the dilution",
+      "Count shares."
+     ],
+     [
+      "m3",
+      "Ignoring the walk-away",
+      "Some allow exit."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, know who carries the risk in each case.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, fixed value deals change the share count.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, some deals let a party walk if the price falls too far.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Ratio",
+      "Seller bears risk."
+     ],
+     [
+      "a2",
+      "Value",
+      "Buyer bears risk."
+     ],
+     [
+      "a3",
+      "Collar",
+      "Shares the risk."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "With a fixed ratio the seller bears the buyer's price risk.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "With a fixed value the buyer bears it.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "A collar shares the risk within set limits.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Fixed exchange ratio:** value moves with the buyer's price ($16, $20, $24). **Fixed value:** share count moves (0.625, 0.5, 0.417). **Collar (example):** 0.5 ratio between $36 and $44; value held at $18 below, $22 above."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of promising a friend either a number of cherries or a certain value of cherries. If the price of cherries swings, the two promises behave very differently, and you want to know which you made.",
+    "The interviewer is checking that you can say who carries the risk and show it with numbers.",
+    "Time passes between signing and closing, and prices move. The exchange terms decide who absorbs that movement.",
+    "Sellers want certainty of value; buyers want certainty of dilution. A collar is a negotiated compromise.",
+    "Interviewers want you to know who bears the risk and why."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Exchange ratio",
+     "Buyer shares given per target share."
+    ],
+    [
+     "Fixed ratio",
+     "Number of shares is set; value moves."
+    ],
+    [
+     "Fixed value",
+     "Value is set; share count moves."
+    ],
+    [
+     "Collar",
+     "Limits within which terms stay fixed."
+    ],
+    [
+     "Walk-away right",
+     "Permission to end the deal if prices fall too far."
+    ],
+    [
+     "Dilution",
+     "Smaller ownership share for existing holders."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Identify the structure.**",
+    "2. **Compute value** at different prices.",
+    "3. **Compute shares** issued.",
+    "4. **Check the collar bands.**",
+    "5. **Assess dilution and accretion.**",
+    "6. **Read walk-away clauses.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "New shares for 10M target shares with a collar.",
+    "| Buyer price | Ratio | New shares |",
+    "| $32 | 0.5625 | 5.625M |",
+    "| $40 | 0.5 | 5.0M |",
+    "| $48 | 0.4583 | 4.58M |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Assuming a collar protects fully.**",
+    "- **Ignoring the price at which the value is measured,** often an average over several days.",
+    "- **Forgetting accretion effects.**",
+    "- **Confusing floor and cap.**",
+    "- **Leaving out regulatory timing,** which increases price risk."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Explain risk allocation.",
+    "\"In a fixed exchange ratio, the number of shares is fixed, so the value moves with our price and the seller bears the risk. In a fixed value deal, the value is set and we issue more or fewer shares, so we bear it. A collar limits the movement, fixing the ratio within a band and the value outside it.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you show this to a board?",
+     "A table of value and shares at several buyer prices."
+    ],
+    [
+     "What happens at exactly the band edges?",
+     "The fixed ratio and fixed value rules give the same result, so there is no jump."
+    ],
+    [
+     "Why might a collar lower the price a seller demands?",
+     "It reduces the seller's risk, so it may accept slightly less headline value."
+    ],
+    [
+     "Does a collar apply to cash consideration?",
+     "No, only to the stock part."
+    ],
+    [
+     "What happens if the deal takes a long time to close?",
+     "Price risk grows, which makes protections more valuable."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Fixed ratio fixes the shares; fixed value fixes the dollars."
+    ],
+    [
+     "Which would a risk-averse seller prefer?",
+     "A fixed value, or a collar with a floor."
+    ],
+    [
+     "How does a collar affect the buyer's dilution?",
+     "It keeps the share count steady inside the band and adjusts outside it."
+    ],
+    [
+     "Why would a seller accept a fixed ratio?",
+     "If it expects the combined shares to do well, or wants a share of upside."
+    ],
+    [
+     "Which is riskier for the buyer's shareholders?",
+     "Fixed value, since a price drop raises the number of shares."
+    ],
+    [
+     "How is the price measured at closing?",
+     "Often an average of closing prices over a set number of days."
+    ],
+    [
+     "What is a walk-away clause?",
+     "A right to terminate if the buyer's price falls beyond a limit."
+    ],
+    [
+     "How would you handle this in a merger model?",
+     "Run scenarios for the price and show EPS under each."
+    ],
+    [
+     "Is the collar free?",
+     "No. It is negotiated against price and other terms."
+    ],
+    [
+     "What happens with cash and stock mixes?",
+     "Only the stock portion moves."
+    ],
+    [
+     "Does a falling buyer price signal anything?",
+     "Investors may dislike the deal, which also affects the value offered."
+    ],
+    [
+     "Which is common?",
+     "Both are used; fixed ratios are common in stock deals."
+    ],
+    [
+     "What if the price falls to $20 in the fixed value case?",
+     "The buyer issues one share per target share, doubling the planned dilution."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You trade **half a candy bar** for each sticker.",
+  "If candy gets **cheaper**, the sticker owner gets **less**.",
+  "If you promise **20 cents' worth** of candy, you'd give **more pieces** instead.",
+  "A collar limits how far it can swing."
+ ],
+ "deeper": [
+  {
+   "title": "Value function",
+   "body": [
+    "Value = 0.5 × price between $36 and $44, else $18 or $22.",
+    "It resembles owning a share with protection below and a cap above."
+   ]
+  },
+  {
+   "title": "Dilution effect",
+   "body": [
+    "A buyer with 100M shares issuing 6.25M instead of 5M raises new holders' share from 4.8% to **5.9%**."
+   ]
+  },
+  {
+   "title": "Hedging",
+   "body": [
+    "Some holders hedge by shorting the buyer's shares, affecting the price.",
+    "Arbitrage traders often do this."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "0.5*32",
+   16
+  ],
+  [
+   "0.5*48",
+   24
+  ],
+  [
+   "20/32",
+   0.625
+  ],
+  [
+   "20/48",
+   0.4167
+  ],
+  [
+   "18/32",
+   0.5625
+  ],
+  [
+   "22/48",
+   0.4583
+  ],
+  [
+   "0.625*10",
+   6.25
+  ],
+  [
+   "5/105*100",
+   4.76
+  ],
+  [
+   "6.25/106.25*100",
+   5.88
+  ],
+  [
+   "36*0.5",
+   18
+  ],
+  [
+   "44*0.5",
+   22
+  ],
+  [
+   "20/20",
+   1
+  ]
+ ]
+}

@@ -105,6 +105,11 @@
     {"id": "ib-ma-009", "file": "ib-ma-009.json", "title": "Deferred tax from write-ups", "topic": "M&A", "level": "Advanced", "audio": "audio/ib-ma-009.json"},
     {"id": "ib-ma-010", "file": "ib-ma-010.json", "title": "Earnouts", "topic": "M&A", "level": "Advanced", "audio": "audio/ib-ma-010.json"},
     {"id": "ib-ma-011", "file": "ib-ma-011.json", "title": "Control premiums", "topic": "M&A", "level": "Basic", "audio": "audio/ib-ma-011.json"},
+    {"id": "ib-ma-012", "file": "ib-ma-012.json", "title": "Buying shares versus buying assets", "topic": "M&A", "level": "Advanced", "audio": "audio/ib-ma-012.json"},
+    {"id": "ib-ma-013", "file": "ib-ma-013.json", "title": "Breakup fees", "topic": "M&A", "level": "Advanced", "audio": "audio/ib-ma-013.json"},
+    {"id": "ib-ma-014", "file": "ib-ma-014.json", "title": "Fixed ratios, fixed values and collars", "topic": "M&A", "level": "Advanced", "audio": "audio/ib-ma-014.json"},
+    {"id": "ib-ma-015", "file": "ib-ma-015.json", "title": "Hostile bids and poison pills", "topic": "M&A", "level": "Advanced", "audio": "audio/ib-ma-015.json"},
+    {"id": "ib-ma-016", "file": "ib-ma-016.json", "title": "Break-even cost of debt in a cash deal", "topic": "M&A", "level": "Advanced", "audio": "audio/ib-ma-016.json"},
     {"id": "ib-lbo-001", "file": "ib-lbo-001.json", "title": "What is a leveraged buyout?", "topic": "LBO", "level": "Basic", "audio": "audio/ib-lbo-001.json"}
   ]
 }

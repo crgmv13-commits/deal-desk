@@ -1,0 +1,873 @@
+{
+ "id": "ib-ma-015",
+ "title": "Hostile bids and poison pills",
+ "question": "What is a hostile takeover and how does a poison pill work? An acquirer buys 15% of a company that has a pill triggering at 15%. The company has 100 million shares, and the pill lets other holders buy one new share for $10 when the price is $20.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Against the board",
+    "sub": "Hostile bids and defenses",
+    "tags": [
+     "Pill at 15%",
+     "100M shares",
+     "Rights at $10"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "What is a hostile takeover, and how does a poison pill work?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "A bidder buys 15% of a company with a pill that triggers there.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Hostile",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "building",
+      "label": "Bidder offers",
+      "sub": "Board rejects"
+     },
+     {
+      "arrow": "a1",
+      "label": "so bidder goes"
+     },
+     {
+      "node": "b",
+      "icon": "person",
+      "label": "Direct to shareholders",
+      "sub": "Tender offer or vote"
+     },
+     {
+      "arrow": "a2",
+      "label": "or"
+     },
+     {
+      "node": "c",
+      "icon": "tower",
+      "label": "Replace the board",
+      "sub": "A proxy fight"
+     }
+    ],
+    "heading": "When the board says no"
+   },
+   "steps": [
+    {
+     "say": "A hostile bid goes ahead without the target board's support.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "The bidder can offer directly to shareholders.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "Or try to replace the board in a vote.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Pill",
+   "scene": {
+    "type": "points",
+    "heading": "What a pill does",
+    "items": [
+     [
+      "r1",
+      "Trigger",
+      "A bidder passes a set stake."
+     ],
+     [
+      "r2",
+      "Others get rights",
+      "Cheap new shares."
+     ],
+     [
+      "r3",
+      "Bidder is excluded",
+      "So it is diluted."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "A poison pill, or rights plan, is a defense."
+    },
+    {
+     "say": "It triggers when a bidder passes a set ownership.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Other holders may then buy shares cheaply.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "The bidder cannot, so its stake is diluted.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Math",
+   "scene": {
+    "type": "table",
+    "heading": "Before and after",
+    "rows": [
+     {
+      "id": "s",
+      "cells": [
+       "Shares",
+       "100M",
+       "185M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Bidder's shares",
+       "15M",
+       "15M"
+      ]
+     },
+     {
+      "id": "p",
+      "cells": [
+       "Bidder's stake",
+       "15%",
+       "8.1%"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Before",
+     "After"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Say 85 million shares are held by others, and each gets one new share.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "The bidder keeps its 15 million.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Its stake drops from 15% to about 8%.",
+     "show": [
+      "p"
+     ],
+     "focus": [
+      "p"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "formula",
+    "heading": "What happens to value",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Before: 100M × $20 = $2,000M"
+     },
+     {
+      "id": "f2",
+      "text": "Cash in: 85M × $10 = $850M"
+     },
+     {
+      "id": "f3",
+      "text": "After: $2,850M ÷ 185M = $15.41",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Before, the company was worth $2,000 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Holders pay in $850 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "The shares end at about $15.41.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Winners",
+   "scene": {
+    "type": "table",
+    "heading": "Who gains, who loses",
+    "rows": [
+     {
+      "id": "v",
+      "cells": [
+       "Value of stake",
+       "−$69M",
+       "+$69M"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Bidder",
+     "Other holders"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "The pill transfers value from the bidder"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The bidder's stake falls from $300 million to about $231 million.",
+     "show": [
+      "v"
+     ],
+     "focus": [
+      "v"
+     ]
+    },
+    {
+     "say": "Other holders gain the same amount.",
+     "show": [
+      "v"
+     ],
+     "focus": [
+      "v"
+     ]
+    },
+    {
+     "say": "So the pill is a transfer away from the bidder.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Other",
+   "scene": {
+    "type": "points",
+    "heading": "Other defenses",
+    "items": [
+     [
+      "r1",
+      "Staggered board",
+      "Only some seats each year."
+     ],
+     [
+      "r2",
+      "White knight",
+      "A friendlier buyer."
+     ],
+     [
+      "r3",
+      "Buybacks and debt",
+      "Make it less attractive."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Other defenses exist."
+    },
+    {
+     "say": "A staggered board slows a proxy fight.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "A white knight is a friendlier buyer.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Extra debt or buybacks can make the company less attractive.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Balance",
+   "scene": {
+    "type": "points",
+    "heading": "Why boards use them",
+    "items": [
+     [
+      "r1",
+      "Buy time",
+      "Seek better offers."
+     ],
+     [
+      "r2",
+      "Negotiate",
+      "Raise the price."
+     ],
+     [
+      "r3",
+      "Critics",
+      "Can entrench managers."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Boards say pills buy time",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "and improve the price.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Critics say they can protect weak managers.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Board",
+   "scene": {
+    "type": "table",
+    "heading": "What the board can do",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Keep the pill",
+       "Negotiate"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Redeem it",
+       "Allow the deal"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Lose a proxy fight",
+       "New board decides"
+      ]
+     }
+    ],
+    "head": [
+     "Option",
+     "Effect"
+    ]
+   },
+   "steps": [
+    {
+     "say": "The board has choices."
+    },
+    {
+     "say": "Keep the pill and negotiate.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Redeem it to allow a better offer.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Or lose a vote, and a new board decides.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying pills are permanent",
+      "Can be redeemed."
+     ],
+     [
+      "m2",
+      "Forgetting the bidder is excluded",
+      "That is the point."
+     ],
+     [
+      "m3",
+      "Calling hostile bids illegal",
+      "They are legal."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, boards can often redeem a pill.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, the bidder cannot use the rights.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, hostile bids are legal when done properly.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Hostile",
+      "Without board support."
+     ],
+     [
+      "a2",
+      "Pill",
+      "Dilutes the bidder."
+     ],
+     [
+      "a3",
+      "Numbers",
+      "15% → about 8%."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "A hostile bid proceeds without the board's approval.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "A pill lets others buy cheap shares, diluting the bidder.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Here the bidder's stake falls from 15% to about 8%.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**A hostile takeover** is pursued without the target board's support, by tender offer or proxy contest. **A poison pill** lets other shareholders buy shares at a discount when a bidder passes a trigger, diluting the bidder: stake **15% → 8.1%**, price about $15.41, value moving from bidder to others."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine a family shop whose owners disagree about selling. A buyer tries to gather shares quietly; the family has a rule that lets everyone else buy more cheaply if anyone crosses a line. The buyer's slice shrinks, so the buyer must negotiate with the family.",
+    "The interviewer wants you to do the arithmetic and then say what it is for.",
+    "Boards and bidders disagree about whether shareholders are getting a fair price. The pill forces the bidder to negotiate with the board.",
+    "Courts and shareholder votes set limits, and practices vary by country and state.",
+    "Interviewers want the mechanics, the math and a balanced view."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Tender offer",
+     "Offer made straight to shareholders."
+    ],
+    [
+     "Proxy contest",
+     "Campaign to elect new directors."
+    ],
+    [
+     "Poison pill",
+     "Rights plan that dilutes a bidder."
+    ],
+    [
+     "Staggered board",
+     "Directors elected in different years."
+    ],
+    [
+     "White knight",
+     "A preferred alternative buyer."
+    ],
+    [
+     "Trigger",
+     "The ownership level that activates the pill."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Bidder buys a stake.**",
+    "2. **Stake crosses the trigger.**",
+    "3. **Rights become usable** by others.",
+    "4. **Bidder is diluted.**",
+    "5. **Bidder negotiates or fights a proxy contest.**",
+    "6. **Board may redeem** the pill for a better deal."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Value check.",
+    "| | Before | After |",
+    "| Bidder value | $300M | $231M |",
+    "| Others' value | $1,700M | $2,619M |",
+    "| Cash paid in by others | | $850M |",
+    "| Others' net gain | | $69M |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Ignoring the new money** when computing value.",
+    "- **Saying the company loses value.** It gains cash.",
+    "- **Treating all defenses as equal.**",
+    "- **Forgetting directors' duties.**",
+    "- **Assuming the pill is triggered often.** It is mostly a deterrent."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Explain, then show the dilution.",
+    "\"A hostile bid bypasses the board. A poison pill lets everyone except the bidder buy shares cheaply once a trigger is crossed, diluting the bidder, here from 15% to about 8%. It forces negotiation, though critics say it can entrench management.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How long does a pill usually last?",
+     "Boards often set a term and may renew; some shareholders press for short ones."
+    ],
+    [
+     "What is a stock-for-stock hostile bid?",
+     "The bidder offers its own shares, so holders judge the value of those shares too."
+    ],
+    [
+     "What should a board do first?",
+     "Get advice, assess the offer and tell shareholders its view."
+    ],
+    [
+     "Why are hostile bids rarer than friendly ones?",
+     "They are costly, slow and uncertain, and management cooperation helps integration."
+    ],
+    [
+     "How would you explain it in one line?",
+     "A rule that punishes a buyer for crossing a set stake without the board's agreement."
+    ],
+    [
+     "Is the pill good or bad?",
+     "It can raise the price for holders, or block a good offer; it depends how the board uses it."
+    ],
+    [
+     "Would a bidder still buy shares below the trigger?",
+     "Often yes, to gain a foothold."
+    ],
+    [
+     "Why doesn't the pill usually get triggered?",
+     "Because the cost to a bidder is so high that it negotiates instead."
+    ],
+    [
+     "Who can remove a pill?",
+     "The board; a new board elected in a proxy fight could redeem it."
+    ],
+    [
+     "How does a staggered board help the target?",
+     "A bidder needs two elections to gain control of the board."
+    ],
+    [
+     "What is a tender offer?",
+     "An offer to buy shares directly from holders at a stated price."
+    ],
+    [
+     "Why might shareholders support a hostile bid?",
+     "A large premium over the market price."
+    ],
+    [
+     "What is greenmail?",
+     "Buying back a bidder's shares at a premium to make it go away, now widely discouraged."
+    ],
+    [
+     "How does a white knight help?",
+     "It offers a friendlier and perhaps higher alternative."
+    ],
+    [
+     "Are pills allowed everywhere?",
+     "Rules differ by country; some restrict them."
+    ],
+    [
+     "What does the bidder need to win a proxy contest?",
+     "Enough shareholder votes."
+    ],
+    [
+     "Could the pill hurt other holders?",
+     "It could deter a good offer, which is why some object."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Someone tries to buy your **club** though the leaders say no.",
+  "The leaders' rule: if anyone grabs too many seats, **everyone else** gets **extra seats cheaply**.",
+  "The grabber's share shrinks.",
+  "So they must talk to the leaders."
+ ],
+ "deeper": [
+  {
+   "title": "Flip-in vs flip-over",
+   "body": [
+    "A flip-in gives rights in the target; a flip-over lets holders buy the bidder's shares cheaply after a merger.",
+    "Both punish the bidder."
+   ]
+  },
+  {
+   "title": "Trigger choice",
+   "body": [
+    "A trigger of 10% versus 20% changes how early the pill bites.",
+    "Lower triggers can draw criticism."
+   ]
+  },
+  {
+   "title": "Proxy and pill",
+   "body": [
+    "Bidders often combine a tender offer with a proxy fight to remove the board.",
+    "The new board can redeem the pill."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100-15",
+   85
+  ],
+  [
+   "100+85",
+   185
+  ],
+  [
+   "15/185*100",
+   8.11
+  ],
+  [
+   "100*20",
+   2000
+  ],
+  [
+   "85*10",
+   850
+  ],
+  [
+   "2000+850",
+   2850
+  ],
+  [
+   "2850/185",
+   15.41
+  ],
+  [
+   "15*20",
+   300
+  ],
+  [
+   "15*15.41",
+   231.15
+  ],
+  [
+   "300-231",
+   69
+  ],
+  [
+   "2850-231.15",
+   2618.85
+  ],
+  [
+   "2619-1700-850",
+   69
+  ]
+ ]
+}

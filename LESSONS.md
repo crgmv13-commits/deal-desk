@@ -156,11 +156,11 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [x] 9 A deferred tax liability from write-ups
 - [x] 10 A earnouts
 - [x] 11 B control premiums
-- [ ] 12 A buying shares vs. buying assets
-- [ ] 13 A breakup fees
-- [ ] 14 A fixed exchange ratios, fixed values and collars
-- [ ] 15 A hostile bids and poison pills
-- [ ] 16 A break-even cost of debt in a cash deal
+- [x] 12 A buying shares vs. buying assets
+- [x] 13 A breakup fees
+- [x] 14 A fixed exchange ratios, fixed values and collars
+- [x] 15 A hostile bids and poison pills
+- [x] 16 A break-even cost of debt in a cash deal
 - [ ] 17 B strategic vs. financial buyers
 - [ ] 18 B antitrust review
 

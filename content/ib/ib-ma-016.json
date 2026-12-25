@@ -1,0 +1,938 @@
+{
+ "id": "ib-ma-016",
+ "title": "Break-even cost of debt in a cash deal",
+ "question": "A buyer pays $800 million with all debt for a company earning $48 million after tax. The tax rate is 25%. What is the highest interest rate at which the deal is not dilutive? What if there are $10 million of pre-tax synergies?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Break-even rate",
+    "sub": "How expensive can debt be?",
+    "tags": [
+     "Price $800M",
+     "Earns $48M",
+     "Tax 25%"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "A buyer borrows $800 million to buy a company earning $48 million after tax.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "What interest rate makes it break even, and what if there are $10 million of synergies?",
+     "show": [
+      "sub",
+      "tag3"
+     ],
+     "focus": [
+      "sub",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Idea",
+   "scene": {
+    "type": "compare",
+    "heading": "Two sides",
+    "cards": [
+     {
+      "id": "e",
+      "title": "Earnings bought",
+      "big": "$48M",
+      "sub": "Added to the buyer"
+     },
+     {
+      "id": "i",
+      "title": "Interest paid",
+      "big": "after tax",
+      "sub": "Taken away"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Break-even when equal"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "With all debt, no new shares are issued.",
+     "show": [
+      "e",
+      "i"
+     ]
+    },
+    {
+     "say": "So earnings per share is unchanged when profit added equals interest after tax.",
+     "show": [
+      "e",
+      "i"
+     ],
+     "focus": [
+      "e",
+      "i"
+     ]
+    },
+    {
+     "say": "That is the break-even point.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Yield",
+   "scene": {
+    "type": "formula",
+    "heading": "The earnings yield",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "$48M ÷ $800M = 6% after tax"
+     },
+     {
+      "id": "f2",
+      "text": "After-tax debt cost = rate × 75%"
+     },
+     {
+      "id": "f3",
+      "text": "Rate = 6% ÷ 75% = 8%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The target's earnings yield on the price is 6%.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "After-tax debt cost is the rate times 75%.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Set them equal: the rate is 8%.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Check",
+   "scene": {
+    "type": "table",
+    "heading": "Check at 8%",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Interest: $800M × 8%",
+       "$64"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "After 25% tax",
+       "$48"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Earnings bought",
+       "$48"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Change in profit",
+       "$0"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "$ millions"
+    ]
+   },
+   "steps": [
+    {
+     "say": "At 8% interest is $64 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "After tax, $48 million.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "That equals the earnings bought.",
+     "show": [
+      "c",
+      "d"
+     ],
+     "focus": [
+      "c",
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Synergy",
+   "scene": {
+    "type": "formula",
+    "heading": "With synergies",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "After tax synergies = $10M × 75% = $7.5M"
+     },
+     {
+      "id": "f2",
+      "text": "Earnings bought = $55.5M"
+     },
+     {
+      "id": "f3",
+      "text": "Rate = $55.5M ÷ $800M ÷ 75% = 9.25%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Add synergies of $10 million before tax, or $7.5 after.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Earnings added are $55.5 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "The break-even rate rises to 9.25%.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Rates",
+   "scene": {
+    "type": "table",
+    "heading": "Effect of other rates",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "6%",
+       "+$12M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "8%",
+       "$0"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "10%",
+       "−$12M"
+      ]
+     }
+    ],
+    "head": [
+     "Rate",
+     "Change in profit"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Below 8%, the deal adds profit.",
+     "show": [
+      "b"
+     ]
+    },
+    {
+     "say": "At 6%, it adds $12 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At 10%, it takes away $12 million.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Writeups",
+   "scene": {
+    "type": "points",
+    "heading": "What shifts the break-even",
+    "items": [
+     [
+      "r1",
+      "Write-up charges",
+      "Lower it."
+     ],
+     [
+      "r2",
+      "Fees",
+      "Lower it."
+     ],
+     [
+      "r3",
+      "Synergies",
+      "Raise it."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Other things move the answer."
+    },
+    {
+     "say": "Depreciation from write-ups lowers the break-even rate.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "So do fees.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Synergies raise it.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Limits",
+   "scene": {
+    "type": "points",
+    "heading": "But mind the debt",
+    "items": [
+     [
+      "r1",
+      "Leverage",
+      "Debt vs EBITDA."
+     ],
+     [
+      "r2",
+      "Coverage",
+      "Profit vs interest."
+     ],
+     [
+      "r3",
+      "Value",
+      "Accretion is not value."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "A deal can be accretive and still risky."
+    },
+    {
+     "say": "Check debt compared with EBITDA.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "And whether profits cover interest.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Accretion is not the same as value.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Price",
+   "scene": {
+    "type": "formula",
+    "heading": "The break-even price",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Hold the rate at 7%"
+     },
+     {
+      "id": "f2",
+      "text": "Price = $48M ÷ (7% × 75%)"
+     },
+     {
+      "id": "f3",
+      "text": "≈ $914M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Turn it around. If debt costs 7%, what price still breaks even?",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Earnings over the after-tax rate.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "About $914 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "Cheaper debt lets buyers pay more."
+    }
+   ]
+  },
+  {
+   "chapter": "Lever",
+   "scene": {
+    "type": "table",
+    "heading": "Check the debt load",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Debt ÷ EBITDA",
+       "2.9×"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "EBITDA ÷ interest",
+       "4.4×"
+      ]
+     }
+    ],
+    "head": [
+     "Measure",
+     "Result"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Do not forget the safety checks."
+    },
+    {
+     "say": "For example, debt of about 2.9 times yearly profit,",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "and profit covering interest 4.4 times.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Lenders set their own limits."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Forgetting tax",
+      "After-tax rate."
+     ],
+     [
+      "m2",
+      "Using target P/E only",
+      "All debt: yields."
+     ],
+     [
+      "m3",
+      "Ignoring new charges",
+      "Write-ups."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, apply tax to the interest.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, in a debt deal compare yields, not P/E ratios of two firms.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, include new depreciation and fees.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Rule",
+      "Yield = after-tax cost."
+     ],
+     [
+      "a2",
+      "Number",
+      "8%."
+     ],
+     [
+      "a3",
+      "Synergies",
+      "9.25% with them."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Break-even is where the earnings yield equals the after-tax cost of debt.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Here the break-even rate is 8%.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "With synergies it rises to 9.25%.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Break-even:** earnings yield = after-tax cost of debt. $48 ÷ $800 = 6%, so rate = 6% ÷ 75% = **8%**. With $10M pre-tax synergies: ($48 + $7.5) ÷ $800 ÷ 75% = **9.25%**."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Picture borrowing to buy a stall. Each year the stall earns, and you pay interest. If the earnings after tax exceed the interest after tax, you are ahead; if not, you are behind. The break-even rate is where they are equal.",
+    "Interviewers like it because it rewards reasoning backwards.",
+    "A debt-funded deal adds the target's profit and takes away interest. The cheaper the debt, the more profit survives.",
+    "Because no new shares are issued, profit and EPS move together, which makes the break-even easy.",
+    "Interviewers use it to check you can work backwards."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Earnings yield",
+     "Earnings ÷ price paid."
+    ],
+    [
+     "After-tax cost of debt",
+     "Rate × (1 − tax)."
+    ],
+    [
+     "Accretive",
+     "Raises EPS."
+    ],
+    [
+     "Break-even",
+     "Neither raises nor lowers."
+    ],
+    [
+     "Coverage",
+     "Profit ÷ interest."
+    ],
+    [
+     "Leverage",
+     "Debt relative to profit."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Compute the earnings yield.**",
+    "2. **Set it equal** to rate × (1 − tax).",
+    "3. **Solve for rate.**",
+    "4. **Add synergies and subtract new charges** to earnings.",
+    "5. **Check leverage and coverage.**",
+    "6. **Consider value.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "With $8M of new after-tax charges from write-ups.",
+    "| | |",
+    "| Earnings added | $48M − $8M = $40M |",
+    "| Yield | 5% |",
+    "| Break-even rate | 6.67% |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Comparing pre-tax rate with after-tax earnings.**",
+    "- **Using the buyer's P/E in an all-debt deal.**",
+    "- **Forgetting the target's own debt.** Paying equity value may mean refinancing.",
+    "- **Ignoring rate changes** after more borrowing.",
+    "- **Using pre-tax synergies with after-tax earnings.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Rule, calculation, caveat.",
+    "\"With all debt, break-even is where the after-tax cost of debt equals the earnings yield we buy. 48 over 800 is 6%; divided by 75% that's 8%. Synergies of 10 lift it to 9.25%. I'd still check leverage and whether it creates value.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is the one-line answer?",
+     "Break-even is the rate at which after-tax interest equals the earnings you are buying, here 8%."
+    ],
+    [
+     "Would fees change it?",
+     "Yes. Fees financed with debt raise the borrowing and lower the break-even rate slightly."
+    ],
+    [
+     "How would you solve it for a mix of debt and stock?",
+     "Set added earnings per new share equal to the buyer's current EPS, including the debt interest."
+    ],
+    [
+     "What would you check if the rate were 10%?",
+     "The deal dilutes by $12M of profit; see whether synergies close the gap."
+    ],
+    [
+     "How large must synergies be at 10%?",
+     "$12M after tax, or $16M pre-tax."
+    ],
+    [
+     "Why is the target's earnings growth important?",
+     "A deal dilutive now can turn accretive as profit grows."
+    ],
+    [
+     "Why is leverage relevant even when accretive?",
+     "Too much debt risks distress."
+    ],
+    [
+     "What if rates are floating?",
+     "Stress test a higher rate and see if the deal still works."
+    ],
+    [
+     "How would you explain it in one line?",
+     "The deal breaks even when what you earn on the price equals the after-tax cost of borrowing."
+    ],
+    [
+     "What is the earnings yield here?",
+     "6% on $800M."
+    ],
+    [
+     "How do write-ups change it?",
+     "They reduce added earnings and lower the break-even rate."
+    ],
+    [
+     "How would a higher tax rate change it?",
+     "A higher rate raises the break-even interest rate, since interest is more deductible."
+    ],
+    [
+     "What if the target has $100M of debt to refinance?",
+     "Borrowing rises to $900M and the refinanced interest replaces the old, so model both."
+    ],
+    [
+     "At what price is the deal break-even at 8%?",
+     "$48 ÷ (8% × 75%) = $800M."
+    ],
+    [
+     "Which is bigger: synergies of $10M or 1% of rate?",
+     "1% on $800M is $8M pre-tax, so the synergies are worth more."
+    ],
+    [
+     "Is all-debt common?",
+     "Buyers often mix, since rating limits apply."
+    ],
+    [
+     "Why is the earnings yield of 6% like a P/E of 16.7?",
+     "The inverse of 6% is about 16.7."
+    ],
+    [
+     "What if earnings grow?",
+     "The yield rises over time, helping later years."
+    ],
+    [
+     "Would you use EBIT instead?",
+     "Then use pre-tax interest rates and earnings before tax consistently."
+    ],
+    [
+     "What changes if the deal is half cash?",
+     "Use a blended after-tax cost."
+    ],
+    [
+     "How would a rating downgrade affect it?",
+     "A higher rate might push the deal dilutive."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You borrow **$800** to buy a stand that earns **$48** a year.",
+  "That's **6 cents per dollar**.",
+  "If interest costs, **after your tax saving**, more than that, you lose.",
+  "8% interest is the edge."
+ ],
+ "deeper": [
+  {
+   "title": "Leverage check",
+   "body": [
+    "If target EBITDA is $100M and debt $800M plus existing $200M on $350M EBITDA combined: debt ÷ EBITDA = **2.86×**.",
+    "Compare with limits."
+   ]
+  },
+  {
+   "title": "Coverage",
+   "body": [
+    "Combined EBITDA $350M, interest at 8% on $1,000M of debt is $80M: coverage **4.4×**."
+   ]
+  },
+  {
+   "title": "Break-even price",
+   "body": [
+    "At a 7% rate, price for break-even = $48 ÷ (7% × 75%) = **$914M**.",
+    "Cheaper debt supports a higher price, one reason low rates lift deal prices."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "48/800",
+   0.06
+  ],
+  [
+   "0.06/0.75",
+   0.08
+  ],
+  [
+   "800*0.08",
+   64
+  ],
+  [
+   "64*0.75",
+   48
+  ],
+  [
+   "10*0.75",
+   7.5
+  ],
+  [
+   "12/0.75",
+   16
+  ],
+  [
+   "48+7.5",
+   55.5
+  ],
+  [
+   "55.5/800/0.75*100",
+   9.25
+  ],
+  [
+   "48-800*0.06*0.75",
+   12
+  ],
+  [
+   "48-800*0.1*0.75",
+   -12
+  ],
+  [
+   "40/800*100",
+   5
+  ],
+  [
+   "5/0.75",
+   6.667
+  ],
+  [
+   "48/(0.08*0.75)",
+   800
+  ],
+  [
+   "1000/350",
+   2.857
+  ],
+  [
+   "350/80",
+   4.375
+  ],
+  [
+   "48/(0.07*0.75)",
+   914.3
+  ]
+ ]
+}

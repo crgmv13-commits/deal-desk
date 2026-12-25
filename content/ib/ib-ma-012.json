@@ -1,0 +1,831 @@
+{
+ "id": "ib-ma-012",
+ "title": "Buying shares versus buying assets",
+ "question": "What is the difference between a share purchase and an asset purchase, and who prefers which? A buyer pays $300 million for assets with a tax value of $100 million. With a 21% federal corporate tax rate and 15-year write-off for the step-up, what is the tax benefit?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Shares or assets?",
+    "sub": "Two ways to buy a business",
+    "tags": [
+     "Price $300M",
+     "Tax value $100M",
+     "Rate 21%"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "What is the difference between buying shares and buying assets?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "A buyer pays $300 million for assets with a tax value of only $100 million.",
+     "show": [
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "The federal corporate rate is 21%, and the extra is written off over 15 years.",
+     "show": [
+      "tag3"
+     ],
+     "focus": [
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Two",
+   "scene": {
+    "type": "compare",
+    "heading": "What changes hands",
+    "cards": [
+     {
+      "id": "s",
+      "title": "Share deal",
+      "big": "Company",
+      "sub": "Everything comes along"
+     },
+     {
+      "id": "a",
+      "title": "Asset deal",
+      "big": "Items",
+      "sub": "Buyer picks assets and debts"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Liabilities follow differently"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "In a share deal, you buy the company itself.",
+     "show": [
+      "s",
+      "a"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "Its contracts, debts and history come with it.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "In an asset deal, you choose which assets and liabilities to take.",
+     "show": [
+      "a",
+      "n"
+     ],
+     "focus": [
+      "a",
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Tax",
+   "scene": {
+    "type": "table",
+    "heading": "Tax value of the assets",
+    "rows": [
+     {
+      "id": "v",
+      "cells": [
+       "Tax value after",
+       "$100M",
+       "$300M"
+      ]
+     },
+     {
+      "id": "s",
+      "cells": [
+       "Extra to deduct",
+       "$0",
+       "$200M"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Share deal",
+     "Asset deal"
+    ]
+   },
+   "steps": [
+    {
+     "say": "The tax point is the big one."
+    },
+    {
+     "say": "In a share deal, tax values usually stay at $100 million.",
+     "show": [
+      "v"
+     ],
+     "focus": [
+      "v"
+     ]
+    },
+    {
+     "say": "In an asset deal, they step up to the price, $300 million.",
+     "show": [
+      "v"
+     ],
+     "focus": [
+      "v"
+     ]
+    },
+    {
+     "say": "So there is $200 million of extra deductions.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Benefit",
+   "scene": {
+    "type": "formula",
+    "heading": "The tax saving",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "$200M ÷ 15 years ≈ $13.3M a year"
+     },
+     {
+      "id": "f2",
+      "text": "× 21% ≈ $2.8M saved a year"
+     },
+     {
+      "id": "f3",
+      "text": "Present value at 10%: about $21M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Spread $200 million over 15 years: about $13.3 million a year.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "At 21%, that saves about $2.8 million a year.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "At a 10% rate, those savings are worth about $21 million today.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Seller",
+   "scene": {
+    "type": "points",
+    "heading": "Why sellers resist",
+    "items": [
+     [
+      "r1",
+      "Two layers of tax",
+      "Company and owners."
+     ],
+     [
+      "r2",
+      "Taxable gain",
+      "On the $200M step up."
+     ],
+     [
+      "r3",
+      "Contracts",
+      "May need consent to move."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Sellers often prefer a share sale."
+    },
+    {
+     "say": "In an asset sale, a corporation can be taxed, and then its owners again.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "The step up is a taxable gain to the seller.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And contracts may need permission to transfer.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Buyer",
+   "scene": {
+    "type": "points",
+    "heading": "Why buyers like assets",
+    "items": [
+     [
+      "r1",
+      "Tax step-up",
+      "Future deductions."
+     ],
+     [
+      "r2",
+      "Cherry pick",
+      "Leave unwanted liabilities."
+     ],
+     [
+      "r3",
+      "Cleaner history",
+      "Some risks stay behind."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Buyers often prefer assets."
+    },
+    {
+     "say": "For the tax step up,",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "to leave unwanted liabilities behind,",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "and to start cleaner.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Gross",
+   "scene": {
+    "type": "formula",
+    "heading": "Splitting the gain",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Buyer benefit: about $21M"
+     },
+     {
+      "id": "f2",
+      "text": "Seller's extra tax may be $42M"
+     },
+     {
+      "id": "f3",
+      "text": "Price must bridge the difference",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The buyer might pay more for the benefit.",
+     "show": [
+      "f1"
+     ]
+    },
+    {
+     "say": "But the seller's extra tax might be $42 million, 21% of $200 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "So often the buyer's benefit is not enough to pay for it.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Middle",
+   "scene": {
+    "type": "points",
+    "heading": "A middle path",
+    "items": [
+     [
+      "r1",
+      "Election",
+      "Share deal taxed like assets."
+     ],
+     [
+      "r2",
+      "Eligibility",
+      "Only in some cases."
+     ],
+     [
+      "r3",
+      "Advice",
+      "Lawyers and tax experts."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Sometimes there's a middle path."
+    },
+    {
+     "say": "Certain US share deals can elect to be taxed like asset deals.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Only some companies qualify,",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "so tax specialists are involved.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Liab",
+   "scene": {
+    "type": "compare",
+    "heading": "Old problems",
+    "cards": [
+     {
+      "id": "s",
+      "title": "Share deal",
+      "big": "Comes too",
+      "sub": "Lawsuits, taxes, debts"
+     },
+     {
+      "id": "a",
+      "title": "Asset deal",
+      "big": "Often stays",
+      "sub": "Unless agreed to take it"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Contracts and law set exceptions"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "What about hidden problems?",
+     "show": [
+      "s",
+      "a"
+     ]
+    },
+    {
+     "say": "In a share deal, old lawsuits and tax bills come with the company.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "In an asset deal, they often stay with the seller unless you agree to take them.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "There are legal exceptions, so buyers still take advice.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying assets are always better",
+      "Depends."
+     ],
+     [
+      "m2",
+      "Forgetting liabilities",
+      "Share deals carry them."
+     ],
+     [
+      "m3",
+      "Ignoring the seller",
+      "Negotiation."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not say asset deals are always better.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, remember that share deals bring hidden liabilities.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, the seller's tax matters too.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Difference",
+      "Company versus items."
+     ],
+     [
+      "a2",
+      "Preference",
+      "Buyers assets, sellers shares."
+     ],
+     [
+      "a3",
+      "Value",
+      "Step-up is worth about $21M here."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "A share deal buys the company; an asset deal buys chosen items.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Buyers usually prefer assets and sellers prefer shares.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "The step up is worth about $21 million in this example.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Share purchase:** buy the company with all its assets and liabilities; tax values usually unchanged. **Asset purchase:** buy chosen assets and liabilities; tax values step up.",
+    "**Example:** $200M step-up over 15 years at 21% saves about $2.8M a year, worth about **$21M** at 10%. Buyers tend to prefer assets; sellers, shares."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Picture buying a small restaurant. You could buy the company that owns it, with its unpaid bills and disputes, or just the ovens, tables and name. The second is cleaner, and may let you claim more wear for tax, but the owner may lose money in tax and refuse.",
+    "Interviewers check that you know both sides of the table.",
+    "Structure decides who carries old risks and who pays tax. The same business can be worth different amounts to the parties depending on how it is bought.",
+    "Negotiations often trade the tax benefit against the seller's extra tax, reflected in the price.",
+    "Interviewers want the difference, preferences and the reason, plus an idea of the value."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Share purchase",
+     "Buying the shares of the company."
+    ],
+    [
+     "Asset purchase",
+     "Buying specified assets and liabilities."
+    ],
+    [
+     "Step-up",
+     "Raising tax basis to the price."
+    ],
+    [
+     "Tax basis",
+     "Value used for tax deductions."
+    ],
+    [
+     "Double taxation",
+     "Tax on the company and again on owners."
+    ],
+    [
+     "Section 197",
+     "The US rule amortizing many acquired intangibles over 15 years."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Identify what is bought.**",
+    "2. **Check which liabilities follow.**",
+    "3. **Compare tax values** before and after.",
+    "4. **Value the step-up** as discounted tax savings.",
+    "5. **Estimate the seller's tax.**",
+    "6. **Negotiate** price and structure.",
+    "7. **Check consents and approvals.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "The seller's side.",
+    "| | Share deal | Asset deal |",
+    "| Seller gain | on shares | on assets |",
+    "| Levels of tax | one | often two |",
+    "| Buyer deductions | old | stepped up |",
+    "The numbers here are illustrative; real tax results depend on facts."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Assuming every share deal can elect.**",
+    "- **Ignoring state taxes.**",
+    "- **Forgetting consents and licenses.**",
+    "- **Treating goodwill write-offs as cash in a share deal.**",
+    "- **Giving tax advice as certain.** Say it depends."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Define, prefer, quantify.",
+    "\"A share deal takes the company with its liabilities and usually keeps its tax basis. An asset deal takes chosen assets and gets a tax step-up. Buyers like the step-up and leaving liabilities; sellers like a single layer of tax. The step-up is worth the present value of the extra deductions.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What is the one-line answer?",
+     "Buyers usually like assets for the tax step-up and cleaner liabilities; sellers usually like shares."
+    ],
+    [
+     "How would a model reflect an asset deal?",
+     "Higher tax deductions on stepped-up assets and possibly no deferred tax liability."
+    ],
+    [
+     "How would you explain it in one line?",
+     "Buy the company and you get everything; buy assets and you pick, with a tax step-up."
+    ],
+    [
+     "Why might a buyer still choose shares?",
+     "Contracts and licenses stay in place and the transfer is simpler."
+    ],
+    [
+     "What if the target is a subsidiary of a larger group?",
+     "A share sale with an election can sometimes give both sides what they need."
+    ],
+    [
+     "Which makes goodwill deductible?",
+     "An asset deal or an election treated as one."
+    ],
+    [
+     "Why does a corporation selling assets risk double tax?",
+     "The company pays tax on the gain, and owners pay again when the proceeds are distributed."
+    ],
+    [
+     "What liabilities might follow in a share deal?",
+     "Lawsuits, taxes, environmental and contract obligations."
+    ],
+    [
+     "How do buyers protect themselves in share deals?",
+     "Representations, warranties, indemnities and escrow."
+    ],
+    [
+     "Is a merger a share or asset deal?",
+     "Depends on the legal form; many mergers behave like share deals."
+    ],
+    [
+     "Which is faster?",
+     "Often a share deal, since fewer items need transferring."
+    ],
+    [
+     "What contracts may block an asset deal?",
+     "Ones that forbid transfer without consent, such as leases or licenses."
+    ],
+    [
+     "How does the step-up affect the DCF?",
+     "Extra tax deductions raise free cash flow."
+    ],
+    [
+     "How is the value of the step-up computed?",
+     "Discounting yearly tax savings."
+    ],
+    [
+     "What if the price is below tax value?",
+     "There is a step down, and the seller may want an asset sale to realize a loss."
+    ],
+    [
+     "Would the buyer pay for the whole benefit?",
+     "Not normally; the split is negotiated."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You could buy your friend's **whole stand, debts and all**, or just the **table and pitcher**.",
+  "Buying **items** lets you avoid his old bills.",
+  "It may also let you **subtract more wear** later.",
+  "He might prefer you take **everything**."
+ ],
+ "deeper": [
+  {
+   "title": "Present value",
+   "body": [
+    "$2.8M a year for 15 years at 10% is about **$21.3M**.",
+    "At 8%, about $24M."
+   ]
+  },
+  {
+   "title": "Seller tax",
+   "body": [
+    "Gain of $200M at 21% is $42M at the company level.",
+    "Owners may then owe tax again when the money reaches them, so sellers may ask for a higher price."
+   ]
+  },
+  {
+   "title": "Gross-up",
+   "body": [
+    "To leave a seller indifferent, the buyer may need to raise the price.",
+    "Only if the buyer's $21M benefit exceeds the seller's extra tax can both be better off."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "300-100",
+   200
+  ],
+  [
+   "200/15",
+   13.33
+  ],
+  [
+   "13.333*0.21",
+   2.8
+  ],
+  [
+   "2.8*(1-1/1.1**15)/0.1",
+   21.3
+  ],
+  [
+   "200*0.21",
+   42
+  ],
+  [
+   "2.8*(1-1/1.08**15)/0.08",
+   23.97
+  ]
+ ]
+}

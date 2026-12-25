@@ -1,0 +1,877 @@
+{
+ "id": "ib-ma-013",
+ "title": "Breakup fees",
+ "question": "What is a breakup fee and why do deals include one? A $1,000 million deal has a 3% fee payable by the target if it accepts a better offer. A rival offers 8% more. Does the fee stop the switch?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Walking away",
+    "sub": "The breakup fee",
+    "tags": [
+     "Deal $1,000M",
+     "Fee 3%",
+     "Rival +8%"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "What is a breakup fee and why include one?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "A $1,000 million deal has a 3% fee, and a rival offers 8% more.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "building",
+      "label": "Buyer and target sign",
+      "sub": "A deal is agreed"
+     },
+     {
+      "arrow": "a1",
+      "label": "then"
+     },
+     {
+      "node": "b",
+      "icon": "money",
+      "label": "Target takes a better offer",
+      "sub": "Or breaks a condition"
+     },
+     {
+      "arrow": "a2",
+      "label": "so"
+     },
+     {
+      "node": "c",
+      "icon": "cross",
+      "label": "Fee is paid",
+      "sub": "To the first buyer"
+     }
+    ],
+    "heading": "If the deal breaks"
+   },
+   "steps": [
+    {
+     "say": "A breakup fee is paid if the deal ends for agreed reasons.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Often when the target takes a better offer.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "It compensates the first buyer for time and cost.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Amount",
+   "scene": {
+    "type": "formula",
+    "heading": "The size",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "3% × $1,000M"
+     },
+     {
+      "id": "f2",
+      "text": "= $30M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "3% of $1,000 million is $30 million.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Rival",
+   "scene": {
+    "type": "table",
+    "heading": "Does a better offer still win?",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Current deal",
+       "$1,000"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Rival offer (+8%)",
+       "$1,080"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Fee to first buyer",
+       "−$30"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Rival's effective gain to target",
+       "$50"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "$ millions"
+    ]
+   },
+   "steps": [
+    {
+     "say": "A rival offers $1,080 million.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Switching costs $30 million in the fee.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Target shareholders still come out $50 million ahead.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "So the fee does not stop this switch."
+    }
+   ]
+  },
+  {
+   "chapter": "Limit",
+   "scene": {
+    "type": "formula",
+    "heading": "The threshold",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Rival must beat: $1,000M + $30M"
+     },
+     {
+      "id": "f2",
+      "text": "$1,030M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The fee raises the bar for rivals to about $1,030 million.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "A rival offering less would not be worth accepting."
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "points",
+    "heading": "Why each side agrees",
+    "items": [
+     [
+      "r1",
+      "Buyer",
+      "Protection for its effort."
+     ],
+     [
+      "r2",
+      "Target",
+      "Attracts a committed buyer."
+     ],
+     [
+      "r3",
+      "Courts",
+      "Fee must not be too high."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "The buyer wants protection for its effort and costs.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "The target uses the fee to get a committed offer.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "But courts may object if it is so large that it blocks rivals.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Reverse",
+   "scene": {
+    "type": "compare",
+    "heading": "The reverse breakup fee",
+    "cards": [
+     {
+      "id": "t",
+      "title": "Target pays",
+      "big": "If it walks",
+      "sub": "Takes another offer"
+     },
+     {
+      "id": "b",
+      "title": "Buyer pays",
+      "big": "If it walks",
+      "sub": "Financing or approvals fail"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Both sides can have one"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The buyer can owe one too.",
+     "show": [
+      "t",
+      "b"
+     ]
+    },
+    {
+     "say": "A reverse fee is paid if the buyer cannot complete, for example if financing or approval fails.",
+     "show": [
+      "b",
+      "n"
+     ],
+     "focus": [
+      "b",
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Related",
+   "scene": {
+    "type": "points",
+    "heading": "Related protections",
+    "items": [
+     [
+      "r1",
+      "No-shop",
+      "Target may not solicit bids."
+     ],
+     [
+      "r2",
+      "Go-shop",
+      "A window to seek better ones."
+     ],
+     [
+      "r3",
+      "Matching rights",
+      "Buyer can match."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Fees sit alongside other protections."
+    },
+    {
+     "say": "A no-shop clause stops the target from soliciting bids.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "A go-shop allows a period to look.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And matching rights let the first buyer match a rival.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Weak",
+   "scene": {
+    "type": "table",
+    "heading": "A weaker rival offer",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Rival offer (+2%)",
+       "$1,020"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Fee",
+       "−$30"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Net to target",
+       "$990"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Original deal",
+       "$1,000"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "$ millions"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now a weaker rival, only 2% higher."
+    },
+    {
+     "say": "$1,020 million, less the $30 million fee, is $990.",
+     "show": [
+      "a",
+      "b",
+      "c"
+     ],
+     "focus": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "That is below the $1,000 already agreed.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "So the target stays with the first buyer."
+    }
+   ]
+  },
+  {
+   "chapter": "Certain",
+   "scene": {
+    "type": "points",
+    "heading": "Price is not everything",
+    "items": [
+     [
+      "r1",
+      "Financing",
+      "Can the rival pay?"
+     ],
+     [
+      "r2",
+      "Approvals",
+      "Will regulators allow it?"
+     ],
+     [
+      "r3",
+      "Timing",
+      "How soon?"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "A higher number can still be worse."
+    },
+    {
+     "say": "Can the rival actually pay?",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Will regulators approve?",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And how long will it take?",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying it blocks all rivals",
+      "Only raises the bar."
+     ],
+     [
+      "m2",
+      "Confusing who pays",
+      "Know which."
+     ],
+     [
+      "m3",
+      "Setting it huge",
+      "Legal risk."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, a fee raises the bar but does not block all rivals.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, know whether the target or buyer pays.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, very large fees can be challenged.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "What",
+      "Payment if the deal fails."
+     ],
+     [
+      "a2",
+      "Why",
+      "Protection and commitment."
+     ],
+     [
+      "a3",
+      "Effect",
+      "Rival needs a bit more."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "A breakup fee is paid if the deal ends for agreed reasons.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "It protects the buyer's investment and shows commitment.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Here a rival must beat $1,030 million; at $1,080 the switch still makes sense.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**A breakup fee** is a payment if a signed deal ends for agreed reasons, commonly when the target takes a superior offer. **Here:** $30M; the rival's $1,080M still wins by $50M after the fee. A reverse fee is paid by the buyer if it cannot close."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine reserving a house and agreeing that if the seller accepts another offer, you get your costs back. It does not stop a higher bid, but the bid must be higher enough to cover your costs.",
+    "Interviewers want the arithmetic and the judgment about certainty.",
+    "Signing a deal is not closing it. Both sides spend money and reveal information, and the fee protects against one walking away.",
+    "Its size is a balance: enough to compensate and deter casual walk-aways, not so high that it stops a genuinely better bid.",
+    "Commonly quoted ranges are a few percent of deal value, but check the specific terms."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Breakup fee",
+     "Payment on termination for agreed reasons."
+    ],
+    [
+     "Reverse breakup fee",
+     "Paid by the buyer if it fails to close."
+    ],
+    [
+     "No-shop",
+     "Target may not seek other bids."
+    ],
+    [
+     "Go-shop",
+     "Period in which the target may seek bids."
+    ],
+    [
+     "Superior proposal",
+     "A rival bid the board judges better."
+    ],
+    [
+     "Fiduciary duty",
+     "Directors' duty to shareholders."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Read the triggers.**",
+    "2. **Compute the fee.**",
+    "3. **Compare the rival offer** net of fee.",
+    "4. **Check matching rights.**",
+    "5. **Weigh certainty** of closing each offer.",
+    "6. **Board decides** under its duties."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "A rival offering only 2% more.",
+    "| | |",
+    "| Rival | $1,020M |",
+    "| Fee | −$30M |",
+    "| Net to target | $990M |",
+    "The target stays with the original deal."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Forgetting the matching right.**",
+    "- **Comparing headline prices without certainty of closing.**",
+    "- **Assuming the fee is always paid on any failure.**",
+    "- **Ignoring the reverse fee.**",
+    "- **Treating fee as a percentage of equity when it is stated on enterprise value,** check which."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Define, size, effect.",
+    "\"It's a fee payable on certain terminations, typically if the target takes a better offer. At 3% on a billion it's $30 million, so a rival has to beat about $1.03 billion; an 8% higher bid still wins. It's usually paired with no-shop and matching rights, and there may be a reverse fee for the buyer.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you judge whether a fee is too high?",
+     "Compare with typical fees in similar deals and ask whether it would deter a serious rival."
+    ],
+    [
+     "What does a fee do to the price a rival offers?",
+     "It must rise by at least the fee to give the target the same value."
+    ],
+    [
+     "Who pays the first buyer's own costs if there is no fee?",
+     "The buyer bears them, which may make it reluctant to bid."
+    ],
+    [
+     "Can a fee be paid to the buyer if shareholders vote no?",
+     "Sometimes, or only if another deal follows within a set time, as written."
+    ],
+    [
+     "How would you explain it in one line?",
+     "A payment that compensates a buyer if the deal is dropped for agreed reasons."
+    ],
+    [
+     "Why would a board agree?",
+     "To secure a committed offer while keeping the right to accept a better one."
+    ],
+    [
+     "What is a typical trigger besides a rival bid?",
+     "A change in the board's recommendation, or a breach of the agreement."
+    ],
+    [
+     "Does the fee protect the buyer from a failed approval?",
+     "Usually not; that is what the reverse fee addresses."
+    ],
+    [
+     "Why is it often quoted as a few percent?",
+     "It should compensate costs without preventing competition."
+    ],
+    [
+     "Who benefits from a high fee?",
+     "The first buyer, by deterring rivals."
+    ],
+    [
+     "What triggers a reverse fee?",
+     "Failure to get financing, regulatory approval or shareholder votes, as agreed."
+    ],
+    [
+     "Could target shareholders object?",
+     "Yes, if it seems to block better bids, and courts can review."
+    ],
+    [
+     "How do matching rights affect rivals?",
+     "They make bidding less attractive, since the first buyer can simply match."
+    ],
+    [
+     "Is the fee deductible or expensed?",
+     "Accounting depends on who receives it; the payer generally expenses it."
+    ],
+    [
+     "How should a board compare offers?",
+     "Price, certainty, timing and conditions, net of the fee."
+    ],
+    [
+     "What if the deal is rejected by regulators?",
+     "A reverse fee may apply if the agreement says so."
+    ],
+    [
+     "Why would a target agree to a go-shop?",
+     "To check the market after signing."
+    ],
+    [
+     "Does a fee change the price?",
+     "It affects the net value a rival must offer."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You agree to sell your **bike** to a friend. If you sell to someone else, you owe the friend **$3**.",
+  "A new buyer must offer **more than $3 extra** to be worth it.",
+  "It protects your friend's effort.",
+  "But don't make the $3 so big no one else can bid."
+ ],
+ "deeper": [
+  {
+   "title": "Matching",
+   "body": [
+    "Rival $1,080, buyer matches $1,080: target stays with buyer and pays no fee.",
+    "Rivals know this and may hesitate."
+   ]
+  },
+  {
+   "title": "Certainty",
+   "body": [
+    "Rival $1,040 with uncertain financing versus $1,000 certain: $1,040 − $30 = $1,010.",
+    "A small gain for a large risk may not be worth it."
+   ]
+  },
+  {
+   "title": "Reverse fee",
+   "body": [
+    "Buyer's reverse fee of 6%, or $60M, compensates if it can't close.",
+    "It helps the target judge the risk."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "0.03*1000",
+   30
+  ],
+  [
+   "1000*1.08",
+   1080
+  ],
+  [
+   "1080-1000-30",
+   50
+  ],
+  [
+   "1000+30",
+   1030
+  ],
+  [
+   "1000*1.02",
+   1020
+  ],
+  [
+   "1020-30",
+   990
+  ],
+  [
+   "1040-30",
+   1010
+  ],
+  [
+   "0.06*1000",
+   60
+  ]
+ ]
+}
