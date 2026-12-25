@@ -78,6 +78,11 @@
     {"id": "ib-dcf-006", "file": "ib-dcf-006.json", "title": "Unlevering and relevering beta", "topic": "DCF", "level": "Advanced", "audio": "audio/ib-dcf-006.json"},
     {"id": "ib-dcf-007", "file": "ib-dcf-007.json", "title": "The after-tax cost of debt", "topic": "DCF", "level": "Basic", "audio": "audio/ib-dcf-007.json"},
     {"id": "ib-dcf-008", "file": "ib-dcf-008.json", "title": "Terminal value with perpetual growth", "topic": "DCF", "level": "Basic", "audio": "audio/ib-dcf-008.json"},
+    {"id": "ib-dcf-009", "file": "ib-dcf-009.json", "title": "Terminal value with an exit multiple", "topic": "DCF", "level": "Basic", "audio": "audio/ib-dcf-009.json"},
+    {"id": "ib-dcf-010", "file": "ib-dcf-010.json", "title": "Choosing a long-term growth rate", "topic": "DCF", "level": "Basic", "audio": "audio/ib-dcf-010.json"},
+    {"id": "ib-dcf-011", "file": "ib-dcf-011.json", "title": "How much value comes from the terminal value", "topic": "DCF", "level": "Advanced", "audio": "audio/ib-dcf-011.json"},
+    {"id": "ib-dcf-012", "file": "ib-dcf-012.json", "title": "The mid-year convention", "topic": "DCF", "level": "Advanced", "audio": "audio/ib-dcf-012.json"},
+    {"id": "ib-dcf-013", "file": "ib-dcf-013.json", "title": "More depreciation in a DCF", "topic": "DCF", "level": "Advanced", "audio": "audio/ib-dcf-013.json"},
     {"id": "ib-ma-001", "file": "ib-ma-001.json", "title": "Walk me through a merger model", "topic": "M&A", "level": "Basic", "audio": "audio/ib-ma-001.json"},
     {"id": "ib-ma-002", "file": "ib-ma-002.json", "title": "Accretion and dilution", "topic": "M&A", "level": "Basic", "audio": "audio/ib-ma-002.json"},
     {"id": "ib-lbo-001", "file": "ib-lbo-001.json", "title": "What is a leveraged buyout?", "topic": "LBO", "level": "Basic", "audio": "audio/ib-lbo-001.json"}

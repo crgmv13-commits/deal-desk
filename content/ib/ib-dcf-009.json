@@ -1,0 +1,880 @@
+{
+ "id": "ib-dcf-009",
+ "title": "Terminal value with an exit multiple",
+ "question": "How does the exit multiple method work? Year-five EBITDA is $350 million, peers trade at 8 times, WACC is 9% and final-year free cash flow is $200 million. Find the terminal value, bring it to today, and say what growth rate it implies.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Sell it in year five",
+    "sub": "The exit multiple method",
+    "tags": [
+     "EBITDA $350M",
+     "Multiple 8×",
+     "WACC 9%"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "How does the exit multiple method work?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Year-five EBITDA is $350 million, peers trade at 8 times and WACC is 9%.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    },
+    {
+     "say": "What growth does the answer quietly assume?"
+    }
+   ]
+  },
+  {
+   "chapter": "Idea",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "building",
+      "label": "End of year 5",
+      "sub": "Pretend the business is sold"
+     },
+     {
+      "arrow": "a1",
+      "label": "at"
+     },
+     {
+      "node": "b",
+      "icon": "money",
+      "label": "A market multiple",
+      "sub": "What buyers pay per dollar"
+     },
+     {
+      "arrow": "a2",
+      "label": "gives"
+     },
+     {
+      "node": "c",
+      "icon": "check",
+      "label": "Terminal value",
+      "sub": "Then discounted to today"
+     }
+    ],
+    "heading": "Imagine a sale at the end"
+   },
+   "steps": [
+    {
+     "say": "Instead of growing forever, imagine selling the business at the end of year five.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "The price would be a multiple of its profit.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "That price is the terminal value.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "formula",
+    "heading": "The calculation",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "TV = final EBITDA × multiple"
+     },
+     {
+      "id": "f2",
+      "text": "$350M × 8"
+     },
+     {
+      "id": "f3",
+      "text": "= $2,800M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Multiply final-year EBITDA by the multiple.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "$350 million times 8.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "$2,800 million, at the end of year five.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Today",
+   "scene": {
+    "type": "formula",
+    "heading": "Discount it",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "$2,800M ÷ 1.09 five times"
+     },
+     {
+      "id": "f2",
+      "text": "≈ $1,820M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "That is a future figure, so discount it."
+    },
+    {
+     "say": "Divide by 1.09 five times.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Today it is worth about $1,820 million.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Implied",
+   "scene": {
+    "type": "formula",
+    "heading": "What growth is inside?",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "TV = cash × (1 + g) ÷ (r − g)"
+     },
+     {
+      "id": "f2",
+      "text": "g = (TV × r − cash) ÷ (TV + cash)"
+     },
+     {
+      "id": "f3",
+      "text": "($252 − $200) ÷ $3,000 = 1.7%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Every exit multiple hides a growth assumption."
+    },
+    {
+     "say": "Rearrange the growth formula to solve for g.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "2,800 times 9% is 252, less cash of 200, over 3,000.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "So the multiple implies about 1.7% growth.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Compare",
+   "scene": {
+    "type": "table",
+    "heading": "The two methods, $ millions",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Perpetual growth 3%",
+       "$3,433",
+       "$2,231"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Exit multiple 8×",
+       "$2,800",
+       "$1,820"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Terminal value",
+     "Today"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "A gap worth explaining"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Compare with 3% perpetual growth."
+    },
+    {
+     "say": "That method gave $3,433, or $2,231 today.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "The multiple method gives $2,800, or $1,820.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "A gap like this needs explaining.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Pick",
+   "scene": {
+    "type": "points",
+    "heading": "Choosing a multiple",
+    "items": [
+     [
+      "r1",
+      "Peer multiples",
+      "Today's trading range."
+     ],
+     [
+      "r2",
+      "Lower for maturity",
+      "Growth will have slowed."
+     ],
+     [
+      "r3",
+      "Not today's peak",
+      "Cycles matter."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Choose the multiple with care."
+    },
+    {
+     "say": "Start with similar companies.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "In five years the business will be more mature, so perhaps a lower number.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And avoid taking a boom-time figure.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Sens",
+   "scene": {
+    "type": "table",
+    "heading": "Value today by multiple",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "7×",
+       "$1,593M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "8×",
+       "$1,820M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "9×",
+       "$2,047M"
+      ]
+     }
+    ],
+    "head": [
+     "Multiple",
+     "Today"
+    ]
+   },
+   "steps": [
+    {
+     "say": "A turn either way changes value a lot."
+    },
+    {
+     "say": "At 7 times, about $1,593 million today.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At 8 times, $1,820.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "At 9 times, $2,047.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Total",
+   "scene": {
+    "type": "table",
+    "heading": "Enterprise value both ways",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Forecast years",
+       "$700M",
+       "$700M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Terminal today",
+       "$1,820M",
+       "$2,231M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Enterprise value",
+       "$2,520M",
+       "$2,931M"
+      ]
+     }
+    ],
+    "head": [
+     "Part",
+     "Exit",
+     "Growth"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Add the $700 million from the forecast years.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "With the multiple method, the terminal part is $1,820 million.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Enterprise value is $2,520 million, against $2,931 with growth.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Forgetting to discount",
+      "It is a year-five value."
+     ],
+     [
+      "m2",
+      "Using forward with trailing multiple",
+      "Match them."
+     ],
+     [
+      "m3",
+      "Using a peak multiple",
+      "Normalize."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, discount the terminal value.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, a trailing multiple goes with year-five profit, a forward one with year six.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, do not use an unusually high market multiple.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Method",
+      "Multiple × final EBITDA."
+     ],
+     [
+      "a2",
+      "Numbers",
+      "$2,800M; today about $1,820M."
+     ],
+     [
+      "a3",
+      "Check",
+      "Implies 1.7% growth."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I multiply final-year EBITDA by a peer multiple and discount it.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "That is $2,800 million, about $1,820 million today.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "I check the implied growth, about 1.7% here.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**TV** = $350M × 8 = **$2,800M** at the end of year five; today $2,800 ÷ 1.09^5 = **$1,820M**.",
+    "**Implied growth** = (2,800 × 9% − 200) ÷ (2,800 + 200) = **1.7%**."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of valuing a rental house with a plan to sell it after five years. You would estimate the rent for five years, then the price a buyer would pay at the end, often by looking at what similar houses sell for per dollar of rent. That end price is the terminal value.",
+    "Interviewers like the follow-up on implied growth, because it shows whether you can connect the two methods rather than treat them as separate recipes.",
+    "The exit multiple method borrows the market's view of what a mature business is worth per dollar of profit. It is easy to explain and links the DCF to real prices.",
+    "Its weakness is that it mixes a market price into an intrinsic method: if today's market is expensive, your DCF becomes expensive too.",
+    "Checking the implied growth rate keeps the two methods honest with each other."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Terminal value",
+     "Value of cash flows beyond the forecast."
+    ],
+    [
+     "Exit multiple",
+     "Multiple applied at the end of the forecast."
+    ],
+    [
+     "Implied growth",
+     "Growth rate consistent with the chosen multiple."
+    ],
+    [
+     "Trailing and forward",
+     "Multiple based on the past or next year's figure."
+    ],
+    [
+     "Normalized EBITDA",
+     "Typical profit without one-offs."
+    ],
+    [
+     "Present value",
+     "Today's worth of a future amount."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Normalize final-year EBITDA.**",
+    "2. **Pick the multiple** from peers, adjusting for maturity.",
+    "3. **Multiply.**",
+    "4. **Discount** by the same number of years.",
+    "5. **Add** to the value of the forecast years.",
+    "6. **Compute implied growth.**",
+    "7. **Show sensitivities.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Enterprise value with $700M of forecast-year value.",
+    "| Method | Terminal today | Enterprise value |",
+    "| Exit 8× | $1,820M | $2,520M |",
+    "| Growth 3% | $2,231M | $2,931M |",
+    "A $411M difference between methods."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Applying an EBIT multiple to EBITDA.**",
+    "- **Discounting one year too many or too few.**",
+    "- **Ignoring implied growth.**",
+    "- **Using a multiple that includes a control premium** for a standalone value.",
+    "- **Forgetting that mid-year timing changes the discounting.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Formula, discount, cross-check.",
+    "\"I apply a peer EBITDA multiple to final-year EBITDA, giving $2.8 billion, about $1.8 billion today. Then I solve for implied growth, about 1.7%, and compare it with the growth method to see whether the assumptions agree.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you present the result to a client?",
+     "Show both methods side by side with the implied growth and the implied multiple."
+    ],
+    [
+     "Why discount the terminal value at all?",
+     "It is money received, in effect, five years from now, so it is worth less today."
+    ],
+    [
+     "Which gives more weight to the future, the multiple or growth method?",
+     "Neither by nature; it depends on the multiple and the growth rate chosen."
+    ],
+    [
+     "How would you explain the method in one line?",
+     "Assume the business is sold at the end of the forecast for a market multiple of its profit, and discount that price to today."
+    ],
+    [
+     "What if peers have no comparable multiple?",
+     "Rely more on the growth method, or find a broader set and state the limitation."
+    ],
+    [
+     "How does a control premium affect it?",
+     "A precedent-based multiple includes one, which would inflate a standalone value; use trading multiples for that."
+    ],
+    [
+     "Is it fine to use the current multiple?",
+     "It is common, but think about whether today's market is unusually high or low."
+    ],
+    [
+     "Which method do bankers prefer?",
+     "Both are common; showing both is good practice."
+    ],
+    [
+     "Why might the multiple method give a higher value?",
+     "Today's multiples may embed more growth than your long-term view."
+    ],
+    [
+     "Should the multiple be forward or trailing?",
+     "Match it to the profit year it multiplies."
+    ],
+    [
+     "What multiple for a cyclical company?",
+     "A mid-cycle one, applied to mid-cycle profit."
+    ],
+    [
+     "What happens if WACC rises?",
+     "Terminal value stays the same in year five, but its value today falls."
+    ],
+    [
+     "What multiple matches 3% growth here?",
+     "The growth-method TV of $3,433M is 9.8 times EBITDA."
+    ],
+    [
+     "Why normalize the final year?",
+     "One odd year would be multiplied many times over."
+    ],
+    [
+     "Is EV/EBITDA the only choice?",
+     "No; EV/EBIT or price multiples can be used if they suit the industry."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Imagine you'll **sell your lemonade stand** in five years.",
+  "Buyers might pay **8 times** what it earns.",
+  "If it earns **$35**, they pay **$280**.",
+  "But $280 later is worth less than $280 today, so shrink it."
+ ],
+ "deeper": [
+  {
+   "title": "Mid-year timing",
+   "body": [
+    "With mid-year cash flows, a multiple-based terminal value is still discounted at **5 years**, since a sale happens at year end.",
+    "The growth method, built from mid-year flows, is often discounted at 4.5 years."
+   ]
+  },
+  {
+   "title": "Multiple and growth",
+   "body": [
+    "Using our formula, a 6× multiple ($2,100M) implies growth of **−0.48%**.",
+    "A market pricing a business at that level expects slow decline."
+   ]
+  },
+  {
+   "title": "Sanity on returns",
+   "body": [
+    "If implied growth exceeds long-run economic growth, the multiple is too high for a mature company.",
+    "Test: 12× on $350M is $4,200M, implying about **4.0%** growth forever, probably too much."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "350*8",
+   2800
+  ],
+  [
+   "2800/1.09**5",
+   1819.81
+  ],
+  [
+   "2800*0.09-200",
+   52
+  ],
+  [
+   "2800+200",
+   3000
+  ],
+  [
+   "52/3000*100",
+   1.733
+  ],
+  [
+   "350*7/1.09**5",
+   1592.33
+  ],
+  [
+   "350*9/1.09**5",
+   2047.29
+  ],
+  [
+   "700+1820",
+   2520
+  ],
+  [
+   "700+2231",
+   2931
+  ],
+  [
+   "2931-2520",
+   411
+  ],
+  [
+   "3433/350",
+   9.81
+  ],
+  [
+   "6*350",
+   2100
+  ],
+  [
+   "(2100*0.09-200)/2300*100",
+   -0.478
+  ],
+  [
+   "12*350",
+   4200
+  ],
+  [
+   "(4200*0.09-200)/4400*100",
+   4.045
+  ]
+ ]
+}

@@ -1,0 +1,893 @@
+{
+ "id": "ib-dcf-013",
+ "title": "More depreciation in a DCF",
+ "question": "In a DCF, depreciation rises by $10 million in one year, with a 25% tax rate. What happens to free cash flow and value? Would the answer change if the extra depreciation were not deductible for tax?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Extra depreciation",
+    "sub": "Does value go up or down?",
+    "tags": [
+     "+$10M",
+     "Tax 25%"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "Depreciation rises $10 million in one year of your DCF.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1"
+     ]
+    },
+    {
+     "say": "What happens to free cash flow and value?",
+     "show": [
+      "sub",
+      "tag2"
+     ],
+     "focus": [
+      "sub",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Steps",
+   "scene": {
+    "type": "table",
+    "heading": "The free cash flow build, $M",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "EBITDA",
+       "$0"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "EBIT",
+       "−$10"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Tax at 25%",
+       "+$2.50"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "NOPAT",
+       "−$7.50"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "Add back depreciation",
+       "+$10"
+      ]
+     },
+     {
+      "id": "f",
+      "cells": [
+       "Free cash flow",
+       "+$2.50"
+      ]
+     }
+    ],
+    "head": [
+     "Line",
+     "Change"
+    ]
+   },
+   "steps": [
+    {
+     "say": "EBITDA does not change, since it is before depreciation.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "EBIT falls by $10 million.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Tax falls by $2.50 million.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "So net operating profit after tax falls $7.50 million.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Add back the $10, and free cash flow rises $2.50.",
+     "show": [
+      "e",
+      "f"
+     ],
+     "focus": [
+      "e",
+      "f"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "formula",
+    "heading": "What it adds to value",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "One year: +$2.50M at its timing"
+     },
+     {
+      "id": "f2",
+      "text": "Value = $2.50M ÷ 1.10 for year 1"
+     },
+     {
+      "id": "f3",
+      "text": "≈ +$2.27M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Discount the extra cash.",
+     "show": [
+      "f1"
+     ]
+    },
+    {
+     "say": "In year one at 10%, it is worth about $2.27 million.",
+     "show": [
+      "f2",
+      "f3"
+     ],
+     "focus": [
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Not tax",
+   "scene": {
+    "type": "compare",
+    "heading": "Is it deductible?",
+    "cards": [
+     {
+      "id": "y",
+      "title": "Deductible",
+      "big": "+$2.50M",
+      "sub": "Tax saved"
+     },
+     {
+      "id": "n",
+      "title": "Book only",
+      "big": "$0",
+      "sub": "No tax effect"
+     }
+    ],
+    "lines": [
+     {
+      "id": "x",
+      "text": "Cash taxes decide"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now suppose it is only a book entry, not allowed for tax.",
+     "show": [
+      "y",
+      "n"
+     ]
+    },
+    {
+     "say": "Then tax paid does not change.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    },
+    {
+     "say": "Free cash flow is unchanged, so value is unchanged.",
+     "show": [
+      "x"
+     ],
+     "focus": [
+      "x"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Capex",
+   "scene": {
+    "type": "points",
+    "heading": "But ask why",
+    "items": [
+     [
+      "r1",
+      "More spending?",
+      "Capex would cut cash."
+     ],
+     [
+      "r2",
+      "Faster write-off?",
+      "Timing only."
+     ],
+     [
+      "r3",
+      "Lower asset value?",
+      "A warning sign."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Ask why depreciation rose."
+    },
+    {
+     "say": "If it is because of more spending, that spending lowers cash.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "If the tax schedule is faster, it only moves tax between years.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "If assets are wearing out faster, replacement costs may be coming.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Timing",
+   "scene": {
+    "type": "table",
+    "heading": "Faster tax depreciation",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Year 1",
+       "+$2.50"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Later years",
+       "−$2.50 in total"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Value today",
+       "Positive"
+      ]
+     }
+    ],
+    "head": [
+     "Year",
+     "Tax saving"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Sooner is worth more"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "If it is only timing, the total deductions are unchanged."
+    },
+    {
+     "say": "You save now,",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "and pay back later.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Because money now is worth more, value still rises a little.",
+     "show": [
+      "c",
+      "n"
+     ],
+     "focus": [
+      "c",
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "TV",
+   "scene": {
+    "type": "points",
+    "heading": "In the terminal year",
+    "items": [
+     [
+      "r1",
+      "D&A and capex",
+      "Should be consistent."
+     ],
+     [
+      "r2",
+      "Capex above D&A",
+      "For a growing firm."
+     ],
+     [
+      "r3",
+      "Permanent D&A above capex",
+      "Shrinking assets."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Terminal value deserves special care."
+    },
+    {
+     "say": "A growing company usually spends more than it depreciates.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "High depreciation forever with little spending means the business is shrinking.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "Keep the two consistent.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Number",
+   "scene": {
+    "type": "formula",
+    "heading": "Scale it up",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Extra $10M every year, forever"
+     },
+     {
+      "id": "f2",
+      "text": "Extra cash $2.50M a year"
+     },
+     {
+      "id": "f3",
+      "text": "At 10%, no growth: $25M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "If the extra deduction repeated forever, the cash gain would be $2.50 million a year.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "At 10%, that is worth $25 million, but only if nothing else changes.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Exit",
+   "scene": {
+    "type": "compare",
+    "heading": "What about terminal value?",
+    "cards": [
+     {
+      "id": "e",
+      "title": "EV ÷ EBITDA",
+      "big": "No change",
+      "sub": "EBITDA unchanged"
+     },
+     {
+      "id": "b",
+      "title": "EV ÷ EBIT",
+      "big": "Lower",
+      "sub": "EBIT is lower"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Match the multiple to the profit"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Would terminal value change?",
+     "show": [
+      "e",
+      "b"
+     ]
+    },
+    {
+     "say": "With an EBITDA multiple, no, since EBITDA is the same.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "With an EBIT multiple, it would fall, which would be a strange result.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "So pick the multiple with care.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying value falls",
+      "Profit is not cash."
+     ],
+     [
+      "m2",
+      "Ignoring the tax rule",
+      "Deductibility decides."
+     ],
+     [
+      "m3",
+      "Ignoring capex",
+      "Replacement costs."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, lower profit does not mean lower value.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, ask whether it is tax deductible.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, remember the spending needed to keep assets.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Effect",
+      "FCF +$2.5M."
+     ],
+     [
+      "a2",
+      "Value",
+      "Value up slightly."
+     ],
+     [
+      "a3",
+      "Caveat",
+      "Deductibility and capex."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "Free cash flow rises by the tax saved, $2.50 million.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Value rises by the present value of that saving.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Unless it's not deductible, and watch what drives it.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Free cash flow rises by $10M × 25% = $2.50M**, because of the tax saving, so value rises by its present value (about $2.27M if in year one at 10%).",
+    "**If not deductible for tax,** cash flow and value are unchanged. **If it comes from more capital spending,** that spending reduces value."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine a delivery firm that decides its vans will last fewer years. Each year it records a bigger wear cost. It has not paid anything extra, but its taxable profit is smaller, so it keeps a bit more cash. The sooner the vans wear out, though, the sooner it must buy new ones.",
+    "Interviewers use this to check that you separate profit from cash and then ask what really changed.",
+    "Depreciation is not cash, but it changes the tax bill. In a DCF, only cash matters, so its effect runs through tax.",
+    "Interviewers like this because a candidate who thinks in terms of profit will say value falls.",
+    "A complete answer asks what caused the change."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Depreciation",
+     "Non-cash charge spreading asset cost."
+    ],
+    [
+     "Tax shield",
+     "Tax saved through a deduction."
+    ],
+    [
+     "NOPAT",
+     "Operating profit after tax."
+    ],
+    [
+     "Free cash flow",
+     "Cash after tax and reinvestment."
+    ],
+    [
+     "Capital expenditure",
+     "Spending on long-lived assets."
+    ],
+    [
+     "Deductible",
+     "Allowed to reduce taxable income."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "0. **Ask whether the change is in the tax books or only the investor books.**",
+    "1. **Check EBITDA:** unchanged.",
+    "2. **Subtract extra depreciation** to get EBIT.",
+    "3. **Apply tax.**",
+    "4. **Add back depreciation.**",
+    "5. **Discount the change.**",
+    "6. **Ask about deductibility and cause.**",
+    "7. **Keep capex consistent** in terminal value."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "| | Base | +$10 D&A |",
+    "| EBITDA | $150 | $150 |",
+    "| D&A | $30 | $40 |",
+    "| EBIT | $120 | $110 |",
+    "| NOPAT | $90 | $82.50 |",
+    "| + D&A | $30 | $40 |",
+    "| − Capex | $35 | $35 |",
+    "| FCF | $85 | $87.50 |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Treating depreciation as a cash cost.**",
+    "- **Forgetting the tax rate.**",
+    "- **Letting D&A exceed capex forever.**",
+    "- **Using book tax instead of cash tax.**",
+    "- **Ignoring why depreciation changed.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Walk it, then qualify.",
+    "\"Profit falls, but free cash flow rises by the tax saved, $2.50 million, assuming it's deductible, so value goes up by its present value. If it's book only, no change. And if it reflects more capital spending, that spending would lower value.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you summarize your answer?",
+     "Cash rises by the tax saved if deductible, is unchanged if not, and the real question is what caused the change."
+    ],
+    [
+     "Why might an interviewer add capital spending?",
+     "To see whether you notice that new assets cost cash before they produce any deduction."
+    ],
+    [
+     "What happens to return on assets?",
+     "It falls in the near term, since profit is lower."
+    ],
+    [
+     "What would you check in the accounts?",
+     "Whether the change is a new useful life estimate, new assets, or a tax election."
+    ],
+    [
+     "Can depreciation be negative?",
+     "No, though gains or reversals can appear elsewhere."
+    ],
+    [
+     "How would you say it in one line?",
+     "Depreciation itself costs no cash, but it lowers taxes, so free cash flow rises by depreciation times the tax rate."
+    ],
+    [
+     "What is the effect on NOPAT?",
+     "It falls by depreciation times one minus the tax rate, here $7.50 million."
+    ],
+    [
+     "Would the company want higher depreciation?",
+     "For tax, yes when it brings savings sooner; for reported profit, it looks worse."
+    ],
+    [
+     "How does it affect net income in the accounts?",
+     "Net income falls, while cash from operations rises by the tax saved."
+    ],
+    [
+     "Does EBITDA change?",
+     "No."
+    ],
+    [
+     "Does it affect an exit-multiple terminal value?",
+     "Not if the multiple is EV/EBITDA, since EBITDA is unchanged."
+    ],
+    [
+     "Would EV/EBIT terminal value change?",
+     "Yes, because EBIT falls; be careful."
+    ],
+    [
+     "What if the company has no taxable profit?",
+     "No current tax saving; the benefit may come later."
+    ],
+    [
+     "Which number should a DCF use for tax?",
+     "Cash taxes expected to be paid."
+    ],
+    [
+     "Why is faster depreciation good for value?",
+     "It brings tax savings earlier."
+    ],
+    [
+     "If capex rose $50 to cause the extra depreciation, what then?",
+     "Cash falls $50 now, offset only partly by later tax savings."
+    ],
+    [
+     "Does it change WACC?",
+     "Not directly."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Your **lemonade juicer** is wearing out faster than you thought.",
+  "You write a bigger **wear** cost.",
+  "The tax collector lets you subtract it, so you pay **less tax** and keep more coins.",
+  "But remember: you'll need a **new juicer** sooner."
+ ],
+ "deeper": [
+  {
+   "title": "Value of timing",
+   "body": [
+    "A $100 asset: straight-line gives $20 a year for five years; faster gives $40, then $15 four times.",
+    "At 10% and 25% tax, the faster schedule is worth about **$0.94** more today."
+   ]
+  },
+  {
+   "title": "Terminal consistency",
+   "body": [
+    "If year-five D&A is $40 but capex $25, the asset base is shrinking by $15 a year.",
+    "For a growing firm, raise capex above D&A before computing terminal value."
+   ]
+  },
+  {
+   "title": "Deferred tax",
+   "body": [
+    "Books may use straight-line while tax uses faster. Then model cash tax from tax depreciation, and the book figure for reporting.",
+    "The difference is deferred tax, which a DCF picks up through cash taxes."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "10*0.25",
+   2.5
+  ],
+  [
+   "10-2.5",
+   7.5
+  ],
+  [
+   "2.5/1.1",
+   2.27
+  ],
+  [
+   "2.5/0.1",
+   25
+  ],
+  [
+   "150-30",
+   120
+  ],
+  [
+   "120*0.75",
+   90
+  ],
+  [
+   "150-40",
+   110
+  ],
+  [
+   "110*0.75",
+   82.5
+  ],
+  [
+   "90+30-35",
+   85
+  ],
+  [
+   "82.5+40-35",
+   87.5
+  ],
+  [
+   "0.25*(40/1.1+15/1.1**2+15/1.1**3+15/1.1**4+15/1.1**5-20*(1/1.1+1/1.1**2+1/1.1**3+1/1.1**4+1/1.1**5))",
+   0.943
+  ],
+  [
+   "40-25",
+   15
+  ]
+ ]
+}

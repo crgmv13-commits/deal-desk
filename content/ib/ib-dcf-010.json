@@ -1,0 +1,861 @@
+{
+ "id": "ib-dcf-010",
+ "title": "Choosing a long-term growth rate",
+ "question": "How would you choose the long-term growth rate for a terminal value? Explain why 7% is a problem for a mature company with a 9% discount rate, and show what the value does at 2%, 4% and 7% with $100 million of next year's cash flow.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "How fast forever?",
+    "sub": "Picking the long-run growth rate",
+    "tags": [
+     "WACC 9%",
+     "Cash $100M"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "How would you choose a long-term growth rate?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Why is 7% a problem when the discount rate is 9%?",
+     "show": [
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "tag1",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Anchor",
+   "scene": {
+    "type": "points",
+    "heading": "Anchors for long-run growth",
+    "items": [
+     [
+      "r1",
+      "Inflation",
+      "Prices rise over time."
+     ],
+     [
+      "r2",
+      "The economy",
+      "Real growth plus inflation."
+     ],
+     [
+      "r3",
+      "The industry",
+      "Shrinking or mature?"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Start with anchors."
+    },
+    {
+     "say": "Inflation: prices tend to rise.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "The long-run growth of the whole economy.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And the outlook for the industry.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Ceiling",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "building",
+      "label": "A company grows",
+      "sub": "Faster than the economy"
+     },
+     {
+      "arrow": "a1",
+      "label": "for decades"
+     },
+     {
+      "node": "b",
+      "icon": "tower",
+      "label": "It takes over",
+      "sub": "A bigger and bigger share"
+     },
+     {
+      "arrow": "a2",
+      "label": "eventually"
+     },
+     {
+      "node": "c",
+      "icon": "cross",
+      "label": "Impossible",
+      "sub": "Larger than the economy"
+     }
+    ],
+    "heading": "Why there is a ceiling"
+   },
+   "steps": [
+    {
+     "say": "A company growing faster than the economy,",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "for long enough, becomes a larger and larger part of it.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "Forever, that is impossible. So growth must be modest.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Table",
+   "scene": {
+    "type": "table",
+    "heading": "Value = $100M ÷ (9% − g)",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "2%",
+       "$1,429M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "4%",
+       "$2,000M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "7%",
+       "$5,000M"
+      ]
+     }
+    ],
+    "head": [
+     "Growth",
+     "Value"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now see what growth does."
+    },
+    {
+     "say": "At 2%, $100 million of cash is worth $1,429 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "At 4%, $2,000 million.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "At 7%, $5,000 million. The value balloons.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why7",
+   "scene": {
+    "type": "compare",
+    "heading": "The 7% problem",
+    "cards": [
+     {
+      "id": "s",
+      "title": "Small gap",
+      "big": "2%",
+      "sub": "Between rate and growth"
+     },
+     {
+      "id": "b",
+      "title": "Big swing",
+      "big": "$5,000M",
+      "sub": "A point changes all"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Tiny changes, huge results"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "At 7%, the gap with the rate is just 2%.",
+     "show": [
+      "s",
+      "b"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "Change growth to 8% and value becomes $10,000 million.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "The answer is unstable and unbelievable.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Reinvest",
+   "scene": {
+    "type": "formula",
+    "heading": "Growth costs money",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Growth = return on new money × reinvestment share"
+     },
+     {
+      "id": "f2",
+      "text": "3% = 15% × 20%",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Growth is also not free."
+    },
+    {
+     "say": "Growth comes from reinvesting, at some return.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "With a 15% return, 3% growth needs 20% of profit put back.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Check",
+   "scene": {
+    "type": "table",
+    "heading": "Cross-check the implied multiple",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "2%",
+       "9.5×"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "4%",
+       "13.3×"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "7%",
+       "33.3×"
+      ]
+     }
+    ],
+    "head": [
+     "Growth",
+     "Value ÷ $150M EBITDA"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Check the multiple the growth implies."
+    },
+    {
+     "say": "With EBITDA of $150 million, 2% means 9.5 times.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "4% means 13.3 times.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "7% would mean 33 times, far above most mature companies.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Range",
+   "scene": {
+    "type": "points",
+    "heading": "In practice",
+    "items": [
+     [
+      "r1",
+      "Often 2 to 3%",
+      "A common range in US dollar work."
+     ],
+     [
+      "r2",
+      "Justify it",
+      "State your reasoning."
+     ],
+     [
+      "r3",
+      "Show a range",
+      "Sensitivity table."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "In practice, many US analyses use around 2 to 3%.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "State why, and show a range.",
+     "show": [
+      "r2",
+      "r3"
+     ],
+     "focus": [
+      "r2",
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Real",
+   "scene": {
+    "type": "table",
+    "heading": "Nominal and real must match",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Nominal",
+       "Include inflation",
+       "Include inflation"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Real",
+       "Exclude it",
+       "Exclude it"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Cash flows",
+     "Rate"
+    ]
+   },
+   "steps": [
+    {
+     "say": "One more rule."
+    },
+    {
+     "say": "If your cash flows include inflation, the discount rate and growth must too.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "If they exclude it, exclude it everywhere.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Mixing the two gives nonsense."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Growth near the discount rate",
+      "Unstable."
+     ],
+     [
+      "m2",
+      "Copying near-term growth",
+      "It fades."
+     ],
+     [
+      "m3",
+      "Ignoring reinvestment",
+      "Growth costs cash."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, keep growth well below the discount rate.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not carry recent fast growth forever.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, make sure the cash flow funds the growth.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Anchor",
+      "Inflation and economy."
+     ],
+     [
+      "a2",
+      "Limit",
+      "Below WACC, below GDP."
+     ],
+     [
+      "a3",
+      "Test",
+      "Implied multiple and range."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I anchor on inflation and long-run economic growth.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "It must be well below the discount rate, and not above the economy.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "I check the implied multiple and show a range.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Choose a modest rate** anchored on inflation and long-run economic growth, consistent with the industry and the reinvestment in your cash flow.",
+    "**7% is a problem:** it likely exceeds the economy's long-run pace and leaves only a 2% gap with 9%, so values swing wildly: $1,429M at 2%, $2,000M at 4%, **$5,000M at 7%**."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "The growth rate is a statement about the very long run, decades beyond any forecast. A wise answer starts from the big picture, the whole economy and prices, and only then adjusts for this company.",
+    "Because a small change can swing the value, always show the reader a table of outcomes.",
+    "The terminal growth rate is one of the most powerful numbers in a DCF and one of the least certain. A defensible choice, with a range, is more honest than a precise guess.",
+    "A useful discipline is to ask what the company would look like after many years at that rate.",
+    "Interviewers want to hear the anchors, the ceiling and the check."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Terminal growth rate",
+     "Assumed constant long-run growth."
+    ],
+    [
+     "Nominal growth",
+     "Including inflation."
+    ],
+    [
+     "Real growth",
+     "Excluding inflation."
+    ],
+    [
+     "Return on invested capital",
+     "Profit after tax relative to money invested."
+    ],
+    [
+     "Reinvestment rate",
+     "Share of profit put back into the business."
+    ],
+    [
+     "Implied multiple",
+     "Terminal value divided by EBITDA."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Start with inflation** expectations.",
+    "2. **Add a little real growth** if justified.",
+    "3. **Keep it below long-run economic growth.**",
+    "4. **Keep it well below WACC.**",
+    "5. **Check reinvestment** supports it.",
+    "6. **Check the implied multiple.**",
+    "7. **Show sensitivity.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "The effect of one point of growth at WACC 9%.",
+    "| From | To | Change in value |",
+    "| 2% → 3% | $1,429 → $1,667 | +$238M |",
+    "| 6% → 7% | $3,333 → $5,000 | +$1,667M |",
+    "The same one-point step is far larger near the discount rate."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Choosing growth to hit a target price.**",
+    "- **Using growth above the economy.**",
+    "- **Not matching nominal and real.**",
+    "- **Ignoring shrinking industries,** which may justify negative growth.",
+    "- **No sensitivity table.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Anchors, limits, check.",
+    "\"I'd pick something close to long-run inflation, perhaps a bit more, never above long-run economic growth and well below WACC. Then I'd check the implied multiple and reinvestment and show a range of rates.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Would you use the same rate for every country?",
+     "No. Inflation and growth differ, and the currency of the cash flows must match."
+    ],
+    [
+     "Is 0% ever sensible?",
+     "Yes, for a business whose sales and prices are flat, or to be conservative."
+    ],
+    [
+     "Why not use a very precise 2.37%?",
+     "The input is too uncertain to justify that precision; use round figures and a range."
+    ],
+    [
+     "What is the biggest mistake?",
+     "Letting a high growth rate do the work of an optimistic forecast."
+    ],
+    [
+     "How would you say it in one line?",
+     "Pick a low, defensible rate tied to inflation and the economy, well below the discount rate, and show a range."
+    ],
+    [
+     "What if the industry is expected to shrink?",
+     "Use zero or negative growth and reflect the decline in cash flows."
+    ],
+    [
+     "Why does inflation matter?",
+     "Prices usually rise, so nominal cash flows grow even if quantities don't."
+    ],
+    [
+     "How do you check that growth matches investment?",
+     "Compare the reinvestment in your cash flow with growth divided by return on capital."
+    ],
+    [
+     "Would you ever use a negative growth rate?",
+     "Yes, for a declining business, with cash flows shrinking accordingly."
+    ],
+    [
+     "What if inflation is high?",
+     "Nominal growth may be higher, but the discount rate should reflect the same inflation."
+    ],
+    [
+     "Can a company grow at the economy's rate without investment?",
+     "Real growth usually needs investment; only price rises may come with little."
+    ],
+    [
+     "How does growth relate to return on capital?",
+     "Growth adds value only if returns exceed the cost of capital."
+    ],
+    [
+     "What if return on new money equals WACC?",
+     "Growth adds no value; the value equals profit divided by WACC."
+    ],
+    [
+     "Why not use 10-year recent growth?",
+     "Past speed may not continue; competition tends to slow fast growers."
+    ],
+    [
+     "What would a client push back on?",
+     "They may want higher growth; ask for evidence and show the effect."
+    ],
+    [
+     "Which matters more: growth or WACC?",
+     "Both; they matter through the gap between them."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A child grows **fast**, but nobody grows fast **forever**.",
+  "If a kid kept growing a foot a year, they'd be taller than a house.",
+  "Companies are the same.",
+  "So we pick a **gentle** long-run number."
+ ],
+ "deeper": [
+  {
+   "title": "No free growth",
+   "body": [
+    "Profit after tax $100, return on new capital 9%, WACC 9%: any growth rate gives the same value, **$1,111M**.",
+    "Growth adds nothing if returns equal the cost of capital."
+   ]
+  },
+  {
+   "title": "Value driver formula",
+   "body": [
+    "Value = profit × (1 − g ÷ return) ÷ (WACC − g).",
+    "Profit $100, return 15%, growth 3%: $80 ÷ 6% = **$1,333M**."
+   ]
+  },
+  {
+   "title": "Shrinking business",
+   "body": [
+    "Growth −2% at WACC 9% with next cash $100M: value $100 ÷ 11% = **$909M**.",
+    "A declining business can still be worth buying at the right price."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100/0.07",
+   1428.57
+  ],
+  [
+   "100/0.05",
+   2000
+  ],
+  [
+   "100/0.02",
+   5000
+  ],
+  [
+   "100/0.01",
+   10000
+  ],
+  [
+   "0.15*0.2",
+   0.03
+  ],
+  [
+   "1428.57/150",
+   9.52
+  ],
+  [
+   "2000/150",
+   13.33
+  ],
+  [
+   "5000/150",
+   33.33
+  ],
+  [
+   "100/0.06",
+   1666.67
+  ],
+  [
+   "100/0.03",
+   3333.33
+  ],
+  [
+   "1666.67-1428.57",
+   238.1
+  ],
+  [
+   "5000-3333.33",
+   1666.67
+  ],
+  [
+   "100/0.09",
+   1111.11
+  ],
+  [
+   "80/0.06",
+   1333.33
+  ],
+  [
+   "100/0.11",
+   909.09
+  ]
+ ]
+}

@@ -1,0 +1,836 @@
+{
+ "id": "ib-dcf-011",
+ "title": "How much value comes from the terminal value",
+ "question": "In your DCF, the terminal value accounts for 76% of enterprise value. Is that a problem? How can you check and reduce the dependence? The five forecast years are worth $700 million and the terminal value $2,231 million today.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Mostly the far future",
+    "sub": "Is 76% too much?",
+    "tags": [
+     "Years 1-5: $700M",
+     "Terminal: $2,231M"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "The terminal value is 76% of your enterprise value.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "Is that a problem, and what can you do about it?",
+     "show": [
+      "sub"
+     ],
+     "focus": [
+      "sub"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Share",
+   "scene": {
+    "type": "bars",
+    "heading": "Where the value comes from",
+    "bars": [
+     {
+      "id": "y",
+      "label": "Years 1 to 5",
+      "value": 700,
+      "text": "$700M"
+     },
+     {
+      "id": "t",
+      "label": "Terminal",
+      "value": 2231,
+      "text": "$2,231M"
+     }
+    ],
+    "max": 2400
+   },
+   "steps": [
+    {
+     "say": "The forecast years give $700 million.",
+     "show": [
+      "y"
+     ],
+     "focus": [
+      "y"
+     ]
+    },
+    {
+     "say": "The terminal value gives $2,231 million.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "That is about three quarters of the total.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Normal",
+   "scene": {
+    "type": "points",
+    "heading": "This is normal",
+    "items": [
+     [
+      "r1",
+      "A going concern",
+      "Lasts well beyond five years."
+     ],
+     [
+      "r2",
+      "Growth firms",
+      "Even more later value."
+     ],
+     [
+      "r3",
+      "Not itself a flaw",
+      "But it shows what matters."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "A large share is normal."
+    },
+    {
+     "say": "A business lasts far longer than five years.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Fast growers earn even more of their value later.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "It is not a flaw, but it shows where the risk is.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Check",
+   "scene": {
+    "type": "points",
+    "heading": "Checks to run",
+    "items": [
+     [
+      "r1",
+      "Normalize year five",
+      "Not a boom."
+     ],
+     [
+      "r2",
+      "Implied growth and multiple",
+      "Do both make sense?"
+     ],
+     [
+      "r3",
+      "Sensitivity",
+      "Rate and growth."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Check the assumptions that feed it."
+    },
+    {
+     "say": "Is the last year normal?",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Do implied growth and multiple agree with reality?",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "How does value move with rate and growth?",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Longer",
+   "scene": {
+    "type": "compare",
+    "heading": "Forecast longer",
+    "cards": [
+     {
+      "id": "f",
+      "title": "5 years",
+      "big": "76%",
+      "sub": "Terminal share"
+     },
+     {
+      "id": "t",
+      "title": "10 years",
+      "big": "about 60%",
+      "sub": "Terminal share"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Example: more years, less later value"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "You can forecast further.",
+     "show": [
+      "f",
+      "t"
+     ]
+    },
+    {
+     "say": "Over five years the share is 76%.",
+     "show": [
+      "f"
+     ],
+     "focus": [
+      "f"
+     ]
+    },
+    {
+     "say": "Over ten years it might fall to about 60%, in this example.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "More of the value becomes explicit, but those later years are guesses too.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Sens",
+   "scene": {
+    "type": "table",
+    "heading": "Enterprise value, $ millions",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "WACC 8%",
+       "$3,014",
+       "$3,504",
+       "$4,239"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "WACC 9%",
+       "$2,594",
+       "$2,931",
+       "$3,404"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "g = 2%",
+     "g = 3%",
+     "g = 4%"
+    ]
+   },
+   "steps": [
+    {
+     "say": "A sensitivity table shows the risk."
+    },
+    {
+     "say": "At 9%, value moves from $2,594 to $3,404 across growth rates.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "At 8%, from $3,014 to $4,239.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Story",
+   "scene": {
+    "type": "compare",
+    "heading": "What the number tells you",
+    "cards": [
+     {
+      "id": "h",
+      "title": "Very high share",
+      "big": "Ask why",
+      "sub": "Little near-term cash"
+     },
+     {
+      "id": "l",
+      "title": "Low share",
+      "big": "Near-term cash",
+      "sub": "Fading business"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "The share is a diagnostic"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The share itself tells a story.",
+     "show": [
+      "h",
+      "l"
+     ]
+    },
+    {
+     "say": "A very high share means little cash arrives soon, so the answer leans on distant assumptions.",
+     "show": [
+      "h"
+     ],
+     "focus": [
+      "h"
+     ]
+    },
+    {
+     "say": "A low share means value sits in the near years.",
+     "show": [
+      "l"
+     ],
+     "focus": [
+      "l"
+     ]
+    },
+    {
+     "say": "Use it as a diagnostic.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Cross",
+   "scene": {
+    "type": "points",
+    "heading": "Cross-checks outside the DCF",
+    "items": [
+     [
+      "r1",
+      "Peers",
+      "Trading multiples."
+     ],
+     [
+      "r2",
+      "Precedents",
+      "Deal multiples."
+     ],
+     [
+      "r3",
+      "Price",
+      "What the market implies."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Finally, compare with outside views."
+    },
+    {
+     "say": "Similar companies.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Past deals.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "And what the share price implies.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Loss",
+   "scene": {
+    "type": "table",
+    "heading": "A young company",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Early loss years",
+       "−$200M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Terminal value",
+       "$900M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Enterprise value",
+       "$700M"
+      ]
+     }
+    ],
+    "head": [
+     "Part",
+     "Today"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is an extreme case."
+    },
+    {
+     "say": "A young company loses money in the forecast years.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Its terminal value is $900 million.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Enterprise value is $700 million, so the terminal value is 129% of it.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Calling it an error",
+      "It is normal."
+     ],
+     [
+      "m2",
+      "Ignoring it",
+      "It drives value."
+     ],
+     [
+      "m3",
+      "Lengthening to hide it",
+      "Uncertainty stays."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, a large terminal share is not an error by itself.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not ignore the assumptions behind it.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, more forecast years don't remove uncertainty.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "View",
+      "Common, not wrong."
+     ],
+     [
+      "a2",
+      "Test",
+      "Year five, implied multiple, sensitivity."
+     ],
+     [
+      "a3",
+      "Option",
+      "Extend the forecast."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "It's common for the terminal value to dominate.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "I'd test the final year, implied figures and sensitivities.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "If growth is still high, I'd extend the forecast.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**76% is normal** for a continuing business. It is not an error, but it means value rests on distant assumptions.",
+    "**Check** the final year, implied growth and multiple, and run sensitivities. **Reduce dependence** by forecasting until growth and margins settle."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine a farm that yields a harvest every year. The next five harvests are easy to estimate. All the harvests after that are a far bigger total, but far less certain. That is why the terminal value is both large and fragile.",
+    "Interviewers want to see that you are not alarmed, but that you test what matters.",
+    "A company is expected to keep earning long after any forecast, so most of its value is beyond the horizon. The point is not to make that share small but to make sure its drivers are sensible.",
+    "Young, fast-growing or loss-making firms can have shares above 100%, because early cash flows are negative.",
+    "A careful answer shows the sensitivity and explains what would have to be true."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Terminal share",
+     "Terminal value's present value as a part of enterprise value."
+    ],
+    [
+     "Explicit forecast",
+     "Years modeled one by one."
+    ],
+    [
+     "Steady state",
+     "When growth and margins have settled."
+    ],
+    [
+     "Sensitivity analysis",
+     "Changing inputs to see effects."
+    ],
+    [
+     "Implied multiple",
+     "Terminal value divided by a final measure."
+    ],
+    [
+     "Going concern",
+     "A business expected to continue."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Compute the share.**",
+    "2. **Normalize the final year.**",
+    "3. **Verify implied growth and multiple.**",
+    "4. **Build sensitivities.**",
+    "5. **Extend the forecast** if the business is still changing.",
+    "6. **Compare with market methods.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Why the share can exceed 100%.",
+    "| Part | Present value |",
+    "| Forecast years (losses) | −$200M |",
+    "| Terminal | $900M |",
+    "| Enterprise value | $700M |",
+    "| Terminal share | 129% |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Treating a high share as proof of a bad model.**",
+    "- **Using an unusual final year.**",
+    "- **Choosing growth to make the share look comfortable.**",
+    "- **Ignoring implied returns on capital.**",
+    "- **Showing no sensitivity.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Normal, checks, options.",
+    "\"It's typical, because a business earns for decades. What matters is whether the final year is normal and the implied growth and multiple are reasonable. I'd show sensitivities, and if the company isn't yet in steady state, forecast longer.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you summarize your answer?",
+     "It is expected, but I would test the final year, the implied growth and multiple, and show sensitivities."
+    ],
+    [
+     "Is there a target share to aim for?",
+     "No. Judge the assumptions, not the percentage."
+    ],
+    [
+     "How could you reduce reliance on assumptions?",
+     "Forecast until the business is stable and compare with multiples."
+    ],
+    [
+     "What if the client dislikes the high share?",
+     "Explain that it reflects a long life, and show what happens under different assumptions."
+    ],
+    [
+     "How would you say it in one line?",
+     "A high terminal share is normal, but it means the value depends on assumptions about the distant future, so I test them."
+    ],
+    [
+     "Does a high share make the DCF useless?",
+     "No, but it makes cross-checks and sensitivities essential."
+    ],
+    [
+     "What would you do if growth is 20% in year five?",
+     "Extend the forecast so growth can slow before computing terminal value."
+    ],
+    [
+     "Why might two analysts report different shares?",
+     "Different forecast lengths, growth rates and discount rates."
+    ],
+    [
+     "Why does a longer forecast reduce the share?",
+     "More value moves into the explicit years, though the forecasts get weaker."
+    ],
+    [
+     "Would you trust a DCF with a 100% share?",
+     "It depends; for early companies it can happen, but then scenarios and market checks matter more."
+    ],
+    [
+     "Which changes the value most?",
+     "Usually the discount rate and long-run growth, through the gap between them."
+    ],
+    [
+     "How does WACC affect the share?",
+     "A higher rate reduces distant value more, lowering the terminal share."
+    ],
+    [
+     "What share might a utility have?",
+     "Often somewhat lower, with steady cash arriving early, though it still is large."
+    ],
+    [
+     "How would you explain it to a board?",
+     "As the value of everything after the forecast, with the assumptions shown."
+    ],
+    [
+     "Is it wrong if the terminal value is below 50%?",
+     "Not necessarily, for a fading business."
+    ],
+    [
+     "What single check would you run first?",
+     "The implied multiple against peers."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A tree gives some apples in the **first five years**.",
+  "It keeps giving for **many more** years after.",
+  "Most of its worth is in those **later** apples.",
+  "So check that your guess about them is sensible."
+ ],
+ "deeper": [
+  {
+   "title": "Extended forecast",
+   "body": [
+    "Ten years of cash worth $1,250M and a terminal value worth $1,900M: share 1,900 ÷ 3,150 = **60%**.",
+    "The total barely moves if assumptions are consistent, only the split."
+   ]
+  },
+  {
+   "title": "Negative early years",
+   "body": [
+    "Forecast years −$200M, terminal $900M: EV **$700M**, share 129%.",
+    "Scenarios matter: a 50% chance of $900M and 50% of zero terminal value gives EV of $250M."
+   ]
+  },
+  {
+   "title": "Rate and share",
+   "body": [
+    "Raising WACC from 9% to 11% cuts the terminal part by more than the forecast part, since distant money is discounted more heavily.",
+    "That is why long-duration businesses are sensitive to interest rates."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "2231/2931*100",
+   76.12
+  ],
+  [
+   "700+2231",
+   2931
+  ],
+  [
+   "1900/3150*100",
+   60.3
+  ],
+  [
+   "-200+900",
+   700
+  ],
+  [
+   "900/700*100",
+   128.57
+  ],
+  [
+   "0.5*900-200",
+   250
+  ]
+ ]
+}

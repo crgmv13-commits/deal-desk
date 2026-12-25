@@ -127,11 +127,11 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [x] 6 A unlevering and relevering beta
 - [x] 7 B after-tax cost of debt
 - [x] 8 B terminal value with perpetual growth
-- [ ] 9 B terminal value with an exit multiple
-- [ ] 10 B choosing a sensible long-term growth rate
-- [ ] 11 A how much of the value comes from the terminal value
-- [ ] 12 A the mid-year convention
-- [ ] 13 A how more depreciation changes a DCF
+- [x] 9 B terminal value with an exit multiple
+- [x] 10 B choosing a sensible long-term growth rate
+- [x] 11 A how much of the value comes from the terminal value
+- [x] 12 A the mid-year convention
+- [x] 13 A how more depreciation changes a DCF
 - [ ] 14 B how working capital needs change a DCF
 - [ ] 15 A levered free cash flow DCF
 - [ ] 16 B sensitivity tables

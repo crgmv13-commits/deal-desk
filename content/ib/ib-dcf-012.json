@@ -1,0 +1,865 @@
+{
+ "id": "ib-dcf-012",
+ "title": "The mid-year convention",
+ "question": "What is the mid-year convention and why is it used? A company produces $100 million a year for three years, discounted at 10%. Compare end-of-year and mid-year discounting.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "When does cash arrive?",
+    "sub": "End of year or through the year?",
+    "tags": [
+     "$100M × 3",
+     "Rate 10%"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "What is the mid-year convention, and why use it?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "Compare it for $100 million a year over three years at 10%.",
+     "show": [
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "tag1",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Problem",
+   "scene": {
+    "type": "compare",
+    "heading": "Two assumptions about timing",
+    "cards": [
+     {
+      "id": "e",
+      "title": "End of year",
+      "big": "Dec 31",
+      "sub": "All cash at once"
+     },
+     {
+      "id": "m",
+      "title": "Mid-year",
+      "big": "July 1",
+      "sub": "Cash arrives through the year"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Mid-year is closer to reality"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The basic method assumes all of a year's cash arrives on the last day.",
+     "show": [
+      "e",
+      "m"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "In reality, businesses earn all year."
+    },
+    {
+     "say": "The mid-year convention treats it as arriving in the middle.",
+     "show": [
+      "m",
+      "n"
+     ],
+     "focus": [
+      "m",
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Periods",
+   "scene": {
+    "type": "table",
+    "heading": "Discount periods",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "1",
+       "1",
+       "0.5"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "2",
+       "2",
+       "1.5"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "3",
+       "3",
+       "2.5"
+      ]
+     }
+    ],
+    "head": [
+     "Year",
+     "End",
+     "Mid"
+    ]
+   },
+   "steps": [
+    {
+     "say": "The only change is how long each cash flow is discounted."
+    },
+    {
+     "say": "Year one uses half a year instead of one.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Year two uses one and a half.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Year three, two and a half.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "End",
+   "scene": {
+    "type": "formula",
+    "heading": "End of year",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "100÷1.1 + 100÷1.21 + 100÷1.331"
+     },
+     {
+      "id": "f2",
+      "text": "= $248.69M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "With end-year timing, the total is about $248.69 million.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mid",
+   "scene": {
+    "type": "formula",
+    "heading": "Mid-year",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Multiply by √1.1 ≈ 1.0488"
+     },
+     {
+      "id": "f2",
+      "text": "$248.69M × 1.0488"
+     },
+     {
+      "id": "f3",
+      "text": "≈ $260.82M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Each cash flow arrives half a year sooner."
+    },
+    {
+     "say": "So multiply the end-year answer by the square root of 1.1, about 1.0488.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "That gives $260.82 million.",
+     "show": [
+      "f2",
+      "f3"
+     ],
+     "focus": [
+      "f2",
+      "f3"
+     ]
+    },
+    {
+     "say": "About 5% higher."
+    }
+   ]
+  },
+  {
+   "chapter": "TV",
+   "scene": {
+    "type": "points",
+    "heading": "Terminal value timing",
+    "items": [
+     [
+      "r1",
+      "Growth method",
+      "Often 2.5 years, like the last flow."
+     ],
+     [
+      "r2",
+      "Exit multiple",
+      "Year 3: a sale at year end."
+     ],
+     [
+      "r3",
+      "Stay consistent",
+      "State your choice."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "The terminal value needs care."
+    },
+    {
+     "say": "A growth-based value is built from mid-year flows, so it is often discounted the same way.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "An exit multiple assumes a sale at year end, so use the full year.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Say which you chose.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "When",
+   "scene": {
+    "type": "table",
+    "heading": "When it matters",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Steady all year",
+       "Mid-year"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Seasonal, late year",
+       "Closer to end-year"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "One-off payment",
+       "Exact date"
+      ]
+     }
+    ],
+    "head": [
+     "Business",
+     "Use"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Use judgment."
+    },
+    {
+     "say": "Steady businesses fit mid-year well.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "A company that earns mostly at year end fits closer to end-year.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "A single large payment should use its actual date.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Stub",
+   "scene": {
+    "type": "formula",
+    "heading": "A partial first year",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Valuing on 1 April: 9 months left"
+     },
+     {
+      "id": "f2",
+      "text": "Stub cash = 9 months of year 1"
+     },
+     {
+      "id": "f3",
+      "text": "Mid-stub period = 0.375 years",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "If you value the company partway through a year, you have a stub."
+    },
+    {
+     "say": "On 1 April, nine months remain.",
+     "show": [
+      "f1",
+      "f2"
+     ],
+     "focus": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "say": "Their midpoint is 0.375 of a year away.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Each",
+   "scene": {
+    "type": "table",
+    "heading": "Year by year",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "1 at 0.5",
+       "$95.35"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "2 at 1.5",
+       "$86.68"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "3 at 2.5",
+       "$78.80"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Total",
+       "$260.83"
+      ]
+     }
+    ],
+    "head": [
+     "Year",
+     "Mid-year value"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here it is flow by flow."
+    },
+    {
+     "say": "Year one, discounted half a year, is $95.35.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Year two is $86.68.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Year three is $78.80.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Together, $260.83 million.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Applying it to the exit multiple too",
+      "Year-end sale."
+     ],
+     [
+      "m2",
+      "Changing only some flows",
+      "Be consistent."
+     ],
+     [
+      "m3",
+      "Forgetting the stub",
+      "Partial year."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not apply mid-year timing to an exit multiple sale.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, apply it to all forecast flows.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, handle a partial first year properly.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "What",
+      "Cash in mid-year."
+     ],
+     [
+      "a2",
+      "Effect",
+      "About half a year sooner."
+     ],
+     [
+      "a3",
+      "Care",
+      "Terminal value consistency."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "It assumes cash arrives in the middle of each year.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "That raises value by about half a year of discounting, 5% here.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "I keep the terminal value consistent with the method.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**The mid-year convention** assumes cash arrives in the middle of each year, discounting year n by n − 0.5.",
+    "**Result:** $248.69M becomes about **$260.82M**, roughly (1.1)^0.5 = 1.0488 times higher."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of a shop that earns a little every day. Treating all of a year's takings as arriving on New Year's Eve makes them look later, and so less valuable, than they are. Moving them to the middle of the year is a fair average.",
+    "It is a small technical point, but interviewers ask it to see whether you understand discount periods.",
+    "Timing matters for value, and most businesses collect cash throughout the year, not on New Year's Eve.",
+    "It is a modest but real improvement. Lower discounting means a somewhat higher value.",
+    "Because it changes the answer, state whether you use it, especially when comparing with other analyses."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Discount period",
+     "Years between now and a cash flow."
+    ],
+    [
+     "End-of-year convention",
+     "All cash at year end."
+    ],
+    [
+     "Mid-year convention",
+     "Cash in the middle of each year."
+    ],
+    [
+     "Stub period",
+     "A partial first year."
+    ],
+    [
+     "Terminal value",
+     "Value after the forecast."
+    ],
+    [
+     "Accretion factor",
+     "The extra from earlier timing, here √(1 + rate)."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "0. **Ask when the business actually collects its cash,** since seasons differ.",
+    "1. **Choose the valuation date.**",
+    "2. **Find each flow's midpoint.**",
+    "3. **Discount** using those periods.",
+    "4. **Handle terminal value consistently.**",
+    "5. **Label** the choice.",
+    "6. **Compare** with end-year for insight."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Each flow separately.",
+    "| Year | Cash | Period | Present value |",
+    "| 1 | $100 | 0.5 | $95.35 |",
+    "| 2 | $100 | 1.5 | $86.68 |",
+    "| 3 | $100 | 2.5 | $78.80 |",
+    "| Total | | | $260.83 |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Using n + 0.5 instead of n − 0.5.**",
+    "- **Applying to a terminal exit multiple without thinking.**",
+    "- **Ignoring a highly seasonal pattern.**",
+    "- **Comparing valuations that use different conventions.**",
+    "- **Forgetting the stub's length.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Define, effect, care.",
+    "\"It assumes cash arrives mid-year, so year one is discounted half a year, year two one and a half, and so on. It raises the value by roughly half a year of discounting. For an exit multiple I'd still discount the terminal value from year end.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "Is the mid-year convention required by any rule?",
+     "No. It is a modelling choice, so say what you did and why."
+    ],
+    [
+     "How do you apply it in a spreadsheet?",
+     "Use the period number minus one half as the exponent in the discount factor."
+    ],
+    [
+     "What is the discount factor for year one at 10%?",
+     "1 ÷ 1.1^0.5, about 0.953."
+    ],
+    [
+     "Would a bank use it for loan payments?",
+     "No, loan payments have fixed dates; use the actual dates."
+    ],
+    [
+     "When is end of year the right choice?",
+     "When cash really arrives at year end, such as an annual contract payment."
+    ],
+    [
+     "What happens if you forget it?",
+     "The value is a few percent too low."
+    ],
+    [
+     "Does it matter for comparisons?",
+     "Yes, two analyses should use the same convention."
+    ],
+    [
+     "How would you say it in one line?",
+     "Discount each year's cash from the middle of the year rather than the end."
+    ],
+    [
+     "What discount period does year five get?",
+     "4.5 years."
+    ],
+    [
+     "Does it change the discount rate?",
+     "No, only the timing."
+    ],
+    [
+     "What happens to the value of a company with a longer forecast?",
+     "Each flow moves half a year earlier, so the whole present value rises by the same factor."
+    ],
+    [
+     "Is the value higher or lower with it?",
+     "Higher, because cash arrives sooner."
+    ],
+    [
+     "By about how much?",
+     "About the square root of one plus the rate, here nearly 5%."
+    ],
+    [
+     "Why not monthly discounting?",
+     "It's possible, but adds detail beyond the precision of yearly forecasts."
+    ],
+    [
+     "How would a toy maker differ?",
+     "Cash comes late in the year, so mid-year overstates value."
+    ],
+    [
+     "Does it affect the implied multiple?",
+     "Yes, check that terminal and forecast timing are consistent."
+    ],
+    [
+     "What about a first period of three months?",
+     "Use its cash and its midpoint, 0.125 years."
+    ],
+    [
+     "Do you use it for a levered DCF too?",
+     "Yes, if the flows are spread through the year."
+    ],
+    [
+     "What if the discount rate is 20%?",
+     "The factor is about 1.095, a bigger effect."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You get **$10** pocket money each month, not all on **December 31**.",
+  "Money you get **sooner** is worth more.",
+  "So we pretend it all arrives **around July**.",
+  "That's the mid-year idea."
+ ],
+ "deeper": [
+  {
+   "title": "Terminal growth value",
+   "body": [
+    "Cash $103 next year after year three, growing 3% at 10%: value at year three $1,471.",
+    "Discounting from 2.5 years gives $1,159; from 3 years, $1,105. State which you use."
+   ]
+  },
+  {
+   "title": "Stub",
+   "body": [
+    "Valuing on 1 April: nine months of $100 is $75, discounted at 0.375 years: $75 ÷ 1.1^0.375 = **$72.37**.",
+    "The next full year's midpoint is 1.25 years away."
+   ]
+  },
+  {
+   "title": "Higher rates",
+   "body": [
+    "At 20%, end-year value of three flows is $210.65; mid-year is $230.75.",
+    "The higher the rate, the more the timing matters."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100/1.1+100/1.21+100/1.331",
+   248.69
+  ],
+  [
+   "248.69*1.0488",
+   260.83
+  ],
+  [
+   "100/1.1**0.5",
+   95.35
+  ],
+  [
+   "100/1.1**1.5",
+   86.68
+  ],
+  [
+   "100/1.1**2.5",
+   78.8
+  ],
+  [
+   "95.35+86.68+78.8",
+   260.83
+  ],
+  [
+   "103/0.07",
+   1471.43
+  ],
+  [
+   "1471.43/1.1**2.5",
+   1159.53
+  ],
+  [
+   "1471.43/1.1**3",
+   1105.51
+  ],
+  [
+   "100*0.75",
+   75
+  ],
+  [
+   "75/1.1**0.375",
+   72.37
+  ],
+  [
+   "100/1.2+100/1.44+100/1.728",
+   210.65
+  ],
+  [
+   "210.65*1.0954",
+   230.75
+  ]
+ ]
+}
