@@ -1,0 +1,826 @@
+{
+ "id": "ib-val-012",
+ "title": "Valuing a company with no profits",
+ "question": "How would you value a young software company that loses money? It has $50 million of annual recurring revenue growing 60% a year. Peers trade at 8 times revenue. What are the weak points of your answer?",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "No profit yet",
+    "sub": "Value a loss-making grower",
+    "tags": [
+     "Revenue $50M",
+     "Growth 60%",
+     "Peers 8× revenue"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "How would you value a young software company that loses money?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "It has $50 million of recurring revenue, growing 60%. Peers trade at 8 times revenue.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Problem",
+   "scene": {
+    "type": "compare",
+    "heading": "Why profit multiples fail",
+    "cards": [
+     {
+      "id": "p",
+      "title": "EV ÷ EBITDA",
+      "big": "Negative",
+      "sub": "Meaningless"
+     },
+     {
+      "id": "r",
+      "title": "EV ÷ revenue",
+      "big": "Usable",
+      "sub": "Positive number"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Revenue is a stand-in for future profit"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "With losses, profit multiples make no sense.",
+     "show": [
+      "p",
+      "r"
+     ],
+     "focus": [
+      "p"
+     ]
+    },
+    {
+     "say": "So analysts look at revenue.",
+     "show": [
+      "r"
+     ],
+     "focus": [
+      "r"
+     ]
+    },
+    {
+     "say": "Revenue only matters because it may become profit later.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Quick",
+   "scene": {
+    "type": "formula",
+    "heading": "A first estimate",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Value = revenue × peer multiple"
+     },
+     {
+      "id": "f2",
+      "text": "$50M × 8"
+     },
+     {
+      "id": "f3",
+      "text": "= $400M",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The quick estimate is revenue times the peer multiple.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "$50 million times 8.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "$400 million of enterprise value.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Forward",
+   "scene": {
+    "type": "table",
+    "heading": "Look a few years out",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Today",
+       "$50M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Year 1 (60%)",
+       "$80M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Year 2 (50%)",
+       "$120M"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Year 3 (40%)",
+       "$168M"
+      ]
+     }
+    ],
+    "head": [
+     "Year",
+     "Revenue"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Growth slows as a company gets bigger."
+    },
+    {
+     "say": "Today $50 million, then $80 million.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "Then $120 million, then $168 million.",
+     "show": [
+      "c",
+      "d"
+     ],
+     "focus": [
+      "c",
+      "d"
+     ]
+    },
+    {
+     "say": "Those figures are a forecast, not facts."
+    }
+   ]
+  },
+  {
+   "chapter": "Profit",
+   "scene": {
+    "type": "formula",
+    "heading": "When profit arrives",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Year 3 margin target: 20%"
+     },
+     {
+      "id": "f2",
+      "text": "$168M × 20% = $33.6M of EBITDA"
+     },
+     {
+      "id": "f3",
+      "text": "At 15×: $504M in year 3",
+      "big": true
+     },
+     {
+      "id": "f4",
+      "text": "Today at 30%: about $229M",
+      "muted": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Suppose in year three the company reaches a 20% EBITDA margin.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "That is $33.6 million of profit.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "At 15 times, the value then would be about $504 million.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "Brought back at a 30% return, that is about $229 million today.",
+     "show": [
+      "f4"
+     ],
+     "focus": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Gap",
+   "scene": {
+    "type": "compare",
+    "heading": "Two answers",
+    "cards": [
+     {
+      "id": "m",
+      "title": "Market method",
+      "big": "$400M",
+      "sub": "Revenue multiple"
+     },
+     {
+      "id": "f",
+      "title": "Forward method",
+      "big": "$229M",
+      "sub": "Profit later, discounted"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "The gap shows how much faith the market has"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The two answers differ a lot.",
+     "show": [
+      "m",
+      "f"
+     ]
+    },
+    {
+     "say": "$400 million from peers,",
+     "show": [
+      "m"
+     ],
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "and $229 million from the forecast.",
+     "show": [
+      "f"
+     ],
+     "focus": [
+      "f"
+     ]
+    },
+    {
+     "say": "The difference tells you how hopeful today's peer prices are.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Unit",
+   "scene": {
+    "type": "points",
+    "heading": "Look under the hood",
+    "items": [
+     [
+      "r1",
+      "Retention",
+      "Do customers stay and spend more?"
+     ],
+     [
+      "r2",
+      "Gross margin",
+      "How much is left after serving them?"
+     ],
+     [
+      "r3",
+      "Cost to win",
+      "Is each customer profitable?"
+     ],
+     [
+      "r4",
+      "Cash runway",
+      "Can it survive until profit?"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "For subscription businesses, look deeper."
+    },
+    {
+     "say": "Do customers stay, and spend more over time?",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Is the gross margin high?",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Does a customer pay back the cost of winning them?",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "And how long does the cash last?",
+     "show": [
+      "r4"
+     ],
+     "focus": [
+      "r4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Cash",
+   "scene": {
+    "type": "table",
+    "heading": "Will the cash last?",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Cash in the bank",
+       "$60M"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Yearly cash burn",
+       "$25M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Years of runway",
+       "2.4"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "One practical check matters most. How long until it needs money?"
+    },
+    {
+     "say": "Say it has $60 million of cash,",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "and burns $25 million a year.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "That is a little over two years. It will likely need to raise more, which dilutes owners.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Using negative EBITDA multiples",
+      "Meaningless."
+     ],
+     [
+      "m2",
+      "Assuming growth lasts forever",
+      "It slows."
+     ],
+     [
+      "m3",
+      "Ignoring the odds of failure",
+      "Discount for it."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not quote a negative multiple.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, growth slows as the base grows.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, many young companies never make it.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Method",
+      "Revenue multiple plus forecast."
+     ],
+     [
+      "a2",
+      "Numbers",
+      "$400M versus about $229M."
+     ],
+     [
+      "a3",
+      "Weakness",
+      "Assumption heavy."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I would use revenue multiples, cross-checked with a long forecast.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Peers suggest $400 million; a discounted profit view suggests about $229 million.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "The result depends heavily on growth, margins and survival.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Use revenue multiples** as a first view: 8 × $50M = **$400M**. **Cross-check** with a forecast to when profit arrives: $168M revenue in year 3 at 20% margin = $33.6M EBITDA; at 15× = $504M; discounted at 30% = about **$229M**.",
+    "**Weak points:** highly uncertain growth and margins, peers may be overpriced, no profit record, survival risk."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "It is like judging a young athlete. No trophies yet, so you look at how fast they are improving, what similar young athletes went on to achieve and what could stop them. Honest answers give a wide range and say what would change it.",
+    "Valuation is about future cash. When there is none yet, every method leans on assumptions about the future. The job is to make those assumptions visible and test them.",
+    "Revenue multiples are convenient but can hide the question of whether the revenue will ever turn a profit. Pairing them with a path-to-profit forecast keeps you honest.",
+    "Interviewers reward candidates who give a method and are frank about how uncertain it is."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Recurring revenue",
+     "Revenue expected to repeat, such as subscriptions."
+    ],
+    [
+     "Revenue multiple",
+     "Enterprise value ÷ revenue."
+    ],
+    [
+     "Path to profitability",
+     "The plan for losses to turn into profit."
+    ],
+    [
+     "Retention",
+     "Share of revenue kept from existing customers."
+    ],
+    [
+     "Runway",
+     "How long cash lasts."
+    ],
+    [
+     "Venture method",
+     "Value a future exit and discount at a high rate."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Understand unit economics.**",
+    "2. **Pick peers** with similar growth and model.",
+    "3. **Apply a revenue multiple.**",
+    "4. **Forecast to profitability.**",
+    "5. **Value the later year** and discount at a high rate.",
+    "6. **Test scenarios,** including failure.",
+    "7. **Present a range.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Scenarios for year three value.",
+    "| Case | Chance | Year-3 value |",
+    "| Strong | 25% | $900M |",
+    "| Base | 50% | $500M |",
+    "| Fails | 25% | $0 |",
+    "Expected value: $475M in year 3; at 20% a year, about $275M today."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Valuing on revenue alone without asking about margins.**",
+    "- **Using a mature company's discount rate.**",
+    "- **Ignoring dilution from future fundraising.**",
+    "- **Taking peer multiples from a boom as normal.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Method, cross-check, caveats.",
+    "\"I'd start with revenue multiples of comparable subscription companies, giving about $400 million here, then check it by forecasting to profitability and discounting a later-year value, which gives about $229 million. I'd weigh retention, gross margin, acquisition cost and runway, and present a wide range.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "What would you say if the interviewer insisted on one number?",
+     "Give a central figure with the main assumption, then say what would move it up or down."
+    ],
+    [
+     "How would you show the client the uncertainty?",
+     "A table with a few scenarios and their odds, plus the value under different growth rates and margins."
+    ],
+    [
+     "What is the risk of using boom-time peers?",
+     "If the whole sector is overpriced, a relative method imports the mistake. Test with a cash flow view."
+    ],
+    [
+     "Would you value the company on users?",
+     "Only with care: users matter if they can be turned into paying customers at a known rate."
+    ],
+    [
+     "Why is a high discount rate used?",
+     "Young companies often fail, so investors demand a much larger expected return."
+    ],
+    [
+     "What would raise the multiple?",
+     "Faster growth, strong retention, high gross margin and a shorter path to profit."
+    ],
+    [
+     "How does retention change the value?",
+     "If customers spend more each year, future revenue grows without new sales cost."
+    ],
+    [
+     "Would you use a DCF?",
+     "Yes, with a long forecast and scenarios, accepting that the terminal value dominates."
+    ],
+    [
+     "What if growth slows to 20% next year?",
+     "Revenue is $60M rather than $80M, and the multiple investors pay would likely fall too."
+    ],
+    [
+     "How does more fundraising affect value per share?",
+     "New shares dilute existing holders even if the company value rises."
+    ],
+    [
+     "What is the 'rule of 40'?",
+     "A rough screen for software: growth rate plus profit margin of at least 40 suggests a healthy balance."
+    ],
+    [
+     "What if the peer group is very different?",
+     "Say so, widen the range and lean on the forecast."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A friend's **new app** isn't making money yet, but **users are doubling**.",
+  "You can't price it on profits, so you look at what **similar apps** sold for.",
+  "Then you guess: if it earns in three years, what's it worth **today**?",
+  "Guessing means being **humble** about the answer."
+ ],
+ "deeper": [
+  {
+   "title": "Rule of 40",
+   "body": [
+    "Growth 60% plus an EBITDA margin of −20% gives **40**.",
+    "It meets the screen, though the screen is only a rough guide."
+   ]
+  },
+  {
+   "title": "Scenario math",
+   "body": [
+    "25% × $900 + 50% × $500 + 25% × $0 = **$475M** in year three.",
+    "Discounted at 20% over three years: $475 ÷ 1.728 = **$275M**."
+   ]
+  },
+  {
+   "title": "Path to margin",
+   "body": [
+    "Margin rising from −20% to 20% requires costs to grow far more slowly than revenue.",
+    "Revenue from $50M to $168M with costs from $60M to $134M: costs rise 2.24 times while revenue rises 3.4 times."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "8*50",
+   400
+  ],
+  [
+   "50*1.6",
+   80
+  ],
+  [
+   "80*1.5",
+   120
+  ],
+  [
+   "120*1.4",
+   168
+  ],
+  [
+   "168*0.2",
+   33.6
+  ],
+  [
+   "15*33.6",
+   504
+  ],
+  [
+   "504/1.3**3",
+   229.4
+  ],
+  [
+   "60-20",
+   40
+  ],
+  [
+   "0.25*900+0.5*500",
+   475
+  ],
+  [
+   "475/1.2**3",
+   274.88
+  ],
+  [
+   "168*0.8",
+   134.4
+  ],
+  [
+   "134.4/60",
+   2.24
+  ],
+  [
+   "168/50",
+   3.36
+  ]
+ ]
+}

@@ -107,11 +107,11 @@ Ids: `ib-<key>-NNN` (number as listed, 3 digits). Topic names exactly as in the 
 - [x] 6 B trailing vs. forward multiples
 - [x] 7 A calendarizing different fiscal years
 - [x] 8 A calculating last twelve months from annual and quarterly reports
-- [ ] 9 B median vs. average and outliers
-- [ ] 10 A why similar companies trade at different multiples
-- [ ] 11 B EV/EBITDA vs. EV/EBIT vs. P/E
-- [ ] 12 A valuing a company with no profits
-- [ ] 13 B the football field chart
+- [x] 9 B median vs. average and outliers
+- [x] 10 A why similar companies trade at different multiples
+- [x] 11 B EV/EBITDA vs. EV/EBIT vs. P/E
+- [x] 12 A valuing a company with no profits
+- [x] 13 B the football field chart
 - [ ] 14 A sum-of-the-parts
 - [ ] 15 A valuing banks (price to book and return on equity)
 - [ ] 16 A discounts for private companies

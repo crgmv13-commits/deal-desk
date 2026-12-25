@@ -1,0 +1,832 @@
+{
+ "id": "ib-val-011",
+ "title": "EV/EBITDA, EV/EBIT and P/E",
+ "question": "Compare EV/EBITDA, EV/EBIT and price-to-earnings. When would you use each? A company has $1,000 of enterprise value, $800 of equity, EBITDA of $125, EBIT of $80 and net income of $48.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Three ratios",
+    "sub": "Which multiple, and when?",
+    "tags": [
+     "EV $1,000",
+     "Equity $800",
+     "EBITDA $125"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Compare EV to EBITDA, EV to EBIT and price to earnings. When would you use each?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "A company has enterprise value of $1,000, equity of $800 and EBITDA of $125.",
+     "show": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ],
+     "focus": [
+      "tag1",
+      "tag2",
+      "tag3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Ladder",
+   "scene": {
+    "type": "table",
+    "heading": "Down the income statement",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "EBITDA",
+       "$125"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "− Depreciation",
+       "−$45"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "EBIT",
+       "$80"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "− Interest",
+       "−$16"
+      ]
+     },
+     {
+      "id": "e",
+      "cells": [
+       "− Tax at 25%",
+       "−$16"
+      ]
+     },
+     {
+      "id": "f",
+      "cells": [
+       "Net income",
+       "$48"
+      ]
+     }
+    ],
+    "head": [
+     "Line",
+     "Amount"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Start at EBITDA of $125.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Take off depreciation of $45 to get EBIT of $80.",
+     "show": [
+      "b",
+      "c"
+     ],
+     "focus": [
+      "b",
+      "c"
+     ]
+    },
+    {
+     "say": "Take off interest of $16 and tax of $16.",
+     "show": [
+      "d",
+      "e"
+     ],
+     "focus": [
+      "d",
+      "e"
+     ]
+    },
+    {
+     "say": "What is left is net income of $48.",
+     "show": [
+      "f"
+     ],
+     "focus": [
+      "f"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Ratios",
+   "scene": {
+    "type": "compare",
+    "heading": "The three answers",
+    "cards": [
+     {
+      "id": "a",
+      "title": "EV ÷ EBITDA",
+      "big": "8.0×",
+      "sub": "$1,000 ÷ $125"
+     },
+     {
+      "id": "b",
+      "title": "EV ÷ EBIT",
+      "big": "12.5×",
+      "sub": "$1,000 ÷ $80"
+     },
+     {
+      "id": "c",
+      "title": "Price ÷ earnings",
+      "big": "16.7×",
+      "sub": "$800 ÷ $48"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "EV over EBITDA is 8 times.",
+     "show": [
+      "a",
+      "b",
+      "c"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "EV over EBIT is 12.5 times.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Price to earnings is $800 over $48, about 16.7 times.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "EBITDA",
+   "scene": {
+    "type": "points",
+    "heading": "EV ÷ EBITDA",
+    "items": [
+     [
+      "r1",
+      "Ignores financing",
+      "Compare different debt levels."
+     ],
+     [
+      "r2",
+      "Ignores depreciation",
+      "Compare different asset ages."
+     ],
+     [
+      "r3",
+      "Weakness",
+      "Misses the cost of wear and tear."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "EV over EBITDA ignores how the company is financed.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "It also ignores accounting choices about depreciation.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "But it flatters firms that must keep buying equipment.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "EBIT",
+   "scene": {
+    "type": "compare",
+    "heading": "Two firms, same EBITDA",
+    "cards": [
+     {
+      "id": "l",
+      "title": "Light assets",
+      "big": "8.3×",
+      "sub": "Depreciation $5"
+     },
+     {
+      "id": "h",
+      "title": "Heavy assets",
+      "big": "12.5×",
+      "sub": "Depreciation $45"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Both at 8× EBITDA"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "EV over EBIT charges for wear and tear.",
+     "show": [
+      "l",
+      "h"
+     ]
+    },
+    {
+     "say": "A light business with $5 of depreciation trades at 8.3 times EBIT.",
+     "show": [
+      "l"
+     ],
+     "focus": [
+      "l"
+     ]
+    },
+    {
+     "say": "A heavy one with $45 trades at 12.5 times, though EBITDA is the same.",
+     "show": [
+      "h"
+     ],
+     "focus": [
+      "h"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "PE",
+   "scene": {
+    "type": "points",
+    "heading": "Price ÷ earnings",
+    "items": [
+     [
+      "r1",
+      "Familiar",
+      "Investors quote it daily."
+     ],
+     [
+      "r2",
+      "Mixes in debt",
+      "Leverage changes it."
+     ],
+     [
+      "r3",
+      "Mixes in tax",
+      "One-offs distort it."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Price to earnings is familiar and easy.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "But debt changes it, so two identical businesses can differ.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Tax rates and one-offs distort it too.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Pick",
+   "scene": {
+    "type": "table",
+    "heading": "Which to use",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Different debt levels",
+       "EV/EBITDA"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Different asset needs",
+       "EV/EBIT"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Banks, insurers",
+       "P/E"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "Loss makers",
+       "EV/Revenue"
+      ]
+     }
+    ],
+    "head": [
+     "Situation",
+     "Best"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Match the tool to the job."
+    },
+    {
+     "say": "Different debt levels call for EV to EBITDA.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Different equipment needs call for EV to EBIT.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Banks use price to earnings, since interest is their business.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Loss makers may need a revenue multiple.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Leverage",
+   "scene": {
+    "type": "formula",
+    "heading": "How debt touches P/E",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Earnings yield on equity: $48 ÷ $800 = 6%"
+     },
+     {
+      "id": "f2",
+      "text": "After-tax debt cost below 6%: borrowing lifts EPS"
+     },
+     {
+      "id": "f3",
+      "text": "Above 6%: borrowing lowers EPS",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why does debt touch price to earnings?"
+    },
+    {
+     "say": "The equity earns $48 on $800, a 6% yield.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "If debt costs less than that after tax, borrowing to buy shares raises earnings per share.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "If it costs more, earnings per share fall.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "So the ratio can move although the business has not."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying EBITDA is cash flow",
+      "It is not."
+     ],
+     [
+      "m2",
+      "Using P/E across very different debt",
+      "Leverage distorts."
+     ],
+     [
+      "m3",
+      "Forgetting capital spending",
+      "Look at cash."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, EBITDA is not cash flow.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, do not compare price to earnings blindly across different debt levels.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, a low EV to EBITDA can hide heavy spending needs.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "EBITDA",
+      "Capital structure neutral."
+     ],
+     [
+      "a2",
+      "EBIT",
+      "Accounts for wear."
+     ],
+     [
+      "a3",
+      "P/E",
+      "Shareholder view, debt-affected."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "EV to EBITDA compares operations regardless of debt.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "EV to EBIT also reflects equipment costs.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Price to earnings is the shareholder view and is affected by debt and tax.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**EV/EBITDA** = 8.0×: compares operations regardless of debt and depreciation, but ignores reinvestment. **EV/EBIT** = 12.5×: includes a charge for assets. **P/E** = $800 ÷ $48 = **16.7×**: the shareholder view, affected by debt and tax."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Interviewers often give a puzzle where the three ratios disagree sharply. The answer is nearly always hiding between EBITDA and net income: depreciation, interest, tax or a one-off.",
+    "Think of a rental building. One measure ignores the mortgage and the wear and tear, another charges for wear, and a third looks only at what is left for the owner. Each is useful for a different question.",
+    "Each ratio stops at a different line of the income statement and so includes or excludes different things. Choosing well means deciding which differences between companies you want to remove and which you want to keep.",
+    "Interviewers commonly follow with a case where two firms look identical on one multiple and very different on another, to see whether you can explain why.",
+    "A good habit is to present more than one and explain any disagreement."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "EBITDA",
+     "Earnings before interest, taxes, depreciation and amortization."
+    ],
+    [
+     "EBIT",
+     "Earnings before interest and taxes."
+    ],
+    [
+     "P/E",
+     "Price per share ÷ earnings per share."
+    ],
+    [
+     "Capital intensity",
+     "How much spending a business needs."
+    ],
+    [
+     "Leverage",
+     "Use of debt."
+    ],
+    [
+     "Depreciation",
+     "Cost of assets spread over their life."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Match value to profit** level.",
+    "2. **Compute each ratio.**",
+    "3. **Compare companies** on all three.",
+    "4. **Explain disagreements** by debt, assets or tax.",
+    "5. **Choose a primary one** for the industry.",
+    "6. **Check with cash flow.**"
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Effect of more debt on P/E: same operations, debt $500 at 8% instead of $200.",
+    "| | Low debt | High debt |",
+    "| EV | $1,000 | $1,000 |",
+    "| Equity | $800 | $500 |",
+    "| Interest | $16 | $40 |",
+    "| Net income | $48 | $30 |",
+    "| P/E | 16.7× | 16.7× |",
+    "| EV/EBITDA | 8.0× | 8.0× |",
+    "Here P/E happens to stay equal because debt cost equals the earnings yield. Different rates would change it."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Mixing values and profits.**",
+    "- **Treating EBITDA as cash.**",
+    "- **Ignoring industry conventions.**",
+    "- **Comparing across different accounting.**",
+    "- **Using P/E with negative earnings.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Define each, then when.",
+    "\"EV to EBITDA ignores capital structure and depreciation, so it's common across differently financed firms. EV to EBIT keeps depreciation, useful when asset needs differ. P/E is the shareholders' view but is distorted by debt, tax and one-offs.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would a change in depreciation policy affect each ratio?",
+     "EV to EBITDA is unaffected, while EV to EBIT and price to earnings change, since profit after depreciation moves."
+    ],
+    [
+     "Which ratio should you use for a merger between two firms?",
+     "Look at more than one; EV to EBITDA for the business and price to earnings for the effect on shareholders."
+    ],
+    [
+     "Why might EV to EBIT be the better choice for a manufacturer?",
+     "Its equipment wears out and must be replaced, and EBIT at least charges for some of that."
+    ],
+    [
+     "Which one would you give a board?",
+     "I would show EV to EBITDA as the main measure, with the others alongside, and explain where they disagree."
+    ],
+    [
+     "Why is EBITDA popular in buyouts?",
+     "Lenders size debt as a multiple of EBITDA and buyers compare deals that way."
+    ],
+    [
+     "Which is most affected by a change in tax rate?",
+     "P/E, since net income is after tax."
+    ],
+    [
+     "Company with large leases: which needs care?",
+     "EBITDA comparisons, since lease accounting differs."
+    ],
+    [
+     "When might EBIT be misleading?",
+     "If depreciation is based on old, low asset costs, it understates replacement needs."
+    ],
+    [
+     "What is EBITDA minus capex useful for?",
+     "As a rough cash proxy that reflects spending."
+    ],
+    [
+     "Why not price to sales?",
+     "Sales belong to all capital providers, so use EV to revenue instead."
+    ],
+    [
+     "A tech company with little equipment: which is fine?",
+     "EBITDA and EBIT will be similar, so either works."
+    ],
+    [
+     "How would you explain a high P/E but low EV/EBITDA?",
+     "Perhaps heavy interest or depreciation, or a tax charge, shrinks earnings."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "A **taxi** and a **lemonade stand** each bring in **$125** before their car or cups wear out.",
+  "The taxi's car wears out **$45** a year; the stand's cups wear out $5.",
+  "Counting wear changes which is the better buy.",
+  "Counting loan payments changes it again."
+ ],
+ "deeper": [
+  {
+   "title": "Why EBIT differs",
+   "body": [
+    "Heavy-asset firm: EBIT $80, light: EBIT $120.",
+    "At the same EV, the light firm's EBIT multiple is **8.3×** versus 12.5×, so EV/EBITDA hid a real difference."
+   ]
+  },
+  {
+   "title": "P/E and leverage",
+   "body": [
+    "Earnings yield on equity of 6% and after-tax debt cost of 6% mean leverage doesn't move P/E.",
+    "If debt costs 4.5% after tax, adding debt raises EPS and lowers P/E unless the multiple falls for risk."
+   ]
+  },
+  {
+   "title": "Industry habits",
+   "body": [
+    "Telecom and industrial firms are often quoted on EV/EBITDA, banks on price to book and P/E.",
+    "Follow the industry's habit but understand its limits."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "125-45",
+   80
+  ],
+  [
+   "80-16",
+   64
+  ],
+  [
+   "64*0.75",
+   48
+  ],
+  [
+   "1000/125",
+   8
+  ],
+  [
+   "1000/80",
+   12.5
+  ],
+  [
+   "800/48",
+   16.67
+  ],
+  [
+   "1000/120",
+   8.33
+  ],
+  [
+   "500*0.08",
+   40
+  ],
+  [
+   "(80-40)*0.75",
+   30
+  ],
+  [
+   "500/30",
+   16.67
+  ],
+  [
+   "125-5",
+   120
+  ]
+ ]
+}

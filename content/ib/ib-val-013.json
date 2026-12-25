@@ -1,0 +1,840 @@
+{
+ "id": "ib-val-013",
+ "title": "The football field chart",
+ "question": "What is a football field chart, and how would you build and read one? Comps suggest $800 to $1,000 million, precedents $950 to $1,150 million, a DCF $850 to $1,200 million and the 52 week share price range implies $700 to $900 million.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "One picture",
+    "sub": "The football field chart",
+    "tags": [
+     "4 methods",
+     "Ranges"
+    ],
+    "icon": "building"
+   },
+   "steps": [
+    {
+     "say": "What is a football field chart, and how would you build one?",
+     "show": [
+      "kicker",
+      "heading",
+      "sub"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "sub"
+     ]
+    },
+    {
+     "say": "We have ranges from comps, precedents, a DCF and the share price.",
+     "show": [
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "tag1",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "building",
+      "label": "Each method",
+      "sub": "Gets a horizontal bar"
+     },
+     {
+      "arrow": "a1",
+      "label": "from low to high"
+     },
+     {
+      "node": "b",
+      "icon": "money",
+      "label": "One shared value axis",
+      "sub": "Same units"
+     },
+     {
+      "arrow": "a2",
+      "label": "so"
+     },
+     {
+      "node": "c",
+      "icon": "check",
+      "label": "Easy to compare",
+      "sub": "Overlap jumps out"
+     }
+    ],
+    "heading": "Bars on one scale"
+   },
+   "steps": [
+    {
+     "say": "It is a chart of horizontal bars.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Each bar runs from a method's low value to its high value, on a shared axis.",
+     "show": [
+      "a1",
+      "b"
+     ],
+     "focus": [
+      "a1",
+      "b"
+     ]
+    },
+    {
+     "say": "Where the bars overlap, several methods agree.",
+     "show": [
+      "a2",
+      "c"
+     ],
+     "focus": [
+      "a2",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Data",
+   "scene": {
+    "type": "table",
+    "heading": "The four ranges, $ millions",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Comps",
+       "$800",
+       "$1,000"
+      ]
+     },
+     {
+      "id": "b",
+      "cells": [
+       "Precedents",
+       "$950",
+       "$1,150"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "DCF",
+       "$850",
+       "$1,200"
+      ]
+     },
+     {
+      "id": "d",
+      "cells": [
+       "52-week price range",
+       "$700",
+       "$900"
+      ]
+     }
+    ],
+    "head": [
+     "Method",
+     "Low",
+     "High"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here are the ranges."
+    },
+    {
+     "say": "Comps say $800 to $1,000 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Precedents say $950 to $1,150.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "The DCF says $850 to $1,200.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "And the share price over a year implies $700 to $900.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Chart",
+   "scene": {
+    "type": "bars",
+    "heading": "Midpoint of each range",
+    "bars": [
+     {
+      "id": "d",
+      "label": "Price range",
+      "value": 800,
+      "text": "$800"
+     },
+     {
+      "id": "a",
+      "label": "Comps",
+      "value": 900,
+      "text": "$900"
+     },
+     {
+      "id": "b",
+      "label": "Precedents",
+      "value": 1050,
+      "text": "$1,050"
+     },
+     {
+      "id": "c",
+      "label": "DCF",
+      "value": 1025,
+      "text": "$1,025"
+     }
+    ],
+    "max": 1200
+   },
+   "steps": [
+    {
+     "say": "Plotting the midpoints shows the pattern.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "Market price and comps sit lower.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Precedents and the DCF sit higher.",
+     "show": [
+      "b",
+      "c"
+     ],
+     "focus": [
+      "b",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Read",
+   "scene": {
+    "type": "points",
+    "heading": "Reading it",
+    "items": [
+     [
+      "r1",
+      "Overlap",
+      "Roughly $950 to $1,000 million."
+     ],
+     [
+      "r2",
+      "Gaps",
+      "Explain them."
+     ],
+     [
+      "r3",
+      "Widths",
+      "Wide bars mean uncertainty."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Look for the overlap: roughly $950 to $1,000 million.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Explain gaps. Precedents are higher because of control premiums.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "A wide bar, such as the DCF, signals more uncertainty.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Share",
+   "scene": {
+    "type": "formula",
+    "heading": "To a price per share",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Enterprise value $1,000M"
+     },
+     {
+      "id": "f2",
+      "text": "− Net debt $200M = $800M"
+     },
+     {
+      "id": "f3",
+      "text": "÷ 40M shares = $20 a share",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Boards think in price per share, so convert."
+    },
+    {
+     "say": "Take an enterprise value of $1,000 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Subtract $200 million of net debt.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Divide by 40 million shares: $20 a share.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Use",
+   "scene": {
+    "type": "compare",
+    "heading": "For a seller or a buyer",
+    "cards": [
+     {
+      "id": "s",
+      "title": "Seller",
+      "big": "Aim high",
+      "sub": "Precedents support it"
+     },
+     {
+      "id": "b",
+      "title": "Buyer",
+      "big": "Stay low",
+      "sub": "Comps support it"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Same chart, different arguments"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The same chart is used to argue both sides.",
+     "show": [
+      "s",
+      "b"
+     ]
+    },
+    {
+     "say": "A seller points to precedents and the top of the DCF.",
+     "show": [
+      "s"
+     ],
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "A buyer points to the market price and comps.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Knowing that keeps you objective.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Offer",
+   "scene": {
+    "type": "formula",
+    "heading": "Where would an offer sit?",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Current price: $17 a share"
+     },
+     {
+      "id": "f2",
+      "text": "Premium of 20% to 40%"
+     },
+     {
+      "id": "f3",
+      "text": "Offer range $20.40 to $23.80",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Bankers often add one more bar for a possible offer."
+    },
+    {
+     "say": "Say shares trade at $17.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "A premium of 20% to 40%",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "gives an offer range of $20.40 to $23.80 a share.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    },
+    {
+     "say": "Compare it with the bars to see if the offer looks generous."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Treating bars as precise",
+      "They are estimates."
+     ],
+     [
+      "m2",
+      "Mixing enterprise and equity values",
+      "One basis."
+     ],
+     [
+      "m3",
+      "Averaging everything",
+      "Use judgment."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, the bars are estimates, not exact measurements.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, put every bar on the same basis.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, do not just average all bars.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "What",
+      "Ranges side by side."
+     ],
+     [
+      "a2",
+      "Build",
+      "Same basis, low to high."
+     ],
+     [
+      "a3",
+      "Read",
+      "Overlap and gaps."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "It shows the value range from each method side by side.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "I put them on one basis and plot low to high.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Then read the overlap and explain the gaps.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**A football field chart** shows horizontal bars of value ranges from different methods on one axis, so they can be compared.",
+    "**Build:** compute each range on the same basis (enterprise value or per share), plot low to high, mark the current price. **Read:** find overlap (about $950M to $1,000M here), explain gaps and note wide bars."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of a football field marked with yards: each method kicks its own stretch of the field, and you look at where they overlap. It is a quick way for a busy board to see the whole picture.",
+    "Good charts are simple: few bars, one unit, clear labels and the current price marked.",
+    "No single method is right. A chart of several helps a board or client see where reasonable values cluster and what drives the differences.",
+    "It is a tool for discussion, not a calculator. Behind each bar are assumptions that should be stated.",
+    "In banking pitches, this chart is very common, so interviewers expect you to describe it clearly."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Football field",
+     "A bar chart of valuation ranges."
+    ],
+    [
+     "Range",
+     "Low to high values."
+    ],
+    [
+     "Midpoint",
+     "The middle of a range."
+    ],
+    [
+     "Control premium",
+     "Extra paid for control."
+    ],
+    [
+     "52-week range",
+     "The lowest and highest share price over a year."
+    ],
+    [
+     "Sensitivity",
+     "How value changes with assumptions."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Run each method.**",
+    "2. **Decide a range** for each.",
+    "3. **Convert to one basis.**",
+    "4. **Plot** bars on a single axis.",
+    "5. **Add** the current price line.",
+    "6. **Label** assumptions.",
+    "7. **Interpret** overlap and gaps."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Per share conversion with net debt $200M and 40M shares.",
+    "| Method | EV low to high | Per share |",
+    "| Comps | $800M to $1,000M | $15 to $20 |",
+    "| Precedents | $950M to $1,150M | $18.75 to $23.75 |",
+    "| DCF | $850M to $1,200M | $16.25 to $25 |",
+    "| 52-week | $700M to $900M | $12.50 to $17.50 |"
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Mixing bases** between bars.",
+    "- **Leaving assumptions off the page.**",
+    "- **Drawing absurdly wide ranges** that say nothing.",
+    "- **Using the chart to hide disagreement** rather than explain it."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "What, how, what you learn.",
+    "\"It's a chart of valuation ranges from different methods on one axis. I'd show comps, precedents, DCF and the trading range on the same basis, then look for where they overlap and explain why, for example precedents sit higher because of control premiums.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How is the chart used in a pitch?",
+     "It summarizes the valuation section on one page, so the client can see the range and where an offer would fall."
+    ],
+    [
+     "What is the one-line description?",
+     "Horizontal bars of value ranges from several methods, on one axis."
+    ],
+    [
+     "How would you handle a method that gives a negative value?",
+     "Show that it does not apply and say why, rather than drawing a misleading bar."
+    ],
+    [
+     "What should be written beside each bar?",
+     "The key assumption, such as the multiple range or discount rate, so readers can challenge it."
+    ],
+    [
+     "Why mark the current share price?",
+     "So everyone can see the implied premium or discount at any point on the chart."
+    ],
+    [
+     "Why include the 52-week range?",
+     "It shows what the market has paid recently and where a bid sits relative to it."
+    ],
+    [
+     "What width is reasonable?",
+     "It depends on uncertainty; if a range spans double, the assumptions need work."
+    ],
+    [
+     "Would you include an LBO bar?",
+     "Yes if a financial buyer is possible: it shows what a fund might pay."
+    ],
+    [
+     "How do you set a DCF range?",
+     "Vary discount rate and terminal growth or exit multiple."
+    ],
+    [
+     "How do precedent ranges come about?",
+     "From the low and high, or percentiles, of deal multiples applied to your company."
+    ],
+    [
+     "Which method gets most weight?",
+     "The one best suited to the company and purpose; say why."
+    ],
+    [
+     "Where should the board set a price?",
+     "Judgment: overlap, strategic factors and negotiation, not a formula."
+    ],
+    [
+     "What if one method is far off?",
+     "Investigate its assumptions; keep it if it is sound, with an explanation."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "You ask three friends what your bike is worth.",
+  "One says **$80 to $100**, another **$95 to $115**, a third **$70 to $90**.",
+  "Draw them as lines on one ruler.",
+  "Where lines overlap is a good guess."
+ ],
+ "deeper": [
+  {
+   "title": "Sensitivity for the DCF bar",
+   "body": [
+    "At rates of 9% to 11% and growth of 1% to 3%, the DCF might run from **$850M to $1,200M**.",
+    "Show the table so the reader can see which corner drives each end."
+   ]
+  },
+  {
+   "title": "Adding a premium line",
+   "body": [
+    "With a price of $17 and a typical premium of 20% to 40%, an offer range of **$20.40 to $23.80** can be marked.",
+    "Comparing it with the bars shows whether the offer looks full."
+   ]
+  },
+  {
+   "title": "Weighting",
+   "body": [
+    "If weights are 30% comps, 20% precedents, 40% DCF, 10% market: midpoints give 0.3×900 + 0.2×1,050 + 0.4×1,025 + 0.1×800 = **$970M**.",
+    "Weights are judgment calls, so show them openly."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "(800+1000)/2",
+   900
+  ],
+  [
+   "(950+1150)/2",
+   1050
+  ],
+  [
+   "(850+1200)/2",
+   1025
+  ],
+  [
+   "(700+900)/2",
+   800
+  ],
+  [
+   "(1000-200)/40",
+   20
+  ],
+  [
+   "(800-200)/40",
+   15
+  ],
+  [
+   "(950-200)/40",
+   18.75
+  ],
+  [
+   "(1150-200)/40",
+   23.75
+  ],
+  [
+   "(850-200)/40",
+   16.25
+  ],
+  [
+   "(1200-200)/40",
+   25
+  ],
+  [
+   "(700-200)/40",
+   12.5
+  ],
+  [
+   "(900-200)/40",
+   17.5
+  ],
+  [
+   "17*1.2",
+   20.4
+  ],
+  [
+   "17*1.4",
+   23.8
+  ],
+  [
+   "0.3*900+0.2*1050+0.4*1025+0.1*800",
+   970
+  ]
+ ]
+}

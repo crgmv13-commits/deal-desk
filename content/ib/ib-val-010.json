@@ -1,0 +1,845 @@
+{
+ "id": "ib-val-010",
+ "title": "Why similar companies trade differently",
+ "question": "Two companies in the same industry each earn $100 million of EBITDA. One trades at 12 times and the other at 7 times. Give me reasons, and tell me how you would check which is right.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "Same industry, different price",
+    "sub": "Why 12× and 7×?",
+    "tags": [
+     "EBITDA $100M each",
+     "12× vs 7×"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Two companies each earn $100 million of EBITDA. One trades at 12 times, the other at 7.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1",
+      "tag2"
+     ]
+    },
+    {
+     "say": "Why might that be, and how would you check which is right?",
+     "show": [
+      "sub"
+     ],
+     "focus": [
+      "sub"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Idea",
+   "scene": {
+    "type": "formula",
+    "heading": "Value rests on future cash",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "Value = cash flow ÷ (rate − growth)"
+     },
+     {
+      "id": "f2",
+      "text": "More growth: higher value"
+     },
+     {
+      "id": "f3",
+      "text": "More risk: higher rate, lower value",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "A multiple is a shorthand for the future cash a buyer expects.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "Faster growth raises it.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Higher risk raises the discount rate and lowers it.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Drivers",
+   "scene": {
+    "type": "points",
+    "heading": "Four drivers",
+    "items": [
+     [
+      "r1",
+      "Growth",
+      "Faster future increase."
+     ],
+     [
+      "r2",
+      "Reinvestment",
+      "Less spending needed to grow."
+     ],
+     [
+      "r3",
+      "Risk",
+      "Steadier profit, less debt."
+     ],
+     [
+      "r4",
+      "Quality",
+      "Margins, moat, management."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Start with growth.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Then how much must be reinvested to get it.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Then risk, including debt and dependence on one customer.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "Then the quality of the business, such as margins and a lasting edge.",
+     "show": [
+      "r4"
+     ],
+     "focus": [
+      "r4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Cash",
+   "scene": {
+    "type": "table",
+    "heading": "Same EBITDA, different cash",
+    "rows": [
+     {
+      "id": "e",
+      "cells": [
+       "EBITDA",
+       "$100",
+       "$100"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Capital spending",
+       "−$10",
+       "−$50"
+      ]
+     },
+     {
+      "id": "t",
+      "cells": [
+       "Cash taxes",
+       "−$15",
+       "−$10"
+      ]
+     },
+     {
+      "id": "f",
+      "cells": [
+       "Cash flow",
+       "$75",
+       "$40"
+      ]
+     }
+    ],
+    "head": [
+     "$M",
+     "A",
+     "B"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is a concrete example. Both have $100 of EBITDA.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "A needs only $10 of capital spending. B needs $50.",
+     "show": [
+      "c"
+     ],
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "After tax, A keeps $75 and B keeps $40.",
+     "show": [
+      "t",
+      "f"
+     ],
+     "focus": [
+      "t",
+      "f"
+     ]
+    },
+    {
+     "say": "Same EBITDA, very different cash."
+    }
+   ]
+  },
+  {
+   "chapter": "Growth",
+   "scene": {
+    "type": "bars",
+    "heading": "Value of $100 of cash at a 10% rate",
+    "bars": [
+     {
+      "id": "a",
+      "label": "2% growth",
+      "value": 1250,
+      "text": "$1,250"
+     },
+     {
+      "id": "b",
+      "label": "4% growth",
+      "value": 1667,
+      "text": "$1,667"
+     },
+     {
+      "id": "c",
+      "label": "6% growth",
+      "value": 2500,
+      "text": "$2,500"
+     }
+    ],
+    "max": 2600
+   },
+   "steps": [
+    {
+     "say": "Growth alone matters a lot. With $100 of cash flow next year and a 10% rate:",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "2% growth gives $1,250.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "4% gives $1,667, and 6% gives $2,500.",
+     "show": [
+      "b",
+      "c"
+     ],
+     "focus": [
+      "b",
+      "c"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Check",
+   "scene": {
+    "type": "points",
+    "heading": "How to test it",
+    "items": [
+     [
+      "r1",
+      "Compare forecasts",
+      "Growth and margins."
+     ],
+     [
+      "r2",
+      "Compare spending",
+      "Cash conversion."
+     ],
+     [
+      "r3",
+      "Reverse the math",
+      "What growth does the price assume?"
+     ],
+     [
+      "r4",
+      "Look for one-offs",
+      "Depressed or inflated EBITDA."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "To test which is right, compare growth and margin forecasts.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Compare how much profit turns into cash.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Ask what growth the price is assuming, and whether that is believable.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "And check for one-off items hiding in EBITDA.",
+     "show": [
+      "r4"
+     ],
+     "focus": [
+      "r4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Market",
+   "scene": {
+    "type": "compare",
+    "heading": "Or is the market wrong?",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Price right",
+      "big": "Justified",
+      "sub": "Better growth and cash"
+     },
+     {
+      "id": "b",
+      "title": "Price wrong",
+      "big": "Mispriced",
+      "sub": "Mood, neglect, rumor"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Both are possible"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Sometimes the gap is deserved.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "Sometimes markets get carried away, or ignore a small company.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Your job is to say which, with evidence.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Worked",
+   "scene": {
+    "type": "table",
+    "heading": "The implied growth, at a 10% rate",
+    "rows": [
+     {
+      "id": "v",
+      "cells": [
+       "Value",
+       "$1,200M",
+       "$700M"
+      ]
+     },
+     {
+      "id": "c",
+      "cells": [
+       "Next cash flow",
+       "$75M",
+       "$40M"
+      ]
+     },
+     {
+      "id": "g",
+      "cells": [
+       "Growth implied",
+       "3.75%",
+       "4.29%"
+      ]
+     }
+    ],
+    "head": [
+     "",
+     "A",
+     "B"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is the reverse calculation, using the cash flows from earlier."
+    },
+    {
+     "say": "Company A is priced at $1,200 million, with $75 million of cash flow.",
+     "show": [
+      "v",
+      "c"
+     ],
+     "focus": [
+      "v",
+      "c"
+     ]
+    },
+    {
+     "say": "B is priced at $700 million with $40 million.",
+     "show": [
+      "v",
+      "c"
+     ],
+     "focus": [
+      "v",
+      "c"
+     ]
+    },
+    {
+     "say": "The implied growth is 3.75% for A and 4.29% for B.",
+     "show": [
+      "g"
+     ],
+     "focus": [
+      "g"
+     ]
+    },
+    {
+     "say": "So the cheap multiple does not mean the market expects little from B."
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Saying 'it is just the market'",
+      "Give reasons."
+     ],
+     [
+      "m2",
+      "Looking only at growth",
+      "Risk and cash matter."
+     ],
+     [
+      "m3",
+      "Ignoring accounting differences",
+      "Leases, stock pay."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, do not simply shrug and blame the market.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, growth is not the whole story.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, check whether the companies measure EBITDA differently.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Reasons",
+      "Growth, cash, risk, quality."
+     ],
+     [
+      "a2",
+      "Test",
+      "Forecasts and implied growth."
+     ],
+     [
+      "a3",
+      "Judge",
+      "Justified or mispriced."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I would look at growth, reinvestment needs, risk and business quality.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "I would compare forecasts and work out what growth each price implies.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "Then decide whether the gap is justified.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Reasons:** faster expected growth, lower reinvestment needs, lower risk (stable demand, less debt, less customer concentration), stronger margins and competitive position. Also accounting differences, one-off items or market mood.",
+    "**Test:** compare forecasts and cash conversion, reverse-engineer the growth each price implies and check for one-offs."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Imagine two food trucks that each take in the same money. One owns a reliable van and regular customers; the other needs constant repairs and depends on one festival. You would pay far more for the first, even though today's takings match.",
+    "EBITDA is only a starting point. What investors buy is the cash the business will produce, adjusted for risk. Two companies with identical EBITDA today can have very different futures.",
+    "Interviewers want you to move from the multiple to the underlying drivers, and to be willing to say the market might be wrong while showing how you would know.",
+    "A sound answer lists a few reasons clearly and then shows a method for checking them."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Cash conversion",
+     "How much EBITDA becomes cash."
+    ],
+    [
+     "Capital intensity",
+     "How much spending a business needs."
+    ],
+    [
+     "Moat",
+     "A lasting competitive advantage."
+    ],
+    [
+     "Discount rate",
+     "Required return for the risk."
+    ],
+    [
+     "Implied growth",
+     "The growth a price assumes."
+    ],
+    [
+     "Multiple expansion",
+     "A rise in the multiple over time."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Check data:** same definitions and periods.",
+    "2. **Compare growth forecasts.**",
+    "3. **Compare reinvestment:** capex and working capital.",
+    "4. **Compare risk:** cyclicality, debt, concentration.",
+    "5. **Estimate implied growth** from each price.",
+    "6. **Conclude** whether the gap is justified."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "Implied growth with 10% discount rate. Value = cash ÷ (rate − growth).",
+    "| | EV | Next cash flow | Implied growth |",
+    "| A | $1,200M | $75M | 3.75% |",
+    "| B | $700M | $40M | 4.29% |",
+    "Surprise: B's price implies slightly more growth than A's, despite its lower multiple, because B converts less EBITDA to cash."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Judging only by the multiple.**",
+    "- **Ignoring cash conversion.**",
+    "- **Assuming the low multiple is a bargain.**",
+    "- **Using one explanation for all.**",
+    "- **Forgetting that EBITDA may be temporarily high in a cycle.**"
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Name drivers, then a test.",
+    "\"The multiple reflects expected growth, how much it costs to grow, and risk, plus quality. I'd compare forecasts, capex and working capital needs, check for one-offs and work out the growth each price implies. If the market's assumptions look implausible, that's a mispricing.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you summarize in one sentence?",
+     "The higher multiple should come with faster growth, more cash from each dollar of profit or less risk, and if it does not, one of the prices may be wrong."
+    ],
+    [
+     "How would you check whether the accounting differs?",
+     "Read the notes on capitalized costs, leases, stock pay and one-off items, and restate both on the same basis."
+    ],
+    [
+     "What does a wide gap say about the market's confidence?",
+     "It usually says investors see clearly different futures, or that one stock is neglected. Evidence on growth and cash decides which."
+    ],
+    [
+     "Would you expect the faster grower always to have the higher multiple?",
+     "Not if the growth needs heavy spending or carries high risk."
+    ],
+    [
+     "Why does capital spending matter if EBITDA is equal?",
+     "Because what is left after spending is what investors get."
+    ],
+    [
+     "Could the cheaper one be the better investment?",
+     "Yes, if the market underrates its prospects; test it."
+    ],
+    [
+     "How does debt affect EV/EBITDA?",
+     "EV includes debt, so the ratio is less affected than P/E, but high debt adds risk which can lower the multiple."
+    ],
+    [
+     "What is a value trap?",
+     "A stock that looks cheap but keeps falling because the business is deteriorating."
+    ],
+    [
+     "Does size matter?",
+     "Larger companies often trade higher, reflecting stability and liquidity."
+    ],
+    [
+     "What if A has a big customer that is leaving?",
+     "Its forward EBITDA falls, so the trailing 12× overstates its real attractiveness."
+    ],
+    [
+     "Why might industry peers differ by country?",
+     "Different growth, risk and interest rates."
+    ],
+    [
+     "How would you explain to a client why they deserve 12×?",
+     "Evidence of higher growth, better cash conversion, diversified customers and a defensible market position."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Two lemonade stands each make **$10** a week before buying new cups.",
+  "Stand A spends **$1** on cups. Stand B spends **$5**.",
+  "A keeps **$9**, B keeps **$5**.",
+  "You'd pay more for A, even though they earned the same before cups."
+ ],
+ "deeper": [
+  {
+   "title": "Return on capital",
+   "body": [
+    "Growth adds value only when returns exceed the cost of capital.",
+    "A company earning 20% on new money and growing 4% must reinvest 20% of profit; one earning 8% must reinvest 50%. The first is worth much more."
+   ]
+  },
+  {
+   "title": "Decompose the multiple",
+   "body": [
+    "EV ÷ EBITDA ≈ (1 − tax and reinvestment share) ÷ (rate − growth).",
+    "With a cash share of 75%, rate 10%, growth 3.75%: 0.75 ÷ 0.0625 = **12×**. With 40% share: 0.40 ÷ 0.0571 ≈ **7×**."
+   ]
+  },
+  {
+   "title": "Cycles",
+   "body": [
+    "If B's EBITDA is at the bottom of its cycle, its 7× may be cheap on a normalized basis.",
+    "Use a through-cycle average before judging."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "100-10-15",
+   75
+  ],
+  [
+   "100-50-10",
+   40
+  ],
+  [
+   "100/(0.10-0.02)",
+   1250
+  ],
+  [
+   "100/(0.10-0.04)",
+   1666.67
+  ],
+  [
+   "100/(0.10-0.06)",
+   2500
+  ],
+  [
+   "75/1200",
+   0.0625
+  ],
+  [
+   "(0.10-0.0625)*100",
+   3.75
+  ],
+  [
+   "40/700",
+   0.0571
+  ],
+  [
+   "(0.10-0.0571)*100",
+   4.29
+  ],
+  [
+   "0.75/0.0625",
+   12
+  ],
+  [
+   "0.4/0.0571",
+   7.0
+  ],
+  [
+   "4/20*100",
+   20
+  ],
+  [
+   "4/8*100",
+   50
+  ],
+  [
+   "12*100",
+   1200
+  ],
+  [
+   "7*100",
+   700
+  ]
+ ]
+}

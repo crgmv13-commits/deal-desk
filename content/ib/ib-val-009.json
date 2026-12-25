@@ -1,0 +1,791 @@
+{
+ "id": "ib-val-009",
+ "title": "Median, average and outliers",
+ "question": "Your five comparable companies trade at 7, 8, 8, 9 and 33 times EBITDA. Would you use the average or the median, and what do you do with the company at 33 times? Your company has $50 million of EBITDA.",
+ "video": [
+  {
+   "chapter": "Question",
+   "scene": {
+    "type": "title",
+    "kicker": "Interview question",
+    "heading": "One strange peer",
+    "sub": "Average or median?",
+    "tags": [
+     "7×, 8×, 8×, 9×, 33×",
+     "EBITDA $50M"
+    ],
+    "icon": "money"
+   },
+   "steps": [
+    {
+     "say": "Five peers trade at 7, 8, 8, 9 and 33 times EBITDA.",
+     "show": [
+      "kicker",
+      "heading",
+      "tag1"
+     ],
+     "focus": [
+      "kicker",
+      "heading",
+      "tag1"
+     ]
+    },
+    {
+     "say": "Do you use the average or the median, and what about the 33? Your company earns $50 million.",
+     "show": [
+      "sub",
+      "tag2"
+     ],
+     "focus": [
+      "sub",
+      "tag2"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Two",
+   "scene": {
+    "type": "compare",
+    "heading": "Two kinds of middle",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Average",
+      "big": "13×",
+      "sub": "Add all, divide by five"
+     },
+     {
+      "id": "m",
+      "title": "Median",
+      "big": "8×",
+      "sub": "The middle value"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "65 ÷ 5 = 13, but the middle one is 8"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "The average, also called the mean, adds everything and divides.",
+     "show": [
+      "a",
+      "m"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "These add to 65, so the average is 13 times.",
+     "show": [
+      "a",
+      "n"
+     ],
+     "focus": [
+      "a",
+      "n"
+     ]
+    },
+    {
+     "say": "The median is the middle value once sorted: 8 times.",
+     "show": [
+      "m"
+     ],
+     "focus": [
+      "m"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Picture",
+   "scene": {
+    "type": "bars",
+    "heading": "One tall bar drags the average",
+    "bars": [
+     {
+      "id": "a",
+      "label": "A",
+      "value": 7,
+      "text": "7×"
+     },
+     {
+      "id": "b",
+      "label": "B",
+      "value": 8,
+      "text": "8×"
+     },
+     {
+      "id": "c",
+      "label": "C",
+      "value": 8,
+      "text": "8×"
+     },
+     {
+      "id": "d",
+      "label": "D",
+      "value": 9,
+      "text": "9×"
+     },
+     {
+      "id": "e",
+      "label": "E",
+      "value": 33,
+      "text": "33×"
+     }
+    ],
+    "max": 34
+   },
+   "steps": [
+    {
+     "say": "Look at the five multiples.",
+     "show": [
+      "a",
+      "b"
+     ],
+     "focus": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "Four sit close together.",
+     "show": [
+      "c",
+      "d"
+     ],
+     "focus": [
+      "c",
+      "d"
+     ]
+    },
+    {
+     "say": "One stands far above. It is called an outlier.",
+     "show": [
+      "e"
+     ],
+     "focus": [
+      "e"
+     ]
+    },
+    {
+     "say": "It drags the average up, while the median barely notices."
+    }
+   ]
+  },
+  {
+   "chapter": "Value",
+   "scene": {
+    "type": "table",
+    "heading": "What it does to your value",
+    "rows": [
+     {
+      "id": "a",
+      "cells": [
+       "Average",
+       "13×",
+       "$650M"
+      ]
+     },
+     {
+      "id": "m",
+      "cells": [
+       "Median",
+       "8×",
+       "$400M"
+      ]
+     },
+     {
+      "id": "x",
+      "cells": [
+       "Average without E",
+       "8×",
+       "$400M"
+      ]
+     }
+    ],
+    "head": [
+     "Method",
+     "Multiple",
+     "Value"
+    ]
+   },
+   "steps": [
+    {
+     "say": "Apply each to $50 million of EBITDA."
+    },
+    {
+     "say": "The average says $650 million.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "The median says $400 million.",
+     "show": [
+      "m"
+     ],
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "Remove the outlier and the average is 8 times, agreeing with the median.",
+     "show": [
+      "x"
+     ],
+     "focus": [
+      "x"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why",
+   "scene": {
+    "type": "points",
+    "heading": "Look before you delete",
+    "items": [
+     [
+      "r1",
+      "Is it growing much faster?",
+      "A real reason for a high multiple."
+     ],
+     [
+      "r2",
+      "Is profit unusually low?",
+      "A one-off may shrink EBITDA."
+     ],
+     [
+      "r3",
+      "Is there a takeover rumor?",
+      "Price no longer normal."
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Do not delete it blindly. Find out why it is high."
+    },
+    {
+     "say": "Perhaps it grows far faster.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Perhaps a one-off cost crushed its profit, inflating the multiple.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Or its price has jumped on takeover talk.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Fix",
+   "scene": {
+    "type": "formula",
+    "heading": "If a one-off caused it",
+    "lines": [
+     {
+      "id": "f1",
+      "text": "E's price-based EV = $330M, EBITDA = $10M"
+     },
+     {
+      "id": "f2",
+      "text": "Add back a $25M one-off"
+     },
+     {
+      "id": "f3",
+      "text": "$330M ÷ $35M = 9.4×",
+      "big": true
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Here is an example. The fifth company has enterprise value of $330 million and EBITDA of $10 million.",
+     "show": [
+      "f1"
+     ],
+     "focus": [
+      "f1"
+     ]
+    },
+    {
+     "say": "A one-off cost of $25 million was inside that figure. Add it back.",
+     "show": [
+      "f2"
+     ],
+     "focus": [
+      "f2"
+     ]
+    },
+    {
+     "say": "Now it is 9.4 times, and it belongs with the others.",
+     "show": [
+      "f3"
+     ],
+     "focus": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say",
+   "scene": {
+    "type": "points",
+    "heading": "Good habits",
+    "items": [
+     [
+      "r1",
+      "Show high, low, median",
+      "Let the reader see the spread."
+     ],
+     [
+      "r2",
+      "State exclusions",
+      "And why."
+     ],
+     [
+      "r3",
+      "Add judgment",
+      "Where does your company fit?"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Three habits keep you honest."
+    },
+    {
+     "say": "Show the range, not only the middle.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Say which companies you left out, and why.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Then say whether your company deserves the top or the bottom of the range.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Small",
+   "scene": {
+    "type": "compare",
+    "heading": "With only four peers",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Four values: 7, 8, 8, 9",
+      "big": "8×",
+      "sub": "Median"
+     },
+     {
+      "id": "b",
+      "title": "Three values: 7, 8, 9",
+      "big": "8×",
+      "sub": "Median"
+     }
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": "Few peers make any middle fragile"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "What about very small groups?",
+     "show": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "say": "With four values, you take the average of the two middle ones.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "With three, the middle one is the median.",
+     "show": [
+      "b"
+     ],
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "In both, one new company can shift the answer, so say how thin your data is.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Mistakes",
+   "scene": {
+    "type": "points",
+    "heading": "Traps to avoid",
+    "items": [
+     [
+      "m1",
+      "Deleting without a reason",
+      "Investigate first."
+     ],
+     [
+      "m2",
+      "Using the average blindly",
+      "Outliers distort it."
+     ],
+     [
+      "m3",
+      "Forgetting the median can mislead",
+      "With few or split data."
+     ]
+    ],
+    "icon": "cross"
+   },
+   "steps": [
+    {
+     "say": "Three traps. First, never remove a company just because it spoils your answer.",
+     "show": [
+      "m1"
+     ],
+     "focus": [
+      "m1"
+     ]
+    },
+    {
+     "say": "Second, check the average for distortion.",
+     "show": [
+      "m2"
+     ],
+     "focus": [
+      "m2"
+     ]
+    },
+    {
+     "say": "Third, with very few companies, even the median can mislead.",
+     "show": [
+      "m3"
+     ],
+     "focus": [
+      "m3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Say it",
+   "scene": {
+    "type": "points",
+    "heading": "Your interview answer",
+    "items": [
+     [
+      "a1",
+      "Choose",
+      "Median, 8×."
+     ],
+     [
+      "a2",
+      "Investigate",
+      "Find why one is 33×."
+     ],
+     [
+      "a3",
+      "Value",
+      "About $400M."
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "Here is a clean answer you could say out loud."
+    },
+    {
+     "say": "I would lead with the median of 8 times.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "I would investigate the 33 and either adjust it or set it aside, saying why.",
+     "show": [
+      "a2"
+     ],
+     "focus": [
+      "a2"
+     ]
+    },
+    {
+     "say": "That suggests about $400 million, with a range.",
+     "show": [
+      "a3"
+     ],
+     "focus": [
+      "a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "The full answer",
+   "body": [
+    "**Use the median, 8×,** and investigate the outlier. The average, 13×, is distorted by one company. On $50M of EBITDA that is **$400M** versus $650M.",
+    "If the 33× comes from a one-off cost (EBITDA $10M, $25M charge) the adjusted multiple is $330M ÷ $35M = **9.4×** and the peer can stay."
+   ]
+  },
+  {
+   "h": "The big picture",
+   "body": [
+    "Think of the pay at a small office where one person earns ten times the rest. The average salary looks grand, while the typical worker earns far less. The middle figure is closer to what most people experience.",
+    "The same trap appears in deal multiples, price to earnings ratios and growth rates, so the habit of checking the median travels well.",
+    "Multiples come from real companies, each with its own quirks. A single odd value can move an average a long way, while the median reflects the typical company.",
+    "But an outlier is a clue, not noise to erase. Understanding it often teaches something about the industry or about your own company.",
+    "A banker is expected to show the spread, explain exclusions and take a view on where the client belongs."
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Mean",
+     "Sum divided by count."
+    ],
+    [
+     "Median",
+     "Middle value when sorted."
+    ],
+    [
+     "Outlier",
+     "A value far from the rest."
+    ],
+    [
+     "Normalized EBITDA",
+     "EBITDA with one-off items removed."
+    ],
+    [
+     "Range",
+     "Lowest to highest."
+    ],
+    [
+     "Quartile",
+     "A quarter of the sorted data."
+    ]
+   ]
+  },
+  {
+   "h": "How and why it works, step by step",
+   "body": [
+    "1. **Sort the multiples.**",
+    "2. **Compute mean and median.**",
+    "3. **Compare:** a large gap signals a skew.",
+    "4. **Investigate** outliers: growth, one-offs, rumors, data errors.",
+    "5. **Adjust or exclude** with a reason.",
+    "6. **Present the range** and choose a position."
+   ]
+  },
+  {
+   "h": "Worked example with numbers",
+   "body": [
+    "| Set | Mean | Median |",
+    "| 7, 8, 8, 9, 33 | 13.0× | 8.0× |",
+    "| 7, 8, 8, 9 | 8.0× | 8.0× |",
+    "| 7, 8, 8, 9, 9.4 | 8.3× | 8.0× |",
+    "Removing or fixing the outlier brings the mean and median together."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "body": [
+    "- **Picking whichever gives the target value.**",
+    "- **Dropping outliers silently.**",
+    "- **Ignoring negative multiples,** which should be left out with a note.",
+    "- **Using the mean of ratios from very different sized companies without thought.**",
+    "- **Thinking the median is always right.** With four values it is an average of the middle two."
+   ]
+  },
+  {
+   "h": "How to say it in an interview",
+   "body": [
+    "Median, investigate, range.",
+    "\"I'd lead with the median, 8 times, because one company at 33 times pulls the mean to 13. I'd look at why it's so high: growth, a one-off depressing EBITDA or takeover talk. If it's a one-off I adjust it; if it's genuinely different I exclude it and say so.\""
+   ]
+  },
+  {
+   "h": "Follow-up questions",
+   "qa": [
+    [
+     "How would you describe the outlier to a client?",
+     "I would show it, explain why it differs and give the range with and without it, so they can see the effect on value."
+    ],
+    [
+     "Is there a rule for how far is an outlier?",
+     "Some use statistical rules, such as distance from the middle half, but in valuation judgment about the business matters more than a formula."
+    ],
+    [
+     "Why avoid the average of the value instead of multiples?",
+     "Averaging values mixes company size into the answer. Average or take the median of the multiples, then apply it."
+    ],
+    [
+     "When would the mean be fine?",
+     "When values are close and none distorts it."
+    ],
+    [
+     "How do you take the median of four values?",
+     "Average the middle two after sorting."
+    ],
+    [
+     "What if two peers are outliers on the high side and two on the low?",
+     "The set may be too mixed. Split it into groups or revisit the peer choice."
+    ],
+    [
+     "How do you treat a negative EBITDA company?",
+     "Exclude its EV/EBITDA, maybe use revenue, and note it."
+    ],
+    [
+     "Should you weight by size?",
+     "Sometimes analysts use a weighted average, but the biggest company then dominates. State the method."
+    ],
+    [
+     "What if your company is like the outlier?",
+     "Then a higher multiple may be right. Argue it with growth and margin evidence."
+    ],
+    [
+     "What is the 25th to 75th percentile useful for?",
+     "It gives a tighter, less noisy range than high to low."
+    ],
+    [
+     "Is a range better than a point?",
+     "Yes. It shows uncertainty honestly and lets the client see the sensitivity."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Five friends' allowances: **$7, $8, $8, $9 and $33**.",
+  "Add and split them: **$13**. But nobody gets anything like $13 except on paper.",
+  "Line them up: the **middle** friend gets **$8**.",
+  "That's why the middle is fairer here. Still, ask why one gets so much."
+ ],
+ "deeper": [
+  {
+   "title": "Harmonic mean",
+   "body": [
+    "Because multiples are ratios, some analysts average their inverses.",
+    "For 7, 8, 8, 9, 33 the average earnings yield is about 0.107, giving about **9.4×**, less affected by the large value."
+   ]
+  },
+  {
+   "title": "Regression",
+   "body": [
+    "Plot multiple against growth. If the peer at 33× grows 40% and others 5%, it may sit on the same line.",
+    "Then the outlier is information about how growth is priced."
+   ]
+  },
+  {
+   "title": "Small samples",
+   "body": [
+    "With only three companies, one change moves the median a lot.",
+    "If data are thin, lean on other methods and say so."
+   ]
+  }
+ ],
+ "checks": [
+  [
+   "7+8+8+9+33",
+   65
+  ],
+  [
+   "65/5",
+   13
+  ],
+  [
+   "13*50",
+   650
+  ],
+  [
+   "8*50",
+   400
+  ],
+  [
+   "(7+8+8+9)/4",
+   8
+  ],
+  [
+   "330/35",
+   9.43
+  ],
+  [
+   "330/10",
+   33
+  ],
+  [
+   "(7+8+8+9+9.4)/5",
+   8.28
+  ],
+  [
+   "1/((1/7+1/8+1/8+1/9+1/33)/5)",
+   9.36
+  ]
+ ]
+}
