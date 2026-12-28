@@ -1,0 +1,592 @@
+{
+ "id": "news-2026-11-24-sanofi-insmed",
+ "title": "Sanofi buys Insmed for $41bn",
+ "date": "2026-11-24",
+ "video": [
+  {
+   "chapter": "What happened",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "buyer",
+      "icon": "building",
+      "label": "Sanofi",
+      "sub": "a French drugmaker",
+      "style": "accent"
+     },
+     {
+      "arrow": "a1",
+      "label": "pays $175 a share, all cash, for"
+     },
+     {
+      "node": "target",
+      "icon": "building",
+      "label": "Insmed",
+      "sub": "a U.S. drugmaker"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "On November 24, 2026, the French drugmaker Sanofi agreed to buy a U.S. company called Insmed.",
+     "show": [
+      "buyer",
+      "target"
+     ],
+     "focus": [
+      "buyer",
+      "target"
+     ]
+    },
+    {
+     "say": "Sanofi will pay 175 dollars in cash for each share.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "For all the shares, that is about 41 billion dollars.",
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "Both boards approved the deal. Insmed's shareholders and regulators still have to say yes.",
+     "focus": [
+      "target"
+     ]
+    },
+    {
+     "say": "Sanofi expects to close it in the first half of 2027.",
+     "focus": [
+      "buyer"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Background",
+   "scene": {
+    "type": "points",
+    "heading": "What Insmed brings",
+    "items": [
+     [
+      "p1",
+      "Brinsupri",
+      "For a lung disease called bronchiectasis"
+     ],
+     [
+      "p2",
+      "Arikayce",
+      "An inhaled antibiotic for a lung infection"
+     ],
+     [
+      "p3",
+      "TPIP",
+      "An experimental inhaled drug in late-stage trials"
+     ],
+     [
+      "p4",
+      "Why Sanofi wants it",
+      "A bigger respiratory business"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Some background. Insmed sells two medicines and is testing more."
+    },
+    {
+     "say": "Brinsupri treats bronchiectasis, a long-lasting lung disease in which the airways are damaged.",
+     "show": [
+      "p1"
+     ],
+     "focus": [
+      "p1"
+     ]
+    },
+    {
+     "say": "Sanofi says it has brought in 1.09 billion dollars of revenue through September 30, 2026.",
+     "focus": [
+      "p1"
+     ]
+    },
+    {
+     "say": "Arikayce is an inhaled antibiotic for a hard-to-treat lung infection. It sold 433.8 million dollars in 2025.",
+     "show": [
+      "p2"
+     ],
+     "focus": [
+      "p2"
+     ]
+    },
+    {
+     "say": "TPIP is still being tested, in the last stage of trials.",
+     "show": [
+      "p3"
+     ],
+     "focus": [
+      "p3"
+     ]
+    },
+    {
+     "say": "Sanofi says the deal widens its work in breathing diseases.",
+     "show": [
+      "p4"
+     ],
+     "focus": [
+      "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The price",
+   "scene": {
+    "type": "bars",
+    "heading": "Two ways to see the premium",
+    "bars": [
+     {
+      "id": "undis",
+      "label": "Before reports",
+      "value": 119.86,
+      "text": "≈$120",
+      "style": "ghost"
+     },
+     {
+      "id": "day",
+      "label": "Day before deal",
+      "value": 149.13,
+      "text": "≈$149",
+      "style": "ghost"
+     },
+     {
+      "id": "offer",
+      "label": "Offer",
+      "value": 175,
+      "text": "$175"
+     }
+    ],
+    "max": 190,
+    "note": {
+     "id": "prem",
+     "text": ""
+    }
+   },
+   "steps": [
+    {
+     "say": "Now the price. Sanofi says 175 dollars is a premium of about 46 percent.",
+     "show": [
+      "offer",
+      "prem"
+     ],
+     "focus": [
+      "offer"
+     ],
+     "set": {
+      "prem": "**46%** above the price before reports"
+     }
+    },
+    {
+     "say": "A premium is how much more a buyer pays than the market price.",
+     "focus": [
+      "offer"
+     ]
+    },
+    {
+     "say": "It compares with November 18, the day before news reports of a possible deal. That was about 120 dollars.",
+     "show": [
+      "undis"
+     ],
+     "focus": [
+      "undis"
+     ]
+    },
+    {
+     "say": "By the day before the announcement, the stock had already climbed to about 149 dollars.",
+     "show": [
+      "day"
+     ],
+     "focus": [
+      "day"
+     ]
+    },
+    {
+     "say": "Against that price, the premium is only about 17 percent.",
+     "focus": [
+      "day",
+      "offer"
+     ],
+     "set": {
+      "prem": "Only ≈ **17%** above the day before"
+     }
+    },
+    {
+     "say": "Same offer, very different premium. The rumor had already moved the price.",
+     "focus": [
+      "prem"
+     ]
+    },
+    {
+     "say": "The two prices are our math, worked back from the premiums and the stock's move.",
+     "focus": [
+      "undis",
+      "day"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why it matters",
+   "scene": {
+    "type": "compare",
+    "heading": "Why buy now",
+    "cards": [
+     {
+      "id": "need",
+      "title": "Sanofi's problem",
+      "big": "2031",
+      "sub": "main U.S. patent on Dupixent expected to expire"
+     },
+     {
+      "id": "fix",
+      "title": "The answer",
+      "big": "Insmed",
+      "sub": "newer medicines that can grow"
+     }
+    ],
+    "lines": [
+     {
+      "id": "eps",
+      "text": ""
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why does this matter? Drugs lose protection when their patents run out, and copies arrive."
+    },
+    {
+     "say": "Reports say the main U.S. patent on Sanofi's big seller, Dupixent, is expected to expire in 2031.",
+     "show": [
+      "need"
+     ],
+     "focus": [
+      "need"
+     ]
+    },
+    {
+     "say": "So Sanofi is buying newer medicines that can grow.",
+     "show": [
+      "fix"
+     ],
+     "focus": [
+      "fix"
+     ]
+    },
+    {
+     "say": "It pays with cash it has, plus new debt.",
+     "focus": [
+      "fix"
+     ]
+    },
+    {
+     "say": "It expects the deal to add to its business earnings per share by the end of 2028.",
+     "show": [
+      "eps"
+     ],
+     "focus": [
+      "eps"
+     ],
+     "set": {
+      "eps": "Adds to EPS **by end of 2028**, Sanofi says"
+     }
+    },
+    {
+     "say": "Until then, the interest on the debt weighs on profit.",
+     "focus": [
+      "eps"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Interview angle",
+   "scene": {
+    "type": "points",
+    "heading": "Talking about this deal",
+    "items": [
+     [
+      "i1",
+      "The facts",
+      "$175 a share in cash, about $41 billion"
+     ],
+     [
+      "i2",
+      "The premium",
+      "46% to the unaffected price"
+     ],
+     [
+      "i3",
+      "The logic",
+      "Replace future lost sales, grow in lung disease"
+     ],
+     [
+      "i4",
+      "The risk",
+      "Trials and sales may disappoint"
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "For an interview, start with the facts: about 41 billion dollars, all cash.",
+     "show": [
+      "i1"
+     ],
+     "focus": [
+      "i1"
+     ]
+    },
+    {
+     "say": "Then the premium: 46 percent to the price before the rumors.",
+     "show": [
+      "i2"
+     ],
+     "focus": [
+      "i2"
+     ]
+    },
+    {
+     "say": "Then the logic. Big drugmakers buy growth to fill the gap left when patents expire.",
+     "show": [
+      "i3"
+     ],
+     "focus": [
+      "i3"
+     ]
+    },
+    {
+     "say": "Then the financing: debt and cash, with earnings helped only later.",
+     "focus": [
+      "i1"
+     ]
+    },
+    {
+     "say": "Finally the risk. The new medicines must sell well, and the one in trials could fail.",
+     "show": [
+      "i4"
+     ],
+     "focus": [
+      "i4"
+     ]
+    },
+    {
+     "say": "If asked whether the price is fair, say you would test the sales forecasts first.",
+     "focus": [
+      "i4"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "What happened",
+   "body": [
+    "On **Tuesday, November 24, 2026**, **Sanofi** announced an agreement to acquire **Insmed** (Nasdaq: INSM) for **$175 per share in cash**, a total equity value of about **$41.0 billion** (€37.6 billion).",
+    "- Both boards approved. It needs a vote of Insmed shareholders and U.S. and certain other regulatory approvals.",
+    "- Expected to close in the **first half of 2027**."
+   ]
+  },
+  {
+   "h": "Background",
+   "body": [
+    "Insmed has two medicines on sale. **Brinsupri** (brensocatib) treats non-cystic fibrosis bronchiectasis; Sanofi says it has delivered $1.09 billion in revenue through September 30, 2026. **Arikayce** is an inhaled antibiotic; its 2025 revenue was $433.8 million, up 19%.",
+    "**TPIP** is an inhaled drug in Phase 3, the last stage of human trials before asking for approval.",
+    "Sanofi is financing the purchase with **debt and cash on hand** and says committed financing is secured. **J.P. Morgan** advised Sanofi and **Goldman Sachs** advised Insmed."
+   ]
+  },
+  {
+   "h": "The numbers, step by step",
+   "body": [
+    "| Item | Amount | Where it comes from |",
+    "| Offer per share | $175 cash | Announcement |",
+    "| Equity value | about $41.0B | Announcement |",
+    "| Premium to unaffected close (Nov 18) | about 46% | Announcement |",
+    "| Implied unaffected price | about $119.86 | Our math: $175 ÷ 1.46 |",
+    "| Insmed close on Nov 24 | $170.15, up 14.1% | CNBC |",
+    "| Implied close the day before | about $149.12 | Our math: $170.15 ÷ 1.141 |",
+    "| Premium to that close | about 17% | Our math: $175 ÷ $149.12 |",
+    "| Gap left to the offer on Nov 24 | about 2.9% | Our math: $175 ÷ $170.15 |",
+    "The small gap left after the announcement reflects the wait for closing and the chance the deal does not happen."
+   ]
+  },
+  {
+   "h": "Why it matters",
+   "body": [
+    "- **Patent clocks drive drug deals.** A company with a big seller losing protection has to find the next one.",
+    "- **A large all-cash deal.** Sanofi takes on debt, so it has less room for other big purchases while it pays it down.",
+    "- **Earnings come later.** Sanofi expects the deal to be accretive to business EPS by the end of 2028.",
+    "- **The risk:** the price assumes strong sales and successful trials."
+   ]
+  },
+  {
+   "h": "Interview angle",
+   "body": [
+    "**A 30-second version:** \"Sanofi agreed to buy Insmed for $175 a share in cash, about $41 billion and a 46% premium to the unaffected price. It gets two marketed lung medicines and a late-stage drug, helping it prepare for Dupixent's patent expiry. It's funded with debt and cash and is accretive by the end of 2028, so I'd test the sales forecasts and the trial risk.\""
+   ]
+  },
+  {
+   "h": "Likely follow-up questions",
+   "qa": [
+    [
+     "Why do two different premiums appear?",
+     "The 46% is measured from the last price before reports of a deal. The roughly 17% is from the day before the announcement, when the price already reflected the rumor. The first is the fairer measure of what the buyer is adding."
+    ],
+    [
+     "Why pay cash instead of shares?",
+     "Cash gives Insmed holders a certain value and leaves Sanofi's ownership undiluted. Sanofi takes on debt to do it."
+    ],
+    [
+     "Why is the stock below $175 after the news?",
+     "Money later is worth less than money now, and a deal can fail. Traders who buy in that gap are doing merger arbitrage."
+    ],
+    [
+     "What makes a drug deal risky?",
+     "Sales may disappoint, a trial may fail, a regulator may say no to a new use, or a competitor may arrive."
+    ]
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Equity value",
+     "The price for all of a company's shares."
+    ],
+    [
+     "Premium",
+     "How much more the buyer pays than the market price."
+    ],
+    [
+     "Unaffected price",
+     "The share price before news or rumors of a deal."
+    ],
+    [
+     "Patent",
+     "A government right that stops others from selling a copy for a set time."
+    ],
+    [
+     "Phase 3",
+     "The last large stage of testing before a drug seeks approval."
+    ],
+    [
+     "Accretive",
+     "Raises earnings per share."
+    ],
+    [
+     "Committed financing",
+     "Lenders have promised the money."
+    ],
+    [
+     "Merger arbitrage",
+     "Buying a target's shares to earn the gap to the offer price."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Imagine a bakery whose best-selling cake will soon be copied by every other shop.",
+  "It buys a smaller bakery with two new cakes that are selling well and a third recipe still being tested.",
+  "It pays much more than the small bakery seemed worth before rumors started.",
+  "It borrows part of the money, so it earns a bit less at first and hopes to earn more later."
+ ],
+ "deeper": [
+  {
+   "title": "Why the unaffected date matters",
+   "body": [
+    "Once traders hear of a possible offer, they buy and the price rises. Measuring from that higher price makes the premium look small.",
+    "Here: $175 ÷ $119.86 is about 46% more, while $175 ÷ $149.12 is only about 17% more."
+   ]
+  },
+  {
+   "title": "The arbitrage gap",
+   "body": [
+    "At $170.15 a buyer of the stock would make $4.85 if the deal closes at $175: about **2.9%**.",
+    "These timing numbers are **made up for practice**: if it takes 6 months, that is about 5.8% a year. If the deal failed and the stock fell to $120, the loss would be $50.15.",
+    "Risking $50 to make $5 only makes sense if failure is very unlikely."
+   ]
+  },
+  {
+   "title": "Debt and earnings",
+   "body": [
+    "These numbers are **made up for practice**: borrow $30 billion at 5% with a 20% tax rate. After-tax interest is $30B × 5% × 0.8 = **$1.2 billion** a year.",
+    "The acquired business must earn more than that after tax before EPS rises. A young business may only get there after several years of sales growth, which is why a company can say a deal helps earnings later."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Sanofi to Acquire Insmed in Strategic Step that Strengthens Long-Term Future (company press release)",
+   "publisher": "PR Newswire",
+   "date": "2026-11-24",
+   "url": "https://www.prnewswire.com/news-releases/sanofi-to-acquire-insmed-in-strategic-step-that-strengthens-long-term-future-302949056.html"
+  },
+  {
+   "title": "Drugmaker Insmed shares rally 14% after Sanofi agrees to buy it",
+   "publisher": "CNBC",
+   "date": "2026-11-24",
+   "url": "https://www.cnbc.com/2026/11/24/insmed-sanofi-deal-stock-pharma.html"
+  },
+  {
+   "title": "Why French pharma firm Sanofi is paying $41 billion for US company Insmed",
+   "publisher": "Yahoo Finance",
+   "date": "2026-11-24",
+   "url": "https://finance.yahoo.com/healthcare/articles/why-french-pharma-firm-sanofi-153400845.html"
+  }
+ ],
+ "checks": [
+  [
+   "175/1.46",
+   119.86
+  ],
+  [
+   "170.15/1.141",
+   149.12
+  ],
+  [
+   "175/149.12-1",
+   0.174
+  ],
+  [
+   "175/119.86-1",
+   0.46
+  ],
+  [
+   "175-170.15",
+   4.85
+  ],
+  [
+   "175/170.15-1",
+   0.0285
+  ],
+  [
+   "2.9*2",
+   5.8
+  ],
+  [
+   "170.15-120",
+   50.15
+  ],
+  [
+   "30*0.05*0.8",
+   1.2
+  ]
+ ]
+}

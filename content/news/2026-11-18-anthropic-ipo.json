@@ -1,0 +1,657 @@
+{
+ "id": "news-2026-11-18-anthropic-ipo",
+ "title": "Anthropic's record IPO",
+ "date": "2026-11-18",
+ "video": [
+  {
+   "chapter": "What happened",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "co",
+      "icon": "server",
+      "label": "Anthropic",
+      "sub": "maker of the Claude AI models",
+      "style": "accent"
+     },
+     {
+      "arrow": "a1",
+      "label": "sells new shares at $83 to"
+     },
+     {
+      "node": "inv",
+      "icon": "person",
+      "label": "Investors",
+      "sub": "buyers in the IPO"
+     },
+     {
+      "arrow": "a2",
+      "label": "who then trade them on"
+     },
+     {
+      "node": "ex",
+      "icon": "building",
+      "label": "Nasdaq",
+      "sub": "ticker ANT"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "On November 18, 2026, the AI company Anthropic priced its initial public offering, or IPO.",
+     "show": [
+      "co"
+     ],
+     "focus": [
+      "co"
+     ]
+    },
+    {
+     "say": "An IPO is the first time a company sells its shares to the public.",
+     "focus": [
+      "co"
+     ]
+    },
+    {
+     "say": "The price was 83 dollars a share. The offering raised about 81.3 billion dollars.",
+     "show": [
+      "a1",
+      "inv"
+     ],
+     "focus": [
+      "a1",
+      "inv"
+     ]
+    },
+    {
+     "say": "CNBC called it the largest IPO on record, bigger than SpaceX's in June.",
+     "focus": [
+      "inv"
+     ]
+    },
+    {
+     "say": "Trading began the next day on the Nasdaq exchange, under the symbol A.N.T.",
+     "show": [
+      "a2",
+      "ex"
+     ],
+     "focus": [
+      "a2",
+      "ex"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Background",
+   "scene": {
+    "type": "points",
+    "heading": "How the price was built",
+    "items": [
+     [
+      "p1",
+      "The range",
+      "First set at $70 to $78 a share"
+     ],
+     [
+      "p2",
+      "Above it",
+      "Priced at $83 after strong demand"
+     ],
+     [
+      "p3",
+      "More shares",
+      "980 million, up from a planned 825 million"
+     ],
+     [
+      "p4",
+      "The fee",
+      "Banks agreed to be paid $550 million"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Some background. Before an IPO, banks suggest a price range and collect orders from investors."
+    },
+    {
+     "say": "Anthropic's range was 70 to 78 dollars.",
+     "show": [
+      "p1"
+     ],
+     "focus": [
+      "p1"
+     ]
+    },
+    {
+     "say": "It priced at 83, above the top of the range. That usually signals heavy demand.",
+     "show": [
+      "p2"
+     ],
+     "focus": [
+      "p2"
+     ]
+    },
+    {
+     "say": "It also sold more shares, 980 million instead of a planned 825 million.",
+     "show": [
+      "p3"
+     ],
+     "focus": [
+      "p3"
+     ]
+    },
+    {
+     "say": "Company shares sold in an IPO bring money to the company.",
+     "focus": [
+      "p3"
+     ]
+    },
+    {
+     "say": "Shares sold by existing holders bring money to those holders instead.",
+     "focus": [
+      "p3"
+     ]
+    },
+    {
+     "say": "The banks that run the sale are called underwriters. CNBC reported their pay as 550 million dollars.",
+     "show": [
+      "p4"
+     ],
+     "focus": [
+      "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The numbers",
+   "scene": {
+    "type": "table",
+    "heading": "Money raised",
+    "rows": [
+     {
+      "id": "r1",
+      "cells": [
+       "IPO, 980 million shares",
+       "$81.3B"
+      ]
+     },
+     {
+      "id": "r2",
+      "cells": [
+       "Extra option, 147 million",
+       "$12.2B"
+      ]
+     },
+     {
+      "id": "r3",
+      "cells": [
+       "Private placement",
+       "$26.0B"
+      ]
+     }
+    ],
+    "head": [
+     "Piece",
+     "About"
+    ],
+    "lines": [
+     {
+      "id": "tot",
+      "text": ""
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now the money. The main offering brought in about 81.3 billion dollars.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "The banks also had an option to buy more shares, often called the greenshoe.",
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "They used all of it: 147 million more shares, about 12.2 billion dollars.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "At the same time, seven companies, including Google, Microsoft and Nvidia, bought shares privately.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "That was about 26 billion dollars.",
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "Altogether, about 119.5 billion dollars before fees. That includes a small amount paid to selling holders.",
+     "show": [
+      "tot"
+     ],
+     "focus": [
+      "tot"
+     ],
+     "set": {
+      "tot": "Total ≈ **$119.5B** before fees"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Why it matters",
+   "scene": {
+    "type": "bars",
+    "heading": "First days of trading",
+    "bars": [
+     {
+      "id": "ipo",
+      "label": "IPO price",
+      "value": 83,
+      "text": "$83",
+      "style": "ghost"
+     },
+     {
+      "id": "open",
+      "label": "Opened",
+      "value": 111.5,
+      "text": "$111.50",
+      "style": "ghost"
+     },
+     {
+      "id": "close",
+      "label": "Closed day 1",
+      "value": 97.17,
+      "text": "$97.17"
+     },
+     {
+      "id": "day2",
+      "label": "Closed day 2",
+      "value": 88.3,
+      "text": "$88.30",
+      "style": "ghost"
+     }
+    ],
+    "max": 120,
+    "note": {
+     "id": "n",
+     "text": ""
+    }
+   },
+   "steps": [
+    {
+     "say": "Why does this matter? Look at what happened after. The stock opened at 111 dollars and 50 cents.",
+     "show": [
+      "ipo",
+      "open"
+     ],
+     "focus": [
+      "ipo",
+      "open"
+     ]
+    },
+    {
+     "say": "It closed the first day at 97 dollars and 17 cents, about 17 percent above the IPO price.",
+     "show": [
+      "close",
+      "n"
+     ],
+     "focus": [
+      "close"
+     ],
+     "set": {
+      "n": "Day 1: **+17%**"
+     }
+    },
+    {
+     "say": "The next day it fell to 88 dollars and 30 cents.",
+     "show": [
+      "day2"
+     ],
+     "focus": [
+      "day2"
+     ]
+    },
+    {
+     "say": "On November 24, CNBC reported it closed below the 83 dollar IPO price.",
+     "focus": [
+      "ipo"
+     ],
+     "set": {
+      "n": "Nov 24: below the $83 IPO price"
+     }
+    },
+    {
+     "say": "A first-day jump is not a promise about what comes next.",
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Interview angle",
+   "scene": {
+    "type": "points",
+    "heading": "Talking about this IPO",
+    "items": [
+     [
+      "i1",
+      "The facts",
+      "$83 a share, about $81 billion, on Nasdaq"
+     ],
+     [
+      "i2",
+      "Demand",
+      "Priced above the range, option used"
+     ],
+     [
+      "i3",
+      "The pop",
+      "+17% on day one, then a drop"
+     ],
+     [
+      "i4",
+      "The question",
+      "What profit justifies the value?"
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "For an interview, start with the facts: 83 dollars a share and about 81 billion raised.",
+     "show": [
+      "i1"
+     ],
+     "focus": [
+      "i1"
+     ]
+    },
+    {
+     "say": "Then demand: above the range, more shares, and the option fully used.",
+     "show": [
+      "i2"
+     ],
+     "focus": [
+      "i2"
+     ]
+    },
+    {
+     "say": "Then trading: a jump on day one, and a fall below the price within a week.",
+     "show": [
+      "i3"
+     ],
+     "focus": [
+      "i3"
+     ]
+    },
+    {
+     "say": "Then ask the hard question. What future profits would justify the value?",
+     "show": [
+      "i4"
+     ],
+     "focus": [
+      "i4"
+     ]
+    },
+    {
+     "say": "Asking that shows you look past the headline.",
+     "focus": [
+      "i4"
+     ]
+    },
+    {
+     "say": "For example, you might ask how fast sales can grow, and what it costs to deliver them.",
+     "focus": [
+      "i4"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "What happened",
+   "body": [
+    "On **Wednesday, November 18, 2026**, **Anthropic** priced its IPO at **$83.00 per share** for 980,000,000 Class A shares. Trading began on **Nasdaq** on November 19 under the symbol **ANT**.",
+    "- The company sold 956,351,354 of the shares and existing holders sold 23,648,646.",
+    "- Underwriters exercised their option for **147,000,000** more shares, for a total of 1,127,000,000 shares and about **$93.5 billion** of gross proceeds, about $91.6 billion of it to Anthropic.",
+    "- A concurrent **private placement** of about **$26.0 billion** went to AMD, Broadcom, Google, Micron, Microsoft, NVIDIA and TSMC Partners."
+   ]
+  },
+  {
+   "h": "Background",
+   "body": [
+    "Anthropic makes the **Claude** AI models. It first planned to sell 825 million shares in a range of $70 to $78, then sold 980 million at $83.",
+    "CNBC reported revenue of **$33.24 billion** for the nine months to September 30, 2026, from the company's filing, and that the company agreed to pay its banks **$550 million**.",
+    "CNBC called the offering the largest IPO on record, ahead of SpaceX's in June 2026."
+   ]
+  },
+  {
+   "h": "The numbers, step by step",
+   "body": [
+    "| Item | Amount | Where it comes from |",
+    "| IPO price | $83 | Company announcement |",
+    "| 980 million shares × $83 | about $81.3B | Our math, matches reports |",
+    "| Extra 147 million shares × $83 | about $12.2B | Our math, matches reports |",
+    "| Total IPO | about $93.5B | Company announcement |",
+    "| Private placement | about $26.0B | Company announcement |",
+    "| Together | about $119.5B | Company announcement |",
+    "| Price above top of range | about 6% | Our math: $83 ÷ $78 |",
+    "| First-day close above IPO price | about 17% | Our math: $97.17 ÷ $83 |",
+    "| Bank fee as a share of the IPO | about 0.6% | Our math: $550M ÷ $93.5B |"
+   ]
+  },
+  {
+   "h": "Why it matters",
+   "body": [
+    "- **The IPO window can be huge.** Investors absorbed a record amount of new stock.",
+    "- **Suppliers as investors.** Chip and cloud companies bought shares, which ties their interests together.",
+    "- **Volatility:** the stock rose, then fell below the offer price within a week.",
+    "- **The risk:** a very high value rests on growth continuing for years."
+   ]
+  },
+  {
+   "h": "Interview angle",
+   "body": [
+    "**A 30-second version:** \"Anthropic priced its IPO at $83, above its range, raising about $81 billion, then about $93.5 billion with the greenshoe. It opened at $111.50, closed day one at $97.17, and by November 24 was below the offer price. The debate is what growth and profit justify the value.\""
+   ]
+  },
+  {
+   "h": "Likely follow-up questions",
+   "qa": [
+    [
+     "What does an underwriter do?",
+     "The banks help set the price, find buyers, buy the shares from the company to resell them and support early trading, for a fee."
+    ],
+    [
+     "What is a greenshoe?",
+     "An option for underwriters to buy extra shares at the offer price. It lets them meet demand and helps steady the price in early trading."
+    ],
+    [
+     "Is a first-day jump good?",
+     "It pleases buyers, but it can mean the company sold too cheaply. A company usually wants a modest rise."
+    ],
+    [
+     "Primary or secondary shares?",
+     "**Primary** shares are new, and the money goes to the company. **Secondary** shares come from existing holders, who get the money."
+    ]
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "IPO",
+     "A company's first sale of shares to the public."
+    ],
+    [
+     "Price range",
+     "The early guide to the offer price."
+    ],
+    [
+     "Underwriter",
+     "A bank that runs the sale."
+    ],
+    [
+     "Greenshoe",
+     "Underwriters' option to buy more shares."
+    ],
+    [
+     "Private placement",
+     "Shares sold directly to chosen investors."
+    ],
+    [
+     "First-day pop",
+     "The rise from offer price to first-day trading."
+    ],
+    [
+     "Gross proceeds",
+     "Money raised before fees and expenses."
+    ],
+    [
+     "Ticker",
+     "The short letters that identify a stock."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Imagine a very popular bakery that lets the public buy slices of ownership for the first time.",
+  "It thought a slice would sell for $70 to $78. So many people wanted one that it charged $83.",
+  "On the first day, people paid each other even more. A few days later, the price had slipped under $83.",
+  "The bakery got its money on day one. Later price swings are gains or losses for the people holding slices."
+ ],
+ "deeper": [
+  {
+   "title": "Money left on the table",
+   "body": [
+    "If shares trade higher on day one than the offer price, the seller might have charged more.",
+    "A rough way to measure it: ($97.17 − $83) × 1,127 million shares = about **$16.0 billion**. That is our math, and it assumes all those shares could have been sold at the higher price, which is not certain."
+   ]
+  },
+  {
+   "title": "Why banks want some pop",
+   "body": [
+    "A small rise rewards investors for taking a risk and helps the next offering. A fall below the offer price upsets buyers.",
+    "So underwriters balance the company's wish for a high price against investors' wish for a gain. Price stabilizing through the greenshoe is one of their tools."
+   ]
+  },
+  {
+   "title": "Valuing a fast grower",
+   "body": [
+    "These numbers are **made up for practice**: a company earns $10 billion of revenue and is valued at $300 billion, or **30 times** revenue.",
+    "If revenue triples to $30 billion and investors then pay 10 times, the value is still $300 billion. The holder earns nothing despite huge growth. A high multiple asks for even more."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Anthropic prices initial public offering",
+   "publisher": "Anthropic",
+   "date": "2026-11-18",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+  },
+  {
+   "title": "Anthropic announces closing of initial public offering",
+   "publisher": "Anthropic",
+   "date": "2026-11-20",
+   "url": "https://www.anthropic.com/news/ipo-close"
+  },
+  {
+   "title": "Anthropic IPO raises over $81 billion in largest offering on record, topping SpaceX",
+   "publisher": "CNBC",
+   "date": "2026-11-18",
+   "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html"
+  },
+  {
+   "title": "Anthropic IPO takeaways: ANT debuts",
+   "publisher": "CNBC",
+   "date": "2026-11-19",
+   "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html"
+  },
+  {
+   "title": "Anthropic closes below $83 IPO price",
+   "publisher": "CNBC",
+   "date": "2026-11-24",
+   "url": "https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html"
+  },
+  {
+   "title": "Anthropic reports $17 billion in Q3 revenue in revised S-1",
+   "publisher": "CNBC",
+   "date": "2026-11-02",
+   "url": "https://www.cnbc.com/2026/11/02/anthropic-ant-s-1-quarter-financials.html"
+  }
+ ],
+ "checks": [
+  [
+   "980*83/1000",
+   81.34
+  ],
+  [
+   "147*83/1000",
+   12.2
+  ],
+  [
+   "1127*83/1000",
+   93.54
+  ],
+  [
+   "956351354+23648646",
+   980000000
+  ],
+  [
+   "313.253007*83/1000",
+   26
+  ],
+  [
+   "93.5+26",
+   119.5
+  ],
+  [
+   "83/78-1",
+   0.064
+  ],
+  [
+   "97.17/83-1",
+   0.171
+  ],
+  [
+   "550/93500",
+   0.0059
+  ],
+  [
+   "(97.17-83)*1127/1000",
+   15.97
+  ],
+  [
+   "300/10",
+   30
+  ],
+  [
+   "30*10",
+   300
+  ]
+ ]
+}

@@ -1,0 +1,609 @@
+{
+ "id": "news-2026-11-23-crowdstrike-zscaler",
+ "title": "CrowdStrike buys Zscaler in stock",
+ "date": "2026-11-23",
+ "video": [
+  {
+   "chapter": "What happened",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "target",
+      "icon": "server",
+      "label": "Zscaler",
+      "sub": "secures connections"
+     },
+     {
+      "arrow": "a1",
+      "label": "each share becomes 1.135 shares of"
+     },
+     {
+      "node": "buyer",
+      "icon": "building",
+      "label": "CrowdStrike",
+      "sub": "protects devices and cloud",
+      "style": "accent"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "On November 23, 2026, two cybersecurity companies announced a deal. CrowdStrike will buy Zscaler.",
+     "show": [
+      "buyer",
+      "target"
+     ],
+     "focus": [
+      "buyer",
+      "target"
+     ]
+    },
+    {
+     "say": "No cash is involved. Each Zscaler share turns into 1.135 shares of CrowdStrike.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "This is called an all-stock deal.",
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "The announcement values Zscaler at about 43.9 billion dollars, including its debt and cash.",
+     "focus": [
+      "target"
+     ]
+    },
+    {
+     "say": "Zscaler's shareholders and regulators still have to approve it.",
+     "focus": [
+      "target"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Background",
+   "scene": {
+    "type": "points",
+    "heading": "Who does what",
+    "items": [
+     [
+      "p1",
+      "CrowdStrike",
+      "Guards computers, servers and cloud systems"
+     ],
+     [
+      "p2",
+      "Zscaler",
+      "Guards the links between users and apps"
+     ],
+     [
+      "p3",
+      "Zero trust",
+      "Check every request, trust no one by default"
+     ],
+     [
+      "p4",
+      "The driver",
+      "AI is making attacks faster"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Some background. CrowdStrike is best known for protecting devices, like laptops and servers.",
+     "show": [
+      "p1"
+     ],
+     "focus": [
+      "p1"
+     ]
+    },
+    {
+     "say": "Zscaler protects the connections between people, their devices and the apps they use.",
+     "show": [
+      "p2"
+     ],
+     "focus": [
+      "p2"
+     ]
+    },
+    {
+     "say": "It uses an idea called zero trust.",
+     "show": [
+      "p3"
+     ],
+     "focus": [
+      "p3"
+     ]
+    },
+    {
+     "say": "That means nobody gets in just because they are on the company network. Each request is checked.",
+     "focus": [
+      "p3"
+     ]
+    },
+    {
+     "say": "The companies say AI is helping attackers find weak spots faster, so buyers want stronger defense.",
+     "show": [
+      "p4"
+     ],
+     "focus": [
+      "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The price",
+   "scene": {
+    "type": "table",
+    "heading": "What a Zscaler holder gets",
+    "rows": [
+     {
+      "id": "r1",
+      "cells": [
+       "CrowdStrike shares each",
+       "1.135"
+      ]
+     },
+     {
+      "id": "r2",
+      "cells": [
+       "Implied value per share",
+       "$260.41"
+      ]
+     },
+     {
+      "id": "r3",
+      "cells": [
+       "Premium to Nov 20 close",
+       "34%"
+      ]
+     },
+     {
+      "id": "r4",
+      "cells": [
+       "Share of combined company",
+       "15.9%"
+      ]
+     }
+    ],
+    "head": [
+     "Item",
+     "Value"
+    ],
+    "lines": [
+     {
+      "id": "note",
+      "text": ""
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now the price. For each share, you get 1.135 CrowdStrike shares.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "At announcement that was worth about 260 dollars and 41 cents.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "That is a premium of about 34 percent to Zscaler's closing price on November 20.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "A premium is how much more a buyer pays than the market price.",
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "But careful. That same day, a news report about the talks had already pushed the stock up.",
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "So the real premium to the price before the rumor was bigger.",
+     "show": [
+      "note"
+     ],
+     "focus": [
+      "note"
+     ],
+     "set": {
+      "note": "Vs. before the report: ≈ **58%** (rough, our math)"
+     }
+    },
+    {
+     "say": "Old Zscaler holders would own about 15.9 percent of the combined company.",
+     "show": [
+      "r4"
+     ],
+     "focus": [
+      "r4"
+     ]
+    },
+    {
+     "say": "Because they get shares, the value rises and falls with CrowdStrike's stock.",
+     "focus": [
+      "r1"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why it matters",
+   "scene": {
+    "type": "compare",
+    "heading": "Expected benefits, per year",
+    "cards": [
+     {
+      "id": "rev",
+      "title": "Extra sales",
+      "big": "$1B",
+      "sub": "run rate within 30 months"
+     },
+     {
+      "id": "cost",
+      "title": "Cost savings",
+      "big": "$500M",
+      "sub": "run rate within 18 to 24 months"
+     }
+    ],
+    "lines": [
+     {
+      "id": "mkt",
+      "text": ""
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why does this matter? CrowdStrike says the two products fit together."
+    },
+    {
+     "say": "It targets about 1 billion dollars a year of extra revenue, within 30 months of closing.",
+     "show": [
+      "rev"
+     ],
+     "focus": [
+      "rev"
+     ]
+    },
+    {
+     "say": "And about 500 million dollars a year of cost savings, within 18 to 24 months.",
+     "show": [
+      "cost"
+     ],
+     "focus": [
+      "cost"
+     ]
+    },
+    {
+     "say": "These are called synergies. They are targets, not results.",
+     "focus": [
+      "rev",
+      "cost"
+     ]
+    },
+    {
+     "say": "Investors were not all convinced. CrowdStrike's stock fell about 9 percent that day, and Zscaler's jumped.",
+     "show": [
+      "mkt"
+     ],
+     "focus": [
+      "mkt"
+     ],
+     "set": {
+      "mkt": "Announcement day: CrowdStrike **down ≈9%**"
+     }
+    },
+    {
+     "say": "One worry was dilution: issuing many new shares spreads ownership across more people.",
+     "focus": [
+      "mkt"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Interview angle",
+   "scene": {
+    "type": "points",
+    "heading": "Talking about this deal",
+    "items": [
+     [
+      "i1",
+      "The facts",
+      "All stock, 1.135 shares, about $43.9B"
+     ],
+     [
+      "i2",
+      "The premium",
+      "34% to Nov 20, more before the report"
+     ],
+     [
+      "i3",
+      "The logic",
+      "Devices plus network security"
+     ],
+     [
+      "i4",
+      "The risk",
+      "Integration and missed synergies"
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "For an interview, start with the facts: an all-stock deal of about 43.9 billion dollars.",
+     "show": [
+      "i1"
+     ],
+     "focus": [
+      "i1"
+     ]
+    },
+    {
+     "say": "Then the premium, and say which price you compare with.",
+     "show": [
+      "i2"
+     ],
+     "focus": [
+      "i2"
+     ]
+    },
+    {
+     "say": "Then the logic: one company protecting both the device and the connection.",
+     "show": [
+      "i3"
+     ],
+     "focus": [
+      "i3"
+     ]
+    },
+    {
+     "say": "Then why stock: it saves cash, and both sets of owners share the risk.",
+     "focus": [
+      "i1"
+     ]
+    },
+    {
+     "say": "Finally the risks: combining products and sales teams is hard, and synergies can fall short.",
+     "show": [
+      "i4"
+     ],
+     "focus": [
+      "i4"
+     ]
+    },
+    {
+     "say": "The deal also has a long wait ahead, and a lot can change before it closes.",
+     "focus": [
+      "i4"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "What happened",
+   "body": [
+    "On **Monday, November 23, 2026**, **CrowdStrike** and **Zscaler** announced a definitive agreement: CrowdStrike will acquire Zscaler in an **all-stock** deal valuing it at an **enterprise value of about $43.9 billion**.",
+    "- Each Zscaler share becomes **1.135** CrowdStrike shares.",
+    "- CrowdStrike holders would own about **84.1%** of the combined company and Zscaler holders about **15.9%**.",
+    "- Expected to close in the second half of CrowdStrike's **fiscal year 2028**, subject to Zscaler shareholder and regulatory approvals."
+   ]
+  },
+  {
+   "h": "Background",
+   "body": [
+    "**CrowdStrike**'s Falcon platform protects devices and cloud systems. **Zscaler** secures the connections between users, devices and applications, using **zero trust**: no one is trusted just for being inside the network.",
+    "George Kurtz would lead the combined company; Zscaler chief executive **Jay Chaudhry** would keep running the Zscaler business and join CrowdStrike's board. Chaudhry and affiliates, with about 34% of Zscaler's shares, agreed to vote for the deal."
+   ]
+  },
+  {
+   "h": "The numbers, step by step",
+   "body": [
+    "| Item | Amount | Where it comes from |",
+    "| Exchange ratio | 1.135 | Announcement |",
+    "| Implied value per Zscaler share | about $260.41 | Announcement |",
+    "| Implied CrowdStrike price | about $229.44 | Our math: $260.41 ÷ 1.135 |",
+    "| Premium to Nov 20 close | about 34% | Announcement |",
+    "| Implied Nov 20 close | about $194.34 | Our math: $260.41 ÷ 1.34 |",
+    "| Zscaler's jump on the Nov 20 report | about 18% | CNBC |",
+    "| Rough price before the report | about $165 | Our math: $194.34 ÷ 1.18 |",
+    "| Rough premium to that | about 58% | Our math: $260.41 ÷ $164.69 |",
+    "The last two lines assume the whole jump came from the report, so treat them as a rough guide.",
+    "**Targets:** about $1 billion of yearly revenue synergies within 30 months of closing and $500 million of yearly cost synergies within 18 to 24 months. The companies say the combined business starts with more than $10 billion of annual recurring revenue."
+   ]
+  },
+  {
+   "h": "Why it matters",
+   "body": [
+    "- **A very large software deal paid in shares**, so no big new borrowing is needed for the price.",
+    "- **One vendor for more of security.** Customers may prefer fewer suppliers.",
+    "- **The market's doubt:** CrowdStrike fell about 9% on the day while Zscaler rose sharply.",
+    "- **The risk:** a long wait to closing, hard integration and synergies that may not arrive."
+   ]
+  },
+  {
+   "h": "Interview angle",
+   "body": [
+    "**A 30-second version:** \"CrowdStrike agreed to buy Zscaler in an all-stock deal of about $43.9 billion, 1.135 shares each. It joins device security with network security. The stated premium is 34%, though talks had already leaked. It targets $1 billion of revenue and $500 million of cost synergies, and I'd watch integration and dilution.\""
+   ]
+  },
+  {
+   "h": "Likely follow-up questions",
+   "qa": [
+    [
+     "What is an exchange ratio?",
+     "How many buyer shares a target holder receives for each share. Here it is fixed at 1.135, so the value moves with CrowdStrike's share price."
+    ],
+    [
+     "Why did the buyer's stock fall?",
+     "Investors weighed the new shares being issued, the price paid and the work of combining. A one-day move does not prove a deal is good or bad."
+    ],
+    [
+     "Why use stock instead of cash?",
+     "It saves cash and avoids heavy debt, and the sellers share in the future. The cost is dilution of existing holders."
+    ],
+    [
+     "Which synergies are more believable?",
+     "Cost synergies are usually easier to plan than revenue synergies, because the company controls its own costs but not what customers buy."
+    ]
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "All-stock deal",
+     "The buyer pays with its own shares."
+    ],
+    [
+     "Exchange ratio",
+     "Buyer shares received per target share."
+    ],
+    [
+     "Enterprise value",
+     "The value of the whole business, adjusting for debt and cash."
+    ],
+    [
+     "Dilution",
+     "Existing owners' share shrinks when new shares are issued."
+    ],
+    [
+     "Synergies",
+     "Extra sales or savings from combining."
+    ],
+    [
+     "Annual recurring revenue",
+     "Yearly revenue from subscriptions that repeat."
+    ],
+    [
+     "Zero trust",
+     "A security approach that checks every access request."
+    ],
+    [
+     "Voting agreement",
+     "A promise by a holder to vote for a deal."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Imagine one company makes strong locks for your laptop, and another guards the road between your laptop and the websites you use.",
+  "The lock company buys the road guard. It does not pay cash. It gives the road guard's owners pieces of the combined company.",
+  "If the combined company does well, those pieces are worth more. If not, less.",
+  "Together they hope to sell more and spend less."
+ ],
+ "deeper": [
+  {
+   "title": "Fixed exchange ratio risk",
+   "body": [
+    "Because the ratio is fixed, what Zscaler holders receive moves with CrowdStrike.",
+    "At $229.44 a CrowdStrike share, 1.135 shares are worth about $260.41. These next figures are **made up for practice**: at $200 they would be worth $227; at $260, about $295."
+   ]
+  },
+  {
+   "title": "Ownership and contribution",
+   "body": [
+    "Zscaler holders get about 15.9% of the combined company. Bankers compare that with what each side **contributes**, such as revenue, profit or growth.",
+    "These numbers are **made up for practice**: if a target brings 20% of combined profit but gets 15.9% of the shares, its holders would argue for more, unless the buyer's growth is faster."
+   ]
+  },
+  {
+   "title": "Valuing synergies",
+   "body": [
+    "These numbers are **made up for practice**: $500 million of yearly cost savings, taxed at 20%, is $400 million after tax. At 10 times, that is worth about **$4 billion**, before the costs of achieving it and the wait.",
+    "A buyer should not pay away all of that value in the premium, or its own shareholders gain nothing."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "CrowdStrike to Acquire Zscaler, Bringing Network Security and Zero Trust to the Falcon Platform (company press release)",
+   "publisher": "CrowdStrike",
+   "date": "2026-11-23",
+   "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-zscaler-bringing-network-security-and-zero-trust-to-the-falcon-platform/"
+  },
+  {
+   "title": "Zscaler stock jumps 18% on report that CrowdStrike in talks to buy security vendor",
+   "publisher": "CNBC",
+   "date": "2026-11-20",
+   "url": "https://www.cnbc.com/2026/11/20/zscaler-crowdstrike-deal.html"
+  },
+  {
+   "title": "CrowdStrike bets on network security with $43.9 billion Zscaler deal",
+   "publisher": "CNBC",
+   "date": "2026-11-23",
+   "url": "https://www.cnbc.com/amp/2026/11/23/crowdstrike-to-buy-zscaler.html"
+  }
+ ],
+ "checks": [
+  [
+   "260.41/1.135",
+   229.44
+  ],
+  [
+   "260.41/1.34",
+   194.34
+  ],
+  [
+   "194.34/1.18",
+   164.69
+  ],
+  [
+   "260.41/164.69-1",
+   0.581
+  ],
+  [
+   "84.1+15.9",
+   100
+  ],
+  [
+   "1.135*200",
+   227
+  ],
+  [
+   "1.135*260",
+   295.1
+  ],
+  [
+   "500*0.8",
+   400
+  ],
+  [
+   "400*10",
+   4000
+  ]
+ ]
+}

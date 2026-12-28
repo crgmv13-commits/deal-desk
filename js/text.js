@@ -83,7 +83,7 @@ const yearWords = y => {
 // Spellings checked against a speech-to-text model (letters with dots are read one by one).
 const ACRONYMS = {
   EBITDA: 'eebitda', EBIT: 'eebit', WACC: 'wack', ESOP: 'ee-sop', NOPAT: 'no-pat',
-  BAC: 'B.A.C.', ASC: 'A.S.C.', DCF: 'D.C.F.', LBO: 'L.B.O.', EPS: 'E.P.S.', NPV: 'N.P.V.', IRR: 'I.R.R.', EV: 'E.V.'
+  BAC: 'B.A.C.', ASC: 'A.S.C.', DCF: 'D.C.F.', LBO: 'L.B.O.', EPS: 'E.P.S.', NPV: 'N.P.V.', TPIP: 'T.P.I.P.', IRR: 'I.R.R.', EV: 'E.V.'
 };
 
 export function toNarration(text) {
@@ -123,7 +123,7 @@ export function toNarration(text) {
     .replace(/\b(January|February|March|April|May|June|July|August|September|October|November|December) (\d{1,2})(?:st|nd|rd|th)?\b/g,
       (m, month, day) => `${month} ${ORDINAL[Number(day)] || day}`)
     .replace(/(?<![\d,.$])(19|20)\d\d(?![\d,.]\d|\d)/g, y => yearWords(Number(y)))
-    .replace(/\b(EBITDA|EBIT|WACC|ESOP|NOPAT|BAC|ASC|DCF|LBO|EPS|NPV|IRR|EV)\b/g, a => ACRONYMS[a])
+    .replace(/\b(EBITDA|EBIT|WACC|ESOP|NOPAT|BAC|ASC|DCF|LBO|EPS|NPV|IRR|EV|TPIP)\b/g, a => ACRONYMS[a])
     .replace(/×/g, ' times ')
     .replace(/÷/g, ' divided by ')
     .replace(/≈/g, ' about ')

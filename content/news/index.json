@@ -1,5 +1,8 @@
 {
   "lessons": [
+    {"id": "news-2026-11-24-sanofi-insmed", "file": "2026-11-24-sanofi-insmed.json", "title": "Sanofi buys Insmed for $41bn", "topic": "Deals", "date": "2026-11-24", "audio": "audio/news-2026-11-24-sanofi-insmed.json"},
+    {"id": "news-2026-11-23-crowdstrike-zscaler", "file": "2026-11-23-crowdstrike-zscaler.json", "title": "CrowdStrike buys Zscaler in stock", "topic": "Deals", "date": "2026-11-23", "audio": "audio/news-2026-11-23-crowdstrike-zscaler.json"},
+    {"id": "news-2026-11-18-anthropic-ipo", "file": "2026-11-18-anthropic-ipo.json", "title": "Anthropic's record IPO", "topic": "IPOs", "date": "2026-11-18", "audio": "audio/news-2026-11-18-anthropic-ipo.json"},
     {"id": "news-2026-12-24-ares-xplr", "file": "2026-12-24-ares-xplr.json", "title": "Ares takes XPLR private", "topic": "Deals", "date": "2026-12-24", "audio": "audio/news-2026-12-24-ares-xplr.json"},
     {"id": "news-2026-12-15-astrazeneca-rhythm", "file": "2026-12-15-astrazeneca-rhythm.json", "title": "AstraZeneca buys Rhythm", "topic": "Deals", "date": "2026-12-15", "audio": "audio/news-2026-12-15-astrazeneca-rhythm.json"},
     {"id": "news-2026-12-09-fed-rate-hike", "file": "2026-12-09-fed-rate-hike.json", "title": "The Fed raises rates again", "topic": "Fed", "date": "2026-12-09", "audio": "audio/news-2026-12-09-fed-rate-hike.json"},
