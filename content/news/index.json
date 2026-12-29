@@ -1,5 +1,8 @@
 {
   "lessons": [
+    {"id": "news-2026-12-28-surgery-partners-bid", "file": "2026-12-28-surgery-partners-bid.json", "title": "A bidding war for Surgery Partners", "topic": "Deals", "date": "2026-12-28", "audio": "audio/news-2026-12-28-surgery-partners-bid.json"},
+    {"id": "news-2026-11-19-bill-tpg-corpay", "file": "2026-11-19-bill-tpg-corpay.json", "title": "TPG and Corpay take BILL private", "topic": "Deals", "date": "2026-11-19", "audio": "audio/news-2026-11-19-bill-tpg-corpay.json"},
+    {"id": "news-2026-11-12-hancock-trustmark", "file": "2026-11-12-hancock-trustmark.json", "title": "Two Gulf South banks agree to merge", "topic": "Banks", "date": "2026-11-12", "audio": "audio/news-2026-11-12-hancock-trustmark.json"},
     {"id": "news-2026-11-24-sanofi-insmed", "file": "2026-11-24-sanofi-insmed.json", "title": "Sanofi buys Insmed for $41bn", "topic": "Deals", "date": "2026-11-24", "audio": "audio/news-2026-11-24-sanofi-insmed.json"},
     {"id": "news-2026-11-23-crowdstrike-zscaler", "file": "2026-11-23-crowdstrike-zscaler.json", "title": "CrowdStrike buys Zscaler in stock", "topic": "Deals", "date": "2026-11-23", "audio": "audio/news-2026-11-23-crowdstrike-zscaler.json"},
     {"id": "news-2026-11-18-anthropic-ipo", "file": "2026-11-18-anthropic-ipo.json", "title": "Anthropic's record IPO", "topic": "IPOs", "date": "2026-11-18", "audio": "audio/news-2026-11-18-anthropic-ipo.json"},

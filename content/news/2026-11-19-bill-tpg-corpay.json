@@ -1,0 +1,572 @@
+{
+ "id": "news-2026-11-19-bill-tpg-corpay",
+ "title": "TPG and Corpay take BILL private",
+ "date": "2026-11-19",
+ "video": [
+  {
+   "chapter": "What happened",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "s",
+      "icon": "person",
+      "label": "BILL shareholders",
+      "sub": "get $63.25 a share in cash"
+     },
+     {
+      "arrow": "a1",
+      "label": "sell BILL to"
+     },
+     {
+      "node": "t",
+      "icon": "building",
+      "label": "TPG",
+      "sub": "a private equity firm, majority",
+      "style": "accent"
+     },
+     {
+      "arrow": "a2",
+      "label": "joined by"
+     },
+     {
+      "node": "c",
+      "icon": "building",
+      "label": "Corpay",
+      "sub": "a payments company, minority"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "On November 19, 2026, BILL agreed to be bought by the private equity firm TPG, with Corpay alongside.",
+     "show": [
+      "t",
+      "c"
+     ],
+     "focus": [
+      "t",
+      "c"
+     ]
+    },
+    {
+     "say": "Shareholders would get 63 dollars and 25 cents a share in cash.",
+     "show": [
+      "s",
+      "a1"
+     ],
+     "focus": [
+      "s",
+      "a1"
+     ]
+    },
+    {
+     "say": "That values BILL at about 6 billion dollars.",
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "BILL would stop trading on the stock market. That is called going private.",
+     "focus": [
+      "s"
+     ]
+    },
+    {
+     "say": "Shareholders and regulators still have to approve. Closing is expected in the first half of 2027.",
+     "focus": [
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Background",
+   "scene": {
+    "type": "points",
+    "heading": "Who is who",
+    "items": [
+     [
+      "p1",
+      "BILL",
+      "Software for paying bills and getting paid"
+     ],
+     [
+      "p2",
+      "TPG",
+      "A firm that buys companies with investor money"
+     ],
+     [
+      "p3",
+      "Corpay",
+      "A business payments company"
+     ],
+     [
+      "p4",
+      "Starboard",
+      "BILL's largest shareholder, backs the deal"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Some background. BILL sells software that helps small and mid-sized businesses handle their bills and payments.",
+     "show": [
+      "p1"
+     ],
+     "focus": [
+      "p1"
+     ]
+    },
+    {
+     "say": "TPG is a private equity firm. It raises money from investors and buys companies.",
+     "show": [
+      "p2"
+     ],
+     "focus": [
+      "p2"
+     ]
+    },
+    {
+     "say": "Corpay is a company that handles payments for businesses.",
+     "show": [
+      "p3"
+     ],
+     "focus": [
+      "p3"
+     ]
+    },
+    {
+     "say": "Starboard, BILL's largest shareholder, has agreed to vote for the deal.",
+     "show": [
+      "p4"
+     ],
+     "focus": [
+      "p4"
+     ]
+    },
+    {
+     "say": "So has BILL's founder and chief executive, René Lacerte, who stays in charge.",
+     "focus": [
+      "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The price",
+   "scene": {
+    "type": "bars",
+    "heading": "Per share",
+    "bars": [
+     {
+      "id": "v",
+      "label": "60-day average",
+      "value": 48.28,
+      "text": "≈$48",
+      "style": "ghost"
+     },
+     {
+      "id": "o",
+      "label": "Offer",
+      "value": 63.25,
+      "text": "$63.25"
+     }
+    ],
+    "max": 70,
+    "note": {
+     "id": "n",
+     "text": ""
+    }
+   },
+   "steps": [
+    {
+     "say": "Now the price. The offer is 63 dollars and 25 cents.",
+     "show": [
+      "o"
+     ],
+     "focus": [
+      "o"
+     ]
+    },
+    {
+     "say": "The company says that is a 31 percent premium to the average price over 60 days, weighted by volume.",
+     "show": [
+      "v",
+      "n"
+     ],
+     "focus": [
+      "v",
+      "o"
+     ],
+     "set": {
+      "n": "**31%** premium to the 60-day average"
+     }
+    },
+    {
+     "say": "That average runs to November 16, the last day before news reports about talks.",
+     "focus": [
+      "v"
+     ]
+    },
+    {
+     "say": "Working backward, the average was about 48 dollars. That is our math.",
+     "focus": [
+      "v"
+     ]
+    },
+    {
+     "say": "Using an average smooths out a single unusual day.",
+     "focus": [
+      "v"
+     ]
+    },
+    {
+     "say": "The buyers also say the deal does not depend on getting financing.",
+     "focus": [
+      "o"
+     ],
+     "set": {
+      "n": "**No financing condition**"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Why it matters",
+   "scene": {
+    "type": "compare",
+    "heading": "Corpay's part",
+    "cards": [
+     {
+      "id": "now",
+      "title": "Now",
+      "big": "$1.1B",
+      "sub": "for about one third"
+     },
+     {
+      "id": "later",
+      "title": "Later",
+      "big": "100%",
+      "sub": "an option to buy it all"
+     }
+    ],
+    "lines": [
+     {
+      "id": "x",
+      "text": ""
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why does this matter? Two different kinds of buyer are teaming up."
+    },
+    {
+     "say": "Corpay puts in 1.1 billion dollars for about one third of BILL.",
+     "show": [
+      "now"
+     ],
+     "focus": [
+      "now"
+     ]
+    },
+    {
+     "say": "It also gets an option, a right but not a duty, to buy all of it later.",
+     "show": [
+      "later"
+     ],
+     "focus": [
+      "later"
+     ]
+    },
+    {
+     "say": "So a company in the same field can get close to BILL without paying for all of it today.",
+     "show": [
+      "x"
+     ],
+     "focus": [
+      "x"
+     ],
+     "set": {
+      "x": "Try first, **buy more later**"
+     }
+    },
+    {
+     "say": "TPG, for its part, gets a partner that knows the industry.",
+     "focus": [
+      "now"
+     ]
+    },
+    {
+     "say": "And it has a possible buyer lined up for when it wants to sell.",
+     "focus": [
+      "later"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Interview angle",
+   "scene": {
+    "type": "points",
+    "heading": "Talking about this buyout",
+    "items": [
+     [
+      "i1",
+      "The facts",
+      "$63.25 cash, about $6B, take-private"
+     ],
+     [
+      "i2",
+      "The structure",
+      "TPG majority, Corpay minority with option"
+     ],
+     [
+      "i3",
+      "The logic",
+      "Improve away from public markets"
+     ],
+     [
+      "i4",
+      "The risk",
+      "Growth and returns disappoint"
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "For an interview, start with the facts: a take-private at 63 dollars and 25 cents, about 6 billion dollars.",
+     "show": [
+      "i1"
+     ],
+     "focus": [
+      "i1"
+     ]
+    },
+    {
+     "say": "Then the structure: TPG takes the majority, and Corpay takes a third with an option.",
+     "show": [
+      "i2"
+     ],
+     "focus": [
+      "i2"
+     ]
+    },
+    {
+     "say": "Then the logic. A private owner can make changes without reporting to the market every quarter.",
+     "show": [
+      "i3"
+     ],
+     "focus": [
+      "i3"
+     ]
+    },
+    {
+     "say": "A private equity firm aims to sell later for more than it paid.",
+     "focus": [
+      "i3"
+     ]
+    },
+    {
+     "say": "So ask how it gets there: faster growth, better margins, or a higher multiple.",
+     "show": [
+      "i4"
+     ],
+     "focus": [
+      "i4"
+     ]
+    },
+    {
+     "say": "And name the risk: if growth slows, the return falls.",
+     "focus": [
+      "i4"
+     ]
+    },
+    {
+     "say": "Then say what would make you more confident in the price.",
+     "focus": [
+      "i4"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "What happened",
+   "body": [
+    "On **Thursday, November 19, 2026**, **BILL** agreed to be acquired by **TPG** in partnership with **Corpay** for **$63.25 per share in cash**, a value of about **$6.0 billion**.",
+    "- TPG takes a majority interest through TPG Capital; Corpay invests **$1.1 billion** for about one third, with an option to acquire 100%.",
+    "- Approved unanimously by BILL's board. Expected to close in the first half of 2027, subject to shareholder and regulatory approvals. There are **no financing conditions**."
+   ]
+  },
+  {
+   "h": "Background",
+   "body": [
+    "BILL sells financial operations software that small and mid-sized businesses use to manage bills and payments. After closing its stock will no longer be listed, and founder **René Lacerte** stays on as chief executive.",
+    "**Starboard Value**, BILL's largest shareholder, and Lacerte agreed to vote for the deal."
+   ]
+  },
+  {
+   "h": "The numbers, step by step",
+   "body": [
+    "| Item | Amount | Where it comes from |",
+    "| Offer per share | $63.25 cash | Announcement |",
+    "| Deal value | about $6.0B | Announcement |",
+    "| Premium to 60-day VWAP to Nov 16 | 31% | Announcement |",
+    "| Implied 60-day average | about $48.28 | Our math: $63.25 ÷ 1.31 |",
+    "| Corpay's investment | $1.1B for about one third | Announcement |",
+    "| Equity value implied by that | about $3.3B | Our math: $1.1B × 3 |",
+    "Deal value and the equity Corpay buys into are measured differently. A buyout is usually paid for with a mix of investor equity and borrowed money; we did not check this deal's exact mix."
+   ]
+  },
+  {
+   "h": "Why it matters",
+   "body": [
+    "- **Software take-privates:** a private owner can rework a company away from quarterly pressure.",
+    "- **A partner with an option:** it shares the price and may become the next owner.",
+    "- **Certainty:** no financing condition means the buyers cannot walk away just because loans fell through.",
+    "- **The risk:** growth slows and the price looks high."
+   ]
+  },
+  {
+   "h": "Interview angle",
+   "body": [
+    "**A 30-second version:** \"TPG, with Corpay, is taking BILL private for $63.25 a share, about $6 billion, a 31% premium to the 60-day average. Corpay gets about a third for $1.1 billion with an option to buy it all. I'd ask how TPG improves growth or margins and who buys it at exit.\""
+   ]
+  },
+  {
+   "h": "Likely follow-up questions",
+   "qa": [
+    [
+     "What makes a good buyout candidate?",
+     "Steady, repeating revenue, room to improve profits and cash that can repay debt. Software with subscriptions is often considered for these reasons."
+    ],
+    [
+     "Why would Corpay take only a third?",
+     "It costs less now and lets Corpay learn the business, while keeping the right to buy the rest."
+    ],
+    [
+     "How does a private equity firm earn a return?",
+     "By growing profit, paying down debt, and selling at the same or a higher multiple."
+    ],
+    [
+     "What is a financing condition?",
+     "A clause letting a buyer walk away if it cannot raise the money. Its absence gives the seller more certainty."
+    ]
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Private equity",
+     "Firms that raise money to buy companies and later sell them."
+    ],
+    [
+     "Take-private",
+     "Buying a listed company so its shares stop trading."
+    ],
+    [
+     "VWAP",
+     "Average price weighted by how many shares traded."
+    ],
+    [
+     "Premium",
+     "How much more the buyer pays than the market price."
+    ],
+    [
+     "Option",
+     "A right, but not a duty, to buy later."
+    ],
+    [
+     "Minority stake",
+     "Less than half of the ownership."
+    ],
+    [
+     "Financing condition",
+     "A buyer's exit if money cannot be raised."
+    ],
+    [
+     "Exit",
+     "How an investor eventually sells."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Imagine a family investment group buying a successful software shop.",
+  "A payments business chips in for a third, and gets the right to buy the whole shop later.",
+  "The owners get cash now, at more than the shop's recent price.",
+  "The buyers hope to make the shop bigger and sell it for more in a few years."
+ ],
+ "deeper": [
+  {
+   "title": "Why use an average price",
+   "body": [
+    "A single closing price can jump on rumors. A 60-day average is steadier.",
+    "Here: $63.25 ÷ 1.31 = about **$48.28**. Always say which price a premium is measured from."
+   ]
+  },
+  {
+   "title": "A simple buyout return",
+   "body": [
+    "These numbers are **made up for practice**: a buyer pays $1,000 million using $600 million of its own money and $400 million of debt. In 5 years it sells for $1,500 million, having paid debt down to $200 million.",
+    "Cash back: $1,500M − $200M = $1,300M. That is $1,300M ÷ $600M = about **2.2 times** the money, or roughly **17%** a year."
+   ]
+  },
+  {
+   "title": "Pricing an option",
+   "body": [
+    "An option to buy later is valuable because its holder can wait and see. If the business does well, buy; if not, do not.",
+    "These terms are **made up for practice**: a right to buy for $2,000 million. If the business is worth $2,600 million, exercising gains $600 million. If it is worth $1,500 million, the holder walks away."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "BILL Agrees to be Acquired by TPG in Partnership with Corpay (company release)",
+   "publisher": "Business Wire",
+   "date": "2026-11-19",
+   "url": "https://www.businesswire.com/news/home/20261119835477/en/BILL-Agrees-to-be-Acquired-by-TPG-in-Partnership-with-Corpay"
+  },
+  {
+   "title": "BILL to be acquired by TPG and Corpay in $6 billion all-cash deal",
+   "publisher": "Yahoo Finance",
+   "date": "2026-11-19",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bill-acquired-tpg-corpay-6-153500999.html"
+  }
+ ],
+ "checks": [
+  [
+   "63.25/1.31",
+   48.28
+  ],
+  [
+   "1.1*3",
+   3.3
+  ],
+  [
+   "600+400",
+   1000
+  ],
+  [
+   "1500-200",
+   1300
+  ],
+  [
+   "1300/600",
+   2.17
+  ],
+  [
+   "(1300/600)**(1/5)-1",
+   0.167
+  ],
+  [
+   "2600-2000",
+   600
+  ]
+ ]
+}

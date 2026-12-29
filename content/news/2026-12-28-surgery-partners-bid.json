@@ -1,0 +1,633 @@
+{
+ "id": "news-2026-12-28-surgery-partners-bid",
+ "title": "A bidding war for Surgery Partners",
+ "date": "2026-12-28",
+ "video": [
+  {
+   "chapter": "What happened",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "a",
+      "icon": "building",
+      "label": "HealthSpan Partners",
+      "sub": "agreed deal: $25.00 a share"
+     },
+     {
+      "arrow": "a1",
+      "label": "agreed to buy"
+     },
+     {
+      "node": "t",
+      "icon": "building",
+      "label": "Surgery Partners",
+      "sub": "runs surgery centers",
+      "style": "accent"
+     },
+     {
+      "arrow": "a2",
+      "label": "also wanted by",
+      "dir": "up"
+     },
+     {
+      "node": "b",
+      "icon": "building",
+      "label": "UnitedHealth Group",
+      "sub": "new offer: $28.00 a share"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "On December 28, 2026, a company called Surgery Partners said it has a second suitor.",
+     "show": [
+      "t"
+     ],
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "It had already agreed to be bought by HealthSpan Partners for 25 dollars a share in cash.",
+     "show": [
+      "a",
+      "a1"
+     ],
+     "focus": [
+      "a",
+      "a1"
+     ]
+    },
+    {
+     "say": "Now UnitedHealth Group, a very large health company, has offered 28 dollars a share.",
+     "show": [
+      "b",
+      "a2"
+     ],
+     "focus": [
+      "b",
+      "a2"
+     ]
+    },
+    {
+     "say": "A special committee of the board said the new offer is reasonably likely to lead to a better deal.",
+     "focus": [
+      "t",
+      "b"
+     ]
+    },
+    {
+     "say": "That lets the company talk with UnitedHealth. It does not end the first deal.",
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "The HealthSpan agreement is still in full effect.",
+     "focus": [
+      "a"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Background",
+   "scene": {
+    "type": "points",
+    "heading": "How we got here",
+    "items": [
+     [
+      "p1",
+      "October 26",
+      "HealthSpan agrees to pay $23.50"
+     ],
+     [
+      "p2",
+      "November 9",
+      "Raised to $25.00 after a rival proposal"
+     ],
+     [
+      "p3",
+      "December 28",
+      "Committee responds to UnitedHealth's $28"
+     ],
+     [
+      "p4",
+      "Big owner",
+      "Bain Capital holds about 39%"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Some background. This story started in late October."
+    },
+    {
+     "say": "HealthSpan first agreed to pay 23 dollars and 50 cents a share.",
+     "show": [
+      "p1"
+     ],
+     "focus": [
+      "p1"
+     ]
+    },
+    {
+     "say": "In November, after a rival proposal, the price went up to 25 dollars.",
+     "show": [
+      "p2"
+     ],
+     "focus": [
+      "p2"
+     ]
+    },
+    {
+     "say": "Now UnitedHealth has come with 28 dollars.",
+     "show": [
+      "p3"
+     ],
+     "focus": [
+      "p3"
+     ]
+    },
+    {
+     "say": "Bain Capital owns about 39 percent of Surgery Partners.",
+     "show": [
+      "p4"
+     ],
+     "focus": [
+      "p4"
+     ]
+    },
+    {
+     "say": "Under the HealthSpan deal, Bain does not take cash. It keeps a stake in the new owner.",
+     "focus": [
+      "p4"
+     ]
+    },
+    {
+     "say": "That matters, because a large owner's support can decide a vote.",
+     "focus": [
+      "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The price",
+   "scene": {
+    "type": "bars",
+    "heading": "Offer per share",
+    "bars": [
+     {
+      "id": "u",
+      "label": "Before",
+      "value": 15.75,
+      "text": "$15.75",
+      "style": "ghost"
+     },
+     {
+      "id": "h1",
+      "label": "HealthSpan, Oct",
+      "value": 23.5,
+      "text": "$23.50",
+      "style": "ghost"
+     },
+     {
+      "id": "h2",
+      "label": "HealthSpan, now",
+      "value": 25,
+      "text": "$25.00"
+     },
+     {
+      "id": "un",
+      "label": "UnitedHealth",
+      "value": 28,
+      "text": "$28.00"
+     }
+    ],
+    "max": 32,
+    "note": {
+     "id": "n",
+     "text": ""
+    }
+   },
+   "steps": [
+    {
+     "say": "Now the prices. Before any deal news, the stock closed at 15 dollars and 75 cents, on October 23.",
+     "show": [
+      "u"
+     ],
+     "focus": [
+      "u"
+     ]
+    },
+    {
+     "say": "The first offer was 23 dollars and 50 cents. Then 25 dollars.",
+     "show": [
+      "h1",
+      "h2"
+     ],
+     "focus": [
+      "h1",
+      "h2"
+     ]
+    },
+    {
+     "say": "UnitedHealth's 28 dollars is 12 percent more than the 25.",
+     "show": [
+      "un",
+      "n"
+     ],
+     "focus": [
+      "un"
+     ],
+     "set": {
+      "n": "$28 vs $25: **+12%**"
+     }
+    },
+    {
+     "say": "Compared with the price before any deal, it is about 78 percent higher.",
+     "focus": [
+      "u",
+      "un"
+     ],
+     "set": {
+      "n": "$28 vs $15.75: **+78%**"
+     }
+    },
+    {
+     "say": "Both offers include a ticking fee. That is extra money if closing takes too long.",
+     "focus": [
+      "h2",
+      "un"
+     ]
+    },
+    {
+     "say": "With the full fee, UnitedHealth's offer could reach 30 dollars, and HealthSpan's 26 dollars and 61 cents.",
+     "focus": [
+      "h2",
+      "un"
+     ],
+     "set": {
+      "n": "With fees: up to **$30.00** vs **$26.61**"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Why it matters",
+   "scene": {
+    "type": "points",
+    "heading": "Why this matters",
+    "items": [
+     [
+      "w1",
+      "Competition pays",
+      "A rival bidder can raise the price"
+     ],
+     [
+      "w2",
+      "Duty of the board",
+      "It weighs better offers for shareholders"
+     ],
+     [
+      "w3",
+      "Price is not all",
+      "Certainty and approvals count too"
+     ],
+     [
+      "w4",
+      "The vote",
+      "Scheduled for January 25, 2027"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why does this matter? A second bidder can push the price up.",
+     "show": [
+      "w1"
+     ],
+     "focus": [
+      "w1"
+     ]
+    },
+    {
+     "say": "Directors have duties to shareholders, so they look at a better offer when one arrives.",
+     "show": [
+      "w2"
+     ],
+     "focus": [
+      "w2"
+     ]
+    },
+    {
+     "say": "But the highest number does not automatically win.",
+     "show": [
+      "w3"
+     ],
+     "focus": [
+      "w3"
+     ]
+    },
+    {
+     "say": "A board also asks how likely the deal is to close, and how long it will take.",
+     "focus": [
+      "w3"
+     ]
+    },
+    {
+     "say": "A buyer already in health care could face more questions from antitrust officials.",
+     "focus": [
+      "w3"
+     ]
+    },
+    {
+     "say": "The shareholder vote on the HealthSpan deal is set for January 25, 2027.",
+     "show": [
+      "w4"
+     ],
+     "focus": [
+      "w4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Interview angle",
+   "scene": {
+    "type": "points",
+    "heading": "Talking about this contest",
+    "items": [
+     [
+      "i1",
+      "The facts",
+      "$28 rival offer vs agreed $25"
+     ],
+     [
+      "i2",
+      "The mechanism",
+      "Superior proposal clause"
+     ],
+     [
+      "i3",
+      "The players",
+      "A financial backer vs a strategic buyer"
+     ],
+     [
+      "i4",
+      "What to watch",
+      "A higher bid or a match"
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "For an interview, start with the facts: a 28 dollar rival offer against an agreed 25.",
+     "show": [
+      "i1"
+     ],
+     "focus": [
+      "i1"
+     ]
+    },
+    {
+     "say": "Then the mechanism. Merger agreements often let a board talk to a rival if its offer may be superior.",
+     "show": [
+      "i2"
+     ],
+     "focus": [
+      "i2"
+     ]
+    },
+    {
+     "say": "This is called a superior proposal clause, or a fiduciary out.",
+     "focus": [
+      "i2"
+     ]
+    },
+    {
+     "say": "Then the players. A health company may gain things from owning these centers that others would not.",
+     "show": [
+      "i3"
+     ],
+     "focus": [
+      "i3"
+     ]
+    },
+    {
+     "say": "Then what to watch: whether HealthSpan raises its price, and what the committee decides.",
+     "show": [
+      "i4"
+     ],
+     "focus": [
+      "i4"
+     ]
+    },
+    {
+     "say": "Nothing is settled yet.",
+     "focus": [
+      "i4"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "What happened",
+   "body": [
+    "On **Monday, December 28, 2026**, **Surgery Partners** said a special committee of its board determined that an unsolicited proposal from **UnitedHealth Group**, received December 22, is reasonably likely to result in a **\"Superior Proposal\"** compared with its agreed sale to **HealthSpan Partners**.",
+    "- UnitedHealth proposes **$28.00 per share in cash**, plus a **ticking fee** of up to $2.00 (maximum $30.00).",
+    "- The committee has **not** decided that it actually is superior. The company may now share information and negotiate, but cannot end the HealthSpan agreement or sign with UnitedHealth on this basis.",
+    "- The board still recommends the HealthSpan deal. Its shareholder vote is scheduled for **January 25, 2027**."
+   ]
+  },
+  {
+   "h": "Background",
+   "body": [
+    "HealthSpan first agreed on **October 26** to pay **$23.50** a share, an enterprise value of about $5.7 billion. On **November 9**, after an unsolicited proposal, the price was raised to **$25.00**, plus possible ticking fees of up to $1.61 if closing has not happened by March 1, 2027.",
+    "**Bain Capital** owns about **39%** of the shares. Under the HealthSpan deal it rolls its stake into the buyer instead of taking cash."
+   ]
+  },
+  {
+   "h": "The numbers, step by step",
+   "body": [
+    "| Item | Amount | Where it comes from |",
+    "| Price before deal news (Oct 23 close) | $15.75 | Reuters |",
+    "| HealthSpan first price | $23.50 | Announcement |",
+    "| HealthSpan amended price | $25.00, up to $26.61 with fees | Announcement |",
+    "| UnitedHealth proposal | $28.00, up to $30.00 with fees | Company release |",
+    "| UnitedHealth above HealthSpan | 12% | Our math: $28 ÷ $25 |",
+    "| UnitedHealth above $15.75 | about 78% | Our math: $28 ÷ $15.75 |",
+    "| UnitedHealth fee rate | $0.20 a share per month from March 1, 2027 | Filing |"
+   ]
+  },
+  {
+   "h": "Why it matters",
+   "body": [
+    "- **A live bidding contest.** These are uncommon and show how merger agreements actually work.",
+    "- **Shareholders may get more,** if the contest continues.",
+    "- **Strategic against financial buyers:** a buyer already in the industry may be able to pay more.",
+    "- **The risk:** UnitedHealth's proposal is not a signed deal and could fail to become one."
+   ]
+  },
+  {
+   "h": "Interview angle",
+   "body": [
+    "**A 30-second version:** \"Surgery Partners agreed to sell to HealthSpan at $25 a share. UnitedHealth then proposed $28, up to $30 with a ticking fee, and the special committee said it could lead to a superior proposal, so it can negotiate. I'd watch whether HealthSpan matches, how regulatory risk compares, and how Bain's 39% stake affects the vote.\""
+   ]
+  },
+  {
+   "h": "Likely follow-up questions",
+   "qa": [
+    [
+     "What is a superior proposal?",
+     "A rival offer that the board judges better for shareholders, considering price and how likely it is to close. Merger agreements define the term and what the board may then do."
+    ],
+    [
+     "What is a ticking fee?",
+     "Extra money per share that builds up if closing is delayed past a date. It pays holders for waiting and pushes the buyer to finish."
+    ],
+    [
+     "Why might the first buyer get to match?",
+     "Many merger agreements give the original buyer a chance to match a better offer. We did not check the exact terms here."
+    ],
+    [
+     "Why would a strategic buyer pay more?",
+     "It may cut costs or send more patients to the centers. Those are possible benefits, not stated ones."
+    ]
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Unsolicited proposal",
+     "An offer the company did not ask for."
+    ],
+    [
+     "Special committee",
+     "Independent directors who handle a deal where others may have conflicts."
+    ],
+    [
+     "Superior proposal",
+     "A rival offer judged better under the merger agreement."
+    ],
+    [
+     "Merger agreement",
+     "The signed contract for a deal."
+    ],
+    [
+     "Ticking fee",
+     "Extra payment that grows while closing is delayed."
+    ],
+    [
+     "Rollover",
+     "A holder exchanges shares for a stake in the new owner instead of cash."
+    ],
+    [
+     "Strategic buyer",
+     "A company in a related business."
+    ],
+    [
+     "Antitrust",
+     "Laws that protect competition."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Imagine you agreed to sell your bike to a neighbor for $25, but you have not handed it over yet.",
+  "Another person says: I'll pay $28.",
+  "Your agreement allows you to listen if a better offer might be real. You cannot just break your first promise on the spot.",
+  "Your neighbor might raise their price, or you might switch, following the rules you agreed."
+ ],
+ "deeper": [
+  {
+   "title": "Price versus certainty",
+   "body": [
+    "A higher offer that may never close can be worth less than a lower one that will.",
+    "These chances are **made up for practice**: a $28 offer with a 75% chance of closing, else $16, is worth 0.75 × 28 + 0.25 × 16 = **$25.00**. A $25 offer with 90% is 0.9 × 25 + 0.1 × 16 = **$24.10**.",
+    "Change the chances and the ranking can flip."
+   ]
+  },
+  {
+   "title": "Why the board has a way out",
+   "body": [
+    "Directors must act for shareholders, so merger agreements usually keep a **fiduciary out**: a limited path to consider a better offer.",
+    "The buyer is protected too, often by a **termination fee** paid if the seller leaves for a rival. We did not confirm the fee in this agreement."
+   ]
+  },
+  {
+   "title": "The arbitrage view",
+   "body": [
+    "These numbers are **made up for practice**: the stock trades at $27.50 and the choices are $28 (if UnitedHealth wins) or $25 (if HealthSpan wins unchanged).",
+    "The price implies a chance p where 28p + 25(1 − p) = 27.50, so p = 2.5 ÷ 3 = about **83%**, ignoring time and the risk that no deal happens.",
+    "A trader compares that with their own estimate before buying."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Surgery Partners' Special Committee determines unsolicited proposal from UnitedHealth Group reasonably likely to result in a \"Superior Proposal\" (company release)",
+   "publisher": "Yahoo Finance (Business Wire)",
+   "date": "2026-12-28",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/surgery-partners-special-committee-board-123000204.html"
+  },
+  {
+   "title": "HealthSpan Partners to Acquire Surgery Partners (company release)",
+   "publisher": "Yahoo Finance (Business Wire)",
+   "date": "2026-10-26",
+   "url": "https://finance.yahoo.com/healthcare/articles/healthspan-partners-acquire-surgery-partners-130000418.html"
+  },
+  {
+   "title": "Surgery Partners and HealthSpan Partners Announce Amended Merger Agreement",
+   "publisher": "Business Wire",
+   "date": "2026-11-09",
+   "url": "https://www.businesswire.com/news/home/20261109695957/en/Surgery-Partners-and-HealthSpan-Partners-Announce-Amended-Merger-Agreement-Following-Receipt-of-Unsolicited-Proposal"
+  },
+  {
+   "title": "Surgery Partners says UnitedHealth bid could lead to superior offer",
+   "publisher": "Yahoo Finance (Reuters)",
+   "date": "2026-12-28",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/surgery-partners-says-unitedhealth-bid-133137029.html"
+  }
+ ],
+ "checks": [
+  [
+   "28/25-1",
+   0.12
+  ],
+  [
+   "28/15.75-1",
+   0.778
+  ],
+  [
+   "23.5/15.75-1",
+   0.492
+  ],
+  [
+   "25+1.61",
+   26.61
+  ],
+  [
+   "28+2",
+   30
+  ],
+  [
+   "0.75*28+0.25*16",
+   25
+  ],
+  [
+   "0.9*25+0.1*16",
+   24.1
+  ],
+  [
+   "2.5/3",
+   0.833
+  ]
+ ]
+}
