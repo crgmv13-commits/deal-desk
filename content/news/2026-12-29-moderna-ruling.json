@@ -1,0 +1,596 @@
+{
+ "id": "news-2026-12-29-moderna-ruling",
+ "title": "Moderna wins a $1.3bn court ruling",
+ "date": "2026-12-29",
+ "video": [
+  {
+   "chapter": "What happened",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "c",
+      "icon": "building",
+      "label": "Appeals court",
+      "sub": "the Federal Circuit",
+      "style": "accent"
+     },
+     {
+      "arrow": "a1",
+      "label": "rules for"
+     },
+     {
+      "node": "m",
+      "icon": "building",
+      "label": "Moderna",
+      "sub": "vaccine maker"
+     },
+     {
+      "arrow": "a2",
+      "label": "against claims by",
+      "dir": "up"
+     },
+     {
+      "node": "p",
+      "icon": "building",
+      "label": "Arbutus and Genevant",
+      "sub": "patent holders"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "On December 29, 2026, a U.S. appeals court handed Moderna a big win.",
+     "show": [
+      "c",
+      "m"
+     ],
+     "focus": [
+      "c",
+      "m"
+     ]
+    },
+    {
+     "say": "Two companies, Arbutus and Genevant, had claimed Moderna's COVID vaccine used their patented technology.",
+     "show": [
+      "p",
+      "a2"
+     ],
+     "focus": [
+      "p",
+      "a2"
+     ]
+    },
+    {
+     "say": "The court said a federal law covers the doses Moderna sold to the U.S. government under one contract.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "For those doses, the claim goes against the government, not against Moderna.",
+     "focus": [
+      "c"
+     ]
+    },
+    {
+     "say": "Up to 1.3 billion dollars of possible payment hangs on this question.",
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "The decision is not necessarily the end. The other side can still seek review.",
+     "focus": [
+      "p"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Background",
+   "scene": {
+    "type": "points",
+    "heading": "The settlement",
+    "items": [
+     [
+      "p1",
+      "March 2026",
+      "Moderna and the two companies settled"
+     ],
+     [
+      "p2",
+      "Paid",
+      "$950 million, paid in July"
+     ],
+     [
+      "p3",
+      "On hold",
+      "Up to $1.3 billion more, tied to this appeal"
+     ],
+     [
+      "p4",
+      "The law",
+      "Section 1498 shields government contractors"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Some background. A patent gives its owner the right to stop others from using an invention."
+    },
+    {
+     "say": "In March 2026, Moderna reached a settlement with the two companies.",
+     "show": [
+      "p1"
+     ],
+     "focus": [
+      "p1"
+     ]
+    },
+    {
+     "say": "It paid 950 million dollars in July, and that money is not refundable.",
+     "show": [
+      "p2"
+     ],
+     "focus": [
+      "p2"
+     ]
+    },
+    {
+     "say": "It could owe up to 1.3 billion more, depending on how one legal question ends.",
+     "show": [
+      "p3"
+     ],
+     "focus": [
+      "p3"
+     ]
+    },
+    {
+     "say": "The question was about a law called Section 1498.",
+     "show": [
+      "p4"
+     ],
+     "focus": [
+      "p4"
+     ]
+    },
+    {
+     "say": "Under it, when a contractor makes something for the government, the patent owner may have to sue the government instead.",
+     "focus": [
+      "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The numbers",
+   "scene": {
+    "type": "bars",
+    "heading": "The settlement money",
+    "bars": [
+     {
+      "id": "paid",
+      "label": "Paid in July",
+      "value": 0.95,
+      "text": "$950M",
+      "style": "ghost"
+     },
+     {
+      "id": "cont",
+      "label": "At stake",
+      "value": 1.3,
+      "text": "$1.3B"
+     },
+     {
+      "id": "tot",
+      "label": "Could have been",
+      "value": 2.25,
+      "text": "$2.25B",
+      "style": "ghost"
+     }
+    ],
+    "max": 2.5,
+    "note": {
+     "id": "n",
+     "text": ""
+    }
+   },
+   "steps": [
+    {
+     "say": "Now the money. Moderna already paid 950 million dollars.",
+     "show": [
+      "paid"
+     ],
+     "focus": [
+      "paid"
+     ]
+    },
+    {
+     "say": "The part at stake was up to 1.3 billion dollars.",
+     "show": [
+      "cont"
+     ],
+     "focus": [
+      "cont"
+     ]
+    },
+    {
+     "say": "Together that would have been up to 2.25 billion dollars. That total is our math.",
+     "show": [
+      "tot",
+      "n"
+     ],
+     "focus": [
+      "tot"
+     ],
+     "set": {
+      "n": "Total possible: **$2.25B** (our math)"
+     }
+    },
+    {
+     "say": "The stock market reacted right away. Moderna's shares rose more than 6 percent.",
+     "focus": [
+      "cont"
+     ],
+     "set": {
+      "n": "Moderna: **+6%** or more"
+     }
+    },
+    {
+     "say": "Arbutus shares fell nearly 23 percent.",
+     "set": {
+      "n": "Arbutus: **down ≈23%**"
+     }
+    },
+    {
+     "say": "One ruling moved value from one company's shareholders to another's."
+    }
+   ]
+  },
+  {
+   "chapter": "Why it matters",
+   "scene": {
+    "type": "points",
+    "heading": "Why this matters",
+    "items": [
+     [
+      "w1",
+      "Contingent liability",
+      "A bill that may or may not arrive"
+     ],
+     [
+      "w2",
+      "Legal risk",
+      "Courts can swing a stock in a day"
+     ],
+     [
+      "w3",
+      "Government contracts",
+      "They can change who gets sued"
+     ],
+     [
+      "w4",
+      "Not final",
+      "Appeals and a claims court case remain"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why does this matter to a banker? First, this is a contingent liability.",
+     "show": [
+      "w1"
+     ],
+     "focus": [
+      "w1"
+     ]
+    },
+    {
+     "say": "That is a possible bill that depends on a future event.",
+     "focus": [
+      "w1"
+     ]
+    },
+    {
+     "say": "Second, legal risk can move a stock sharply in one day.",
+     "show": [
+      "w2"
+     ],
+     "focus": [
+      "w2"
+     ]
+    },
+    {
+     "say": "Third, who the customer is can change who gets sued.",
+     "show": [
+      "w3"
+     ],
+     "focus": [
+      "w3"
+     ]
+    },
+    {
+     "say": "Fourth, it is not over. The two companies also have a case against the government in the Court of Federal Claims.",
+     "show": [
+      "w4"
+     ],
+     "focus": [
+      "w4"
+     ]
+    },
+    {
+     "say": "So the final result can still take a long time.",
+     "focus": [
+      "w4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Interview angle",
+   "scene": {
+    "type": "points",
+    "heading": "How to talk about it",
+    "items": [
+     [
+      "i1",
+      "The facts",
+      "Appeals court rules for Moderna"
+     ],
+     [
+      "i2",
+      "The money",
+      "Up to $1.3B at stake"
+     ],
+     [
+      "i3",
+      "Valuation",
+      "Weigh each outcome by its chance"
+     ],
+     [
+      "i4",
+      "The risk",
+      "Further appeal could change it"
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "For an interview, start with the facts: an appeals court ruled for Moderna on government sales.",
+     "show": [
+      "i1"
+     ],
+     "focus": [
+      "i1"
+     ]
+    },
+    {
+     "say": "Then the money: up to 1.3 billion dollars was riding on it.",
+     "show": [
+      "i2"
+     ],
+     "focus": [
+      "i2"
+     ]
+    },
+    {
+     "say": "Then valuation. A possible payment is valued by its size, its chance and its timing.",
+     "show": [
+      "i3"
+     ],
+     "focus": [
+      "i3"
+     ]
+    },
+    {
+     "say": "That is called a probability weighted value.",
+     "focus": [
+      "i3"
+     ]
+    },
+    {
+     "say": "In a deal, a buyer would subtract an estimate like that from what it offers.",
+     "focus": [
+      "i3"
+     ]
+    },
+    {
+     "say": "Then the risk: a further appeal could change the result.",
+     "show": [
+      "i4"
+     ],
+     "focus": [
+      "i4"
+     ]
+    },
+    {
+     "say": "Saying how you would value it shows you think like an analyst.",
+     "focus": [
+      "i4"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "What happened",
+   "body": [
+    "On **Tuesday, December 29, 2026**, the U.S. Court of Appeals for the **Federal Circuit** reversed a lower court and held that **Section 1498** covers **Arbutus** and **Genevant**'s patent claims over COVID-19 vaccine doses **Moderna** sold to the U.S. government under one contract (called C-100).",
+    "- For those doses, the patent owners' remedy is against the government, not Moderna.",
+    "- Arbutus and Genevant say the decision is not a final resolution and that they will pursue the liability in the **Court of Federal Claims**, where they filed in March 2026."
+   ]
+  },
+  {
+   "h": "Background",
+   "body": [
+    "In March 2026 the companies and Moderna settled their patent fight. Moderna paid **$950 million** in July, and agreed to pay up to **$1.3 billion** more depending on the final outcome of the Section 1498 appeal. Arbutus and Genevant say the ruling does not affect the $950 million.",
+    "**Section 1498** is a federal law: when a contractor uses a patented invention for the government with its authorization, the patent owner generally claims against the government instead."
+   ]
+  },
+  {
+   "h": "The numbers, step by step",
+   "body": [
+    "| Item | Amount | Where it comes from |",
+    "| Paid in July 2026 | $950 million | Company release |",
+    "| Further payment at stake | up to $1.3 billion | Company release |",
+    "| Both together | up to $2.25 billion | Our math |",
+    "| Moderna shares on the day | up more than 6% | News reports |",
+    "| Arbutus shares on the day | down nearly 23% | News reports |"
+   ]
+  },
+  {
+   "h": "Why it matters",
+   "body": [
+    "- **Court rulings are events that move stocks,** and traders price them in advance.",
+    "- **Contingent liabilities** matter in any valuation or deal.",
+    "- **Government contracts** can shift legal risk.",
+    "- **The risk:** further review could still change the outcome."
+   ]
+  },
+  {
+   "h": "Interview angle",
+   "body": [
+    "**A 30-second version:** \"On December 29 the Federal Circuit ruled that Section 1498 covers Moderna's government-contract vaccine sales, so those patent claims go against the government. Up to $1.3 billion of contingent settlement payment turned on it. Moderna rose over 6% and Arbutus fell about 23%. It isn't final, so I'd still weigh the chance of further review.\""
+   ]
+  },
+  {
+   "h": "Likely follow-up questions",
+   "qa": [
+    [
+     "What is a contingent liability?",
+     "A possible obligation that depends on a future event. Companies disclose it, and record it when a loss is likely and can be estimated."
+    ],
+    [
+     "How would you value one?",
+     "Estimate the outcomes, give each a probability, and discount for time. Then subtract that from the value of the company."
+    ],
+    [
+     "Why did one stock rise and the other fall?",
+     "Money that might have moved from Moderna to the patent holders now looks much less likely to."
+    ],
+    [
+     "Is the fight over?",
+     "Not necessarily. The companies say the ruling is not a final resolution and they have a claim against the government."
+    ]
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Patent",
+     "A right to stop others from using an invention for a time."
+    ],
+    [
+     "Appeals court",
+     "A court that reviews a lower court's decision."
+    ],
+    [
+     "Federal Circuit",
+     "The U.S. appeals court that hears patent cases."
+    ],
+    [
+     "Settlement",
+     "An agreement that ends a dispute without a final trial."
+    ],
+    [
+     "Contingent payment",
+     "Money owed only if something happens."
+    ],
+    [
+     "Section 1498",
+     "The law that moves some patent claims to the government."
+    ],
+    [
+     "Court of Federal Claims",
+     "A court for money claims against the U.S. government."
+    ],
+    [
+     "Probability weighted value",
+     "Each outcome times its chance, added up."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Imagine you agreed to pay a neighbor $95 now, and up to $130 more if a judge says you were at fault for something you made for the city.",
+  "A judge now says: for the things you made for the city, the neighbor must take it up with the city.",
+  "You are much less likely to owe the extra $130, so your business looks better off.",
+  "The neighbor can still ask another court to look again."
+ ],
+ "deeper": [
+  {
+   "title": "Valuing the possible bill",
+   "body": [
+    "These chances are **made up for practice**: before the ruling, a 50% chance of paying $1.3 billion is worth $650 million, ignoring timing.",
+    "If the chance falls to 10%, it is worth $130 million, a change of **$520 million**."
+   ]
+  },
+  {
+   "title": "Why time matters",
+   "body": [
+    "These numbers are **made up for practice**: $1.3 billion due in 2 years at a 10% discount rate is $1.3B ÷ 1.21 = about **$1.07 billion** today.",
+    "A payment that is both uncertain and far off is worth much less than its face amount."
+   ]
+  },
+  {
+   "title": "Reading the share move",
+   "body": [
+    "Share moves can be read as the market's estimate of the value change. To do it, you need the company's market value and the move.",
+    "These numbers are **made up for practice**: a $10 billion company rising 6% gained $600 million of value. Compare that with the expected value of the bill, and you can back out how likely investors thought the win was."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Arbutus Biopharma and Genevant Sciences Provide Update on Federal Circuit Decision in Moderna Litigation (company release)",
+   "publisher": "Yahoo Finance (GlobeNewswire)",
+   "date": "2026-12-29",
+   "url": "https://finance.yahoo.com/healthcare/articles/arbutus-biopharma-genevant-sciences-federal-211500821.html"
+  },
+  {
+   "title": "Moderna wins U.S. appeal, avoids $1.3 billion payment in Arbutus patent settlement",
+   "publisher": "CNBC",
+   "date": "2026-12-29",
+   "url": "https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html"
+  },
+  {
+   "title": "Stocks making the biggest moves Tuesday: Moderna and more",
+   "publisher": "CNBC",
+   "date": "2026-12-29",
+   "url": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html"
+  }
+ ],
+ "checks": [
+  [
+   "0.95+1.3",
+   2.25
+  ],
+  [
+   "0.5*1300",
+   650
+  ],
+  [
+   "0.1*1300",
+   130
+  ],
+  [
+   "650-130",
+   520
+  ],
+  [
+   "1.3/1.21",
+   1.07
+  ],
+  [
+   "10*0.06",
+   0.6
+  ]
+ ]
+}

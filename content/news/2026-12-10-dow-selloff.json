@@ -1,0 +1,648 @@
+{
+ "id": "news-2026-12-10-dow-selloff",
+ "title": "The day the Dow fell 1,587 points",
+ "date": "2026-12-10",
+ "video": [
+  {
+   "chapter": "What happened",
+   "scene": {
+    "type": "bars",
+    "heading": "One day's fall",
+    "bars": [
+     {
+      "id": "dow",
+      "label": "Dow",
+      "value": 3.13,
+      "text": "−3.13%"
+     },
+     {
+      "id": "sp",
+      "label": "S&P 500",
+      "value": 2.91,
+      "text": "−2.91%"
+     },
+     {
+      "id": "nas",
+      "label": "Nasdaq",
+      "value": 3.03,
+      "text": "−3.03%"
+     }
+    ],
+    "max": 4,
+    "note": {
+     "id": "n",
+     "text": ""
+    }
+   },
+   "steps": [
+    {
+     "say": "On December 10, 2026, U.S. stocks fell hard.",
+     "show": [
+      "dow",
+      "sp",
+      "nas"
+     ],
+     "focus": [
+      "dow",
+      "sp",
+      "nas"
+     ]
+    },
+    {
+     "say": "The Dow Jones Industrial Average lost about 1,587 points, or 3.13 percent.",
+     "show": [
+      "dow"
+     ],
+     "focus": [
+      "dow"
+     ]
+    },
+    {
+     "say": "The S&P 500 lost 2.91 percent, and the Nasdaq 3.03 percent.",
+     "show": [
+      "sp",
+      "nas"
+     ],
+     "focus": [
+      "sp",
+      "nas"
+     ]
+    },
+    {
+     "say": "Nearly 95 percent of the stocks in the S&P 500 fell.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "sp",
+      "n"
+     ],
+     "set": {
+      "n": "≈ **95%** of S&P 500 stocks fell"
+     }
+    },
+    {
+     "say": "It was the Dow's worst day since November 5.",
+     "focus": [
+      "dow"
+     ]
+    },
+    {
+     "say": "The Dow holds 30 large companies. The S&P 500 holds about 500.",
+     "focus": [
+      "dow"
+     ]
+    },
+    {
+     "say": "The Nasdaq leans toward technology.",
+     "focus": [
+      "dow"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Background",
+   "scene": {
+    "type": "points",
+    "heading": "Three worries at once",
+    "items": [
+     [
+      "p1",
+      "The Fed",
+      "Raised rates the day before"
+     ],
+     [
+      "p2",
+      "Inflation",
+      "Prices up 3.7% over a year"
+     ],
+     [
+      "p3",
+      "AI spending",
+      "A data center project was paused"
+     ],
+     [
+      "p4",
+      "High hopes",
+      "Stocks had priced in big growth"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Some background. Three worries landed together."
+    },
+    {
+     "say": "The day before, the Federal Reserve raised rates and pointed to two more increases.",
+     "show": [
+      "p1"
+     ],
+     "focus": [
+      "p1"
+     ]
+    },
+    {
+     "say": "That morning, a report showed consumer prices up 3.7 percent over the past year.",
+     "show": [
+      "p2"
+     ],
+     "focus": [
+      "p2"
+     ]
+    },
+    {
+     "say": "And reports said a data center builder called Nscale paused a project for the AI company Anthropic.",
+     "show": [
+      "p3"
+     ],
+     "focus": [
+      "p3"
+     ]
+    },
+    {
+     "say": "The reason given was a lack of financing.",
+     "focus": [
+      "p3"
+     ]
+    },
+    {
+     "say": "Investors had expected AI spending to keep climbing, so bad news hurt more.",
+     "show": [
+      "p4"
+     ],
+     "focus": [
+      "p4"
+     ]
+    },
+    {
+     "say": "When hopes are high, a small doubt can move prices a lot.",
+     "focus": [
+      "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The numbers",
+   "scene": {
+    "type": "table",
+    "heading": "Closing levels",
+    "rows": [
+     {
+      "id": "r1",
+      "cells": [
+       "Dow",
+       "49,148.59",
+       "−1,586.58"
+      ]
+     },
+     {
+      "id": "r2",
+      "cells": [
+       "S&P 500",
+       "7,046.57",
+       "−2.91%"
+      ]
+     },
+     {
+      "id": "r3",
+      "cells": [
+       "Nasdaq",
+       "23,334.34",
+       "−3.03%"
+      ]
+     }
+    ],
+    "head": [
+     "Index",
+     "Close",
+     "Change"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": ""
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now the numbers. The Dow closed at about 49,149.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Add back the fall and you get the close the day before, about 50,735.",
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "The S&P 500 closed at about 7,047.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "The Nasdaq closed at about 23,334.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "A point is just a unit of the index. Percent is what lets you compare.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ],
+     "set": {
+      "n": "Compare **percent**, not points"
+     }
+    },
+    {
+     "say": "The same point fall would be a much bigger share of a much lower index.",
+     "focus": [
+      "n"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why it matters",
+   "scene": {
+    "type": "points",
+    "heading": "Why a fall like this matters",
+    "items": [
+     [
+      "w1",
+      "Cost of money",
+      "Higher rates lower what future profit is worth"
+     ],
+     [
+      "w2",
+      "AI financing",
+      "Big projects need lenders"
+     ],
+     [
+      "w3",
+      "Deals and IPOs",
+      "Falling prices make them harder"
+     ],
+     [
+      "w4",
+      "Perspective",
+      "One day is not a trend"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why does this matter? Higher expected rates make future profits worth less today.",
+     "show": [
+      "w1"
+     ],
+     "focus": [
+      "w1"
+     ]
+    },
+    {
+     "say": "Big technology companies depend on profits far in the future, so they feel it.",
+     "focus": [
+      "w1"
+     ]
+    },
+    {
+     "say": "The AI build out needs huge amounts of money from lenders and investors.",
+     "show": [
+      "w2"
+     ],
+     "focus": [
+      "w2"
+     ]
+    },
+    {
+     "say": "If that money gets scarce, projects slow.",
+     "focus": [
+      "w2"
+     ]
+    },
+    {
+     "say": "Falling markets also make mergers and IPOs harder to price.",
+     "show": [
+      "w3"
+     ],
+     "focus": [
+      "w3"
+     ]
+    },
+    {
+     "say": "Still, one day is not a trend, and no single cause explains it all.",
+     "show": [
+      "w4"
+     ],
+     "focus": [
+      "w4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Interview angle",
+   "scene": {
+    "type": "points",
+    "heading": "If asked about the market",
+    "items": [
+     [
+      "i1",
+      "The move",
+      "Dow −3.13%, S&P −2.91%"
+     ],
+     [
+      "i2",
+      "The drivers",
+      "Rates, inflation and AI financing"
+     ],
+     [
+      "i3",
+      "The link",
+      "Discount rates and growth"
+     ],
+     [
+      "i4",
+      "The caution",
+      "Causes are judgments"
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "For an interview, give the move in percent: the S&P 500 fell about 2.9 percent in a day.",
+     "show": [
+      "i1"
+     ],
+     "focus": [
+      "i1"
+     ]
+    },
+    {
+     "say": "Then the drivers: the Fed, inflation, and doubts about AI financing.",
+     "show": [
+      "i2"
+     ],
+     "focus": [
+      "i2"
+     ]
+    },
+    {
+     "say": "Then the link to valuation: a higher discount rate and slower growth both lower value.",
+     "show": [
+      "i3"
+     ],
+     "focus": [
+      "i3"
+     ]
+    },
+    {
+     "say": "Then be careful. Say these are reasons analysts and reporters gave.",
+     "show": [
+      "i4"
+     ],
+     "focus": [
+      "i4"
+     ]
+    },
+    {
+     "say": "Nobody can prove why millions of investors sold.",
+     "focus": [
+      "i4"
+     ]
+    },
+    {
+     "say": "Ending with what you would watch next shows judgment.",
+     "focus": [
+      "i4"
+     ]
+    },
+    {
+     "say": "For example, watch whether big AI projects keep finding lenders.",
+     "focus": [
+      "i4"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "What happened",
+   "body": [
+    "On **Thursday, December 10, 2026**, U.S. stocks fell sharply. The **Dow** lost **1,586.58 points (3.13%)** to 49,148.59, the **S&P 500** fell **2.91%** to 7,046.57 and the **Nasdaq** fell **3.03%** to 23,334.34.",
+    "- Nearly 95% of S&P 500 stocks fell. It was the Dow's worst day since November 5."
+   ]
+  },
+  {
+   "h": "Background",
+   "body": [
+    "News reports pointed to several worries:",
+    "- **The Fed** raised rates a quarter point the day before and projected two more increases.",
+    "- **Inflation:** November consumer prices were up **3.7%** over 12 months (core, which leaves out food and energy, 2.9%), though they fell 0.1% from October.",
+    "- **AI financing:** Nvidia-backed data center builder **Nscale** paused an Anthropic project for lack of financing. That project is central to Nscale's $45 billion contract with Anthropic.",
+    "President Trump blamed the sell-off on the Fed's decision."
+   ]
+  },
+  {
+   "h": "The numbers, step by step",
+   "body": [
+    "| Index | Close | Change |",
+    "| Dow | 49,148.59 | −1,586.58 (−3.13%) |",
+    "| S&P 500 | 7,046.57 | −2.91% |",
+    "| Nasdaq | 23,334.34 | −3.03% |",
+    "| Dow the day before | 50,735.17 | Our math: 49,148.59 + 1,586.58 |"
+   ]
+  },
+  {
+   "h": "Why it matters",
+   "body": [
+    "- **Rates and valuations:** higher expected rates weigh most on companies whose profits are far off.",
+    "- **The AI build-out depends on financing.**",
+    "- **Deal timing:** volatility makes IPOs and mergers harder.",
+    "- **Caution:** explanations of a single day are judgments, not proof."
+   ]
+  },
+  {
+   "h": "Interview angle",
+   "body": [
+    "**A 30-second version:** \"On December 10 the S&P 500 fell about 2.9% and the Dow about 1,600 points. Reports pointed to the Fed's hike and outlook, 3.7% inflation and a paused AI data center that raised financing doubts. I'd watch credit spreads and whether AI projects keep getting funded.\""
+   ]
+  },
+  {
+   "h": "Likely follow-up questions",
+   "qa": [
+    [
+     "Why compare percent, not points?",
+     "A point is worth a different share of the index at different levels. Percent is comparable across time and between indexes."
+    ],
+    [
+     "Why can falling inflation on the month still worry people?",
+     "The yearly rate of 3.7% was still well above the Fed's 2% goal."
+    ],
+    [
+     "What is the difference between these indexes?",
+     "The Dow holds 30 large companies and is weighted by share price. The S&P 500 holds about 500 and is weighted by company value. The Nasdaq Composite is tilted to technology."
+    ],
+    [
+     "What would you watch next?",
+     "Interest rates, credit spreads, company spending plans and earnings."
+    ]
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Index",
+     "A basket of stocks summarized as one number."
+    ],
+    [
+     "Point",
+     "One unit of an index level."
+    ],
+    [
+     "Inflation",
+     "A general rise in prices."
+    ],
+    [
+     "Core inflation",
+     "Inflation without food and energy."
+    ],
+    [
+     "Discount rate",
+     "The rate used to turn future money into today's value."
+    ],
+    [
+     "Breadth",
+     "How many stocks rose or fell."
+    ],
+    [
+     "Volatility",
+     "How much prices swing."
+    ],
+    [
+     "Data center",
+     "A building full of computers."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Imagine three bad bits of news arriving on the same day.",
+  "Borrowing is getting more expensive, prices are still rising fast, and a big building project you were counting on has stopped for lack of money.",
+  "Many people decide to sell some of their shares at once, and prices drop.",
+  "The next day could go either way."
+ ],
+ "deeper": [
+  {
+   "title": "Points and percent",
+   "body": [
+    "Percent change is the move divided by the starting level: 1,586.58 ÷ 50,735.17 = about **3.13%**.",
+    "These levels are **made up for practice**: the same 1,587 points from a Dow of 10,000 would be about **15.9%**."
+   ]
+  },
+  {
+   "title": "Why long-dated profits fall more",
+   "body": [
+    "These numbers are **made up for practice**: $100 due in 2 years at 8% is worth $85.73, at 9% $84.17, a drop of about 1.8%.",
+    "$100 due in 15 years falls from $31.52 to $27.45, about **13%**. Far-off profits are more sensitive."
+   ]
+  },
+  {
+   "title": "Index weighting",
+   "body": [
+    "In a price-weighted index like the Dow, a $500 stock moves the index ten times as much as a $50 stock for the same percent change.",
+    "In a value-weighted index like the S&P 500, the biggest companies matter most. That is why a few large technology names can drive a whole day."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Dow drops 1,500 points for worst day since early November as Nvidia nears new 2026 low",
+   "publisher": "CNBC",
+   "date": "2026-12-10",
+   "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+  },
+  {
+   "title": "Dow Drops 1,586 Points as Rate Hike, AI Questions Abound",
+   "publisher": "Yahoo Finance",
+   "date": "2026-12-10",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-drops-1-586-points-211527351.html"
+  },
+  {
+   "title": "Consumer Price Index Summary, November 2026",
+   "publisher": "U.S. Bureau of Labor Statistics",
+   "date": "2026-12-10",
+   "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+  },
+  {
+   "title": "Federal Reserve issues FOMC statement",
+   "publisher": "Federal Reserve",
+   "date": "2026-12-09",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  }
+ ],
+ "checks": [
+  [
+   "49148.59+1586.58",
+   50735.17
+  ],
+  [
+   "1586.58/50735.17*100",
+   3.13
+  ],
+  [
+   "1586.58/10000*100",
+   15.87
+  ],
+  [
+   "100/1.08**2",
+   85.73
+  ],
+  [
+   "100/1.09**2",
+   84.17
+  ],
+  [
+   "100/1.08**15",
+   31.52
+  ],
+  [
+   "100/1.09**15",
+   27.45
+  ],
+  [
+   "1-84.17/85.73",
+   0.018
+  ],
+  [
+   "1-27.45/31.52",
+   0.129
+  ],
+  [
+   "500/50",
+   10
+  ]
+ ]
+}

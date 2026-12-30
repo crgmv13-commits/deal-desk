@@ -1,0 +1,587 @@
+{
+ "id": "news-2026-11-02-marvell-lumentum",
+ "title": "Marvell buys Lumentum in stock",
+ "date": "2026-11-02",
+ "video": [
+  {
+   "chapter": "What happened",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "t",
+      "icon": "building",
+      "label": "Lumentum",
+      "sub": "optical parts maker"
+     },
+     {
+      "arrow": "a1",
+      "label": "each share becomes 4.5 shares of"
+     },
+     {
+      "node": "b",
+      "icon": "server",
+      "label": "Marvell",
+      "sub": "chip maker",
+      "style": "accent"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "On November 2, 2026, the chip company Marvell agreed to buy Lumentum, which makes optical parts.",
+     "show": [
+      "b",
+      "t"
+     ],
+     "focus": [
+      "b",
+      "t"
+     ]
+    },
+    {
+     "say": "It is an all-stock deal. Each Lumentum share becomes 4.5 Marvell shares.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "a1"
+     ]
+    },
+    {
+     "say": "The deal put an enterprise value of 115 billion dollars on Lumentum.",
+     "focus": [
+      "t"
+     ]
+    },
+    {
+     "say": "Marvell's owners would hold about 67 percent of the combined company, and Lumentum's about 33.",
+     "focus": [
+      "b"
+     ]
+    },
+    {
+     "say": "Closing is expected in the first half of 2028, so it is a long wait.",
+     "focus": [
+      "a1"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Background",
+   "scene": {
+    "type": "points",
+    "heading": "Why optics",
+    "items": [
+     [
+      "p1",
+      "Data centers",
+      "Thousands of chips must talk to each other"
+     ],
+     [
+      "p2",
+      "Light",
+      "Optical links carry data as light"
+     ],
+     [
+      "p3",
+      "The pitch",
+      "Chips and optics from one company"
+     ],
+     [
+      "p4",
+      "The goal",
+      "Over $1 billion of yearly cost savings"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Some background. AI data centers link huge numbers of chips together.",
+     "show": [
+      "p1"
+     ],
+     "focus": [
+      "p1"
+     ]
+    },
+    {
+     "say": "Copper wires have limits, so more of that traffic is moving to light in fiber.",
+     "show": [
+      "p2"
+     ],
+     "focus": [
+      "p2"
+     ]
+    },
+    {
+     "say": "Lumentum makes optical parts, and Marvell designs chips.",
+     "focus": [
+      "p2"
+     ]
+    },
+    {
+     "say": "The companies say together they would lead in connecting AI systems.",
+     "show": [
+      "p3"
+     ],
+     "focus": [
+      "p3"
+     ]
+    },
+    {
+     "say": "Marvell expects more than 1 billion dollars a year of cost savings, once fully in place.",
+     "show": [
+      "p4"
+     ],
+     "focus": [
+      "p4"
+     ]
+    },
+    {
+     "say": "It also expects the deal to raise its adjusted earnings per share in the first year after closing.",
+     "focus": [
+      "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The price",
+   "scene": {
+    "type": "bars",
+    "heading": "Offer value per Lumentum share",
+    "bars": [
+     {
+      "id": "a",
+      "label": "At announcement",
+      "value": 1132,
+      "text": "≈$1,132"
+     },
+     {
+      "id": "d",
+      "label": "Nov 2 close",
+      "value": 771,
+      "text": "≈$771"
+     },
+     {
+      "id": "m",
+      "label": "Mid-November",
+      "value": 657,
+      "text": "≈$657",
+      "style": "ghost"
+     }
+    ],
+    "max": 1200,
+    "note": {
+     "id": "n",
+     "text": ""
+    }
+   },
+   "steps": [
+    {
+     "say": "Now the price, and the lesson. When announced, the offer was worth about 1,132 dollars a share.",
+     "show": [
+      "a"
+     ],
+     "focus": [
+      "a"
+     ]
+    },
+    {
+     "say": "That was a premium of about 23.9 percent to the price on October 28.",
+     "focus": [
+      "a"
+     ],
+     "set": {
+      "n": "**23.9%** premium to Oct 28"
+     }
+    },
+    {
+     "say": "But the offer is paid in Marvell shares. If Marvell falls, the offer is worth less.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "a"
+     ],
+     "set": {
+      "n": "Value = 4.5 × Marvell's price"
+     }
+    },
+    {
+     "say": "Marvell closed November 2 at 171 dollars and 41 cents. Times 4.5, that is about 771.",
+     "show": [
+      "d"
+     ],
+     "focus": [
+      "d"
+     ]
+    },
+    {
+     "say": "By the middle of November, reports put it near 657 dollars.",
+     "show": [
+      "m"
+     ],
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "Nothing in the deal's terms had changed. Only the share price had.",
+     "focus": [
+      "d",
+      "m"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why it matters",
+   "scene": {
+    "type": "compare",
+    "heading": "November 2 reaction",
+    "cards": [
+     {
+      "id": "mr",
+      "title": "Marvell",
+      "big": "−12.7%",
+      "sub": "the buyer"
+     },
+     {
+      "id": "lr",
+      "title": "Lumentum",
+      "big": "−18.6%",
+      "sub": "the target"
+     }
+    ],
+    "lines": [
+     {
+      "id": "x",
+      "text": ""
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why does this matter? Investors did not cheer."
+    },
+    {
+     "say": "On the day, Marvell fell about 12.7 percent.",
+     "show": [
+      "mr"
+     ],
+     "focus": [
+      "mr"
+     ]
+    },
+    {
+     "say": "Lumentum fell about 18.6 percent, which is unusual for a company being bought.",
+     "show": [
+      "lr"
+     ],
+     "focus": [
+      "lr"
+     ]
+    },
+    {
+     "say": "Lumentum's chief executive later said shareholders were not happy.",
+     "focus": [
+      "lr"
+     ]
+    },
+    {
+     "say": "Falling AI stocks in general were part of the story, too.",
+     "focus": [
+      "mr",
+      "lr"
+     ]
+    },
+    {
+     "say": "Both companies' chief executives have since defended the deal.",
+     "show": [
+      "x"
+     ],
+     "focus": [
+      "x"
+     ],
+     "set": {
+      "x": "Shareholders still have to **vote**"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Interview angle",
+   "scene": {
+    "type": "points",
+    "heading": "Talking about this deal",
+    "items": [
+     [
+      "i1",
+      "The facts",
+      "All stock, 4.5 shares, $115B value"
+     ],
+     [
+      "i2",
+      "The logic",
+      "Chips plus optics for AI"
+     ],
+     [
+      "i3",
+      "The mechanics",
+      "Fixed ratio moves with the buyer's stock"
+     ],
+     [
+      "i4",
+      "The risk",
+      "A long wait and a shareholder vote"
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "For an interview, start with the facts: an all-stock deal with a fixed ratio of 4.5.",
+     "show": [
+      "i1"
+     ],
+     "focus": [
+      "i1"
+     ]
+    },
+    {
+     "say": "Then the logic: owning both the chips and the optical links in AI data centers.",
+     "show": [
+      "i2"
+     ],
+     "focus": [
+      "i2"
+     ]
+    },
+    {
+     "say": "Then the key mechanic. With a fixed ratio, the target's holders carry the buyer's price risk.",
+     "show": [
+      "i3"
+     ],
+     "focus": [
+      "i3"
+     ]
+    },
+    {
+     "say": "A collar could limit that risk, by changing the ratio if the price moves too far.",
+     "focus": [
+      "i3"
+     ]
+    },
+    {
+     "say": "Then the risks: closing is more than a year away, and shareholders must vote.",
+     "show": [
+      "i4"
+     ],
+     "focus": [
+      "i4"
+     ]
+    },
+    {
+     "say": "Explaining why the value moved is what makes your answer stand out.",
+     "focus": [
+      "i3"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "What happened",
+   "body": [
+    "On **Monday, November 2, 2026**, **Marvell** agreed to acquire **Lumentum** in an **all-stock** deal with an implied enterprise value of about **$115 billion** for Lumentum.",
+    "- Each Lumentum share becomes a fixed **4.500** Marvell shares.",
+    "- Marvell holders would own about 67% and Lumentum holders about 33% of the combined company.",
+    "- Expected to close in the first half of 2028, subject to shareholder and regulatory approvals."
+   ]
+  },
+  {
+   "h": "Background",
+   "body": [
+    "Marvell designs chips; Lumentum makes optical components that move data as light. The companies present the deal as building a leader in connecting AI systems.",
+    "Marvell expects more than **$1 billion** of annual run-rate cost synergies and the deal to add to non-GAAP earnings per share in the first year after closing."
+   ]
+  },
+  {
+   "h": "The numbers, step by step",
+   "body": [
+    "| Item | Amount | Where it comes from |",
+    "| Exchange ratio | 4.500 | Announcement |",
+    "| Implied value per Lumentum share | about $1,132 | Announcement |",
+    "| Premium to Oct 28 close | about 23.9% | Announcement |",
+    "| Implied Lumentum price on Oct 28 | about $914 | Our math: $1,132 ÷ 1.239 |",
+    "| Marvell close Nov 2 | $171.41 (down 12.7%) | Yahoo Finance |",
+    "| Offer value that day | about $771 | Our math: 4.5 × $171.41 |",
+    "| Lumentum close Nov 2 | $684.40 (down 18.6%) | Yahoo Finance |",
+    "| Gap to offer value that day | about 13% | Our math: $771 ÷ $684.40 |",
+    "| Offer value in mid-November | about $657 | Yahoo Finance |"
+   ]
+  },
+  {
+   "h": "Why it matters",
+   "body": [
+    "- **Stock deals move after signing.** The headline value is only a snapshot.",
+    "- **AI is driving very large deals,** and investors are questioning them.",
+    "- **A long timeline** to 2028 leaves room for things to change.",
+    "- **The risk:** shareholders may reject it, or the combined company may not deliver."
+   ]
+  },
+  {
+   "h": "Interview angle",
+   "body": [
+    "**A 30-second version:** \"Marvell agreed to buy Lumentum in an all-stock deal at 4.5 shares each, a $115 billion enterprise value, to pair chips with optics for AI data centers. Because the ratio is fixed, the value fell with Marvell's stock, and both shares dropped on the news. Closing is targeted for the first half of 2028.\""
+   ]
+  },
+  {
+   "h": "Likely follow-up questions",
+   "qa": [
+    [
+     "Why did the target's stock fall?",
+     "Its holders are paid in the buyer's stock, so when the buyer falls, the offer is worth less. Doubts about closing add to that."
+    ],
+    [
+     "What is a collar?",
+     "Terms that adjust the ratio or cap the value if the buyer's stock moves outside a range. We did not see one here: the announcement says the ratio is fixed."
+    ],
+    [
+     "Why is there a gap to the offer value?",
+     "A long wait and a chance of failure. Traders buy the target and usually short the buyer to earn the gap if it closes."
+    ],
+    [
+     "Are synergies certain?",
+     "No. They are estimates, and revenue synergies are usually harder to achieve than cost synergies."
+    ]
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "All-stock deal",
+     "The buyer pays with its own shares."
+    ],
+    [
+     "Exchange ratio",
+     "Buyer shares per target share."
+    ],
+    [
+     "Enterprise value",
+     "The value of the whole business, adjusting for debt and cash."
+    ],
+    [
+     "Optical components",
+     "Parts that send and receive data as light."
+    ],
+    [
+     "Run rate",
+     "A yearly pace once fully in place."
+    ],
+    [
+     "Collar",
+     "Limits on how a stock deal's value can swing."
+    ],
+    [
+     "Merger arbitrage",
+     "Trading to earn the gap between price and offer."
+    ],
+    [
+     "Short selling",
+     "Borrowing and selling a stock, hoping to buy it back cheaper."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Imagine someone buys your baseball card collection and pays with 4.5 of their own tickets for each card.",
+  "When you shake hands, the tickets are worth a lot. A week later, the tickets drop in price.",
+  "You still get 4.5 tickets per card, but they are worth less.",
+  "That is what happened here."
+ ],
+ "deeper": [
+  {
+   "title": "Hedging a fixed ratio",
+   "body": [
+    "A trader buys 1 Lumentum share and sells short 4.5 Marvell shares. If the deal closes, the Lumentum share turns into 4.5 Marvell shares and closes the short.",
+    "Using the November 2 prices, the gap was 4.5 × $171.41 − $684.40 = about **$86.95** a share, earned only if the deal closes."
+   ]
+  },
+  {
+   "title": "What the gap says",
+   "body": [
+    "These numbers are **made up for practice**: a gap of $87 on a $684 price is about 12.7%. Over 1.5 years that is about 8.5% a year, ignoring compounding.",
+    "Investors want that return for bearing the chance the deal fails."
+   ]
+  },
+  {
+   "title": "Ownership math",
+   "body": [
+    "The exchange ratio and share counts fix the split: about 67 to 33.",
+    "Bankers compare it with what each side contributes. These numbers are **made up for practice**: if the target brings 40% of future profit but gets 33% of the shares, its holders are giving something up unless the buyer's growth is better."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Marvell and Lumentum to Combine, Creating a Category Leader in AI Connectivity (company release)",
+   "publisher": "Marvell",
+   "date": "2026-11-02",
+   "url": "https://investor.marvell.com/news-events/press-releases/detail/1040/marvell-and-lumentum-to-combine-creating-a-category-leader-in-ai-connectivity"
+  },
+  {
+   "title": "Marvell to purchase Lumentum for $115 billion, both stocks tank",
+   "publisher": "Yahoo Finance",
+   "date": "2026-11-02",
+   "url": "https://finance.yahoo.com/markets/stocks/article/marvell-to-purchase-lumentum-in-115-billion-deal-as-ai-124702761.html"
+  },
+  {
+   "title": "Lumentum CEO defends Marvell deal after stock plunge",
+   "publisher": "CNBC",
+   "date": "2026-11-19",
+   "url": "https://www.cnbc.com/2026/11/19/lumentum-marvell-deal-ceo-shareholders-cramer.html"
+  },
+  {
+   "title": "Marvell CEO defends Lumentum deal, touting earnings potential",
+   "publisher": "CNBC",
+   "date": "2026-12-08",
+   "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html"
+  }
+ ],
+ "checks": [
+  [
+   "1132/1.239",
+   913.64
+  ],
+  [
+   "4.5*171.41",
+   771.35
+  ],
+  [
+   "771.35/684.40-1",
+   0.127
+  ],
+  [
+   "4.5*171.41-684.40",
+   86.95
+  ],
+  [
+   "87/684",
+   0.127
+  ],
+  [
+   "12.7/1.5",
+   8.47
+  ],
+  [
+   "67+33",
+   100
+  ]
+ ]
+}

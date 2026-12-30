@@ -1,5 +1,8 @@
 {
   "lessons": [
+    {"id": "news-2026-12-29-moderna-ruling", "file": "2026-12-29-moderna-ruling.json", "title": "Moderna wins a $1.3bn court ruling", "topic": "Rules", "date": "2026-12-29", "audio": "audio/news-2026-12-29-moderna-ruling.json"},
+    {"id": "news-2026-12-10-dow-selloff", "file": "2026-12-10-dow-selloff.json", "title": "The day the Dow fell 1,587 points", "topic": "Markets", "date": "2026-12-10", "audio": "audio/news-2026-12-10-dow-selloff.json"},
+    {"id": "news-2026-11-02-marvell-lumentum", "file": "2026-11-02-marvell-lumentum.json", "title": "Marvell buys Lumentum in stock", "topic": "Deals", "date": "2026-11-02", "audio": "audio/news-2026-11-02-marvell-lumentum.json"},
     {"id": "news-2026-12-28-surgery-partners-bid", "file": "2026-12-28-surgery-partners-bid.json", "title": "A bidding war for Surgery Partners", "topic": "Deals", "date": "2026-12-28", "audio": "audio/news-2026-12-28-surgery-partners-bid.json"},
     {"id": "news-2026-11-19-bill-tpg-corpay", "file": "2026-11-19-bill-tpg-corpay.json", "title": "TPG and Corpay take BILL private", "topic": "Deals", "date": "2026-11-19", "audio": "audio/news-2026-11-19-bill-tpg-corpay.json"},
     {"id": "news-2026-11-12-hancock-trustmark", "file": "2026-11-12-hancock-trustmark.json", "title": "Two Gulf South banks agree to merge", "topic": "Banks", "date": "2026-11-12", "audio": "audio/news-2026-11-12-hancock-trustmark.json"},

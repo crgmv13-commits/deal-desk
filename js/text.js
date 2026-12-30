@@ -95,6 +95,7 @@ export function toNarration(text) {
     .replace(/M&A/g, 'M and A')
     .replace(/Q&A/g, 'Q and A')
     .replace(/\bAircoil\b/g, 'Air Coil')
+    .replace(/\bSection 1498\b/g, 'Section fourteen ninety-eight')
     .replace(/\bvs\.?(?=\s)/g, 'versus')
     .replace(/\$(\d{1,3}),000 million\b/g, '$$$1 billion')   // "$5,000 million" is "5 billion dollars"
     .replace(/\b10-([KQ])(s?)\b/g, (m, form, many) => `10 ${form}${many ? "'s" : ''}`)
