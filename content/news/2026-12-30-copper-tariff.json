@@ -1,0 +1,625 @@
+{
+ "id": "news-2026-12-30-copper-tariff",
+ "title": "U.S. puts a tariff on refined copper",
+ "date": "2026-12-30",
+ "video": [
+  {
+   "chapter": "What happened",
+   "scene": {
+    "type": "stairs",
+    "heading": "Tariff on refined copper",
+    "steps": [
+     {
+      "id": "s1",
+      "label": "Now",
+      "value": "0%"
+     },
+     {
+      "id": "s2",
+      "label": "Jan 2027",
+      "value": "15%"
+     },
+     {
+      "id": "s3",
+      "label": "Jan 2028",
+      "value": "30%"
+     }
+    ],
+    "links": [
+     {
+      "id": "k1",
+      "label": "+15"
+     },
+     {
+      "id": "k2",
+      "label": "+15"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "On December 30, 2026, President Trump signed a proclamation putting a tariff on refined copper.",
+     "show": [
+      "s1"
+     ],
+     "focus": [
+      "s1"
+     ]
+    },
+    {
+     "say": "A tariff is a tax on goods brought into the country.",
+     "focus": [
+      "s1"
+     ]
+    },
+    {
+     "say": "It is 15 percent from January 1, 2027.",
+     "show": [
+      "s2",
+      "k1"
+     ],
+     "focus": [
+      "s2",
+      "k1"
+     ]
+    },
+    {
+     "say": "It rises to 30 percent from January 1, 2028.",
+     "show": [
+      "s3",
+      "k2"
+     ],
+     "focus": [
+      "s3",
+      "k2"
+     ]
+    },
+    {
+     "say": "It is on top of other duties that already apply.",
+     "focus": [
+      "s3"
+     ]
+    },
+    {
+     "say": "Countries that reach certain trade agreements could get the rate lowered or paused.",
+     "focus": [
+      "s3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Background",
+   "scene": {
+    "type": "points",
+    "heading": "What is covered",
+    "items": [
+     [
+      "p1",
+      "Covered",
+      "Refined copper, including some alloys"
+     ],
+     [
+      "p2",
+      "Left out",
+      "Ore, concentrate and scrap"
+     ],
+     [
+      "p3",
+      "The reason",
+      "National security, under Section 232"
+     ],
+     [
+      "p4",
+      "Before",
+      "Half-finished products already had a 50% tariff"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Some background. Copper goes into wiring, cars, buildings and data centers."
+    },
+    {
+     "say": "Refined copper is the purified metal, ready to be made into products.",
+     "show": [
+      "p1"
+     ],
+     "focus": [
+      "p1"
+     ]
+    },
+    {
+     "say": "Ores, concentrates and scrap are left out.",
+     "show": [
+      "p2"
+     ],
+     "focus": [
+      "p2"
+     ]
+    },
+    {
+     "say": "The government cites national security, using a law called Section 232.",
+     "show": [
+      "p3"
+     ],
+     "focus": [
+      "p3"
+     ]
+    },
+    {
+     "say": "It says the United States needs to refine more of its own copper.",
+     "focus": [
+      "p3"
+     ]
+    },
+    {
+     "say": "In July 2025 a 50 percent tariff had already hit half finished copper products, but refined metal was spared then.",
+     "show": [
+      "p4"
+     ],
+     "focus": [
+      "p4"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The numbers",
+   "scene": {
+    "type": "bars",
+    "heading": "Early price moves",
+    "bars": [
+     {
+      "id": "lme",
+      "label": "London copper, peak",
+      "value": 9,
+      "text": "+9%",
+      "style": "ghost"
+     },
+     {
+      "id": "now",
+      "label": "London, later",
+      "value": 2.6,
+      "text": "+2.6%"
+     },
+     {
+      "id": "fcx",
+      "label": "Freeport shares",
+      "value": 13,
+      "text": "+13%"
+     }
+    ],
+    "max": 15,
+    "note": {
+     "id": "n",
+     "text": ""
+    }
+   },
+   "steps": [
+    {
+     "say": "Now the market reaction. In London, copper jumped as much as 9 percent.",
+     "show": [
+      "lme"
+     ],
+     "focus": [
+      "lme"
+     ]
+    },
+    {
+     "say": "It then gave back much of that, trading about 2.6 percent higher.",
+     "show": [
+      "now"
+     ],
+     "focus": [
+      "now"
+     ]
+    },
+    {
+     "say": "Shares of the miner Freeport-McMoRan were more than 13 percent higher before the market opened on Thursday.",
+     "show": [
+      "fcx"
+     ],
+     "focus": [
+      "fcx"
+     ]
+    },
+    {
+     "say": "A tariff tends to lift prices inside the country that imposes it.",
+     "focus": [
+      "fcx"
+     ]
+    },
+    {
+     "say": "So a producer that sells there may earn more.",
+     "focus": [
+      "fcx"
+     ]
+    },
+    {
+     "say": "These are early moves, and they can change within hours.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ],
+     "set": {
+      "n": "Early moves, **not final**"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Why it matters",
+   "scene": {
+    "type": "compare",
+    "heading": "Who gains, who pays",
+    "cards": [
+     {
+      "id": "win",
+      "title": "May gain",
+      "big": "Producers",
+      "sub": "miners and refiners selling in the U.S."
+     },
+     {
+      "id": "lose",
+      "title": "May pay more",
+      "big": "Buyers",
+      "sub": "firms that use copper"
+     }
+    ],
+    "lines": [
+     {
+      "id": "x",
+      "text": ""
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why does this matter? Tariffs move money between groups."
+    },
+    {
+     "say": "Producers of copper in the United States may get higher prices.",
+     "show": [
+      "win"
+     ],
+     "focus": [
+      "win"
+     ]
+    },
+    {
+     "say": "Companies that use copper, like wire makers and builders, may pay more.",
+     "show": [
+      "lose"
+     ],
+     "focus": [
+      "lose"
+     ]
+    },
+    {
+     "say": "They can pass that on to customers, or accept lower profit.",
+     "focus": [
+      "lose"
+     ]
+    },
+    {
+     "say": "Because the higher rate starts a year later, buyers may rush to import before then.",
+     "show": [
+      "x"
+     ],
+     "focus": [
+      "x"
+     ],
+     "set": {
+      "x": "A reason to **import early**"
+     }
+    },
+    {
+     "say": "Analysts expect that to keep supplies tight elsewhere.",
+     "focus": [
+      "x"
+     ]
+    },
+    {
+     "say": "Some countries may also ask for exemptions.",
+     "focus": [
+      "x"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Interview angle",
+   "scene": {
+    "type": "points",
+    "heading": "How to talk about it",
+    "items": [
+     [
+      "i1",
+      "The facts",
+      "15% in 2027, 30% in 2028"
+     ],
+     [
+      "i2",
+      "Winners",
+      "Domestic producers"
+     ],
+     [
+      "i3",
+      "Losers",
+      "Copper users with weak pricing power"
+     ],
+     [
+      "i4",
+      "Watch",
+      "Exemptions and new products"
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "For an interview, start with the facts: 15 percent on refined copper, rising to 30.",
+     "show": [
+      "i1"
+     ],
+     "focus": [
+      "i1"
+     ]
+    },
+    {
+     "say": "Then say who may gain: miners and refiners with American output.",
+     "show": [
+      "i2"
+     ],
+     "focus": [
+      "i2"
+     ]
+    },
+    {
+     "say": "Then who may be hurt: users of copper that cannot raise their own prices.",
+     "show": [
+      "i3"
+     ],
+     "focus": [
+      "i3"
+     ]
+    },
+    {
+     "say": "That ability is called pricing power.",
+     "focus": [
+      "i3"
+     ]
+    },
+    {
+     "say": "Then what to watch: trade agreements, and more copper products being added.",
+     "show": [
+      "i4"
+     ],
+     "focus": [
+      "i4"
+     ]
+    },
+    {
+     "say": "In a valuation, you would test what happens to margins at each tariff rate.",
+     "focus": [
+      "i4"
+     ]
+    },
+    {
+     "say": "That shows you connect policy to profit.",
+     "focus": [
+      "i2"
+     ]
+    },
+    {
+     "say": "And say which figures are early and could change.",
+     "focus": [
+      "i4"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "What happened",
+   "body": [
+    "On **Wednesday, December 30, 2026**, President Trump signed a **Section 232** proclamation putting a tariff on **refined copper** imports: **15% from January 1, 2027**, rising to **30% from January 1, 2028**.",
+    "- It covers refined copper products listed in the annex, including some alloys, and applies on top of other duties.",
+    "- Ores, concentrates and scrap are excluded. Countries with qualifying trade agreements could get reductions or suspensions."
+   ]
+  },
+  {
+   "h": "Background",
+   "body": [
+    "A July 2025 proclamation had put a **50%** tariff on semi-finished and derivative copper products, while refined inputs such as cathodes were exempt at the time.",
+    "The government says U.S. refining needs to grow to meet demand and reduce reliance on imports. The Commerce Department is to propose adding more copper products in the coming weeks."
+   ]
+  },
+  {
+   "h": "The numbers, step by step",
+   "body": [
+    "| Item | Figure | Where it comes from |",
+    "| Tariff from January 1, 2027 | 15% | Proclamation, as reported |",
+    "| Tariff from January 1, 2028 | 30% | Proclamation, as reported |",
+    "| London (LME) copper, intraday high | up about 9% | Benzinga |",
+    "| Later | up about 2.6%, at $12,321.50 a metric ton | Yahoo Finance |",
+    "| Freeport-McMoRan before Thursday's open | up more than 13% | Yahoo Finance |",
+    "These are early market moves reported on Thursday, December 31, and may have changed since."
+   ]
+  },
+  {
+   "h": "Why it matters",
+   "body": [
+    "- **Winners and losers:** producers may gain while users pay.",
+    "- **Timing effects:** a step-up in 2028 encourages importing sooner.",
+    "- **Inflation:** tariffs can add to prices, which the Fed watches.",
+    "- **Uncertainty:** exemptions and new products could change the effect."
+   ]
+  },
+  {
+   "h": "Interview angle",
+   "body": [
+    "**A 30-second version:** \"On December 30 the U.S. put a 15% tariff on refined copper from January 2027, rising to 30% in 2028. Domestic producers such as miners rallied, and copper users may see higher costs. I'd watch exemptions and whether companies can pass the cost on.\""
+   ]
+  },
+  {
+   "h": "Likely follow-up questions",
+   "qa": [
+    [
+     "Who actually pays a tariff?",
+     "The importer pays it at the border. The cost can then be shared among the importer, its customers and the foreign seller, depending on who has more bargaining power."
+    ],
+    [
+     "Why did miners rise?",
+     "A tariff makes imported metal dearer, so domestic sellers can often charge more."
+    ],
+    [
+     "Why did copper jump and then fade?",
+     "Traders first react fast, then reassess how much was already expected."
+    ],
+    [
+     "Why phase it in?",
+     "It gives buyers and producers time to adjust, and can encourage new capacity."
+    ]
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Tariff",
+     "A tax on imports."
+    ],
+    [
+     "Refined copper",
+     "Purified copper metal."
+    ],
+    [
+     "Concentrate",
+     "Partly processed ore."
+    ],
+    [
+     "Section 232",
+     "A law letting the president act on imports that threaten national security."
+    ],
+    [
+     "LME",
+     "The London Metal Exchange, where metals trade."
+    ],
+    [
+     "Pricing power",
+     "The ability to raise prices without losing customers."
+    ],
+    [
+     "Margin",
+     "Profit as a share of sales."
+    ],
+    [
+     "Proclamation",
+     "A formal presidential order."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Imagine your country adds a fee on every bar of copper coming in from abroad.",
+  "Copper made at home now looks cheaper by comparison, so home producers can charge more.",
+  "A company that makes electrical cable pays more for its metal, and may charge its customers more.",
+  "The fee is small at first and doubles a year later, so some buyers stock up early."
+ ],
+ "deeper": [
+  {
+   "title": "Tariff math",
+   "body": [
+    "These numbers are **made up for practice**: a cargo worth $10 million pays $1.5 million at 15% and $3 million at 30%.",
+    "Importing before 2028 would avoid the extra $1.5 million, if storage and financing cost less than that."
+   ]
+  },
+  {
+   "title": "Margins",
+   "body": [
+    "These numbers are **made up for practice**: a cable maker sells for $100, with $60 of copper and $30 of other costs, so it earns $10.",
+    "If copper costs rise 10% to $66 and it cannot raise prices, profit falls to **$4**, a 60% drop. If it raises prices to $106, profit stays at $10."
+   ]
+  },
+  {
+   "title": "Valuing a miner",
+   "body": [
+    "A miner's profit is very sensitive to price because many costs are fixed.",
+    "These numbers are **made up for practice**: price $5 a pound, cost $3. A 10% higher price lifts profit per pound from $2 to $2.50, a **25%** rise."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Trump signs proclamation imposing 15% import duty on refined copper from January 1",
+   "publisher": "Yahoo Finance",
+   "date": "2026-12-30",
+   "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html"
+  },
+  {
+   "title": "U.S. to impose 15% tariff on refined copper imports; prices spike",
+   "publisher": "Yahoo Finance",
+   "date": "2026-12-31",
+   "url": "https://finance.yahoo.com/economy/policy/articles/u-impose-15-tariff-refined-042905780.html"
+  },
+  {
+   "title": "Trump imposes 15% tariff on refined copper imports, rate set to double in 2028",
+   "publisher": "Benzinga",
+   "date": "2026-12-31",
+   "url": "https://www.benzinga.com/markets/commodities/26/12/64523458/trump-imposes-15-tariff-on-refined-copper-imports-rate-set-to-double-in-2028-freeport-mcmoran-southern-copper-rally-overnight"
+  },
+  {
+   "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
+   "publisher": "Yahoo Finance",
+   "date": "2026-12-31",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/copper-miners-rise-trump-announces-103355577.html"
+  }
+ ],
+ "checks": [
+  [
+   "10*0.15",
+   1.5
+  ],
+  [
+   "10*0.3",
+   3
+  ],
+  [
+   "3-1.5",
+   1.5
+  ],
+  [
+   "100-60-30",
+   10
+  ],
+  [
+   "60*1.1",
+   66
+  ],
+  [
+   "100-66-30",
+   4
+  ],
+  [
+   "1-4/10",
+   0.6
+  ],
+  [
+   "106-66-30",
+   10
+  ],
+  [
+   "5*1.1-3",
+   2.5
+  ],
+  [
+   "2.5/2-1",
+   0.25
+  ]
+ ]
+}

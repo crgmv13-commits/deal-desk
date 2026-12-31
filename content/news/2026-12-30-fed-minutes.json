@@ -1,0 +1,626 @@
+{
+ "id": "news-2026-12-30-fed-minutes",
+ "title": "Fed minutes: more rate hikes likely",
+ "date": "2026-12-30",
+ "video": [
+  {
+   "chapter": "What happened",
+   "scene": {
+    "type": "flow",
+    "items": [
+     {
+      "node": "m",
+      "icon": "building",
+      "label": "The December meeting",
+      "sub": "held December 8 and 9"
+     },
+     {
+      "arrow": "a1",
+      "label": "notes released three weeks later"
+     },
+     {
+      "node": "r",
+      "icon": "person",
+      "label": "The minutes",
+      "sub": "published December 30",
+      "style": "accent"
+     },
+     {
+      "arrow": "a2",
+      "label": "read by"
+     },
+     {
+      "node": "i",
+      "icon": "person",
+      "label": "Investors",
+      "sub": "looking for what comes next"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "On December 30, 2026, the Federal Reserve released the minutes of its December meeting.",
+     "show": [
+      "m",
+      "r"
+     ],
+     "focus": [
+      "m",
+      "r"
+     ]
+    },
+    {
+     "say": "Minutes are a written summary of what officials discussed.",
+     "focus": [
+      "r"
+     ]
+    },
+    {
+     "say": "At that meeting the Fed raised rates a quarter point, to 4 to 4 and a quarter percent.",
+     "show": [
+      "a1"
+     ],
+     "focus": [
+      "m"
+     ]
+    },
+    {
+     "say": "The minutes show that almost all officials think more increases will likely be needed.",
+     "focus": [
+      "r"
+     ]
+    },
+    {
+     "say": "Investors read them closely for clues.",
+     "show": [
+      "a2",
+      "i"
+     ],
+     "focus": [
+      "a2",
+      "i"
+     ]
+    },
+    {
+     "say": "The next decision will not be made from these notes alone. Officials will look at new data.",
+     "focus": [
+      "i"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Background",
+   "scene": {
+    "type": "points",
+    "heading": "What worried officials",
+    "items": [
+     [
+      "p1",
+      "Stalled",
+      "Progress on inflation had stopped, most said"
+     ],
+     [
+      "p2",
+      "Data centers",
+      "The build out pushes up some prices"
+     ],
+     [
+      "p3",
+      "Energy",
+      "High energy prices still add to inflation"
+     ],
+     [
+      "p4",
+      "Tariffs",
+      "New ones were announced"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Some background. The Fed aims for inflation of 2 percent a year."
+    },
+    {
+     "say": "Most officials said progress toward that goal had stalled.",
+     "show": [
+      "p1"
+     ],
+     "focus": [
+      "p1"
+     ]
+    },
+    {
+     "say": "Officials said demand from building data centers was raising prices for related goods.",
+     "show": [
+      "p2"
+     ],
+     "focus": [
+      "p2"
+     ]
+    },
+    {
+     "say": "Most also said high energy prices kept adding to inflation.",
+     "show": [
+      "p3"
+     ],
+     "focus": [
+      "p3"
+     ]
+    },
+    {
+     "say": "And new tariffs were announced between meetings.",
+     "show": [
+      "p4"
+     ],
+     "focus": [
+      "p4"
+     ]
+    },
+    {
+     "say": "Almost all saw the risk that inflation runs higher than expected, not lower.",
+     "focus": [
+      "p1"
+     ]
+    },
+    {
+     "say": "Inflation above the goal means money buys less each year.",
+     "focus": [
+      "p1"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The numbers",
+   "scene": {
+    "type": "table",
+    "heading": "How many said what",
+    "rows": [
+     {
+      "id": "r1",
+      "cells": [
+       "All",
+       "supported the quarter point"
+      ]
+     },
+     {
+      "id": "r2",
+      "cells": [
+       "A couple",
+       "saw merit in a half point"
+      ]
+     },
+     {
+      "id": "r3",
+      "cells": [
+       "Almost all",
+       "expect further increases"
+      ]
+     },
+     {
+      "id": "r4",
+      "cells": [
+       "Several",
+       "raised their neutral rate"
+      ]
+     }
+    ],
+    "head": [
+     "Fed wording",
+     "View"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": ""
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now the wording. Minutes do not name who said what. They use counting words."
+    },
+    {
+     "say": "All supported the quarter point.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "A couple saw some merit in a half point, but went along with a quarter.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "Almost all expected further increases.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "Several had raised their view of the neutral rate.",
+     "show": [
+      "r4"
+     ],
+     "focus": [
+      "r4"
+     ]
+    },
+    {
+     "say": "That is the rate that neither speeds up nor slows the economy. A higher one means rates must go higher to bite.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "r4",
+      "n"
+     ],
+     "set": {
+      "n": "Higher neutral rate, **higher rates**"
+     }
+    }
+   ]
+  },
+  {
+   "chapter": "Why it matters",
+   "scene": {
+    "type": "points",
+    "heading": "Why this matters",
+    "items": [
+     [
+      "w1",
+      "Expectations",
+      "Markets price future moves early"
+     ],
+     [
+      "w2",
+      "Stocks",
+      "They fell that day"
+     ],
+     [
+      "w3",
+      "Borrowers",
+      "Loans and bonds cost more"
+     ],
+     [
+      "w4",
+      "Not a promise",
+      "New data can change the plan"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why does this matter? Markets move on what they expect.",
+     "show": [
+      "w1"
+     ],
+     "focus": [
+      "w1"
+     ]
+    },
+    {
+     "say": "The minutes say market prices implied about three more quarter point increases through late 2027.",
+     "focus": [
+      "w1"
+     ]
+    },
+    {
+     "say": "On the day of the release, the S&P 500 fell about 0.8 percent.",
+     "show": [
+      "w2"
+     ],
+     "focus": [
+      "w2"
+     ]
+    },
+    {
+     "say": "Higher expected rates make borrowing cost more for companies and for deals.",
+     "show": [
+      "w3"
+     ],
+     "focus": [
+      "w3"
+     ]
+    },
+    {
+     "say": "Still, the minutes describe views from three weeks earlier.",
+     "show": [
+      "w4"
+     ],
+     "focus": [
+      "w4"
+     ]
+    },
+    {
+     "say": "New data can change them.",
+     "focus": [
+      "w4"
+     ]
+    },
+    {
+     "say": "A buyout that relies on debt feels this first, because its interest bill grows.",
+     "focus": [
+      "w3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Interview angle",
+   "scene": {
+    "type": "points",
+    "heading": "If asked about the Fed",
+    "items": [
+     [
+      "i1",
+      "The move",
+      "Quarter point, unanimous"
+     ],
+     [
+      "i2",
+      "The tone",
+      "Most see inflation stalled"
+     ],
+     [
+      "i3",
+      "The path",
+      "More increases likely"
+     ],
+     [
+      "i4",
+      "The effect",
+      "Higher cost of capital"
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "For an interview, start with the decision: a unanimous quarter point increase.",
+     "show": [
+      "i1"
+     ],
+     "focus": [
+      "i1"
+     ]
+    },
+    {
+     "say": "Then the tone: most officials said progress on inflation had stalled.",
+     "show": [
+      "i2"
+     ],
+     "focus": [
+      "i2"
+     ]
+    },
+    {
+     "say": "Then the path: almost all expect more increases, at a gradual pace.",
+     "show": [
+      "i3"
+     ],
+     "focus": [
+      "i3"
+     ]
+    },
+    {
+     "say": "Then the effect on your work: a higher cost of capital lowers valuations, all else equal.",
+     "show": [
+      "i4"
+     ],
+     "focus": [
+      "i4"
+     ]
+    },
+    {
+     "say": "Using the Fed's own counting words shows you read carefully.",
+     "focus": [
+      "i2"
+     ]
+    },
+    {
+     "say": "Just do not claim that a future increase is certain.",
+     "focus": [
+      "i3"
+     ]
+    },
+    {
+     "say": "A good follow up is to name one number you would watch, such as core inflation.",
+     "focus": [
+      "i4"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "What happened",
+   "body": [
+    "On **Wednesday, December 30, 2026**, the Federal Reserve released the **minutes** of its December 8–9 meeting.",
+    "- All participants supported raising the target range a quarter point to **4% to 4.25%**; a couple saw some merit in 50 basis points.",
+    "- **Almost all** judged that further increases would likely be appropriate."
+   ]
+  },
+  {
+   "h": "Background",
+   "body": [
+    "The Fed publishes minutes three weeks after each rate meeting. They summarize the discussion without naming who said what.",
+    "In the minutes, **most** participants said progress toward the 2% inflation goal had **stalled**. Officials pointed to data center demand, high energy prices and new tariffs, and almost all saw inflation risks as tilted to the upside."
+   ]
+  },
+  {
+   "h": "The numbers, step by step",
+   "body": [
+    "| Item | Figure | Where it comes from |",
+    "| Rate range after the meeting | 4.00% to 4.25% | Statement |",
+    "| Market-implied further increases through late 2027 | about three of 0.25 | Minutes |",
+    "| Survey's most likely path | one more, in March 2027 | Minutes |",
+    "| Rate if three more happen | 4.75% to 5.00% | Our math |",
+    "| S&P 500 on December 30 | down 0.8% to 7,331.44 | Yahoo Finance |",
+    "The survey of market participants expected fewer increases than market prices implied. The minutes attribute much of that gap to a term premium."
+   ]
+  },
+  {
+   "h": "Why it matters",
+   "body": [
+    "- **The direction is clear for now:** the Fed leans toward more increases.",
+    "- **Cost of capital:** loans, bonds and buyouts get dearer.",
+    "- **Valuations:** future profits are worth less today.",
+    "- **Caution:** minutes are old news by three weeks, and data change."
+   ]
+  },
+  {
+   "h": "Interview angle",
+   "body": [
+    "**A 30-second version:** \"The December minutes, out on the 30th, showed all officials backing the quarter-point hike and almost all expecting more, with most saying inflation progress had stalled. Markets implied about three more hikes by late 2027. I'd watch inflation data and what that does to borrowing costs and deal valuations.\""
+   ]
+  },
+  {
+   "h": "Likely follow-up questions",
+   "qa": [
+    [
+     "What are minutes?",
+     "A written summary of a meeting's discussion, published three weeks after the Fed decides."
+    ],
+    [
+     "Why do counting words matter?",
+     "\"A couple\", \"several\", \"most\" and \"almost all\" tell you how widely a view is held."
+    ],
+    [
+     "What is the neutral rate?",
+     "The interest rate that neither stimulates nor restrains the economy. It is estimated, not observed."
+    ],
+    [
+     "Why can stocks fall on minutes?",
+     "If the minutes sound tougher than expected, traders raise their rate forecasts and lower what they will pay for stocks."
+    ]
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Minutes",
+     "A written record of a meeting."
+    ],
+    [
+     "Basis point",
+     "One hundredth of a percentage point."
+    ],
+    [
+     "Target range",
+     "The band the Fed aims to keep its rate in."
+    ],
+    [
+     "Inflation",
+     "A general rise in prices."
+    ],
+    [
+     "Neutral rate",
+     "The rate that neither speeds nor slows the economy."
+    ],
+    [
+     "Term premium",
+     "Extra return investors ask for lending longer."
+    ],
+    [
+     "Market-implied path",
+     "The future rates that market prices suggest."
+    ],
+    [
+     "Hawkish",
+     "Leaning toward higher rates."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Think of the Fed's meeting as a family discussing the budget.",
+  "Three weeks later, they publish notes. The notes don't say who said what, only that almost everyone thinks spending must be reined in more.",
+  "People who lend money read the notes and guess the next step.",
+  "If they expect higher interest, they charge more now."
+ ],
+ "deeper": [
+  {
+   "title": "Reading the counting words",
+   "body": [
+    "Fed minutes use a scale: a few, some, several, many, most, almost all, all. A shift from several to most, on the same point, tells you a view is spreading.",
+    "Compare with the previous minutes rather than reading one set alone."
+   ]
+  },
+  {
+   "title": "Turning expectations into a rate",
+   "body": [
+    "Three quarter points add 0.75. From a 4.00% to 4.25% range that gives **4.75% to 5.00%**.",
+    "The midpoint goes from 4.125% to 4.875%. That is market pricing, not a Fed decision."
+   ]
+  },
+  {
+   "title": "Why it hits valuations",
+   "body": [
+    "These numbers are **made up for practice**: a business pays $100 a year forever and you require 9%. It is worth $100 ÷ 0.09 = about **$1,111**.",
+    "If you now require 9.75%, it is worth $100 ÷ 0.0975 = about **$1,026**, or about 8% less, with no change in the business."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "publisher": "Federal Reserve",
+   "date": "2026-12-30",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+  },
+  {
+   "title": "Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain",
+   "publisher": "Yahoo Finance",
+   "date": "2026-12-30",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-30-223528878.html"
+  }
+ ],
+ "checks": [
+  [
+   "3*0.25",
+   0.75
+  ],
+  [
+   "4+0.75",
+   4.75
+  ],
+  [
+   "4.25+0.75",
+   5
+  ],
+  [
+   "(4+4.25)/2",
+   4.125
+  ],
+  [
+   "4.125+0.75",
+   4.875
+  ],
+  [
+   "100/0.09",
+   1111.11
+  ],
+  [
+   "100/0.0975",
+   1025.64
+  ],
+  [
+   "1-1025.64/1111.11",
+   0.077
+  ]
+ ]
+}
