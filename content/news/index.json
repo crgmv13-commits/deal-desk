@@ -1,5 +1,8 @@
 {
   "lessons": [
+    {"id": "news-2026-12-31-stocks-2026-close", "file": "2026-12-31-stocks-2026-close.json", "title": "Stocks end 2026 up, but in a slump", "topic": "Markets", "date": "2026-12-31", "audio": "audio/news-2026-12-31-stocks-2026-close.json"},
+    {"id": "news-2026-12-30-snap-settlement", "file": "2026-12-30-snap-settlement.json", "title": "Snap settles teen safety claims", "topic": "Rules", "date": "2026-12-30", "audio": "audio/news-2026-12-30-snap-settlement.json"},
+    {"id": "news-2026-12-18-ipo-year-2026", "file": "2026-12-18-ipo-year-2026.json", "title": "2026: record money, fewer IPOs", "topic": "IPOs", "date": "2026-12-18", "audio": "audio/news-2026-12-18-ipo-year-2026.json"},
     {"id": "news-2026-12-30-fed-minutes", "file": "2026-12-30-fed-minutes.json", "title": "Fed minutes: more rate hikes likely", "topic": "Fed", "date": "2026-12-30", "audio": "audio/news-2026-12-30-fed-minutes.json"},
     {"id": "news-2026-12-30-copper-tariff", "file": "2026-12-30-copper-tariff.json", "title": "U.S. puts a tariff on refined copper", "topic": "Rules", "date": "2026-12-30", "audio": "audio/news-2026-12-30-copper-tariff.json"},
     {"id": "news-2026-12-30-ma-record-year", "file": "2026-12-30-ma-record-year.json", "title": "2026: a giant year for mergers", "topic": "Deals", "date": "2026-12-30", "audio": "audio/news-2026-12-30-ma-record-year.json"},

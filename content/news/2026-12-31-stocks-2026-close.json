@@ -1,0 +1,640 @@
+{
+ "id": "news-2026-12-31-stocks-2026-close",
+ "title": "Stocks end 2026 up, but in a slump",
+ "date": "2026-12-31",
+ "video": [
+  {
+   "chapter": "What happened",
+   "scene": {
+    "type": "bars",
+    "heading": "Gain for 2026",
+    "bars": [
+     {
+      "id": "dow",
+      "label": "Dow",
+      "value": 3.03,
+      "text": "+3.0%"
+     },
+     {
+      "id": "sp",
+      "label": "S&P 500",
+      "value": 6.14,
+      "text": "+6.1%"
+     },
+     {
+      "id": "nas",
+      "label": "Nasdaq",
+      "value": 5.38,
+      "text": "+5.4%"
+     }
+    ],
+    "max": 8,
+    "note": {
+     "id": "n",
+     "text": ""
+    }
+   },
+   "steps": [
+    {
+     "say": "On December 31, 2026, Wall Street finished the year.",
+     "focus": [
+      "sp"
+     ]
+    },
+    {
+     "say": "All three main indexes ended 2026 higher, but only by single digits.",
+     "show": [
+      "dow",
+      "sp",
+      "nas"
+     ],
+     "focus": [
+      "dow",
+      "sp",
+      "nas"
+     ]
+    },
+    {
+     "say": "The S&P 500 rose about 6.1 percent.",
+     "show": [
+      "sp"
+     ],
+     "focus": [
+      "sp"
+     ]
+    },
+    {
+     "say": "The Dow rose about 3 percent.",
+     "show": [
+      "dow"
+     ],
+     "focus": [
+      "dow"
+     ]
+    },
+    {
+     "say": "The Nasdaq rose about 5.4 percent.",
+     "show": [
+      "nas"
+     ],
+     "focus": [
+      "nas"
+     ]
+    },
+    {
+     "say": "Yet the year ended badly. All three fell for a fourth day in a row.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n"
+     ],
+     "set": {
+      "n": "**4th** down day in a row"
+     }
+    },
+    {
+     "say": "For the S&P 500, it was the smallest gain in four straight winning years.",
+     "focus": [
+      "sp"
+     ]
+    },
+    {
+     "say": "An index is a basket of stocks, summed up as one number."
+    }
+   ]
+  },
+  {
+   "chapter": "Background",
+   "scene": {
+    "type": "points",
+    "heading": "What weighed on stocks",
+    "items": [
+     [
+      "p1",
+      "Record high",
+      "Reached on October 6"
+     ],
+     [
+      "p2",
+      "AI doubts",
+      "Worries about huge spending"
+     ],
+     [
+      "p3",
+      "Oil",
+      "A shock tied to conflict with Iran"
+     ],
+     [
+      "p4",
+      "The Fed",
+      "Leaning toward higher rates"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Some background. The S&P 500 set its record closing high on October 6.",
+     "show": [
+      "p1"
+     ],
+     "focus": [
+      "p1"
+     ]
+    },
+    {
+     "say": "After that, it slid.",
+     "focus": [
+      "p1"
+     ]
+    },
+    {
+     "say": "Commentators pointed to worries about the huge spending on artificial intelligence.",
+     "show": [
+      "p2"
+     ],
+     "focus": [
+      "p2"
+     ]
+    },
+    {
+     "say": "They also pointed to a jump in oil prices tied to the conflict with Iran.",
+     "show": [
+      "p3"
+     ],
+     "focus": [
+      "p3"
+     ]
+    },
+    {
+     "say": "And to a Federal Reserve that is leaning toward higher interest rates.",
+     "show": [
+      "p4"
+     ],
+     "focus": [
+      "p4"
+     ]
+    },
+    {
+     "say": "These are explanations, not proof. Many things move a market at once."
+    },
+    {
+     "say": "A record closing high is the highest level the index ever ended a day at.",
+     "focus": [
+      "p1"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The numbers",
+   "scene": {
+    "type": "table",
+    "heading": "Year-end close",
+    "rows": [
+     {
+      "id": "r1",
+      "cells": [
+       "S&P 500",
+       "7,265.61",
+       "+6.14%"
+      ]
+     },
+     {
+      "id": "r2",
+      "cells": [
+       "Dow",
+       "49,520.78",
+       "+3.03%"
+      ]
+     },
+     {
+      "id": "r3",
+      "cells": [
+       "Nasdaq",
+       "24,493.17",
+       "+5.38%"
+      ]
+     }
+    ],
+    "head": [
+     "Index",
+     "Close",
+     "2026"
+    ],
+    "lines": [
+     {
+      "id": "n",
+      "text": ""
+     }
+    ]
+   },
+   "steps": [
+    {
+     "say": "Now the numbers. The S&P 500 closed the year at about 7,266.",
+     "show": [
+      "r1"
+     ],
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "It started the year at about 6,845.",
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "The Dow closed near 49,521.",
+     "show": [
+      "r2"
+     ],
+     "focus": [
+      "r2"
+     ]
+    },
+    {
+     "say": "The Nasdaq closed near 24,493.",
+     "show": [
+      "r3"
+     ],
+     "focus": [
+      "r3"
+     ]
+    },
+    {
+     "say": "The S&P 500 ended about 7 percent below its October record. That is our math.",
+     "show": [
+      "n"
+     ],
+     "focus": [
+      "n",
+      "r1"
+     ],
+     "set": {
+      "n": "≈ **7%** below the Oct 6 record (our math)"
+     }
+    },
+    {
+     "say": "It also fell in each of the last four months.",
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "Reuters reports that had not happened since 1941.",
+     "focus": [
+      "r1"
+     ]
+    },
+    {
+     "say": "These are price changes. They leave out dividends, the cash some companies pay to owners.",
+     "focus": [
+      "r1"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why it matters",
+   "scene": {
+    "type": "points",
+    "heading": "Why this matters",
+    "items": [
+     [
+      "w1",
+      "Deals",
+      "Confidence affects prices and timing"
+     ],
+     [
+      "w2",
+      "IPOs",
+      "Falling markets delay listings"
+     ],
+     [
+      "w3",
+      "Valuations",
+      "Comparable companies trade lower"
+     ],
+     [
+      "w4",
+      "2027",
+      "A starting point, not a forecast"
+     ]
+    ]
+   },
+   "steps": [
+    {
+     "say": "Why does this matter to a banker? Market levels shape deals.",
+     "show": [
+      "w1"
+     ],
+     "focus": [
+      "w1"
+     ]
+    },
+    {
+     "say": "When prices fall, sellers often wait, and buyers want discounts.",
+     "focus": [
+      "w1"
+     ]
+    },
+    {
+     "say": "Companies planning to list may postpone.",
+     "show": [
+      "w2"
+     ],
+     "focus": [
+      "w2"
+     ]
+    },
+    {
+     "say": "Valuations based on similar public companies come down too.",
+     "show": [
+      "w3"
+     ],
+     "focus": [
+      "w3"
+     ]
+    },
+    {
+     "say": "A year that ends in a slump does not tell you what the next one will do.",
+     "show": [
+      "w4"
+     ],
+     "focus": [
+      "w4"
+     ]
+    },
+    {
+     "say": "That means a private company may be valued lower too, even if nothing changed inside it.",
+     "focus": [
+      "w3"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Interview angle",
+   "scene": {
+    "type": "points",
+    "heading": "If asked how the market did",
+    "items": [
+     [
+      "i1",
+      "The year",
+      "S&P 500 up about 6%"
+     ],
+     [
+      "i2",
+      "The shape",
+      "October record, then weak"
+     ],
+     [
+      "i3",
+      "The reasons",
+      "AI doubts, oil and rates"
+     ],
+     [
+      "i4",
+      "Your watch list",
+      "Rates, earnings, AI spending"
+     ]
+    ],
+    "icon": "check"
+   },
+   "steps": [
+    {
+     "say": "For an interview, say the S&P 500 rose about 6 percent in 2026.",
+     "show": [
+      "i1"
+     ],
+     "focus": [
+      "i1"
+     ]
+    },
+    {
+     "say": "Then the shape: a record in October, then four weak months.",
+     "show": [
+      "i2"
+     ],
+     "focus": [
+      "i2"
+     ]
+    },
+    {
+     "say": "Then the reasons people gave: AI doubts, oil and interest rates.",
+     "show": [
+      "i3"
+     ],
+     "focus": [
+      "i3"
+     ]
+    },
+    {
+     "say": "Then what you would watch: interest rates, company earnings and AI spending.",
+     "show": [
+      "i4"
+     ],
+     "focus": [
+      "i4"
+     ]
+    },
+    {
+     "say": "Knowing the level, the change and the reason shows that you follow markets.",
+     "focus": [
+      "i1"
+     ]
+    },
+    {
+     "say": "Stick to what you can explain. Do not guess where the market goes next.",
+     "focus": [
+      "i4"
+     ]
+    },
+    {
+     "say": "Keep it short: the level, the change, one or two reasons, and what you are watching.",
+     "focus": [
+      "i4"
+     ]
+    }
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "h": "What happened",
+   "body": [
+    "On **Thursday, December 31, 2026**, U.S. stocks closed the year. The **S&P 500** ended at **7,265.61**, up **6.14%** for 2026 after falling 0.9% on the day. The **Dow** ended at 49,520.78 (up 3.03%) and the **Nasdaq** at 24,493.17 (up 5.38%).",
+    "- It was the fourth straight year of gains for each, and the smallest of the four.",
+    "- The S&P 500 fell in each of the last four months of the year, which Reuters reports had not happened since 1941."
+   ]
+  },
+  {
+   "h": "Background",
+   "body": [
+    "The S&P 500's record close was **7,818.93** on **October 6**. Commentators linked the late slide to doubts about AI spending, an oil shock tied to the conflict with Iran and a Federal Reserve leaning toward higher rates."
+   ]
+  },
+  {
+   "h": "The numbers, step by step",
+   "body": [
+    "| Index | Close | Day | 2026 |",
+    "| S&P 500 | 7,265.61 | −0.9% | +6.14% |",
+    "| Dow | 49,520.78 | −0.88% | +3.03% |",
+    "| Nasdaq | 24,493.17 | −0.96% | +5.38% |",
+    "| S&P 500 at the start of 2026 | 6,845.50 | Our math: 7,265.61 − 420.11 | |",
+    "| Below the October 6 record | about 7.1% | Our math | |"
+   ]
+  },
+  {
+   "h": "Why it matters",
+   "body": [
+    "- **Deals and IPOs** are easier when markets are calm and rising.",
+    "- **Comparable company values** move with the market.",
+    "- **Starting point matters:** a lower market changes what sellers expect.",
+    "- **Caution:** past performance does not predict the next year."
+   ]
+  },
+  {
+   "h": "Interview angle",
+   "body": [
+    "**A 30-second version:** \"The S&P 500 gained about 6% in 2026, its fourth up year but the smallest of them, after peaking in October and falling four months in a row. People pointed to AI spending doubts, oil and a tougher Fed. I'd watch rates and earnings.\""
+   ]
+  },
+  {
+   "h": "Likely follow-up questions",
+   "qa": [
+    [
+     "Why can a year be up while it ends badly?",
+     "The yearly change compares only the start and end. The market can rise a lot, then give much of it back."
+    ],
+    [
+     "What is the difference between price return and total return?",
+     "Price return ignores dividends. Total return includes them, so it is usually higher. The figures here are index price changes."
+    ],
+    [
+     "How would falling markets affect a comparable company analysis?",
+     "Lower share prices mean lower multiples, so the implied value of a private company falls."
+    ],
+    [
+     "Why watch earnings?",
+     "Share prices depend on profits and on what investors pay for each dollar of profit."
+    ]
+   ]
+  },
+  {
+   "h": "Every term, defined",
+   "terms": [
+    [
+     "Index",
+     "A basket of stocks summarized as one number."
+    ],
+    [
+     "Close",
+     "The last price of the trading day."
+    ],
+    [
+     "Record close",
+     "The highest closing level ever."
+    ],
+    [
+     "Price return",
+     "The change in price, without dividends."
+    ],
+    [
+     "Multiple",
+     "Price divided by a measure such as earnings."
+    ],
+    [
+     "Earnings",
+     "A company's profit."
+    ],
+    [
+     "IPO",
+     "A company's first sale of shares to the public."
+    ],
+    [
+     "Volatility",
+     "How much prices swing."
+    ]
+   ]
+  }
+ ],
+ "simpler": [
+  "Imagine your savings jar grew over the year from $100 to about $106.",
+  "In early October it had reached about $114, and then it shrank.",
+  "So the year was still a gain, but you feel the drop.",
+  "The next year can go either way."
+ ],
+ "deeper": [
+  {
+   "title": "Working the percentages",
+   "body": [
+    "The S&P 500 gain: 7,265.61 ÷ 6,845.50 − 1 = about **6.14%**.",
+    "Below the record: 1 − 7,265.61 ÷ 7,818.93 = about **7.1%**.",
+    "Percent down and percent up are not equal: getting back from 7,265.61 to 7,818.93 takes a rise of about **7.6%**."
+   ]
+  },
+  {
+   "title": "Price and earnings",
+   "body": [
+    "Price equals earnings times the multiple.",
+    "These numbers are **made up for practice**: earnings rise 12% while the multiple falls 5%. Price changes by 1.12 × 0.95 − 1 = **6.4%**.",
+    "So a market can rise even while investors pay less for each dollar of profit."
+   ]
+  },
+  {
+   "title": "Why a late slump matters to deals",
+   "body": [
+    "These numbers are **made up for practice**: a private company earns $50 million. At 12 times it is worth $600 million; if public peers fall to 10 times, $500 million.",
+    "A seller anchored on the old number may wait, and deals stall."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+   "publisher": "Yahoo Finance",
+   "date": "2026-12-31",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+  },
+  {
+   "title": "US stocks stumble to end 2026, down for fourth straight day",
+   "publisher": "Yahoo Finance (Reuters)",
+   "date": "2026-12-31",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-headed-weakest-since-144555348.html"
+  }
+ ],
+ "checks": [
+  [
+   "7265.61-420.11",
+   6845.5
+  ],
+  [
+   "7265.61/6845.50-1",
+   0.0614
+  ],
+  [
+   "1-7265.61/7818.93",
+   0.071
+  ],
+  [
+   "7818.93/7265.61-1",
+   0.076
+  ],
+  [
+   "1.12*0.95-1",
+   0.064
+  ],
+  [
+   "50*12",
+   600
+  ],
+  [
+   "50*10",
+   500
+  ]
+ ]
+}
